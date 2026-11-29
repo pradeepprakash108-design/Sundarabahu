@@ -332,10 +332,22 @@ async function api(req, env, url, p) {
     return json({ uploads: all.filter((x) => x.u === s.u).slice(0, 50).map((x) => ({ t: x.t, g: x.g, n: x.n, s: x.s })) });
   }
 
+  if (p === '/api/qa' || p === '/api/qa-all') {
+    const s = await getSession(req, env);
+    if (!s) return json({ error: 'login' }, 401);
+    const all = (await env.DB.get('qa:all', 'json')) || [];
+    if (p === '/api/qa-all') return json({ items: all.map((e) => ({ id: e.id, u: qaUnitOf(e), c: e.c, m: e.m, q: e.q, a: e.a, o: e.o, k: e.k, ref: e.ref, g: e.g, x: e.x })) });
+    const c = String(url.searchParams.get('c') || '');
+    if (!CONC_SET.has(c)) return json({ items: [] });
+    return json({ items: all.filter((e) => e.c === c && !e.x).map((e) => ({ q: e.q, a: e.a, m: e.m, o: e.o, k: e.k, g: e.g, ref: e.ref })) });
+  }
+
   /* ----- admin only ----- */
   if (p.startsWith('/api/admin/')) {
     const s = await getSession(req, env);
     if (!s || s.r !== 'admin') return json({ error: 'forbidden' }, 403);
+    if (p === '/api/admin/qa' || p === '/api/admin/qa-publish' || p === '/api/admin/qa-delete' || p === '/api/admin/qa-update') return adminQaApi(req, env, p, body);
+    if (p === '/api/admin/ocr-status' || p === '/api/admin/ocr-page') return ocrApi(req, env, p, body);
     if (p === '/api/admin/uploads' || p === '/api/admin/drive-status' || p === '/api/admin/upload-status' || p === '/api/admin/upload-file') return adminUploadsApi(req, env, url, p, body);
 
     if (p === '/api/admin/users') {
@@ -535,7 +547,7 @@ $('csv').onclick=function(){var rows=[['when_ist','username','event','city','cou
 function loadUp(){api('/api/admin/drive-status').then(function(d){$('dst').innerHTML=d.ok?'Google Drive: <b style="color:#1F6B3A">connected</b>. Files are saved in your Physics resources folder.':'Google Drive: <b style="color:#A32222">not connected</b> ('+esc(d.err==='not_connected'?'the Google keys are not set up yet':'Google refused the saved sign-in: '+d.why)+'). Uploads will be refused until this is fixed. See GOOGLE-DRIVE-SETUP.txt.'}).catch(function(){});
  return api('/api/admin/uploads').then(function(r){var u=r.uploads||[];
   $('upl').innerHTML=u.length?u.map(function(x){var kb=x.z>1048576?(x.z/1048576).toFixed(1)+' MB':Math.max(1,Math.round(x.z/1024))+' KB';
-   return '<tr class="row"><td>'+ist(x.t)+'</td><td><b>'+esc(x.u)+'</b></td><td>'+(x.g==='ta'?'Tamil':'English')+'</td><td>'+esc(x.n)+'</td><td>'+esc(x.c||'')+'</td><td>'+kb+'</td><td><select data-id="'+x.id+'" class="ups">'+['pending','reviewed','published','rejected'].map(function(s){return '<option value="'+s+'"'+(s===x.s?' selected':'')+'>'+s+'</option>'}).join('')+'</select></td><td><a href="https://drive.google.com/file/d/'+encodeURIComponent(x.d)+'/view" target="_blank" rel="noopener">Open in Drive</a> &nbsp; <a href="/api/admin/upload-file?id='+encodeURIComponent(x.id)+'">Download</a></td></tr>'}).join(''):'<tr><td colspan="8" class="mut">No uploads yet.</td></tr>'}).catch(function(){})}
+   return '<tr class="row"><td>'+ist(x.t)+'</td><td><b>'+esc(x.u)+'</b></td><td>'+(x.g==='ta'?'Tamil':'English')+'</td><td>'+esc(x.n)+'</td><td>'+esc(x.c||'')+'</td><td>'+kb+'</td><td><select data-id="'+x.id+'" class="ups">'+['pending','reviewed','published','rejected'].map(function(s){return '<option value="'+s+'"'+(s===x.s?' selected':'')+'>'+s+'</option>'}).join('')+'</select></td><td><a href="https://drive.google.com/file/d/'+encodeURIComponent(x.d)+'/view" target="_blank" rel="noopener">Open in Drive</a> &nbsp; <a href="/admin/review?id='+encodeURIComponent(x.id)+'"><b>Review</b></a> &nbsp; <a href="/api/admin/upload-file?id='+encodeURIComponent(x.id)+'">Download</a></td></tr>'}).join(''):'<tr><td colspan="8" class="mut">No uploads yet.</td></tr>'}).catch(function(){})}
 $('upl').onchange=function(e){var s=e.target.closest('select.ups');if(!s)return;api('/api/admin/upload-status',{id:s.dataset.id,status:s.value}).then(function(r){toast(r.ok?'Status saved':(r.error||'Could not save'),1500)})};
 $('b4').onclick=function(){tabs('4')};
 load();setInterval(load,30000);
@@ -608,14 +620,14 @@ function pwaHtml(s) {            /* for pages built as strings in this file */
   return s.replace(/<meta charset="utf-8">/i, m => m + PWA_TAGS);
 }
 const UPLINK_JS = "(function(){function add(){var m=document.querySelector('.sbm');if(!m)return false;if(m.querySelector('a[href=\\'/upload\\']'))return true;var a=document.createElement('a');a.href='/upload';a.textContent='Upload material';var o=m.querySelector('button.out');m.insertBefore(a,o||null);return true}if(!add()){var n=0,t=setInterval(function(){if(add()||++n>40)clearInterval(t)},250)}})();";
-const UPLINK_TAG = '<script>' + UPLINK_JS + '</scr' + 'ipt>';
+const UPLINK_TAG = () => '<script>' + UPLINK_JS + '</scr' + 'ipt><script>' + TQ_JS + '</scr' + 'ipt>';
 function pwaRewrite(res) {       /* for the static app pages: add tags after <meta charset>, plus a viewport only if the page has none */
   let hasVp = false;
   return new HTMLRewriter()
     .on('meta[name="viewport"]', { element() { hasVp = true; } })
     .on('meta[charset]', { element(el) { el.after(PWA_TAGS, { html: true }); } })
     .on('title', { element(el) { if (!hasVp) el.before(PWA_VIEWPORT, { html: true }); } })
-    .onDocument({ end(end) { end.append(UPLINK_TAG, { html: true }); } })
+    .onDocument({ end(end) { end.append(UPLINK_TAG(), { html: true }); } })
     .transform(res);
 }
 async function pwaFile(req, env, p) {
@@ -746,6 +758,522 @@ async function adminUploadsApi(req, env, url, p, body) {
   return json({ error: 'not found' }, 404);
 }
 
+
+
+/* ---------- Review and publish: admin turns an upload into questions shown in Exam practice (by unit) and in each lesson's Questions tab ---------- */
+const CONCEPTS = [["1.1",1,"Electrostatics","Introduction","Unit of charge: coulomb (C); e = 1.6 × 10⁻¹⁹ C Quantisation: q = ne (n whole number) Conservation: total charge of isolated system is constant Additivity: charges add algebraically Like charges repel; unlike charges attract Only electrons move in friction charging State the law of conservation of charge. What is meant by quantisation of charge? How many electrons make a charge of 1 C? Explain charging of a glass rod rubbed with silk. List the properties of electric charges. Describe charging by friction and give the properties of charge with one example each."],["1.2",1,"Electrostatics","Coulomb’s Law","F = k q₁q₂/r², k = 9 × 10⁹ N m² C⁻² k = 1/(4πε₀); ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻² Medium: F = F_vacuum / ε_r Force acts along the line joining the charges Superposition: net force = vector sum State Coulomb’s law. What is the value of ε₀ and k? What happens to the force when the distance is doubled? Compare Coulomb force with gravitational force. State the principle of superposition for forces between charges. Derive the vector form of Coulomb’s law and explain the effect of a medium."],["1.3",1,"Electrostatics","Electric Field and Electric Field Lines","E = F/q₀ (N C⁻¹) Point charge: E = kq/r² Force on a charge in a field: F = qE Field lines: start on +, end on −, never cross Superposition: E = E₁ + E₂ + … Define electric field. Why can electric field lines never cross? Find the field at 2 m from a 4 µC charge. List the properties of electric field lines. Explain the electric field due to a system of charges. Derive the expression for electric field due to a point charge and draw the lines."],["1.4",1,"Electrostatics","Electric Dipole and Its Properties","p = q × 2a (C m), from −q to +q Axial: E = 2kp/r³; Equatorial: E = kp/r³ (opposite to p) Torque: τ = pE sinθ Energy: U = −pE cosθ Stable at θ = 0°, unstable at θ = 180° Define electric dipole moment. What is the net force on a dipole in a uniform field? Give the SI unit of dipole moment. Write the electric field of a dipole on its axial and equatorial lines. Show that the torque on a dipole in a uniform field is τ = pE sinθ. Derive the potential energy of a dipole in a uniform electric field."],["1.5",1,"Electrostatics","Electrostatic Potential and Potential Energy","V = W/q (volt = J C⁻¹) Point charge: V = kq/r (scalar) U = kq₁q₂/r W = qΔV E = −dV/dr 1 eV = 1.6 × 10⁻¹⁹ J Define electric potential. What is an equipotential surface? Define one electron volt. Derive the potential at a distance r from a point charge. State the properties of equipotential surfaces. Obtain the potential energy of a system of two point charges and explain its sign."],["1.6",1,"Electrostatics","Gauss Law and Its Applications","Φ = ∮E·dA = q/ε₀ Line charge: E = λ/(2πε₀r) Plane sheet: E = σ/(2ε₀) Spherical shell: E = kq/r² outside, 0 inside Only enclosed charge counts State Gauss’s law. What is the electric flux through a closed surface enclosing no charge? Give the field inside a charged spherical shell. Find the field due to an infinitely long straight charged wire. Find the field due to an infinite plane sheet of charge. Using Gauss’s law derive the field outside and inside a uniformly charged spherical shell."],["1.7",1,"Electrostatics","Electrostatics of Conductors and Dielectrics","Inside a conductor: E = 0 and V constant Charge resides on the surface; E just outside = σ/ε₀ Electrostatic shielding in a hollow conductor Dielectric: polarisation reduces the field Polar: permanent dipoles; non-polar: induced dipoles What is electrostatic shielding? Define dielectric strength. What is polarisation of a dielectric? Why is the electric field zero inside a conductor? Distinguish polar and non-polar molecules. State the properties of a conductor in electrostatic equilibrium and explain with an example."],["1.8",1,"Electrostatics","Capacitors and Capacitance","C = Q/V (farad) Parallel plate: C = ε₀A/d; with dielectric C = ε_r ε₀A/d Series: 1/C = Σ1/Cᵢ; Parallel: C = ΣCᵢ Energy: U = ½CV² = Q²/2C Energy density = ½ε₀E² Define capacitance and its unit. What is the effect of a dielectric between the plates? Write the energy stored in a capacitor. Derive the effective capacitance of two capacitors in series. Derive the effective capacitance in parallel. Derive the capacitance of a parallel plate capacitor with and without a dielectric."],["1.9",1,"Electrostatics","Distribution of Charges in a Conductor and Action at Points","σ is larger at sharper points Field near surface E = σ/ε₀ Corona discharge at points Lightning conductor discharges clouds safely Van de Graaff: belt carries charge to a hollow dome What is action at points? What is corona discharge? Name one use of a Van de Graaff generator. Explain the working of a lightning conductor. Why are high voltage equipment surfaces made smooth and round? Describe the construction and working of a Van de Graaff generator."],["2.1",2,"Current Electricity","Electric Current","I = Q/t (ampere) I = nAev_d J = I/A = nev_d v_d = eEτ/m; mobility μ = v_d/E Conventional current is opposite to electron flow Define electric current and its unit. What is drift velocity? Define mobility. Derive the relation I = nAev_d. Why does a bulb glow immediately although the drift velocity is small? Explain the microscopic model of current and obtain J = σE."],["2.2",2,"Current Electricity","Ohm’s Law","V = IR R = ρl/A Series: ΣR; Parallel: Σ1/R ρ_T = ρ₀[1 + α(T − T₀)] Colour code: B B R O Y G B V G W (0 to 9) State Ohm’s law. Define resistivity. Why does resistance of a metal rise with temperature? Derive the equivalent resistance for resistors in parallel. Read the resistor with bands red, violet, orange, gold. Obtain the expression for resistivity in terms of relaxation time and discuss its temperature dependence."],["2.3",2,"Current Electricity","Energy and Power in Electrical Circuits","P = VI = I²R = V²/R Energy = Pt = VIt 1 kWh = 3.6 × 10⁶ J R = V²/P (rating) Cost = units × rate Define electric power. What is one kilowatt-hour in joule? Find the resistance of a 100 W, 220 V bulb. Derive P = I²R and V²/R. A heater of 2 kW runs 3 hours daily. Find the monthly (30 days) energy. Explain why in series a 40 W bulb glows brighter than a 100 W bulb, both rated 220 V."],["2.4",2,"Current Electricity","Electric Cells and Batteries","V = ε − Ir; I = ε/(R + r) r = R(ε − V)/V Series: ε_eq = nε, r_eq = nr Parallel: ε_eq = ε, r_eq = r/n Short circuit current = ε/r Define emf of a cell. What is internal resistance? Write the expression for terminal voltage of a cell. Find the current when a 1.5 V cell of internal resistance 0.5 Ω is connected to 2.5 Ω. Derive the effective emf and resistance of n cells in series. Derive the condition for the cells to be arranged in series or in parallel to get maximum current."],["2.5",2,"Current Electricity","Kirchhoff’s Rules","Junction rule: ΣI = 0 Loop rule: Σε = ΣIR Wheatstone: P/Q = R/S Metre bridge: X = R(100 − l)/l Potentiometer: ε₁/ε₂ = l₁/l₂; r = R(l₁ − l₂)/l₂ State Kirchhoff’s junction rule. State Kirchhoff’s loop rule. What is the balance condition of a Wheatstone bridge? Why is a potentiometer more accurate than a voltmeter? Metre bridge null point is at 40 cm with R = 6 Ω in the left gap. Find X. Derive the balance condition of a Wheatstone bridge using Kirchhoff’s rules."],["2.6",2,"Current Electricity","Heating Effect of Electric Current","H = I²Rt = VIt = V²t/R 1 cal = 4.18 J Heater wire: nichrome, high ρ, high melting point Fuse: low melting point, in series Power loss in transmission: I²R State Joule’s law of heating. Why is nichrome used for heating elements? What is a fuse? Find the heat produced by 3 A in 4 Ω for 10 s. Why do bulb filaments use tungsten? Explain why high voltage is used for long-distance transmission using Joule heating."],["2.7",2,"Current Electricity","Thermoelectric Effect","Seebeck: temperature difference gives emf ε = αΔT + ½βΔT² Peltier: current gives cooling/heating at junctions Thomson: heat along a conductor with a temperature gradient Uses: thermocouple, thermopile, cooler State the Seebeck effect. What is Peltier effect? What is a thermopile? What are neutral temperature and inversion temperature? Give two uses of a thermocouple. Compare Peltier effect with Joule’s heating."],["3.1",3,"Magnetism and Magnetic Effects of Electric Current","Introduction to Magnetism","Poles cannot be isolated Like poles repel, unlike attract Elements: declination, dip, B_H B_H = B cosδ; B_V = B sinδ; tanδ = B_V/B_H Dip: 0° at equator, 90° at poles What happens when a bar magnet is cut into two pieces? Define the angle of dip. Define declination. List the properties of a magnet. Write the three elements of the Earth’s magnetic field. Derive the relation between the horizontal and vertical components and the dip."],["3.2",3,"Magnetism and Magnetic Effects of Electric Current","Coulomb’s Inverse Square Law of Magnetism","F = (μ₀/4π) m₁m₂/r² M = m × 2l (A m²) Axial: B = (μ₀/4π)·2M/r³ Equatorial: B = (μ₀/4π)·M/r³ B_axial = 2B_equatorial (same r) State Coulomb’s inverse square law of magnetism. Define magnetic dipole moment. What is the unit of pole strength? Write the axial and equatorial fields of a bar magnet. Compare a bar magnet with an electric dipole. Derive the field on the axial line of a short bar magnet."],["3.3",3,"Magnetism and Magnetic Effects of Electric Current","Torque Acting on a Bar Magnet in Uniform Magnetic Field","τ = MB sinθ (τ = M × B) U = −MB cosθ Stable at θ = 0; unstable at θ = 180° Maximum torque = MB at 90° Net force is zero in uniform field Write the torque on a magnet in a uniform field. When is the torque on a bar magnet maximum? Give the potential energy of a magnetic dipole in a field. Why is the net force zero but torque non-zero in a uniform field? Find the torque on a 3 A m² magnet at 30° to a 0.2 T field. Derive the expression for potential energy of a bar magnet in a uniform field."],["3.4",3,"Magnetism and Magnetic Effects of Electric Current","Magnetic Properties","H = nI I = M/V B = μ₀(H + I) χ = I/H; μ_r = 1 + χ μ = B/H = μ₀μ_r Define intensity of magnetisation. Define magnetic susceptibility. What is relative permeability? Show that μ_r = 1 + χ. Distinguish between B and H. Define magnetic permeability, susceptibility and intensity of magnetisation and give their units."],["3.5",3,"Magnetism and Magnetic Effects of Electric Current","Classification of Magnetic Materials","Dia: χ < 0, repelled (Bi, Cu, H₂O) Para: χ > 0 small, attracted (Al, Na, O₂); χ = C/T Ferro: χ ≫ 1, domains (Fe, Co, Ni) Curie temperature: ferro becomes para Superconductor: perfect diamagnet Name one example each of dia-, para- and ferromagnetic materials. State Curie’s law. What is Curie temperature? What are magnetic domains? Why is a diamagnetic substance repelled by a magnet? Compare diamagnetic, paramagnetic and ferromagnetic substances."],["3.6",3,"Magnetism and Magnetic Effects of Electric Current","Hysteresis","Retentivity: B left when H = 0 Coercivity: reverse H needed to make B = 0 Loop area = energy loss per cycle Soft iron: narrow loop (transformers) Steel: wide loop (permanent magnets) Define retentivity. Define coercivity. What does the area of the hysteresis loop represent? Why is soft iron used for transformer cores? Why is steel used for making permanent magnets? Explain the hysteresis loop with a neat diagram and compare soft and hard magnetic materials."],["3.7",3,"Magnetism and Magnetic Effects of Electric Current","Magnetic Effects of Current","Moving charges produce a magnetic field Field lines: concentric circles around the wire Right-hand thumb rule Maxwell’s corkscrew rule Field lines are closed loops State Oersted’s observation. State the right-hand thumb rule. What is the shape of field lines around a straight wire? State Maxwell’s right-hand corkscrew rule. How would the field direction change if the current is reversed? Describe Oersted’s experiment and explain how the direction of the field is found."],["3.8",3,"Magnetism and Magnetic Effects of Electric Current","Biot–Savart Law","dB = (μ₀/4π) I dl sinθ/r² Straight wire: B = μ₀I/2πr Loop centre: B = μ₀NI/2R Axis: μ₀NIR²/2(R² + x²)^{3/2} M = NIA; tangent law I = K tanθ State Biot–Savart law. Give the magnetic field at the centre of a circular coil of N turns. What is the magnetic moment of a current loop? State the tangent law. Find the field 10 cm from a long wire carrying 5 A. Derive the magnetic field on the axis of a circular current loop."],["3.9",3,"Magnetism and Magnetic Effects of Electric Current","Ampère’s Circuital Law","∮B·dl = μ₀I Wire: B = μ₀I/2πr Solenoid: B = μ₀nI (inside) Toroid: B = μ₀NI/2πr Outside ideal solenoid/toroid: B = 0 State Ampère’s circuital law. Write the field inside a long solenoid. What is a toroid? Find the field inside a solenoid of 500 turns per metre with 2 A. Why is the field outside an ideal solenoid zero? Derive the field inside a long solenoid using Ampère’s law."],["3.10",3,"Magnetism and Magnetic Effects of Electric Current","Lorentz Force","F = qvB sinθ r = mv/qB; T = 2πm/qB Velocity selector: v = E/B Cyclotron: f = qB/2πm F = BIl sinθ; F/l = μ₀I₁I₂/2πd Write the expression for Lorentz force. Why does a magnetic force do no work? Define one ampere. Derive the radius of the circular path of a charge in a magnetic field. What is a velocity selector? Explain the principle, construction and working of a cyclotron."],["3.11",3,"Magnetism and Magnetic Effects of Electric Current","Torque on a Current Loop","τ = NIAB sinθ Galvanometer: φ = (NAB/k)I Ammeter: shunt S = I_gG/(I − I_g) Voltmeter: R = V/I_g − G Radial field keeps θ = 90° Write the torque on a current loop in a magnetic field. Why is a radial magnetic field used in a galvanometer? Define current sensitivity. How is a galvanometer converted into an ammeter? How is a galvanometer converted into a voltmeter? Describe the construction, working and theory of a moving coil galvanometer."],["4.1",4,"Electromagnetic Induction and Alternating Current","Electromagnetic Induction","Φ = BA cosθ (Wb) ε = −N dΦ/dt Lenz: induced current opposes the change Motional emf ε = Blv Fleming’s right-hand rule (generator) Define magnetic flux and its unit. State Faraday’s law of electromagnetic induction. State Lenz’s law. Show that Lenz’s law is in accordance with conservation of energy. Find the emf when a 20 cm rod moves at 5 m/s perpendicular to a 0.5 T field. Derive the motional emf in a conductor moving in a magnetic field."],["4.2",4,"Electromagnetic Induction and Alternating Current","Eddy Currents","Eddy currents: induced circulating currents in bulk metal They produce heat (I²R) and oppose motion Uses: induction furnace, electromagnetic braking, damping Laminated cores reduce eddy loss What are eddy currents? How are eddy currents reduced in a transformer core? Give two uses of eddy currents. Explain how eddy currents are used in an induction furnace. Why does a copper plate swing slowly between the poles of a magnet? Discuss the advantages and disadvantages of eddy currents."],["4.3",4,"Electromagnetic Induction and Alternating Current","Self–induction","ε = −L dI/dt; Φ = LI L = μ₀N²A/l U = ½LI² ε₂ = −M dI₁/dt; M = μ₀N₁N₂A/l Unit: henry (H) Define self-inductance. Define one henry. What is mutual induction? Derive the self-inductance of a long solenoid. Find the induced emf in a 2 H coil when current changes at 5 A/s. Obtain the energy stored in an inductor."],["4.4",4,"Electromagnetic Induction and Alternating Current","Methods of Producing Induced EMF","Φ = BA cosθ Change B, A or θ Moving rod: ε = Blv Rotating coil: ε = NBAω sinωt ε₀ = NBAω Name three ways of producing induced emf. Write the emf of a rotating coil. What is the peak emf of a coil of N turns? Explain the production of emf by changing the area. Find the peak emf of a 100-turn coil, A = 0.01 m², B = 0.5 T, ω = 100 rad/s. Derive the emf induced in a coil rotating in a uniform magnetic field."],["4.5",4,"Electromagnetic Induction and Alternating Current","AC Generator","Principle: electromagnetic induction ε = ε₀ sin ωt; ε₀ = NBAω; f = ω/2π Stationary armature, rotating field in big alternators Three phases: 120° apart India: 50 Hz State the principle of an AC generator. Why does a large alternator have a stationary armature? What is the phase difference between three phases? Write the advantages of a three-phase alternator. A 50 Hz alternator: find ω. Describe the construction and working of a single-phase AC generator."],["4.6",4,"Electromagnetic Induction and Alternating Current","Transformer","Vs/Vp = Ns/Np = Ip/Is (ideal) Step-up: Ns > Np; step-down: Ns < Np η = P_out/P_in Losses: copper, eddy, hysteresis, flux leakage High-voltage transmission reduces I²R loss State the principle of a transformer. Why does a transformer not work on DC? Define efficiency of a transformer. List the energy losses in a transformer. A transformer has 1000 primary turns on 220 V and needs 11 V. Find N_s. Explain why electrical power is transmitted at high voltage and AC."],["4.7",4,"Electromagnetic Induction and Alternating Current","Alternating Current","I_rms = I₀/√2; average = 0.637I₀ X_L = ωL (current lags 90°) X_C = 1/ωC (current leads 90°) Z = √[R² + (X_L − X_C)²] Resonance: f₀ = 1/(2π√LC); Q = ω₀L/R Define RMS value of AC. Define inductive reactance. What is the condition for resonance in a series RLC circuit? Find the peak value of 220 V RMS. What is Q-factor? Give its expression. Derive the impedance of a series RLC circuit and obtain the resonant frequency."],["4.8",4,"Electromagnetic Induction and Alternating Current","Power in AC Circuits","P = V_rms I_rms cosφ Power factor cosφ = R/Z Wattless current when φ = 90° Apparent power = V_rms I_rms (VA) AC advantage: easy to transform Define power factor. What is wattless current? Give the average power in a pure resistor. Find the power factor for R = 3 Ω, X_L = 4 Ω. List the advantages of AC over DC. Derive the expression for average power in an AC circuit."],["4.9",4,"Electromagnetic Induction and Alternating Current","Oscillation in LC Circuits","ω₀ = 1/√(LC); f = 1/2π√LC Energy: Q²/2C + ½LI² = constant Analogy: q ↔ x, I ↔ v, L ↔ m, 1/C ↔ k Resistance causes damping Give the frequency of oscillations in an LC circuit. What happens to the energy in an LC circuit? Why do real LC oscillations die out? Tabulate analogies between an LC circuit and a spring-mass system. Find f for L = 1 mH and C = 10 µF. Describe the LC oscillations and obtain the expression for frequency."],["5.1",5,"Electromagnetic Waves","Introduction","I_d = ε₀ dΦ_E/dt ∮B·dl = μ₀(I_c + I_d) Gauss (E): ∮E·dA = q/ε₀ Gauss (B): ∮B·dA = 0 Faraday: ∮E·dl = −dΦ_B/dt What is displacement current? State Gauss’s law for magnetism. Write the modified Ampère’s law. Why was the displacement current needed? List Maxwell’s four equations in words. Explain displacement current with reference to a charging capacitor."],["5.2",5,"Electromagnetic Waves","Electromagnetic Waves","c = 1/√(μ₀ε₀) = 3 × 10⁸ m s⁻¹ E₀/B₀ = c E and B are perpendicular and in phase, transverse waves Need no medium Spectrum: radio → microwave → IR → visible → UV → X → γ What are electromagnetic waves? Write the speed of EM waves in terms of μ₀ and ε₀. Give one use each of microwaves and infrared waves. List the properties of EM waves. Arrange the following in increasing wavelength: X-rays, radio, UV, visible. Describe the electromagnetic spectrum with sources and uses."],["5.3",5,"Electromagnetic Waves","Types of Spectrum- Emission and Absorption Spectrum- Fraunhofer Lines","Continuous: hot solids; Line: atoms; Band: molecules Absorption: dark lines in a continuous spectrum Same wavelengths for emission and absorption Fraunhofer lines: dark lines in solar spectrum Use: identify elements What is an emission spectrum? What are Fraunhofer lines? Which source gives a continuous spectrum? Distinguish emission and absorption spectra. What gives rise to a line spectrum? Explain the origin of Fraunhofer lines and their importance."],["6.1",6,"Ray Optics","Introduction","Laws: ∠i = ∠r; rays and normal in one plane Plane mirror image: virtual, erect, same size, laterally inverted Number of images = 360°/θ − 1 Mirror rotated by α: reflected ray turns by 2α State the laws of reflection. What are the characteristics of the image in a plane mirror? How many images are formed by two mirrors inclined at 60°? Show that when a mirror is rotated through α the reflected ray rotates through 2α. What is the minimum height of a plane mirror to see one’s full image? Explain the formation of image by plane mirror and list its properties."],["6.2",6,"Ray Optics","Spherical Mirrors","f = R/2 1/v + 1/u = 1/f m = −v/u Concave: f < 0; Convex: f > 0 Sign: distances measured from the pole Define focal length of a spherical mirror. Write the mirror equation and magnification. Name the mirror used in a vehicle’s rear-view and why. An object is 30 cm from a concave mirror of f = 10 cm. Find v and m. List sign conventions for spherical mirrors. Derive the mirror equation."],["6.3",6,"Ray Optics","Speed of Light","c = 3 × 10⁸ m s⁻¹ (2.998 × 10⁸) Rømer: eclipses of Io Fizeau: c = 4dNn Foucault: rotating mirror v = c/n in a medium What is the speed of light in vacuum? Name two methods of measuring the speed of light. How is the speed of light in a medium related to its refractive index? Explain Rømer’s method. In Fizeau’s experiment d = 8.6 km, N = 720 teeth and the first cut-off at n = 12.6 rev/s. Estimate c. Describe Fizeau’s method and derive the expression for c."],["6.4",6,"Ray Optics","Refraction","n = c/v; n₁ sin i = n₂ sin r Apparent depth = real/n sin C = 1/n TIR: dense → rare and i > C Optical fibre uses TIR State Snell’s law. What is critical angle? State the conditions for total internal reflection. Find the critical angle of glass of refractive index 1.5. Why does a swimming pool appear shallower? Explain the working of an optical fibre and give its uses."],["6.5",6,"Ray Optics","Refraction at Single Spherical Surface","n₂/v − n₁/u = (n₂ − n₁)/R m = n₁v/(n₂u) 1/f = (n − 1)(1/R₁ − 1/R₂) R positive if centre lies on the outgoing side Write the formula for refraction at a single spherical surface. State the lens maker’s formula. What is the focal length of a double convex lens with R₁ = +20 cm, R₂ = −20 cm and n = 1.5? List the assumptions made in deriving the single-surface formula. Why does a lens of higher refractive index have a shorter focal length for the same curvature? Derive the refraction formula at a spherical surface."],["6.6",6,"Ray Optics","Thin Lens","1/v − 1/u = 1/f; m = v/u P = 1/f (D), f in metres Contact: P = P₁ + P₂ Convex: f > 0; Concave: f < 0 Concave lens: always virtual, erect, diminished Define power of a lens. Write the lens formula and magnification. What is the power of a convex lens of f = 25 cm? A convex lens f = 20 cm, object at 30 cm. Find image distance and magnification. Two thin lenses of 10 D and −2.5 D in contact: find f. Derive the lens formula for a thin convex lens."],["6.7",6,"Ray Optics","Prism","δ = i₁ + i₂ − A μ = sin[(A + D)/2]/sin(A/2) Thin prism: δ = (μ − 1)A Violet deviates more than red Rayleigh scattering ∝ 1/λ⁴ Define angle of deviation. What is dispersion of light? Why is the sky blue? A prism of A = 60° has D = 30°. Find μ. Derive the deviation for a thin prism. Explain the formation of a rainbow."],["7.1",7,"Wave Optics","Theories on Light","Corpuscular (Newton): v larger in denser medium (wrong) Wave (Huygens): v smaller in denser medium (right) EM theory (Maxwell): c = 1/√(μ₀ε₀) Quantum theory: E = hν Wave–particle duality State Newton’s corpuscular theory. What did Foucault’s experiment show? Who proposed the quantum theory of light? Mention the phenomena explained by the wave theory. What is wave–particle duality of light? Discuss the successes and failures of the corpuscular and wave theories."],["7.2",7,"Wave Optics","Wave Nature of Light","Wavefront: surface of equal phase Huygens: each point is a secondary source; envelope gives new wavefront Reflection: ∠i = ∠r Refraction: sin i/sin r = v₁/v₂ = n₂/n₁ λ′ = λ/n; f unchanged What is a wavefront? State Huygens’ principle. What is the shape of the wavefront from a distant source? Prove the law of reflection using Huygens’ principle. What happens to the wavelength and frequency of light entering glass? Derive Snell’s law using Huygens’ principle."],["7.3",7,"Wave Optics","Interference","Coherent: constant phase difference Constructive: Δ = nλ; Destructive: (n + ½)λ β = λD/d I = 4I₀cos²(φ/2) Two independent sources are not coherent What are coherent sources? Give the condition for constructive and destructive interference. Define fringe width. Find the fringe width for λ = 600 nm, D = 1 m, d = 1 mm. Why do two independent light sources not produce interference? Derive the expression for fringe width in Young’s double slit experiment."],["7.4",7,"Wave Optics","Diffraction","Single slit minima: a sinθ = nλ Central maximum width 2λD/a Fresnel vs Fraunhofer Resolving limit θ = 1.22λ/D Diffraction needs size ~ λ What is diffraction? Write the condition for minima in single slit diffraction. What is the width of the central maximum? Distinguish between interference and diffraction. Find the central maximum width for a = 0.2 mm, λ = 500 nm, D = 2 m. Explain the diffraction at a single slit and obtain the condition for minima."],["7.5",7,"Wave Optics","Polarisation","Polarisation proves light is transverse Unpolarised → polariser: I₀/2 Malus: I = I₀cos²θ Brewster: tan i_p = n Reflected and refracted rays ⊥ at i_p What is plane polarised light? State Malus’ law. State Brewster’s law. Two polaroids at 60°; unpolarised light of intensity I₀ enters. Find the output. Why can sound waves not be polarised? Explain polarisation by reflection and derive Brewster’s law."],["7.6",7,"Wave Optics","Optical Instruments","Simple microscope: M = 1 + D/f Compound microscope: M ≈ (L/f₀)(D/f_e) Telescope: M = f₀/f_e; length = f₀ + f_e Reflecting telescope: mirror objective Objective of microscope has short f; telescope’s has long f Define magnifying power of a microscope. What is normal adjustment of a telescope? Why do astronomers prefer reflecting telescopes? Find the magnification and length of a telescope with f₀ = 100 cm, f_e = 5 cm (normal adjustment). Find the magnification of a simple microscope of f = 5 cm for the image at the near point (D = 25 cm). Describe the construction and working of a compound micr"],["8.1",8,"Dual Nature of Radiation and Matter","Introduction","Work function φ₀ (eV) Thermionic: heat Field emission: strong E field Photoelectric: light Secondary: particle impact Define work function. List the methods of electron emission. What are cathode rays? Explain thermionic emission. Convert a work function of 2.3 eV into joule. Describe the four types of electron emission with examples."],["8.2",8,"Dual Nature of Radiation and Matter","Photo Electric Effect","E = hν; h = 6.63 × 10⁻³⁴ J s hν = φ₀ + K_max; K_max = eV₀ ν₀ = φ₀/h; λ₀ = hc/φ₀ V₀ = (h/e)(ν − ν₀) E(eV) = 1240/λ(nm) What is threshold frequency? Define stopping potential. Write Einstein’s photoelectric equation. What does the slope of the V₀–ν graph represent? Light of 4 eV falls on a metal of work function 2.3 eV. Find K_max and V₀. Explain the failure of the wave theory to explain the photoelectric effect and how Einstein’s theory solved it."],["8.3",8,"Dual Nature of Radiation and Matter","Matter Waves","λ = h/p = h/mv Electron through V: λ = 12.27/√V Å Davisson–Germer: electron diffraction by Ni crystal Electron microscope resolution ~ 0.1 nm Matter waves are not seen for big objects State de Broglie’s hypothesis. Write the de Broglie wavelength of an electron accelerated through V volts. What did the Davisson–Germer experiment confirm? Find the wavelength of an electron accelerated through 100 V. Why is the wave nature of a cricket ball not observed? Derive the de Broglie wavelength for a particle accelerated through a potential difference V."],["8.4",8,"Dual Nature of Radiation and Matter","X – Rays","Production: fast electrons hitting a metal target λ_min = hc/eV = 12400/V Å Continuous (bremsstrahlung) and characteristic lines Bragg’s law: 2d sinθ = nλ Uses: radiography, crystallography, security What are X-rays? State the cut-off wavelength relation. Give two properties of X-rays. Find the minimum wavelength produced at 30 kV. Distinguish continuous and characteristic X-rays. Describe the production of X-rays in a Coolidge tube."],["9.1",9,"Atomic and Nuclear Physics","Introduction","Atom ~10⁻¹⁰ m; nucleus ~10⁻¹⁵ m Electron 1897, nucleus 1911, Bohr 1913, neutron 1932 1 u = 1.66 × 10⁻²⁷ kg = 931.5 MeV/c² 1 fm = 10⁻¹⁵ m What is the order of the size of an atom and a nucleus? Who discovered the electron and neutron? Define one atomic mass unit. List the stages in the development of the atomic model. Convert 1 u into MeV. Give an account of the discoveries that led to the modern picture of the atom."],["9.2",9,"Atomic and Nuclear Physics","Electric Discharge Through Gases","Cathode rays are electrons e/m = 1.76 × 10¹¹ C kg⁻¹ Velocity selector: v = E/B Millikan: e = 1.6 × 10⁻¹⁹ C; q = ne m_e = 9.1 × 10⁻³¹ kg What are cathode rays? State the value of specific charge of an electron. What did Millikan’s experiment prove? List the properties of cathode rays. In Thomson’s experiment E and B are balanced. Find v if E = 3 × 10⁴ V/m and B = 10⁻³ T. Describe Thomson’s experiment for e/m."],["9.3",9,"Atomic and Nuclear Physics","Atom Models","Rutherford: tiny, dense, positive nucleus Bohr: mvr = nh/2π; hν = E_i − E_f r_n = 0.529n²/Z Å; E_n = −13.6Z²/n² eV 1/λ = R(1/n₁² − 1/n₂²); R = 1.097 × 10⁷ m⁻¹ Series: Lyman UV, Balmer visible, Paschen IR State Bohr’s postulates. What is the ground state energy of hydrogen? What did the alpha scattering experiment show? Calculate the wavelength of the first line of the Balmer series. What are the limitations of the Bohr model? Derive the radius and energy of the n-th orbit of hydrogen using Bohr’s postulates."],["9.4",9,"Atomic and Nuclear Physics","Nuclei","N = A − Z R = R₀A^{1/3}, R₀ = 1.2 fm Density ~ 2.3 × 10¹⁷ kg m⁻³ E_b = Δm × 931.5 MeV BE/A peaks near Fe (~8.8 MeV) Define isotopes, isobars and isotones. Define mass defect. What is binding energy? Show that nuclear density is independent of mass number. Find the radius of a nucleus with A = 64. Explain the binding energy per nucleon curve and its significance."],["9.5",9,"Atomic and Nuclear Physics","Nuclear Force","Strong, short range (~2–3 fm) Charge independent Saturated, spin-dependent Not a central force Exchange of mesons (Yukawa) Why does the nucleus not fly apart? What is the range of the nuclear force? What do you mean by charge independence of the nuclear force? List four properties of the nuclear force. What is meant by saturation of nuclear forces? Explain Yukawa’s meson theory of nuclear force."],["9.6",9,"Atomic and Nuclear Physics","Radioactivity","α: ⁴₂He; A − 4, Z − 2 β⁻: Z + 1; γ: no change N = N₀e^(−λt); A = λN T = 0.693/λ; τ = 1/λ 1 Ci = 3.7 × 10¹⁰ Bq What is radioactivity? Define half-life. State the radioactive decay law. 8 mg of a substance has T = 5 days. Find the mass left after 15 days. Compare alpha, beta and gamma rays. Derive the relation between half-life and decay constant, and define mean life."],["9.7",9,"Atomic and Nuclear Physics","Nuclear Fission","²³⁵U + n → Ba + Kr + 3n + ~200 MeV Chain reaction: k = 1 reactor, k > 1 bomb Moderator slows neutrons; control rods absorb them Critical mass 1 kg U-235 ≈ 8 × 10¹³ J What is nuclear fission? What is critical mass? What is the function of a moderator? Write a typical fission reaction of U-235. Why are control rods used in a reactor? Explain the working of a nuclear reactor with its main parts."],["9.8",9,"Atomic and Nuclear Physics","Nuclear Fusion","4¹H → ⁴He + 2e⁺ + 2ν + 26.7 MeV ²H + ³H → ⁴He + n + 17.6 MeV Needs ~10⁷–10⁸ K Plasma confinement: tokamak Fusion joins light nuclei; fission splits heavy ones What is nuclear fusion? Why does fusion need very high temperature? Write the D–T fusion reaction. Explain the source of the Sun’s energy. Compare fission and fusion. Discuss the problems and prospects of controlled thermonuclear fusion."],["10.1",10,"Electronics and Communication","Introduction","Valence band, conduction band, forbidden gap Insulator: E_g ≈ 6 eV Semiconductor: E_g < 3 eV (Si 1.1, Ge 0.7) Conductor: bands overlap Semiconductor resistance falls with temperature Define forbidden energy gap. Why does the resistance of a semiconductor decrease on heating? Give the band gaps of silicon and germanium. Distinguish conductors, insulators and semiconductors on the basis of energy bands. Why is diamond an insulator while silicon is a semiconductor? Explain the formation of energy bands and classify solids."],["10.2",10,"Electronics and Communication","Types of Semiconductrors","Intrinsic: n_e = n_h n-type: pentavalent donors; majority electrons p-type: trivalent acceptors; majority holes Doped crystals remain neutral Donor level 0.05 eV below CB (Si) What is doping? Name two donor and two acceptor impurities. What are majority and minority carriers in p-type? Explain the formation of an n-type semiconductor. Is an n-type semiconductor negatively charged? Explain. Distinguish intrinsic and extrinsic semiconductors."],["10.3",10,"Electronics and Communication","Diodes","Barrier: 0.7 V (Si), 0.3 V (Ge) Forward: narrow layer; Reverse: wide layer Efficiency: half-wave 40.6%; full-wave 81.2% Zener: V_out = V_Z; I_Z = I − I_L LED forward; photodiode reverse; solar cell no bias What is depletion region? Define barrier potential. What is rectification? Distinguish avalanche and Zener breakdown. A 15 V source feeds a Zener (9 V) through 1 kΩ with a 2 kΩ load. Find I_Z. Explain the working of a full wave rectifier."],["10.4",10,"Electronics and Communication","The Bipolar Junction Transistor [bjt]","I_E = I_B + I_C α = I_C/I_E; β = I_C/I_B; β = α/(1 − α) Active: EB forward, CB reverse V_CE = V_CC − I_C R_C Oscillator: f = 1/2π√LC; Aβ = 1 Define current gain β. Why is the base of a transistor thin and lightly doped? Give the relation between α and β. Find β if α = 0.98. Why is the output of a CE amplifier 180° out of phase with the input? Explain the working of a transistor as a switch."],["10.5",10,"Electronics and Communication","Digital Electronics","AND: Y = A·B; OR: Y = A + B; NOT: Y = Ā NAND and NOR are universal XOR: Y = A⊕B (1 if inputs differ) Positive logic: 1 = high Truth table lists all combinations What is a logic gate? Why are NAND and NOR called universal gates? Write the truth table of NOT gate. Write the Boolean expression and truth table of an OR gate. Write the Boolean equation for the output of an Ex-OR gate. Give the symbol, Boolean expression and truth table of AND, NAND and NOR gates."],["10.6",10,"Electronics and Communication","Boolean Algebra","A + 0 = A; A + 1 = 1; A + A = A; A + Ā = 1 A·0 = 0; A·1 = A; A·A = A; A·Ā = 0 A(B + C) = AB + AC A + BC = (A + B)(A + C) A + ĀB = A + B State the complement law. Simplify A + A·B. Who invented Boolean algebra? Prove AC + ABC = AC. Write the distributive laws. Prove that (A + B)(A + C) = A + BC."],["10.7",10,"Electronics and Communication","De Morgan’s Theorem","(A + B)′ = Ā·B̄ (NOR = bubbled AND) (A·B)′ = Ā + B̄ (NAND = bubbled OR) Break the line, change the sign IC: many components on a silicon chip Digital IC (gates); analog IC (linear) State De Morgan’s first theorem. State De Morgan’s second theorem. What is an integrated circuit? Verify the first theorem by truth table for A = 1, B = 0. What are digital and analog ICs? Prove De Morgan’s second theorem using a truth table and draw the equivalent circuits."],["10.8",10,"Electronics and Communication","Communication Systems","Telegraph 1844; telephone 1876; radio 1887 Bose, Marconi, Bell Communication: exchange of information Needs: speed, range, security Define communication. Name the inventors linked with the telephone and radio. Which year was the telegraph introduced? List the developments in communication in the twentieth century. What are the demands on a modern communication system? Write a note on the development of communication systems."],["10.9",10,"Electronics and Communication","Modulation","Baseband: 20 Hz to 20 kHz Carrier: high-frequency sine wave AM: amplitude varies FM: frequency varies; better quality PM: phase varies What is modulation? What is the centre frequency in FM? Name the three types of modulation. List the advantages and limitations of FM. Why is modulation needed? Explain amplitude modulation with a neat diagram."],["10.10",10,"Electronics and Communication","The Elements of an Electronic Communication System","Transducer: converts one form of energy to another Transmitter: amplifier, oscillator, modulator, power amplifier Demodulator extracts the baseband signal Repeater = receiver + transmitter BW = ν₂ − ν₁ What is a transducer? Give an example. What is the function of a repeater? Define noise. What is the role of a demodulator? Find the bandwidth of a signal from 300 Hz to 3300 Hz. Draw the block diagram of a communication system and explain each block."],["10.11",10,"Electronics and Communication","Propagation of Electromagnetic Waves","Ground: ~2 kHz–2 MHz Sky: ~3–30 MHz (ionosphere) Space: > 30 MHz (line of sight) Skip distance and skip zone d = √(2Rh) What is skip distance? Which mode is used for TV transmission? What is the ionosphere? Find the range of a TV tower of height 100 m (R = 6.4 × 10⁶ m). Why is a tall antenna used for TV broadcasting? Explain sky wave propagation with a diagram."],["10.12",10,"Electronics and Communication","Some Important Communication Systems","Satellite: uplink 6 GHz, downlink 4 GHz Fibre: total internal reflection; high bandwidth RADAR: range = ct/2 Mobile: cellular, roaming Internet: global network What does RADAR stand for? State the principle of fibre optic communication. What are the uplink and downlink frequencies in satellite communication? Write the merits of optical fibre communication. An echo returns to a RADAR after 2 ms. Find the distance of the target. Explain satellite communication and give its applications."],["11.1",11,"Recent Developments in Physics","Physics As the Building Block of Science, Engineering, Technology and Medicine","Four pillars: engineering, technology, sciences, medicine All rest on physics Unit: nano, robotics, medicine, new frontiers Foundation for higher education Why is physics called the base of science and technology? Name three fields that depend on physics. Which topics does this unit cover? Give two examples of physics helping medicine. How does school-level physics prepare students for higher education? Discuss the role of physics in the development of technology."],["11.2",11,"Recent Developments in Physics","Nanoscience and Nanotechnology","1 nm = 10⁻⁹ m; nano solid < 100 nm Quantum confinement and surface effects Top down vs bottom up Nature: lotus, butterfly, peacock, parrotfish Benefits and risks Distinguish nanoscience and nanotechnology. Difference between nano and bulk materials? Give two examples of “nano” in nature. Explain top-down and bottom-up approaches. List four applications of nanotechnology. What are the possible harmful effects of nanoparticles? Why?"],["11.3",11,"Recent Developments in Physics","Robotics","Robot: mechanics + electronics + program Controller, mechanical parts, sensors Actuators: motors, pneumatic muscles, muscle wires Six industrial robot types AI: human-like behaviour What is a robot? Name the three main parts of a robot. Why is steel preferred for making robots? Give two advantages and two disadvantages of robotics. Name the six types of industrial robots. Discuss the functions of the key components of a robot."],["11.4",11,"Recent Developments in Physics","Physics in Medical Diagnosis and Therapy","1895 X-rays → radiology NMR → MRI; X-ray CT; echography Laser and optical fibre → surgery, endoscopy Eight recent advances Combines physics with computing Name two techniques in medicine that arise from nuclear physics. What is precision medicine? What are health wearables? Explain the use of 3D printing in medicine. What are wireless brain sensors? Comment on the recent advancement in medical diagnosis and therapy."],["11.5",11,"Recent Developments in Physics","Other Recent Developments in Physics","Protons and neutrons are made of quarks Higgs particle gives mass (2013 Nobel) Gravitational waves: ripples in space-time; detected 2015 Black holes: nothing escapes Qubit: 0, 1 or both What are black holes? What are sub-atomic particles? Give examples. What are gravitational waves? State the contribution of Higgs and Englert. What is cosmology? Write a short note on black holes and gravitational waves."]];
+const CONC_SET = new Set(CONCEPTS.map((c) => c[0]));
+const QA_MARKS = [1, 2, 3, 5, 'o'];
+const qaNorm = (s) => String(s).toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
+async function qaRebuild(env) {
+  const all = [];
+  for (let u = 1; u <= 11; u++) all.push(...((await env.DB.get('qa:u' + u, 'json')) || []));
+  await env.DB.put('qa:all', JSON.stringify(all));
+  return all;
+}
+const qaUnitOf = (e) => e.u || parseInt(e.c, 10) || 0;
+function qaClean(x) {
+  const c = String(x.c || ''), q = String(x.q || '').trim().slice(0, 1500), a = String(x.a || '').trim().slice(0, 4000);
+  const g = x.g === 'ta' ? 'ta' : 'en', ref = String(x.ref || '').trim().slice(0, 80);
+  const m = x.m === 'o' || x.m === 'O' ? 'o' : +x.m;
+  let u = parseInt(x.u, 10) || (c ? parseInt(c, 10) : 0);
+  if ((c && !CONC_SET.has(c)) || !(u >= 1 && u <= 11) || !QA_MARKS.includes(m)) return null;
+  if (c && parseInt(c, 10) !== u) return null;
+  const e = { u, c, q, a, m, g, ref };
+  if (x.x) {
+    const t = String(x.x);
+    if (!/^[A-Za-z0-9_]{2,40}$/.test(t) || !a) return null;
+    e.x = t;
+    if (q.length < 3) e.q = '(existing question)';
+  } else if (q.length < 5) return null;
+  if (m === 'o' && !x.x) {
+    const o = Array.isArray(x.o) ? x.o.slice(0, 4).map((s) => String(s || '').trim().slice(0, 300)) : [];
+    while (o.length < 4) o.push('');
+    if (o.filter(Boolean).length < 2) return null;
+    const k = parseInt(x.k, 10);
+    e.o = o; e.k = k >= -1 && k <= 3 ? k : -1;
+  }
+  return e;
+}
+async function adminQaApi(req, env, p, body) {
+  if (p === '/api/admin/qa') return json({ items: (await env.DB.get('qa:all', 'json')) || (await qaRebuild(env)) });
+  if (req.method !== 'POST') return json({ error: 'bad request' }, 400);
+  if (p === '/api/admin/qa-publish') {
+    const raw = Array.isArray(body.items) ? body.items.slice(0, 400) : [];
+    const byUnit = {};
+    for (const x of raw) {
+      const e = qaClean(x);
+      if (!e) return json({ error: 'One of the questions has no unit, is too short, or has wrong marks or options.' }, 400);
+      (byUnit[e.u] = byUnit[e.u] || []).push(e);
+    }
+    let added = 0, skipped = 0, extra = 0; const now = Date.now();
+    for (const u of Object.keys(byUnit)) {
+      const arr = (await env.DB.get('qa:u' + u, 'json')) || [];
+      const seen = new Set(arr.map((e) => (e.x ? 'x|' + e.x + '|' + qaNorm(e.a) : [e.g || 'en', qaUnitOf(e), e.m, qaNorm(e.q)].join('|'))));
+      for (const it of byUnit[u]) {
+        const k = it.x ? 'x|' + it.x + '|' + qaNorm(it.a) : [it.g, it.u, it.m, qaNorm(it.q)].join('|');
+        if (seen.has(k)) { skipped++; continue; }
+        seen.add(k);
+        arr.push({ id: 'q' + now.toString(36) + Math.random().toString(36).slice(2, 6), ...it, t: now });
+        if (it.x) extra++; else added++;
+      }
+      if (arr.length > 2000) return json({ error: 'Too many questions in one unit.' }, 400);
+      await env.DB.put('qa:u' + u, JSON.stringify(arr));
+    }
+    await qaRebuild(env);
+    const up = String(body.up || '');
+    if (/^up:\d{13}-[a-z0-9]{1,6}$/.test(up)) {
+      const v = await env.DB.get(up, 'json');
+      if (v && (added || extra)) { v.s = 'published'; await env.DB.put(up, JSON.stringify(v), { metadata: upMeta(v) }); }
+    }
+    return json({ ok: true, added, extra, skipped });
+  }
+  if (p === '/api/admin/qa-delete' || p === '/api/admin/qa-update') {
+    const u = parseInt(body.u, 10) || parseInt(body.c, 10), id = String(body.id || '');
+    if (!(u >= 1 && u <= 11) || !/^q[a-z0-9]{6,20}$/.test(id)) return json({ error: 'bad request' }, 400);
+    const arr = (await env.DB.get('qa:u' + u, 'json')) || [], i = arr.findIndex((e) => e.id === id);
+    if (i < 0) return json({ error: 'not found' }, 404);
+    if (p === '/api/admin/qa-delete') arr.splice(i, 1);
+    else {
+      const q = String(body.q || '').trim().slice(0, 1500), a = String(body.a || '').trim().slice(0, 4000), ref = String(body.ref || '').trim().slice(0, 80), m = body.m === 'o' ? 'o' : +body.m;
+      if ((q.length < 5 && !arr[i].x) || !QA_MARKS.includes(m)) return json({ error: 'The question is too short or the marks are wrong.' }, 400);
+      arr[i] = { ...arr[i], q: q || arr[i].q, a, ref, m: arr[i].m === 'o' ? 'o' : m };
+    }
+    await env.DB.put('qa:u' + u, JSON.stringify(arr));
+    await qaRebuild(env);
+    return json({ ok: true });
+  }
+  return json({ error: 'not found' }, 404);
+}
+
+/* ---------- AI reading of scanned pages: the review page sends one page picture at a time; the key never leaves the server ---------- */
+const OCR_SYS = 'You are reading one page of an Indian school Physics (Tamil Nadu State Board, Class 11 or 12) question paper, question bank, worksheet or notes. Transcribe the page faithfully. Keep Tamil and English exactly as printed. Do not solve, correct, summarise or add anything. '
+  + 'Layout rules: put every question on a new line starting with its printed number, for example "12." Put each multiple-choice option on its own line as "(a) ...", "(b) ...", "(c) ...", "(d) ...". Put any answer or solution on a line that starts with "Ans:" followed by the printed answer. '
+  + 'Put headings such as LESSON or UNIT numbers, mark sections such as "2 marks", and exam names such as "Public Exam March 2024" on their own lines. Write equations in plain text using Unicode, for example v² = u² + 2as, I₀, √, π, θ, ×, →, and write fractions as a/b. '
+  + 'Where there is a diagram write [figure]. Where a word cannot be read write [?]. Ignore page numbers, watermarks and decoration. Output only the transcription.';
+async function ocrApi(req, env, p, body) {
+  const day = istDay(Date.now());
+  const cap = Math.max(10, parseInt(env.OCR_DAILY_PAGES || '300', 10) || 300), ck = 'ocr:' + day;
+  if (p === '/api/admin/ocr-status') {
+    const used = parseInt((await env.DB.get(ck)) || '0', 10);
+    return json({ on: !!env.ANTHROPIC_API_KEY, model: env.OCR_MODEL || 'claude-sonnet-5-5', left: Math.max(0, cap - used) });
+  }
+  if (p !== '/api/admin/ocr-page' || req.method !== 'POST') return json({ error: 'not found' }, 404);
+  if (!env.ANTHROPIC_API_KEY) return json({ error: 'AI reading is not switched on yet. Add the ANTHROPIC_API_KEY secret in Cloudflare.', off: true }, 503);
+  const img = String(body.img || ''), media = body.media === 'image/png' ? 'image/png' : 'image/jpeg';
+  if (img.length < 200 || img.length > 8000000 || /[^A-Za-z0-9+/=]/.test(img.slice(0, 400))) return json({ error: 'The page picture is missing or too large.' }, 400);
+  const used = parseInt((await env.DB.get(ck)) || '0', 10);
+  if (used >= cap) return json({ error: 'The daily limit of ' + cap + ' pages was reached. It resets tomorrow.' }, 429);
+  const lang = body.g === 'ta' ? 'The material is mainly Tamil with some English.' : 'The material is mainly English.';
+  let r;
+  try {
+    r = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+      body: JSON.stringify({ model: env.OCR_MODEL || 'claude-sonnet-5-5', max_tokens: 4096, system: OCR_SYS,
+        messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: media, data: img } }, { type: 'text', text: lang + ' Transcribe this page now.' }] }] }) });
+  } catch (e) { return json({ error: 'Could not reach the AI service. Please try again.', retry: true }, 502); }
+  if (!r.ok) {
+    const t = await r.text().catch(() => '');
+    if (r.status === 401 || r.status === 403) return json({ error: 'The API key was not accepted. Check the ANTHROPIC_API_KEY secret in Cloudflare.' }, 502);
+    if (/credit|balance|billing/i.test(t)) return json({ error: 'The Anthropic account has no credit left. Add credit in the Anthropic console.' }, 502);
+    if (r.status === 429 || r.status === 529 || r.status === 503) return json({ error: 'The AI service is busy. Retrying...', retry: true }, 503);
+    return json({ error: 'The AI service could not read this page (' + r.status + ').' }, 502);
+  }
+  const j = await r.json().catch(() => null);
+  const text = j && Array.isArray(j.content) ? j.content.filter((b) => b.type === 'text').map((b) => b.text).join('\n') : '';
+  await env.DB.put(ck, String(used + 1), { expirationTtl: 2 * 86400 });
+  return json({ text: text.trim() });
+}
+const REVIEW_JS = String.raw`/*PARSE_START*/
+var STOP={what:1,explain:1,derive:1,obtain:1,expression:1,write:1,state:1,define:1,mention:1,between:1,using:1,their:1,which:1,that:1,with:1,from:1,show:1,give:1,describe:1,detail:1,equation:1,formula:1,relation:1,deduce:1,discuss:1,calculate:1,find:1,mathematically:1,necessary:1,principle:1,working:1,construction:1,this:1,these:1,when:1,does:1,about:1,where:1,hence:1,also:1,each:1,into:1,have:1,there:1,then:1,answer:1,question:1,marks:1,lesson:1,the:1,and:1,for:1,are:1,its:1,how:1,why:1,any:1,can:1,has:1,was:1,not:1};
+function qTokens(s){var o={};(String(s).toLowerCase().match(/[\p{L}\p{M}\p{N}]{3,}/gu)||[]).forEach(function(w){if(!STOP[w])o[w]=1});return o}
+function prepConc(CONC){return CONC.map(function(c){return {no:c[0],u:c[1],ut:c[2],t:c[3],tt:qTokens(c[3]),xt:qTokens(c[4])}})}
+function bestConcept(q,P,unit){
+  var tk=qTokens(q),best=null,bs=-1;
+  P.forEach(function(c){
+    if(unit&&c.u!==unit)return;
+    var s=0;for(var w in tk){if(c.tt[w])s+=3;else if(c.xt[w])s+=1}
+    if(s>bs){bs=s;best=c}
+  });
+  return {c:best,score:bs};
+}
+function unitTitles(P){var seen={},o=[];P.forEach(function(c){if(!seen[c.u]){seen[c.u]=1;o.push({u:c.u,t:c.ut.toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()})}});return o}
+var UNIT_RE=/(?:LESSON|Lesson|lesson|UNIT|Unit|unit|CHAPTER|Chapter|chapter|பாடம்|அலகு|இயல்)\s*[-–:.]?\s*(?:No\.?\s*)?(\d{1,2})\b/;
+var MON='Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec';
+var KIND=[[/pre[\s-]?public/i,'Pre-public Exam'],[/public|board/i,'Public Exam'],[/quarterly/i,'Quarterly Exam'],[/half[\s-]?yearly/i,'Half-yearly Exam'],[/annual/i,'Annual Exam'],[/revision/i,'Revision Test'],[/model|preparatory/i,'Model Paper'],[/supplementary|supply/i,'Supplementary Exam'],[/mid[\s-]?term/i,'Mid-term Exam'],[/unit\s*test/i,'Unit Test'],[/neet/i,'NEET'],[/jee/i,'JEE']];
+function findRef(str){
+  str=String(str||'');var y=/\b(20\d\d)\b/.exec(str);if(!y)return '';
+  var kind='';for(var i=0;i<KIND.length;i++){if(KIND[i][0].test(str)){kind=KIND[i][1];break}}
+  var mo=new RegExp('\\b('+MON+')[a-z]*\\b','i').exec(str);
+  if(!kind&&!mo)return '';
+  return (kind||'Exam')+(mo?' '+mo[1].charAt(0).toUpperCase()+mo[1].slice(1,3).toLowerCase()+(mo[1].toLowerCase()==='sept'?'':''):'')+' '+y[1];
+}
+function unitFromTitle(line,UT){
+  var t=String(line).toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();if(t.length<6)return 0;
+  for(var i=0;i<UT.length;i++){if(UT[i].t.length>=8&&t.indexOf(UT[i].t)>=0)return UT[i].u}
+  return 0;
+}
+var WORDN={one:1,two:2,three:3,five:5,'1':1,'2':2,'3':3,'5':5};
+function marksIn(line){var m=/\b(one|two|three|five|[1235])\s*[-–]?\s*marks?\b/i.exec(line);return m?WORDN[m[1].toLowerCase()]:0}
+var MCQ_H=/choose\s+the\s+(?:best|correct)|multiple\s+choice|objective|\bMCQ\b|சரியான\s+விடை/i;
+var KEY_H=/^\s*(?:answer\s*key|answers?|key|விடைகள்)\s*[:\-–]?\s*$/i;
+function findOptions(q){
+  var pos=[],from=0,letters=['a','b','c','d'];
+  for(var i=0;i<4;i++){
+    var re=new RegExp('(?:^|\\s)\\(?'+letters[i]+'[.)]\\s*','ig');re.lastIndex=from;var m=re.exec(q);
+    if(!m){if(i>=3||i<2)return null;break}
+    pos.push([m.index,m.index+m[0].length]);from=re.lastIndex;
+  }
+  if(pos.length<3)return null;
+  var o=[];for(var j=0;j<pos.length;j++){o.push(q.slice(pos[j][1],j+1<pos.length?pos[j+1][0]:q.length).replace(/\s+/g,' ').trim())}
+  if(o.some(function(x){return !x}))return null;
+  while(o.length<4)o.push('');
+  return {stem:q.slice(0,pos[0][0]).trim(),o:o};
+}
+function parseQA(text,P,opt){
+  opt=opt||{};var hint=String(opt.hint||'');
+  text=String(text||'').replace(/\r/g,'\n').replace(/[ \t ]+/g,' ');
+  var UT=unitTitles(P),hu=0,hm=UNIT_RE.exec(hint);hu=hm?+hm[1]:0;if(!(hu>=1&&hu<=11))hu=unitFromTitle(hint,UT);
+  var hintRef=findRef(hint);
+  var toks=[],m,re=/(?:LESSON|Lesson|UNIT|Unit|CHAPTER|Chapter|பாடம்|அலகு|இயல்)\s*[-–:.]?\s*(?:No\.?\s*)?(\d{1,2})\b|(?:^|[\s.;:])(?:Q\.?\s*)?(\d{1,3})\s*[.)]\s+(?=\S)/gm;
+  while((m=re.exec(text))){
+    if(m[1]!==undefined)toks.push({t:'L',n:+m[1],s:m.index,e:re.lastIndex});
+    else{var lead=m[0].length-m[0].replace(/^[\s.;:]/,'').length;toks.push({t:'N',n:+m[2],s:m.index+lead,e:re.lastIndex})}
+  }
+  var off=0;text.split('\n').forEach(function(line){
+    var s=off,e=off+line.length;off=e+1;var tr=line.trim();
+    if(!tr||tr.length>80||/^\s*(?:Q\.?\s*)?\d{1,3}\s*[.)]\s/.test(line)||/\?/.test(tr))return;
+    var inKey=KEY_H.test(tr);
+    if(inKey){toks.push({t:'K',s:s,e:e});return}
+    var mk=marksIn(tr),mc=MCQ_H.test(tr),rf=findRef(tr),ut=unitFromTitle(tr,UT);
+    if(mk||mc||rf||ut)toks.push({t:'H',s:s,e:e,mk:mk,mc:mc,rf:rf,ut:ut});
+  });
+  toks.sort(function(a,b){return a.s-b.s||(a.t==='H'?-1:1)});
+  var lastN=-9,items=[],unit=hu,uSrc=hu?'hint':'',exp=1,cur=null,sec=0,ref=hintRef,refSrc=hintRef?'hint':'',inKey=false,keys={},kfall={};
+  var hm0=marksIn(text.slice(0,800)),defMk=hm0;
+  function close(end){
+    if(!cur)return;
+    var raw=text.slice(cur.from,end).replace(/\s+$/,'');
+    raw=raw.replace(/\s*(?:LESSON|Lesson|UNIT|Unit)\s*[-–:.]?\s*\d{1,2}\s*$/,'');
+    var a='',q=raw;
+    var am=/\b(?:Ans(?:wer)?|Solution|Sol|Key)\s*[:.\-–]\s*|விடை\s*[:.\-–]\s*/i.exec(raw);
+    if(am){q=raw.slice(0,am.index);a=raw.slice(am.index+am[0].length).replace(/[ ]*\n[ ]*/g,'\n').trim()}
+    var irf='',mm=/[\[(]\s*(\d)\s*marks?\s*[\])]/i.exec(q),marks=cur.sec||defMk;
+    if(mm){marks=+mm[1];q=q.replace(mm[0],'')}
+    var tg=/[\[(]\s*([^\])\n]{3,45}?20\d\d[^\])\n]{0,15})\s*[\])]/.exec(q);
+    if(tg){var r2=findRef(tg[1]);if(r2){irf=r2;q=q.replace(tg[0],'')}}
+    q=q.replace(/\s*\n\s*/g,' ').replace(/\s+/g,' ').trim();
+    var op=null,k=-1;
+    if(cur.mcq||/\(a\)|\ba\)/i.test(q)){op=findOptions(q);if(op){q=op.stem}}
+    if(op){
+      marks='o';
+      var lm=/^\W*\(?([a-dA-D])\)?(?:[.)\s]|$)/.exec(a);
+      if(lm){k='abcd'.indexOf(lm[1].toLowerCase());a=a.slice(lm[0].length).trim()}
+    }
+    if(q.length>=8)items.push({n:cur.n,u:cur.u,uSrc:cur.uSrc,q:q,a:a,m:marks||0,o:op?op.o:null,k:k,ref:irf||cur.ref,refSrc:irf?'file':cur.refSrc});
+    cur=null;
+  }
+  toks.forEach(function(k){
+    if(k.t==='K'){close(k.s);inKey=true;return}
+    if(k.t==='L'){close(k.s);inKey=false;unit=k.n>=1&&k.n<=11?k.n:0;uSrc=unit?'file':'';exp=1;return}
+    if(k.t==='H'){close(k.s);if(k.ut){unit=k.ut;uSrc='file';exp=1}if(k.mk){sec=k.mk;if(!defMk)defMk=k.mk}if(k.mc)sec='o';if(k.rf){ref=k.rf;refSrc='file'}if(k.mk||k.mc)inKey=false;return}
+    if(inKey){
+      var seg=text.slice(k.s,k.e);var km=/(\d{1,3})\s*[.)]\s*$/.exec(seg);
+      return;
+    }
+    if(k.n===exp||k.n===lastN+1){close(k.s);cur={n:k.n,u:unit,uSrc:uSrc,from:k.e,sec:sec==='o'?0:sec,mcq:sec==='o',ref:ref,refSrc:refSrc};exp=k.n+1;lastN=k.n}
+  });
+  close(text.length);
+  /* answer key section: pairs like 1-b 2-c or 1. (b) */
+  var kp=text.search(/(?:answer\s*key|விடைகள்)\s*[:\-–]?\s*(?:\n|$)/i);
+  if(kp>=0){
+    var kt=text.slice(kp),ur=/(?:LESSON|Lesson|UNIT|Unit)\s*[-–:.]?\s*(\d{1,2})/g,segs=[],lastU=0,lastI=0,mu;
+    var kre=/(\d{1,3})\s*[-–.:)]?\s*\(?([a-dA-D])\)?(?=\s|$|,|;)/g,pairs=[],pm;
+    while((pm=kre.exec(kt)))pairs.push([+pm[1],'abcd'.indexOf(pm[2].toLowerCase())]);
+    var byN={};pairs.forEach(function(p){if(!(p[0] in byN))byN[p[0]]=p[1]});
+    items.forEach(function(it){if(it.o&&it.k<0&&byN[it.n]!==undefined&&pairs.length>=3)it.k=byN[it.n]});
+  }
+  items.forEach(function(it){
+    var b=bestConcept(it.q,P,it.u);it.c=b.c?b.c.no:'';it.sc=b.score;
+    if(!it.u&&b.c){it.u=b.c.u;it.uSrc='guess'}
+    if(!it.u)it.uSrc=''
+  });
+  return {items:items,defMarks:defMk};
+}
+/* closeness of two questions, 0..1: shared content words */
+function qSim(a,b){
+  var ka=Object.keys(a),kb=Object.keys(b);if(!ka.length||!kb.length)return {j:0,c:0};
+  var i=0;ka.forEach(function(w){if(b[w])i++});
+  var un=ka.length+kb.length-i;
+  return {j:i/un,c:i/Math.min(ka.length,kb.length),n:Math.min(ka.length,kb.length)};
+}
+function prepBank(bank){return bank.map(function(b){b._t=qTokens(b.q);return b})}
+function findMatch(it,bank,g){
+  var t=qTokens(it.q+(it.o?' '+it.o.join(' '):'')),best=null,bs=0;
+  bank.forEach(function(b){
+    if(b.g!==g)return;
+    if(it.u&&b.u!==it.u)return;
+    var bt=b._t;
+    if(it.o&&b.m!=='o')return;
+    var s=qSim(t,it.o?qTokens(b.q):bt);
+    var sc=s.j;if(s.c>=0.9&&s.n>=4)sc=Math.max(sc,0.85);
+    if(sc>bs){bs=sc;best=b}
+  });
+  return best&&bs>=0.5?{b:best,s:bs,dup:bs>=0.7}:null;
+}
+/*PARSE_END*/
+
+(function(){
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var CONC=window.__CONC||[],P=prepConc(CONC),UT=unitTitles(P),BANK=null,AI={on:false,left:0},FILE=null,UP=null,UID=(new URLSearchParams(location.search)).get('id')||'',STOPAI=false,PDF=null;
+function api(u,b){return fetch(u,b?{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b)}:{}).then(function(r){return r.json().then(function(j){j._s=r.status;return j})})}
+function say(id,t,cls){var e=$(id);e.textContent=t;e.className='st '+(cls||'')}
+function loadScript(src){var list=[].concat(src);return list.reduce(function(p,u){return p.catch(function(){return new Promise(function(ok,no){var s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=function(){s.remove();no(new Error('Could not load the reading tool. Check the internet connection, or paste the text below.'))};document.head.appendChild(s)})})},Promise.reject())}
+function lang(){return $('lang').value}
+function ensurePdfjs(){
+  if(window.pdfjsLib)return Promise.resolve();
+  return loadScript(['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js','https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js']).then(function(){
+    var s=[].slice.call(document.scripts).filter(function(x){return /pdf\.min\.js/.test(x.src)}).pop();
+    pdfjsLib.GlobalWorkerOptions.workerSrc=(s?s.src.replace('pdf.min.js',''):'')+'pdf.worker.min.js'})
+}
+function openPdf(buf){return ensurePdfjs().then(function(){return pdfjsLib.getDocument({data:buf.slice(0)}).promise})}
+function pdfText(buf){
+  return openPdf(buf).then(function(doc){
+    var out=[],p=Promise.resolve();
+    for(var i=1;i<=doc.numPages;i++)(function(n){p=p.then(function(){return doc.getPage(n).then(function(pg){return pg.getTextContent()}).then(function(tc){
+      var t='',last=null;tc.items.forEach(function(it){var y=it.transform[5];if(last!==null&&Math.abs(y-last)>6)t+='\n';else if(t&&!/\s$/.test(t))t+=' ';t+=it.str;last=y});out.push(t)})})})(i);
+    return p.then(function(){return {text:out.join('\n\n'),pages:doc.numPages}})});
+}
+function docxText(buf){return loadScript(['https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js','https://cdn.jsdelivr.net/npm/mammoth@1.6.0/mammoth.browser.min.js']).then(function(){return mammoth.extractRawText({arrayBuffer:buf})}).then(function(r){return {text:r.value,pages:1}})}
+function tamilRatio(t){var l=(t.match(/\p{L}/gu)||[]).length,ta=(t.match(/[஀-௿]/g)||[]).length;return l?ta/l:0}
+/* ----- AI reading: one page picture at a time ----- */
+function sendPage(b64,media,n,of){
+  var tries=0;
+  function go(){return api('/api/admin/ocr-page',{img:b64,media:media,g:lang(),n:n,of:of}).then(function(j){
+    if(j.text!==undefined)return j.text;
+    if(j.retry&&tries++<3)return new Promise(function(ok){setTimeout(ok,2500*tries)}).then(go);
+    throw new Error(j.error||'Could not read the page.')})}
+  return go();
+}
+function canvasB64(cv){return cv.toDataURL('image/jpeg',0.85).split(',')[1]}
+function aiRead(){
+  if(!FILE){say('rs','The file is not loaded yet.','bad');return}
+  if(!AI.on){say('rs','AI reading is not switched on. See the note below the text box.','bad');return}
+  STOPAI=false;$('ai').disabled=true;$('rd').disabled=true;$('cx').hidden=false;$('txt').value='';
+  var job;
+  if(FILE.ext==='pdf'){
+    job=openPdf(FILE.buf).then(function(doc){
+      var N=Math.min(doc.numPages,60),p=Promise.resolve();
+      if(doc.numPages>60)say('rs','This file has '+doc.numPages+' pages. Only the first 60 will be read; upload the rest as another file.','bad');
+      for(var i=1;i<=N;i++)(function(n){p=p.then(function(){
+        if(STOPAI)throw new Error('Stopped.');
+        say('rs','AI is reading page '+n+' of '+N+'...','');
+        return doc.getPage(n).then(function(pg){
+          var vp=pg.getViewport({scale:1}),sc=Math.max(1,Math.min(2.4,1700/vp.width)),v2=pg.getViewport({scale:sc});
+          var cv=document.createElement('canvas');cv.width=Math.ceil(v2.width);cv.height=Math.ceil(v2.height);
+          return pg.render({canvasContext:cv.getContext('2d'),viewport:v2}).promise.then(function(){return canvasB64(cv)})})
+        .then(function(b){return sendPage(b,'image/jpeg',n,N)}).then(function(t){$('txt').value+=(n>1?'\n\n':'')+t})})})(i);
+      return p.then(function(){return N})});
+  }else if(['jpg','jpeg','png','webp'].indexOf(FILE.ext)>=0){
+    job=createImageBitmap(new Blob([FILE.buf])).then(function(bm){
+      var sc=Math.min(1,1800/Math.max(bm.width,bm.height)),cv=document.createElement('canvas');cv.width=Math.round(bm.width*sc);cv.height=Math.round(bm.height*sc);
+      cv.getContext('2d').drawImage(bm,0,0,cv.width,cv.height);say('rs','AI is reading the picture...','');
+      return sendPage(canvasB64(cv),'image/jpeg',1,1)}).then(function(t){$('txt').value=t;return 1});
+  }else job=Promise.reject(new Error('AI reading works for PDF files and pictures. This file type is read as text.'));
+  job.then(function(n){say('rs','AI finished reading '+n+' page'+(n===1?'':'s')+'. Check the text, correct anything wrong, then press "Split into questions". Equations and Tamil words are the parts most worth checking.','ok')})
+   .catch(function(e){say('rs',(e.message||'Could not read.')+($('txt').value?' The pages read so far are kept below.':''),'bad')})
+   .then(function(){$('ai').disabled=false;$('rd').disabled=false;$('cx').hidden=true;aiStatus()});
+}
+function aiStatus(){api('/api/admin/ocr-status').then(function(j){AI.on=!!j.on;AI.left=j.left||0;
+  $('aihelp').innerHTML=AI.on?('AI reading is on. About '+AI.left+' pages left for today.'):'AI reading is off. To switch it on: create an API key at console.anthropic.com, add a little credit, then in Cloudflare add a secret named <b>ANTHROPIC_API_KEY</b> to this Worker and deploy.';
+  $('ai').disabled=!AI.on})}
+function readFile(){
+  say('rs','Reading the file...','');$('cx').hidden=true;
+  return fetch('/api/admin/upload-file?id='+encodeURIComponent(UID)).then(function(r){if(!r.ok)throw new Error('The file could not be fetched ('+r.status+').');
+    var m=/filename="([^"]+)"/.exec(r.headers.get('content-disposition')||'');return r.arrayBuffer().then(function(b){return {buf:b,ext:m?m[1].split('.').pop().toLowerCase():''}})}).then(function(o){
+    FILE=o;var ext=o.ext;
+    if(ext==='pdf')return pdfText(o.buf).then(function(r){
+      var avg=r.text.replace(/\s+/g,'').length/Math.max(1,r.pages),weak=avg<60||(lang()==='ta'&&tamilRatio(r.text)<0.25);
+      if(weak){
+        if(AI.on){say('rs','This PDF has little readable text, so AI will read it.','');aiRead();return 'ai'}
+        $('txt').value=r.text;throw new Error('This PDF looks scanned or its Tamil text is not readable. Switch on AI reading (see the note below), or paste the text here.')}
+      $('txt').value=r.text;return r.text.length});
+    if(ext==='docx')return docxText(o.buf).then(function(r){$('txt').value=r.text;return r.text.length});
+    if(ext==='txt'){var t=new TextDecoder('utf-8').decode(o.buf);$('txt').value=t;return t.length}
+    if(['jpg','jpeg','png','webp'].indexOf(ext)>=0){
+      if(AI.on){say('rs','This is a picture, so AI will read it.','');aiRead();return 'ai'}
+      throw new Error('This is a picture. Switch on AI reading (see the note below), or type or paste its text here.')}
+    throw new Error(ext==='doc'?'Old .doc files cannot be read here. Open it in Word, save as .docx, or paste the text below.':'This file type cannot be read here. Paste the text below.');
+  }).then(function(n){if(n!=='ai')say('rs','Text read from the file ('+n+' characters). Check it, correct it if needed, then press "Split into questions".','ok')}).catch(function(e){say('rs',e.message||'Could not read the file.','bad')});
+}
+/* ----- questions ----- */
+function unitOpts(sel){var h='<option value="">Choose a unit...</option>';UT.forEach(function(u){var n=CONC.filter(function(c){return c[1]===u.u})[0];h+='<option value="'+u.u+'"'+(u.u===sel?' selected':'')+'>Unit '+u.u+'. '+esc(n?n[2]:'')+'</option>'});return h}
+function concOpts(unit,sel){var h='<option value="">Whole unit (no particular lesson)</option>';CONC.forEach(function(c){if(c[1]===unit)h+='<option value="'+c[0]+'"'+(c[0]===sel?' selected':'')+'>'+c[0]+' '+esc(c[3])+'</option>'});return h}
+var WHY={file:'unit given in the file',hint:'unit from the file name or description',guess:'unit guessed from the wording, please check','':'unit not found, please choose'};
+function short(t,n){t=String(t||'');return t.length>n?t.slice(0,n)+'...':t}
+function ansText(it){var t='';if(it.o&&it.k>=0&&it.o[it.k])t='('+'ABCD'.charAt(it.k)+') '+it.o[it.k];return (t+(it.a?(t?'. ':'')+it.a:'')).trim()}
+function addRow(it,i){
+  var d=document.createElement('div');d.className='qi';d._it=it;
+  var mk=it.m==='o'?'o':([2,3,5].indexOf(it.m)>=0?String(it.m):'5');
+  d.innerHTML='<div class="qh"><b>#'+(it.n||i+1)+'</b><span class="tag">'+WHY[it.uSrc||'']+'</span>'+(it.ref?'<span class="tag">'+esc(it.ref)+'</span>':'')+'<button type="button" class="x">Remove</button></div>'
+   +'<label class="mut">Question</label><textarea class="tq" rows="2">'+esc(it.q)+'</textarea>'
+   +'<div class="mcq" '+(mk==='o'?'':'hidden')+'><div class="opts">'+[0,1,2,3].map(function(j){return '<div><label class="mut">Option '+'ABCD'.charAt(j)+'</label><input class="in to" data-j="'+j+'" value="'+esc(it.o?it.o[j]:'')+'"></div>'}).join('')+'</div>'
+   +'<label class="mut">Correct option</label><select class="tk"><option value="-1">Not known</option>'+[0,1,2,3].map(function(j){return '<option value="'+j+'">'+'ABCD'.charAt(j)+'</option>'}).join('')+'</select></div>'
+   +'<label class="mut">Answer (optional)</label><textarea class="ta" rows="3">'+esc(it.a)+'</textarea>'
+   +'<div class="g3"><div><label class="mut">Marks</label><select class="tm"><option value="o">Multiple choice</option><option value="2">2 marks</option><option value="3">3 marks</option><option value="5">5 marks</option></select></div>'
+   +'<div><label class="mut">Unit'+(it.uSrc==='file'||it.uSrc==='hint'?'':' <b class="warn">please check</b>')+'</label><select class="tu">'+unitOpts(it.u)+'</select></div>'
+   +'<div><label class="mut">Lesson (optional)</label><select class="tc">'+concOpts(it.u,it.sc>1?it.c:'')+'</select></div></div>'
+   +'<label class="mut">Reference (exam paper or source, optional)</label><input class="in tr" placeholder="for example Public Exam Mar 2024" value="'+esc(it.ref||'')+'">'
+   +'<div class="mbox"></div>';
+  d.querySelector('.tm').value=mk;d.querySelector('.tk').value=String(it.k==null?-1:it.k);
+  d.querySelector('.tm').onchange=function(){d.querySelector('.mcq').hidden=this.value!=='o';rematch(d)};
+  d.querySelector('.tu').onchange=function(){d.querySelector('.tc').innerHTML=concOpts(+this.value,'');rematch(d)};
+  d.querySelector('.tq').onchange=function(){rematch(d)};
+  d.querySelector('.x').onclick=function(){d.remove();count()};
+  ['tc','tk','ta','tr'].forEach(function(c){d.querySelector('.'+c).onchange=count});
+  return d;
+}
+function readRow(d){
+  var m=d.querySelector('.tm').value,o=null;
+  if(m==='o')o=[].slice.call(d.querySelectorAll('.to')).map(function(x){return x.value.trim()});
+  return {q:d.querySelector('.tq').value.trim(),a:d.querySelector('.ta').value.trim(),m:m==='o'?'o':+m,o:o,k:+d.querySelector('.tk').value,u:+d.querySelector('.tu').value||0,c:d.querySelector('.tc').value,ref:d.querySelector('.tr').value.trim()}
+}
+function rematch(d){
+  var box=d.querySelector('.mbox'),it=readRow(d);box.innerHTML='';d._m=null;
+  if(!BANK||it.q.length<8){count();return}
+  var m=findMatch({q:it.q,o:it.o,u:it.u},BANK,lang());d._m=m;
+  if(m){
+    var has=!!ansText(it),exAns=m.b.a;
+    box.innerHTML='<div class="match'+(m.dup?' same':'')+'"><b>'+(m.dup?'Already in the app ('+Math.round(m.s*100)+'% the same)':'Looks similar to a question in the app ('+Math.round(m.s*100)+'%)')+'</b><br>'+esc(short(m.b.q,300))+'<br><span class="mut">Answer already there: '+(exAns?esc(short(exAns,260)):'none')+'</span>'
+     +'<label class="mut">What to do</label><select class="tact"><option value="new">Add as a new question</option><option value="ans">Add my answer to that question (the old answer stays)</option><option value="skip">Skip, it is already in the app</option></select></div>';
+    var s=box.querySelector('.tact');s.value=m.dup?(has?'ans':'skip'):'new';s.onchange=count;
+  }
+  count();
+}
+function act(d){var s=d.querySelector('.tact');return s&&d._m?s.value:'new'}
+function count(){
+  var rows=[].slice.call($('list').querySelectorAll('.qi')),n=0,sk=0,ex=0,nu=0,na=0;
+  rows.forEach(function(r){var a=act(r);r.classList.toggle('skip',a==='skip');if(a==='skip'){sk++;return}
+    var it=readRow(r);if(a==='ans')ex++;else n++;if(!it.u)nu++;if(!ansText(it))na++});
+  $('pub').disabled=!(n+ex);$('pub').textContent='Proceed: add '+n+' new'+(ex?' and '+ex+' answer'+(ex===1?'':'s')+' to existing questions':'');
+  $('cnt').textContent=(n+ex?'':'Nothing to add')+(sk?(n+ex?' · ':'')+sk+' skipped as already in the app':'')+(na?' · '+na+' without an answer':'')+(nu?' · '+nu+' need a unit':'');
+}
+function split(){
+  var r=parseQA($('txt').value,P,{hint:(UP?UP.n+' '+(UP.c||''):'')});var L=$('list');L.innerHTML='';
+  if(!r.items.length){say('ss','No numbered questions were found. Check that each question starts with 1. 2. 3. ... or edit the text above.','bad');$('bar').hidden=true;return}
+  r.items.forEach(function(it,i){var d=addRow(it,i);L.appendChild(d)});
+  [].slice.call(L.querySelectorAll('.qi')).forEach(function(d){rematch(d)});
+  var by={};r.items.forEach(function(it){by[it.u||0]=(by[it.u||0]||0)+1});
+  var sum=Object.keys(by).sort(function(a,b){return a-b}).map(function(u){return (+u?'Unit '+u:'Unit unknown')+': '+by[u]}).join(', ');
+  say('ss',r.items.length+' questions found ('+sum+'). Check each one, correct the unit where it says "please check", then press Proceed.','ok');
+  $('bar').hidden=false;count();L.scrollIntoView({behavior:'smooth'});
+}
+function publish(){
+  var items=[],bad=0;
+  [].slice.call($('list').querySelectorAll('.qi')).forEach(function(r){
+    var a=act(r);if(a==='skip')return;var it=readRow(r);r.classList.remove('bad');
+    if(!it.u||it.q.length<5||(it.m==='o'&&it.o.filter(Boolean).length<2)||(a==='ans'&&!ansText(it))){bad++;r.classList.add('bad');return}
+    var o={u:it.u,c:it.c,m:it.m,q:it.q,a:ansText(it),o:it.o,k:it.k,ref:it.ref,g:lang(),_r:r};
+    if(a==='ans'){o.x=r._m.b.id;o.m=r._m.b.m;o.o=null;o.k=-1;o.u=r._m.b.u;o.c=''}
+    else if(it.m==='o')o.a=it.a;
+    items.push(o)});
+  if(bad){say('ps',bad+' question(s) are missing a unit, are too short, need two options, or have no answer to add. They are outlined in red.','bad');return}
+  if(!items.length)return;
+  $('pub').disabled=true;say('ps','Saving...','');
+  api('/api/admin/qa-publish',{up:UID,items:items.map(function(x){var y={};for(var k in x)if(k!=='_r')y[k]=x[k];return y})}).then(function(j){
+    if(!j.ok){say('ps',j.error||'Could not save.','bad');count();return}
+    items.forEach(function(x){x._r.remove()});
+    say('ps','Added '+j.added+' new question'+(j.added===1?'':'s')+(j.extra?' and '+j.extra+' answer'+(j.extra===1?'':'s')+' to existing questions':'')+(j.skipped?' ('+j.skipped+' were already added before and were skipped)':'')+'. They show in Exam practice now.','ok');count();loadPub();
+  }).catch(function(){say('ps','Network problem. Please try again.','bad');count()});
+}
+function loadPub(){api('/api/admin/qa').then(function(j){var a=j.items||[];$('pubn').textContent=a.length;
+  var by={};a.forEach(function(x){var u=x.u||parseInt(x.c,10)||0;(by[u]=by[u]||[]).push(x)});
+  var h='';Object.keys(by).sort(function(x,y){return x-y}).forEach(function(u){
+    h+='<div class="pc"><b>Unit '+u+'</b>';
+    by[u].forEach(function(x){h+='<div class="pq" data-id="'+x.id+'" data-u="'+u+'"><span>['+(x.m==='o'?'MCQ':x.m)+(x.g==='ta'?', Tamil':'')+(x.x?', extra answer':'')+(x.ref?', '+esc(x.ref):'')+'] '+esc(short(x.q,130))+(x.a?'':' <i class="mut">(no answer yet)</i>')+'</span> <button type="button" class="ed">Edit</button> <button type="button" class="rm">Remove</button></div>'});
+    h+='</div>'});
+  $('publist').innerHTML=h||'<p class="mut">Nothing added yet.</p>';
+  window.__PUB=a})}
+$('publist').onclick=function(e){var b=e.target,d=b.closest('.pq');if(!d)return;
+  if(b.classList.contains('rm')){if(!b.dataset.sure){b.dataset.sure='1';b.textContent='Tap again to remove';return}
+    api('/api/admin/qa-delete',{id:d.dataset.id,u:d.dataset.u}).then(function(j){if(j.ok)loadPub()});return}
+  if(b.classList.contains('ed')){var it=(window.__PUB||[]).filter(function(x){return x.id===d.dataset.id})[0];if(!it)return;
+    d.innerHTML='<textarea class="eq" rows="2">'+esc(it.q)+'</textarea><textarea class="ea" rows="3">'+esc(it.a)+'</textarea><input class="in er" placeholder="Reference" value="'+esc(it.ref||'')+'"> <select class="em" style="width:auto"><option value="o">MCQ</option><option>2</option><option>3</option><option>5</option></select> <button type="button" class="sv">Save</button> <button type="button" class="cn">Cancel</button>';
+    d.querySelector('.em').value=String(it.m);if(it.m==='o')d.querySelector('.em').disabled=true;return}
+  if(b.classList.contains('cn')){loadPub();return}
+  if(b.classList.contains('sv')){api('/api/admin/qa-update',{id:d.dataset.id,u:d.dataset.u,q:d.querySelector('.eq').value.trim(),a:d.querySelector('.ea').value.trim(),ref:d.querySelector('.er').value.trim(),m:d.querySelector('.em').value}).then(function(j){if(j.ok)loadPub();else alert(j.error||'Could not save')})}};
+$('rd').onclick=readFile;$('ai').onclick=aiRead;$('cx').onclick=function(){STOPAI=true};$('sp').onclick=split;$('pub').onclick=publish;
+$('lang').onchange=function(){[].slice.call($('list').querySelectorAll('.qi')).forEach(rematch)};
+fetch('/bank.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(b){if(b&&b.length){BANK=prepBank(b)}else $('aihelp').innerHTML+=' <br>The list of questions already in the app (bank.json) was not found, so repeats cannot be checked. Upload bank.json inside the public folder.'}).catch(function(){});
+aiStatus();
+api('/api/admin/uploads').then(function(j){
+  UP=(j.uploads||[]).filter(function(x){return x.id===UID})[0];
+  if(!UP){$('meta').textContent='This upload was not found. Go back to the Uploads list and choose Review again.';$('step1').hidden=true;$('step2').hidden=true}
+  else{$('lang').value=UP.g==='ta'?'ta':'en';$('meta').innerHTML='<b>'+esc(UP.n)+'</b> · uploaded by '+esc(UP.u)+(UP.c?' · '+esc(UP.c):'');
+    api('/api/admin/ocr-status').then(function(j){AI.on=!!j.on;AI.left=j.left||0}).then(readFile)}});
+loadPub();
+})();
+`;
+const REVIEW_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sundarabahu - Review questions</title><style>${BASE_CSS}
+body{padding:16px;max-width:900px;margin:0 auto}h1{color:#7A1F2B;margin:8px 0 4px;font-size:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.top a{color:#4A3630;background:#FFFBF4;border:1px solid #D9C8B2;border-radius:8px;padding:8px 12px;text-decoration:none}
+.card2{background:#FFFBF4;border:1px solid #E3D5C3;border-radius:14px;padding:16px;margin:14px 0}h2{font-size:17px;margin:0 0 8px;color:#4A3630}
+textarea,.in{width:100%;padding:9px 10px;border-radius:9px;border:1px solid #D9C8B2;background:#fff;color:#2B1A17;margin:4px 0 8px;font:inherit;resize:vertical}
+select{width:100%;padding:9px;border-radius:9px;border:1px solid #D9C8B2;background:#fff;color:#2B1A17;margin:4px 0 8px}
+.btn{padding:10px 16px;border:0;border-radius:9px;background:#7A1F2B;color:#fff;font-weight:700;cursor:pointer}.btn:disabled{opacity:.5}.btn.g{background:#fff;color:#7A1F2B;border:1px solid #7A1F2B}
+.st{min-height:20px;font-size:14px;margin:6px 0}.st.ok{color:#2F6B3F}.st.bad{color:#A32222}.warn{color:#A32222}.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:#F1E4D3;color:#4A3630}
+.qi{border:1px solid #E3D5C3;border-radius:12px;padding:12px;margin:10px 0;background:#fff}.qi.bad{border-color:#A32222;outline:2px solid #A32222}.qi.skip{opacity:.55}
+.qh{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.qh input{width:auto;margin:0 6px 0 0}.qh .x{margin-left:auto;border:0;background:transparent;color:#A32222;cursor:pointer}
+.g3{display:grid;grid-template-columns:110px 1fr 1fr;gap:10px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}
+.match{background:#FFF4D6;border:1px solid #E5C77A;border-radius:10px;padding:10px;margin:6px 0;font-size:14px}.match.same{background:#FDE8E8;border-color:#E3A3A3}
+.bar{position:sticky;bottom:0;background:#F4ECDD;border-top:1px solid #D9C8B2;padding:10px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pc{margin:10px 0}.pq{padding:6px 0;border-bottom:1px solid #EEE2D2;font-size:14px}.pq textarea,.pq input{margin:2px 0}.pq button{margin-left:6px;border:1px solid #D9C8B2;background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
+@media(max-width:600px){.g3,.g2,.opts{grid-template-columns:1fr}}</style></head><body>
+<div class="top"><h1>Review questions</h1><a href="/admin">Back to admin</a></div>
+<p id="meta" class="mut">Loading...</p>
+<div class="card2" id="step1"><h2>1. Text from the file</h2>
+<p class="mut">The page reads the file and shows its text. Scanned pages, photos and most Tamil PDFs are read with AI, one page at a time. You can correct the text or paste better text before splitting. Questions should start with 1. 2. 3. , options as (a) (b) (c) (d), and an answer can follow "Ans:". Lines such as "Unit 4", "2 marks" or "Public Exam March 2024" are used for the lesson, marks and reference.</p>
+<label class="mut">Language of the questions</label><select id="lang" style="max-width:260px"><option value="en">English medium</option><option value="ta">Tamil medium</option></select>
+<textarea id="txt" rows="12" placeholder="The text of the file appears here"></textarea>
+<div class="st" id="rs"></div><div class="st mut" id="aihelp"></div>
+<button class="btn g" id="rd" type="button">Read the file again</button> <button class="btn g" id="ai" type="button">Read with AI</button> <button class="btn g" id="cx" type="button" hidden>Stop</button> <button class="btn" id="sp" type="button">Split into questions</button></div>
+<div class="card2" id="step2"><h2>2. Check the questions</h2><div class="st" id="ss">The questions will appear here after you press "Split into questions".</div><div id="list"></div>
+<div class="bar" id="bar" hidden><button class="btn" id="pub" type="button" disabled>Proceed</button><span id="cnt" class="mut"></span></div><div class="st" id="ps"></div></div>
+<div class="card2"><h2>Already added (<span id="pubn">0</span>)</h2><p class="mut">These show in Exam practice by unit and marks, and in the lesson's Questions tab when a lesson is chosen, with the badge "Added by teacher". You can edit or remove them here.</p><div id="publist"></div></div>
+<script>window.__CONC=/*CONC*/[]</script><script>${REVIEW_JS}</script>
+</body></html>`;
+const TQ_JS = String.raw`(function(){
+var H=document.getElementById('kitHost');if(!H)return;
+var cache={},tmr=null;
+function conc(){var l=H.querySelector('.lab');var m=l&&/^(\d+\.\d+)/.exec(l.textContent);return m?m[1]:''}
+function get(c){var h=cache[c];if(h&&Date.now()-h.t<60000)return Promise.resolve(h.v);
+  return fetch('/api/qa?c='+encodeURIComponent(c),{cache:'no-store'}).then(function(r){return r.ok?r.json():{items:[]}}).then(function(j){var v=j.items||[];cache[c]={t:Date.now(),v:v};return v}).catch(function(){return []})}
+function run(){
+  var c=conc(),last=H.querySelectorAll('details.kq');
+  if(!c||!last.length)return;
+  var old=H.querySelector('[data-tq]');if(old&&old.getAttribute('data-tq')===c)return;
+  get(c).then(function(items){
+    if(conc()!==c||!H.querySelectorAll('details.kq').length||H.querySelector('[data-tq="'+c+'"]'))return;
+    if(!items.length)return;
+    var box=document.createElement('div');box.setAttribute('data-tq',c);box.style.marginTop='14px';
+    var lab=document.createElement('div');lab.className='lab';lab.textContent='Added by teacher';box.appendChild(lab);
+    items.forEach(function(x,i){
+      var d=document.createElement('details');d.className='kq';
+      var s=document.createElement('summary');s.textContent=(i+1)+'. '+x.q+'  ['+(x.m==='o'?'1 mark':x.m+' marks')+']'+(x.ref?'  ('+x.ref+')':'')+(x.g==='ta'?'  (Tamil)':'');
+      var p=document.createElement('p');p.style.marginTop='8px';p.style.whiteSpace='pre-wrap';
+      var t='';if(x.o&&x.o.length)t=x.o.map(function(o,j){return '('+'abcd'.charAt(j)+') '+o}).join('\n')+'\n\n';
+      if(x.m==='o'&&x.k>=0&&x.o&&x.o[x.k])t+='Answer: ('+'abcd'.charAt(x.k)+') '+x.o[x.k]+(x.a?'\n'+x.a:'');else if(x.a)t+=x.a;
+      if(t.trim())p.textContent=t;else{p.textContent='Model answer not added yet.';p.style.opacity='.7'}
+      d.appendChild(s);d.appendChild(p);box.appendChild(d)});
+    var ls=H.querySelectorAll('details.kq');ls[ls.length-1].after(box);
+  })}
+new MutationObserver(function(){clearTimeout(tmr);tmr=setTimeout(run,80)}).observe(H,{childList:true});
+run();
+})();
+`;
+const reviewPage = () => REVIEW_HTML.replace('/*CONC*/[]', () => JSON.stringify(CONCEPTS));
+
 const UPLOAD_JS = String.raw`(function(){
 var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -810,6 +1338,7 @@ export default {
     }
     const s = await getSession(req, env);
     if (p === '/admin') return s && s.r === 'admin' ? html(pwaHtml(ADMIN_HTML)) : Response.redirect(url.origin + '/', 302);
+    if (p === '/admin/review') return s && s.r === 'admin' ? html(pwaHtml(reviewPage())) : Response.redirect(url.origin + '/', 302);
     if (p === '/upload') return html(pwaHtml(s ? UPLOAD_HTML : LOGIN_HTML));
     if (!s) return html(pwaHtml(LOGIN_HTML));
     let areq = req;
