@@ -4241,6 +4241,7 @@ function edLoad(){try{var s=localStorage.getItem(EDK);if(s){var d=JSON.parse(s);
 function edSave(){try{localStorage.setItem(EDK,JSON.stringify(ED));return true}catch(e){toast(isTa()?'இந்தச் சாதனத்தில் சேமிக்க முடியவில்லை':'Could not save on this device');return false}}
 function edCount(){return Object.keys(ED.tx).length+Object.keys(ED.mv).length+ED.add.length}
 edLoad();
+try{fetch('/api/qa-all',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.items&&j.items.length){TQA=j.items;exReset()}}).catch(function(){})}catch(e){}
 function exFindOpt(opts,txt){
   var t=String(txt).replace(/\s+/g,' ').trim(),i;
   for(i=0;i!==opts.length;i++){if(String(opts[i]).replace(/\s+/g,' ').trim()===t)return i}
@@ -4256,6 +4257,26 @@ function exZItem(z,L){
     it.sol=(z.eq||[]).join('\n');
   }else{it.p=z.a[L].slice();it.k=[]}
   return exMk(z.s,z.u,it,z.m);
+}
+/* teacher questions: added by the teacher through Upload material > Review, shown in Exam practice by unit */
+var TQA=[];
+function exTeacher(R,ta){
+  var L=ta?'ta':'en',idx=null;
+  function find(id){if(!idx){idx={};['o',2,3,5].forEach(function(m){R[m].forEach(function(q){idx[q.id]=q})})}return idx[id]}
+  function paras(a){return String(a||'').split(/\n+/).map(function(x){return x.trim()}).filter(function(x){return x})}
+  TQA.forEach(function(t){
+    if((t.g||'en')!==L||!R[t.m])return;
+    if(t.x){
+      var b=find(t.x);if(!b||!t.a)return;
+      if(b.noans&&!b.o){b.p=paras(t.a);b.noans=false}
+      else{(b.xans=b.xans||[]).push({a:paras(t.a),ref:t.ref||''})}
+      return;
+    }
+    var it;
+    if(t.m==='o'){it={q:t.q,o:(t.o||['','','','']).slice(),a:(t.k>=0?t.k:-1),sol:t.a||'',atext:t.k>=0?'':(t.a||''),refs:t.ref?[t.ref]:[],tch:true,id:t.id}}
+    else{it={q:t.q,p:paras(t.a),k:[],refs:t.ref?[t.ref]:[],tch:true,id:t.id};if(!it.p.length)it.noans=true}
+    R[t.m].push(exMk('x',t.u,it,t.m));
+  });
 }
 function exBuild(ta){
   exSeen={};
@@ -4287,6 +4308,7 @@ function exBuild(ta){
     TAM.prob.forEach(function(q){if(q.pd||!R[q.m])return;put(q.m,exMk('p',q.u,{q:q.q,p:[q.s],refs:[q.y]},q.m))});
   }
   NEET.forEach(function(d){if(d.s!=='P12')return;var o=d.o.length?d.o.slice():['','','',''];put('o',exMk('n',d.u,{id:d.i,q:d.q,o:o,a:d.a,sol:d.sl,atext:d.x||'',refs:['NEET '+d.y+' Q'+d.n],nimg:d.im,lab:d.l,vl:d.v,nq:d.n,ny:d.y,nt:d.nt},'o'))});
+  exTeacher(R,ta);
   if(!ta)sureApply(R);
   return exApplyEdits(R,L);
 }
@@ -4337,6 +4359,7 @@ function exCardHead(q,i){
   if(q.refs&&q.refs.length){var rr=q.refs.length>4?q.refs.slice(0,4).join(', ')+' +'+(q.refs.length-4):q.refs.join(', ');var rb=exBadge('s-r',(q.s==='b'?exT('asked'):'')+rr);rb.title=q.refs.join(', ');b.append(rb)}
   if((q.edited&&!q.noans)||q.moved)b.append(exBadge('s-e',exT('edited')));
   if(q.mine)b.append(exBadge('s-e',exT('mine')));
+  if(q.tch)b.append(exBadge('s-e',isTa()?'ஆசிரியர் சேர்த்தது':'Added by teacher'));
   h.append(b);return h;
 }
 /* page numbers: 141,142,143 -> 141–143 */
@@ -4366,6 +4389,7 @@ function exExtras(q,host){
   (q.tt||[]).forEach(function(t){host.append(exTruth(t))});
   if(q.dn&&q.dn.length){var n=el('div','dnote');n.append(el('strong',null,exT('note')+': '));q.dn.forEach(function(x){n.append(el('span',null,x+' '))});host.append(n)}
   var r=exRefBox(q);if(r)host.append(r);
+  (q.xans||[]).forEach(function(x){var n=el('div','dnote');n.append(el('strong',null,(isTa()?'மற்றொரு விடை':'Another answer')+(x.ref?' ('+x.ref+')':'')+': '));host.append(n);x.a.forEach(function(t){host.append(el('p',null,t))})});
 }
 function exZoom(src,cap){
   var ov=el('div','zoomov');ov.setAttribute('role','dialog');
