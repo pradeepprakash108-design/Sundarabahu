@@ -948,7 +948,7 @@ function parseQA(text,P,opt){
     if(mk||mc||rf||ut)toks.push({t:'H',s:s,e:e,mk:mk,mc:mc,rf:rf,ut:ut});
   });
   toks.sort(function(a,b){return a.s-b.s||(a.t==='H'?-1:1)});
-  var lastN=-9,items=[],unit=hu,uSrc=hu?'hint':'',exp=1,cur=null,sec=0,ref=hintRef,refSrc=hintRef?'hint':'',inKey=false,keys={},kfall={};
+  var afterH=false,lastN=-9,items=[],unit=hu,uSrc=hu?'hint':'',exp=1,cur=null,sec=0,ref=hintRef,refSrc=hintRef?'hint':'',inKey=false,keys={},kfall={};
   var hm0=marksIn(text.slice(0,800)),defMk=hm0;
   function close(end){
     if(!cur)return;
@@ -959,8 +959,9 @@ function parseQA(text,P,opt){
     if(am){q=raw.slice(0,am.index);a=raw.slice(am.index+am[0].length).replace(/[ ]*\n[ ]*/g,'\n').trim()}
     var irf='',mm=/[\[(]\s*(\d)\s*marks?\s*[\])]/i.exec(q),marks=cur.sec||defMk;
     if(mm){marks=+mm[1];q=q.replace(mm[0],'')}
-    var tg=/[\[(]\s*([^\])\n]{3,45}?20\d\d[^\])\n]{0,15})\s*[\])]/.exec(q);
-    if(tg){var r2=findRef(tg[1]);if(r2){irf=r2;q=q.replace(tg[0],'')}}
+    var tg=/[\[(]\s*([^\])\n]{3,90}?20\d\d[^\])\n]{0,15})\s*[\])]/.exec(q);
+    if(tg){var rs=[];tg[1].split(/\s*[;&]\s*|\s+and\s+/).forEach(function(pt){var r3=findRef(pt)||findRef('Exam '+pt);if(r3&&rs.indexOf(r3)<0)rs.push(r3)});
+      if(rs.length){irf=rs.join('; ').slice(0,80);q=q.replace(tg[0],'')}}
     q=q.replace(/\s*\n\s*/g,' ').replace(/\s+/g,' ').trim();
     var op=null,k=-1;
     if(cur.mcq||/\(a\)|\ba\)/i.test(q)){op=findOptions(q);if(op){q=op.stem}}
@@ -974,13 +975,13 @@ function parseQA(text,P,opt){
   }
   toks.forEach(function(k){
     if(k.t==='K'){close(k.s);inKey=true;return}
-    if(k.t==='L'){close(k.s);inKey=false;unit=k.n>=1&&k.n<=11?k.n:0;uSrc=unit?'file':'';exp=1;return}
-    if(k.t==='H'){close(k.s);if(k.ut){unit=k.ut;uSrc='file';exp=1}if(k.mk){sec=k.mk;if(!defMk)defMk=k.mk}if(k.mc)sec='o';if(k.rf){ref=k.rf;refSrc='file'}if(k.mk||k.mc)inKey=false;return}
+    if(k.t==='L'){afterH=true;close(k.s);inKey=false;unit=k.n>=1&&k.n<=11?k.n:0;uSrc=unit?'file':'';exp=1;return}
+    if(k.t==='H'){afterH=true;close(k.s);if(k.ut){unit=k.ut;uSrc='file';exp=1}if(k.mk){sec=k.mk;if(!defMk)defMk=k.mk}if(k.mc)sec='o';if(k.rf){ref=k.rf;refSrc='file'}if(k.mk||k.mc)inKey=false;return}
     if(inKey){
       var seg=text.slice(k.s,k.e);var km=/(\d{1,3})\s*[.)]\s*$/.exec(seg);
       return;
     }
-    if(k.n===exp||k.n===lastN+1){close(k.s);cur={n:k.n,u:unit,uSrc:uSrc,from:k.e,sec:sec==='o'?0:sec,mcq:sec==='o',ref:ref,refSrc:refSrc};exp=k.n+1;lastN=k.n}
+    if(k.n===exp||k.n===lastN+1||(afterH&&k.n===1)){afterH=false;close(k.s);cur={n:k.n,u:unit,uSrc:uSrc,from:k.e,sec:sec==='o'?0:sec,mcq:sec==='o',ref:ref,refSrc:refSrc};exp=k.n+1;lastN=k.n}
   });
   close(text.length);
   /* answer key section: pairs like 1-b 2-c or 1. (b) */
