@@ -4662,7 +4662,7 @@ function exSecsFor(marks,unit,src,nb){
   return S;
 }
 function exSecs(all){return all===true?exSecsFor(EXMARKS,0,{p:true,b:true,x:true}):exSecsFor([exs.m],exs.unit,exs.src,exs.nb)}
-function exEsc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/\x3c/g,'&lt;').replace(/>/g,'&gt;')}
+function exEsc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/\x3c/g,'&lt;').replace(/>/g,'&gt;').replace(/(?<![A-Za-z0-9_])([A-Za-zα-ωΑ-ΩΔ])_(?:\{([^}]{1,12})\}|([A-Za-z0-9]{1,4}))/g,function(m,a,b,c){return a+'\x3csub>'+(b||c)+'\x3c/sub>'})}
 function exDocHtml(all,ttl,word){
   var ta=isTa();
   var LB=ta?'அஆஇஈஉ':'ABCDE',AN=ta?'விடை':'Answer',SO=ta?'விளக்கம்':'Solution',KP=ta?'மதிப்பெண் புள்ளிகள்':'Key points';
@@ -16498,5 +16498,27 @@ ready.then(renderSaved);
     var tb=$('tb-today');if(tb){var n=tb.lastChild;if(n&&n.nodeType===3&&/Today/.test(n.nodeValue))n.nodeValue='Home'}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
+<script>
+/* subscripts: turn typed X_y (V_C, i_p, B_H ...) into real subscripts everywhere on screen */
+(function(){
+  var RE=/(?<![A-Za-z0-9_])([A-Za-z\u03b1-\u03c9\u0391-\u03a9\u0394])_(?:\{([^}]{1,12})\}|([A-Za-z0-9]{1,4}))/g, TEST=/[A-Za-z\u03b1-\u03c9\u0391-\u03a9\u0394]_[A-Za-z0-9{]/;
+  var SKIP={SCRIPT:1,STYLE:1,TEXTAREA:1,INPUT:1,SUB:1,CODE:1,PRE:1,OPTION:1};
+  function fix(root){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,list=[];
+    while((n=w.nextNode())){if(n.nodeValue.indexOf('_')<0||!TEST.test(n.nodeValue))continue;var p=n.parentNode;if(!p||SKIP[p.nodeName]||(p.closest&&p.closest('textarea,[contenteditable=true]')))continue;list.push(n)}
+    list.forEach(function(t){
+      var s=t.nodeValue,i=0,m,f=document.createDocumentFragment();RE.lastIndex=0;
+      while((m=RE.exec(s))){if(m.index>i)f.appendChild(document.createTextNode(s.slice(i,m.index)));f.appendChild(document.createTextNode(m[1]));var sb=document.createElement('sub');sb.textContent=m[2]||m[3];f.appendChild(sb);i=m.index+m[0].length}
+      if(!i)return;if(i<s.length)f.appendChild(document.createTextNode(s.slice(i)));t.parentNode.replaceChild(f,t);
+    });
+  }
+  var busy=false,timer=0;
+  function run(){if(busy)return;busy=true;try{fix(document.body||document.documentElement)}catch(e){}busy=false}
+  function later(){clearTimeout(timer);timer=setTimeout(run,120)}
+  function start(){run();new MutationObserver(later).observe(document.body||document.documentElement,{childList:true,subtree:true,characterData:true})}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 </script>
