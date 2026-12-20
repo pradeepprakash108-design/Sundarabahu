@@ -1505,11 +1505,16 @@ label.b{display:block;font-weight:700;margin:12px 0 4px}select,textarea,input[ty
 <h3>Questions you published (<span id="pn">0</span>)</h3><p class="mut">You can remove any of them here.</p><div id="pl" class="card2"></div>
 <script>${UPLOAD_JS}</script></body></html>`;
 
+const LEGAL_PAGES = {
+  '/privacy': ['Privacy Policy', '<p>Sundarabahu is a private teaching aid for Class 12 Physics, used by one teacher and her students.</p><h2>What we collect</h2><p>Sign-in names and the files, questions and answers that the teacher or students enter in the app. Nothing is collected for advertising, and nothing is sold or shared with third parties.</p><h2>Google Drive</h2><p>The app asks for access to Google Drive only to save the teacher&#39;s own uploaded study files into one Drive folder owned by the administrator. It does not read any other files in that Drive.</p><h2>Contact</h2><p>pradeepprakash108@gmail.com</p>'],
+  '/terms': ['Terms of Service', '<p>Sundarabahu is provided for classroom use by invited teachers and students. Upload only material that is your own or that you have permission to share. The service is provided as is, without warranty.</p><p>Contact: pradeepprakash108@gmail.com</p>']
+};
 /* ---------- entry ---------- */
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), p = url.pathname;
     if (PWA_FILES[p] && (req.method === 'GET' || req.method === 'HEAD')) return pwaFile(req, env, p);   /* public: Chrome fetches these without a session */
+    if (LEGAL_PAGES[p] && req.method === 'GET') return new Response('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + LEGAL_PAGES[p][0] + ' - Sundarabahu</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:680px;margin:2rem auto;padding:0 1rem;color:#222}</style></head><body><h1>' + LEGAL_PAGES[p][0] + '</h1>' + LEGAL_PAGES[p][1] + '</body></html>', { headers: { 'content-type': 'text/html; charset=utf-8' } });
     if (!env.DB) return html(pwaHtml(SETUP_HTML('The KV namespace binding named <b>DB</b> is missing.')), 500);
     if (p === '/api/upload' && req.method === 'POST') {
       try {
