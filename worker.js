@@ -328,8 +328,10 @@ async function api(req, env, url, p) {
   if (p === '/api/my-uploads') {
     const s = await getSession(req, env);
     if (!s) return json({ error: 'login' }, 401);
-    const all = await listUploads(env, 1000);
-    return json({ uploads: all.filter((x) => x.u === s.u).slice(0, 50).map((x) => ({ t: x.t, g: x.g, n: x.n, s: x.s })) });
+    const all = await listUploads(env, 1000), dr = new Set();
+    const dl = await env.DB.list({ prefix: 'draft:' + s.u + ':', limit: 200 });
+    for (const k of dl.keys) dr.add(k.name.slice(('draft:' + s.u + ':').length));
+    return json({ uploads: all.filter((x) => x.u === s.u).slice(0, 50).map((x) => ({ id: x.id, t: x.t, g: x.g, n: x.n, s: x.s, dr: dr.has(x.id) })) });
   }
 
   if (p === '/api/qa' || p === '/api/qa-all') {
@@ -341,6 +343,8 @@ async function api(req, env, url, p) {
     if (!CONC_SET.has(c)) return json({ items: [] });
     return json({ items: all.filter((e) => e.c === c && !e.x).map((e) => ({ q: e.q, a: e.a, m: e.m, o: e.o, k: e.k, g: e.g, ref: e.ref })) });
   }
+
+  if (p.startsWith('/api/my/')) return myApi(req, env, p, body, url);
 
   /* ----- admin only ----- */
   if (p.startsWith('/api/admin/')) {
@@ -796,7 +800,7 @@ function qaClean(x) {
   }
   return e;
 }
-async function adminQaApi(req, env, p, body) {
+async function adminQaApi(req, env, p, body, by) {
   if (p === '/api/admin/qa') return json({ items: (await env.DB.get('qa:all', 'json')) || (await qaRebuild(env)) });
   if (req.method !== 'POST') return json({ error: 'bad request' }, 400);
   if (p === '/api/admin/qa-publish') {
@@ -815,7 +819,7 @@ async function adminQaApi(req, env, p, body) {
         const k = it.x ? 'x|' + it.x + '|' + qaNorm(it.a) : [it.g, it.u, it.m, qaNorm(it.q)].join('|');
         if (seen.has(k)) { skipped++; continue; }
         seen.add(k);
-        arr.push({ id: 'q' + now.toString(36) + Math.random().toString(36).slice(2, 6), ...it, t: now });
+        arr.push({ id: 'q' + now.toString(36) + Math.random().toString(36).slice(2, 6), ...it, t: now, ...(by ? { by } : {}) });
         if (it.x) extra++; else added++;
       }
       if (arr.length > 2000) return json({ error: 'Too many questions in one unit.' }, 400);
@@ -843,6 +847,58 @@ async function adminQaApi(req, env, p, body) {
     await env.DB.put('qa:u' + u, JSON.stringify(arr));
     await qaRebuild(env);
     return json({ ok: true });
+  }
+  return json({ error: 'not found' }, 404);
+}
+
+
+/* ---------- the person who uploaded can transcribe, save a draft, publish and remove their own questions ---------- */
+async function myApi(req, env, p, body, url) {
+  const s = await getSession(req, env);
+  if (!s) return json({ error: 'login' }, 401);
+  const who = s.u, idRe = /^up:\d{13}-[a-z0-9]{1,6}$/;
+  const mineUp = async (id) => { if (!idRe.test(id)) return null; const v = await env.DB.get(id, 'json'); return v && v.u === who ? v : null; };
+  if (p === '/api/my/ocr-status') return ocrApi(req, env, '/api/admin/ocr-status', body);
+  if (p === '/api/my/ocr-page') {
+    const ck = 'ocru:' + who + ':' + istDay(Date.now()), cap = Math.max(10, parseInt(env.OCR_USER_PAGES || '80', 10) || 80);
+    const used = parseInt((await env.DB.get(ck)) || '0', 10);
+    if (used >= cap) return json({ error: 'You have used your ' + cap + ' pages of AI reading for today. It resets tomorrow.' }, 429);
+    await env.DB.put(ck, String(used + 1), { expirationTtl: 2 * 86400 });
+    return ocrApi(req, env, '/api/admin/ocr-page', body);
+  }
+  if (p === '/api/my/uploads') {
+    const all = await listUploads(env, 1000);
+    return json({ uploads: all.filter((x) => x.u === who) });
+  }
+  if (p === '/api/my/upload-file') {
+    if (!(await mineUp(String(url.searchParams.get('id') || '')))) return json({ error: 'not found' }, 404);
+    return adminUploadsApi(req, env, url, '/api/admin/upload-file', {});
+  }
+  if (p === '/api/my/draft') {
+    const id = String((req.method === 'POST' ? body.id : url.searchParams.get('id')) || '');
+    if (!(await mineUp(id))) return json({ error: 'not found' }, 404);
+    const k = 'draft:' + who + ':' + id;
+    if (req.method !== 'POST') { const d = await env.DB.get(k, 'json'); return json(d || {}); }
+    if (body.del) { await env.DB.delete(k); return json({ ok: true }); }
+    const txt = String(body.txt || '').slice(0, 400000);
+    if (!txt.trim()) return json({ ok: true });
+    await env.DB.put(k, JSON.stringify({ txt, lang: body.lang === 'ta' ? 'ta' : 'en', t: Date.now() }));
+    return json({ ok: true, t: Date.now() });
+  }
+  if (p === '/api/my/qa') {
+    const all = (await env.DB.get('qa:all', 'json')) || [];
+    return json({ items: all.filter((e) => e.by === who) });
+  }
+  if (p === '/api/my/qa-publish') {
+    if (body.up && !(await mineUp(String(body.up)))) return json({ error: 'That upload is not yours.' }, 403);
+    return adminQaApi(req, env, '/api/admin/qa-publish', body, who);
+  }
+  if (p === '/api/my/qa-delete' || p === '/api/my/qa-update') {
+    const u = parseInt(body.u, 10) || parseInt(body.c, 10), id = String(body.id || '');
+    if (!(u >= 1 && u <= 11) || !/^q[a-z0-9]{6,20}$/.test(id)) return json({ error: 'bad request' }, 400);
+    const arr = (await env.DB.get('qa:u' + u, 'json')) || [], e = arr.find((x) => x.id === id);
+    if (!e || e.by !== who) return json({ error: 'You can change only the questions you published.' }, 403);
+    return adminQaApi(req, env, p.replace('/api/my/', '/api/admin/'), body, who);
   }
   return json({ error: 'not found' }, 404);
 }
@@ -1346,6 +1402,27 @@ select{width:100%;padding:9px;border-radius:9px;border:1px solid #D9C8B2;backgro
 <div class="card2"><h2>Already added (<span id="pubn">0</span>)</h2><p class="mut">These show in Exam practice by unit and marks, and in the lesson's Questions tab when a lesson is chosen, with the badge "Added by teacher". You can edit or remove them here.</p><div id="publist"></div></div>
 <script>window.__CONC=/*CONC*/[]</script><script>${REVIEW_JS}</script>
 </body></html>`;
+
+const userReviewPage = () => {
+  let h = reviewPage().split('/api/admin/').join('/api/my/');
+  const sw = (a, b) => { h = h.split(a).join(b); };
+  sw('<a href="/admin">Back to admin</a>', '<a href="/upload">Back to my uploads</a>');
+  sw('<title>Sundarabahu - Review questions</title>', '<title>Sundarabahu - Check and publish</title>');
+  sw('<h1>Review questions</h1>', '<h1>Check and publish your questions</h1>');
+  sw('Already added (<span id="pubn">0</span>)', 'Questions you published (<span id="pubn">0</span>)');
+  sw('<button class="btn" id="sp" type="button">', '<button class="btn g" id="sd" type="button">Save draft</button> <span id="dsv" class="mut"></span> <button class="btn" id="sp" type="button">');
+  sw(".then(readFile)}});", ".then(loadDraft)}});");
+  sw("They show in Exam practice now.','ok');count();loadPub();", "They show in Exam practice now.','ok');count();loadPub();if(!$('list').querySelector('.qi')){api('/api/my/draft',{id:UID,del:1});$('dsv').textContent=''}");
+  const extra = `function saveDraft(q){var t=$('txt').value;if(!t.trim())return;LAST=t;fetch('/api/my/draft',{method:'POST',keepalive:true,headers:{'content-type':'application/json'},body:JSON.stringify({id:UID,txt:t,lang:$('lang').value})}).then(function(r){return r.json()}).then(function(j){if(j.ok&&!q)$('dsv').textContent='Draft saved'}).catch(function(){})}
+var LAST='';$('sd').onclick=function(){saveDraft(false)};
+setInterval(function(){if($('txt').value!==LAST&&$('txt').value.trim()){saveDraft(true);$('dsv').textContent='Draft saved automatically'}},8000);
+addEventListener('pagehide',function(){if($('txt').value!==LAST)saveDraft(true)});
+function loadDraft(){return api('/api/my/draft?id='+encodeURIComponent(UID)).then(function(d){if(d&&d.txt){$('txt').value=d.txt;LAST=d.txt;if(d.lang)$('lang').value=d.lang;say('rs','Your saved draft was opened. Check the text, then press "Split into questions". Press "Read the file again" to start over from the file.','ok');$('dsv').textContent='Draft opened';return}return readFile()}).catch(function(){return readFile()})}
+`;
+  sw("$('rd').onclick=readFile;", extra + "$('rd').onclick=readFile;");
+  return h;
+};
+
 const TQ_JS = String.raw`(function(){
 var H=document.getElementById('kitHost');if(!H)return;
 var cache={},tmr=null;
@@ -1381,8 +1458,11 @@ const UPLOAD_JS = String.raw`(function(){
 var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function ist(t){return new Date(t).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true})}
-var ST={pending:'Waiting for review',reviewed:'Reviewed',published:'Added to the questions',rejected:'Not used'};
-function mine(){fetch('/api/my-uploads').then(function(r){return r.json()}).then(function(j){var u=j.uploads||[];$('my').innerHTML=u.length?u.map(function(x){return '<tr><td>'+ist(x.t)+'</td><td>'+esc(x.n)+'</td><td>'+esc(ST[x.s]||x.s)+'</td></tr>'}).join(''):'<tr><td colspan="3" class="mut">Nothing uploaded yet.</td></tr>'}).catch(function(){})}
+var ST={pending:'Not yet checked',reviewed:'Reviewed',published:'Published',rejected:'Not used'};
+function mine(){fetch('/api/my-uploads').then(function(r){return r.json()}).then(function(j){var u=j.uploads||[];$('my').innerHTML=u.length?u.map(function(x){var st=x.dr?'Draft saved':(ST[x.s]||x.s);return '<tr><td>'+ist(x.t)+'</td><td>'+esc(x.n)+'</td><td>'+esc(st)+'</td><td><a class="rv" href="/review?id='+encodeURIComponent(x.id)+'">'+(x.dr?'Continue draft':x.s==='published'?'Open again':'Transcribe and check')+'</a></td></tr>'}).join(''):'<tr><td colspan="4" class="mut">Nothing uploaded yet.</td></tr>'}).catch(function(){})}
+function pubs(){fetch('/api/my/qa').then(function(r){return r.json()}).then(function(j){var a=j.items||[];$('pn').textContent=a.length;$('pl').innerHTML=a.length?a.map(function(x){return '<div class="pq" data-id="'+esc(x.id)+'" data-u="'+(x.u||parseInt(x.c,10)||0)+'"><span>Unit '+(x.u||parseInt(x.c,10)||'')+' ['+(x.m==='o'?'MCQ':x.m+' marks')+'] '+esc(String(x.q||'').slice(0,140))+'</span> <button type="button" class="rm">Remove</button></div>'}).join(''):'<p class="mut">You have not published any question yet.</p>'}).catch(function(){})}
+$('pl').onclick=function(e){var b=e.target,d=b.closest('.pq');if(!d||!b.classList.contains('rm'))return;if(!b.dataset.sure){b.dataset.sure='1';b.textContent='Tap again to remove';return}
+ fetch('/api/my/qa-delete',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:d.dataset.id,u:d.dataset.u})}).then(function(r){return r.json()}).then(function(j){if(j.ok)pubs();else alert(j.error||'Could not remove')})};
 function msg(t,ok){var m=$('msg');m.textContent=t;m.className=ok?'ok':'bad'}
 $('f').onsubmit=function(e){e.preventDefault();
  var file=$('file').files[0];
@@ -1397,7 +1477,7 @@ $('f').onsubmit=function(e){e.preventDefault();
   else if(x.s===401||x.s===403){location.href='/'}
   else msg((x.j&&x.j.error)||'Upload failed. Please try again.')
  }).catch(function(){b.disabled=false;msg('Network problem. Please check your connection and try again.')})};
-mine();
+mine();pubs();
 })();`;
 const UPLOAD_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sundarabahu - Share material</title><style>${BASE_CSS}
@@ -1408,10 +1488,10 @@ label.b{display:block;font-weight:700;margin:12px 0 4px}select,textarea,input[ty
 .rad label{display:inline-flex;align-items:center;gap:8px;margin-right:22px;font-weight:600}.rad input{width:20px;height:20px;margin:0}.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-weight:500}.chk input{margin:2px 0 0;width:20px;height:20px;flex:none}
 #go{width:100%;padding:13px;border-radius:10px;border:0;background:#7A1F2B;color:#fff;font:700 16px system-ui;cursor:pointer}#go:disabled{opacity:.6}
 #msg{margin-top:10px;font-weight:600;min-height:20px}#msg.ok{color:#1F6B3A}#msg.bad{color:#A32222}
-.wrap{overflow:auto;border:1px solid #E3D5C3;border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px 11px;text-align:left;border-bottom:1px solid #EADCC8}th{background:#EFE2CE}.mut{color:#6B5650}
+.wrap{overflow:auto;border:1px solid #E3D5C3;border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px 11px;text-align:left;border-bottom:1px solid #EADCC8}th{background:#EFE2CE}.mut{color:#6B5650}.rv{color:#7A1F2B;font-weight:700}.pq{padding:7px 0;border-bottom:1px solid #EEE2D2;font-size:14px}.pq button{margin-left:6px;border:1px solid #D9C8B2;background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
 </style></head><body>
 <div class="top"><h1>Share your study material</h1><a href="/">Back to Sundarabahu</a></div>
-<p class="mut">Upload any material that has questions with their answers: a previous-year question paper, a chapter test, class notes or a worksheet. It can cover many lessons. Your administrator will check it, and good questions are added to the matching lessons' <b>Questions in practice</b>.</p>
+<p class="mut">Upload any material that has questions with their answers: a previous-year question paper, a chapter test, class notes or a worksheet. It can cover many lessons. You check the questions read from it and publish them yourself. Good questions are added to the matching lessons' <b>Questions in practice</b>.</p>
 <form id="f" class="card2" novalidate>
 <label class="b">Language of the material</label><div class="rad"><label><input type="radio" name="lang" value="en" checked> English</label><label><input type="radio" name="lang" value="ta"> தமிழ் (Tamil)</label></div>
 <label class="b" for="file">File</label><input id="file" type="file" accept=".docx,.doc,.pdf,.txt,.jpg,.jpeg,.png,.webp,image/*,application/pdf">
@@ -1420,7 +1500,9 @@ label.b{display:block;font-weight:700;margin:12px 0 4px}select,textarea,input[ty
 <label class="chk"><input id="rights" type="checkbox"> <span>This is my own material, or I have permission to share it.</span></label>
 <button id="go" type="submit">Upload</button><div id="msg" role="status"></div>
 </form>
-<h3>Your uploads</h3><div class="wrap"><table><thead><tr><th>When (IST)</th><th>File</th><th>Status</th></tr></thead><tbody id="my"></tbody></table></div>
+<h3>Your uploads</h3><div class="wrap"><table><thead><tr><th>When (IST)</th><th>File</th><th>Status</th><th></th></tr></thead><tbody id="my"></tbody></table></div>
+<p class="mut">Press <b>Transcribe and check</b> to see the questions read from your file. Correct them, then press Publish. If you leave before publishing, your text is kept as a draft and you can continue later.</p>
+<h3>Questions you published (<span id="pn">0</span>)</h3><p class="mut">You can remove any of them here.</p><div id="pl" class="card2"></div>
 <script>${UPLOAD_JS}</script></body></html>`;
 
 /* ---------- entry ---------- */
@@ -1444,6 +1526,7 @@ export default {
     if (p === '/admin/students') return s && s.r === 'admin' ? html(pwaHtml(STU_HTML)) : Response.redirect(url.origin + '/', 302);
     if (p === '/admin/review') return s && s.r === 'admin' ? html(pwaHtml(reviewPage())) : Response.redirect(url.origin + '/', 302);
     if (p === '/upload') return html(pwaHtml(s ? UPLOAD_HTML : LOGIN_HTML));
+    if (p === '/review') return html(pwaHtml(s ? userReviewPage() : LOGIN_HTML));
     if (!s) return html(pwaHtml(LOGIN_HTML));
     let areq = req;
     if (s.r === 'student') areq = new Request(url.origin + '/student', req);
