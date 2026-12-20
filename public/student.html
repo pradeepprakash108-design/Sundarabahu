@@ -423,7 +423,19 @@ h2{line-height:1.35}.sbw .streak{max-width:none;overflow:visible}
 .twlink:hover{background:var(--tint)}
 .nbrow{margin-top:10px;padding:10px 12px;border:1px dashed var(--accent);border-radius:12px;background:var(--card)}.nbopt{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer}.nbopt input{width:20px;height:20px;accent-color:var(--accent)}.bdg.s-nb{background:#2F7A4F;color:#fff}.bdg.s-bk{background:#8A6D3B;color:#fff}
 .answ{margin-top:10px}.ansbox{width:100%;box-sizing:border-box;min-height:5.5em;padding:10px 12px;border:1px solid var(--line,#d8c8b0);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;line-height:1.5;resize:vertical}.ansbox:focus{outline:2px solid var(--accent);outline-offset:1px}
-.bsub{margin-top:6px}.qasteps{margin:8px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:q}.qasteps li{counter-increment:q;background:var(--tint);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px 10px 42px;position:relative;transition:opacity .5s,transform .5s}.qasteps li:before{content:counter(q);position:absolute;left:10px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem system-ui;display:flex;align-items:center;justify-content:center}.qasteps li.off{display:none}.qasteps li.on{animation:qaIn .6s both}@keyframes qaIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}@keyframes qazoom{from{transform:scale(1)}to{transform:scale(1.07)}}.lptg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:10px}.lptier{border-radius:14px;padding:12px 14px;border-top:6px solid #2a9d8f;background:#eef8f6}.lptier.t2{border-top-color:#e9a23b;background:#fdf4e3}.lptier.t3{border-top-color:#c0392b;background:#fbeceb}.lptier h4{margin:0 0 2px;font-size:1.02rem}.lptier ol{margin:8px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:8px}.lptier ul{margin:6px 0 0;padding-left:1rem;display:flex;flex-direction:column;gap:6px}</style>
+.bsub{margin-top:6px}.qasteps{margin:8px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:q}.qasteps li{counter-increment:q;background:var(--tint);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px 10px 42px;position:relative;transition:opacity .5s,transform .5s}.qasteps li:before{content:counter(q);position:absolute;left:10px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem system-ui;display:flex;align-items:center;justify-content:center}.qasteps li.off{display:none}.qasteps li.on{animation:qaIn .6s both}@keyframes qaIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}@keyframes qazoom{from{transform:scale(1)}to{transform:scale(1.07)}}.lptg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:10px}.lptier{border-radius:14px;padding:12px 14px;border-top:6px solid #2a9d8f;background:#eef8f6}.lptier.t2{border-top-color:#e9a23b;background:#fdf4e3}.lptier.t3{border-top-color:#c0392b;background:#fbeceb}.lptier h4{margin:0 0 2px;font-size:1.02rem}.lptier ol{margin:8px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:8px}.lptier ul{margin:6px 0 0;padding-left:1rem;display:flex;flex-direction:column;gap:6px}@keyframes hmfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes hmin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+main section.tab:not([hidden]){animation:hmin .4s ease backwards}
+section.tab>.ph{position:relative;overflow:hidden;border-radius:20px;padding:16px 84px 16px 24px;border:1px solid var(--line);background:linear-gradient(120deg,var(--tint),var(--card) 75%);background:linear-gradient(120deg,color-mix(in srgb,var(--k,#7A1F2B) 15%,var(--card)),var(--card) 75%);box-shadow:var(--shadow)}
+.ph:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(var(--k,#7A1F2B),color-mix(in srgb,var(--k,#7A1F2B) 35%,#fff))}
+.ph:after{content:attr(data-e);position:absolute;right:16px;top:50%;margin-top:-1.9rem;font-size:3.2rem;line-height:1;opacity:.28;animation:hmfloat 5s ease-in-out infinite}
+.ph h2{margin:3px 0 0;font-size:1.5rem}
+@media(max-width:640px){section.tab>.ph{padding-right:62px}.ph:after{font-size:2.4rem;margin-top:-1.4rem}}
+header.top .wrap{position:relative;overflow:hidden}
+header.top .wrap:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 62 C100 28 200 96 300 62 S500 28 600 62 S760 92 800 54' fill='none' stroke='white' stroke-opacity='.28' stroke-width='2'/%3E%3Cpath d='M0 80 C120 50 220 104 330 78 S520 52 640 80 S760 96 800 74' fill='none' stroke='white' stroke-opacity='.16' stroke-width='2'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+header.top .brandrow{position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){.ph:after,main section.tab:not([hidden]){animation:none}}
+</style>
 
 <header class="top"><div class="wrap">
   <div class="brandrow">
@@ -16786,5 +16798,14 @@ ready.then(renderSaved);
   function later(){clearTimeout(timer);timer=setTimeout(run,120)}
   function start(){run();new MutationObserver(later).observe(document.body||document.documentElement,{childList:true,subtree:true,characterData:true})}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+
+<script>
+(function(){
+  var PH=[['today','#C0841A','\uD83D\uDCC5'],['ask','#2F7A78','\uD83D\uDCAC'],['english','#0B6E8E','\uD83D\uDDE3\uFE0F'],['teach','#7A1F2B','\uD83C\uDF93'],['passage','#C0841A','\uD83D\uDCD6'],['spark','#B8641C','\u2728'],['tour','#3E7B4F','\uD83C\uDF0D'],['neet','#6B4A8A','\uD83C\uDFAF'],['saved','#A63446','\uD83D\uDD16']];
+  function init(){PH.forEach(function(p){var s=document.getElementById('tab-'+p[0]),d=s&&s.firstElementChild;
+    if(d&&d.querySelector('.lab')){d.classList.add('ph');d.setAttribute('data-e',p[2]);d.style.setProperty('--k',p[1])}})}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>

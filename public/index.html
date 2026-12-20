@@ -425,34 +425,88 @@ h2{line-height:1.35}.sbw .streak{max-width:none;overflow:visible}
 .answ{margin-top:10px}.ansbox{width:100%;box-sizing:border-box;min-height:5.5em;padding:10px 12px;border:1px solid var(--line,#d8c8b0);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;line-height:1.5;resize:vertical}.ansbox:focus{outline:2px solid var(--accent);outline-offset:1px}
 
 /* ---------- Home: overview and subject / class chooser ---------- */
-.hm{display:grid;gap:14px;margin:0 0 18px}
-.hm-hero{position:relative;overflow:hidden;border-radius:18px;padding:22px 20px 20px;color:#fff;background:linear-gradient(135deg,#5E1623 0%,#8E2B3A 55%,#B8553F 100%);box-shadow:0 10px 30px rgba(90,25,35,.28)}
-.hm-hero:after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%)}
-.hm-hero h2{margin:0 0 6px;color:#fff;font-size:1.45rem;line-height:1.25}
-.hm-hero p{margin:0 0 12px;max-width:42rem;line-height:1.55;opacity:.95}
-.hm-hero .hm-go{display:flex;gap:8px;flex-wrap:wrap}
-.hm-hero button{border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;background:#fff;color:#6B1D2A}
-.hm-hero button.g{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
-.hm-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
-.hm-stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-align:center}
-.hm-stat b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.1}
+.hm{display:grid;gap:18px;margin:0 0 20px}
+.hmrv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.hmrv.in{opacity:1;transform:none}
+@keyframes hmspin{to{transform:rotate(360deg)}}
+@keyframes hmfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes hmpulse{0%,100%{box-shadow:0 0 0 0 rgba(243,200,107,.55)}70%{box-shadow:0 0 0 16px rgba(243,200,107,0)}}
+@keyframes hmin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+main section.tab:not([hidden]){animation:hmin .4s ease backwards}
+.hm-hero{position:relative;overflow:hidden;border-radius:24px;padding:30px 26px;color:#fff;background:radial-gradient(60% 90% at 88% 10%,rgba(243,200,107,.28),transparent 60%),linear-gradient(135deg,#3F0D17 0%,#6B1A26 45%,#9C3B35 100%);box-shadow:0 18px 44px rgba(90,25,35,.34);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.hm-wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:55%;pointer-events:none}
+.hm-wave path{fill:none;stroke:#fff;stroke-width:1.6}
+.hm-hl{position:relative;z-index:1;min-width:0}
+.hm-eye{display:inline-block;font:600 .72rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#F3D9A8;border:1px solid rgba(243,217,168,.55);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.18)}
+.hm-hero h2{margin:12px 0 10px;background:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:#fff;color:#fff;font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.12;letter-spacing:-.01em}
+.hm-hero h2 em{font-style:normal;color:#FFD98A;-webkit-text-fill-color:#FFD98A}
+.hm-hero p{margin:0 0 16px;max-width:38rem;line-height:1.6;opacity:.95;font-size:1rem}
+.hm-hero .hm-go{display:flex;gap:10px;flex-wrap:wrap}
+.hm-hero button{border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer;background:#F3C86B;color:#4A1019;min-height:46px;transition:transform .15s}
+.hm-hero button:hover{transform:translateY(-2px)}
+.hm-hero button.g{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.hm-orb{position:relative;z-index:1;width:210px;height:210px;flex:none}
+.hm-orb .rg{position:absolute;inset:0;border:1.5px dashed rgba(255,255,255,.35);border-radius:50%}
+.hm-orb .rg2{inset:34px;border-style:solid;border-color:rgba(255,255,255,.16)}
+.hm-orb .core{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;display:grid;place-items:center;font:800 2.1rem Georgia,serif;color:#4A1019;background:radial-gradient(circle at 35% 30%,#FFE9B0,#F3C86B 60%,#D9A244);animation:hmpulse 3s infinite}
+.hm-orb .g{position:absolute;inset:0;animation:hmspin 26s linear infinite;animation-delay:calc(var(--i) * -5.2s)}
+.hm-orb .g b{position:absolute;left:50%;top:-4px;width:44px;height:44px;margin-left:-22px;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;background:rgba(255,255,255,.95);box-shadow:0 4px 14px rgba(0,0,0,.28);animation:hmspin 26s linear infinite reverse;animation-delay:calc(var(--i) * -5.2s)}
+.hm-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.hm-stat{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 12px 12px;text-align:center;box-shadow:var(--shadow)}
+.hm-stat:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--k,var(--accent))}
+.hm-stat b{display:block;font-size:1.9rem;line-height:1.1;background:linear-gradient(90deg,var(--accent),var(--c-five));-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
 .hm-stat span{font-size:.78rem;color:var(--muted)}
-.hm-sel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
-.hm-sel h3{margin:0 0 4px;font-size:1.02rem}
-.hm-sel .lab2{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 6px}
-.hm-chips{display:flex;flex-wrap:wrap;gap:8px}
-.hm-chip{position:relative;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 13px;font:inherit;font-weight:600;cursor:pointer;min-height:44px}
-.hm-chip small{display:block;font-weight:500;font-size:.68rem;color:var(--muted)}
-.hm-chip.on{border-color:var(--accent);background:var(--tint);color:var(--accent)}
-.hm-chip.soon{opacity:.62}
-.hm-chip.on small{color:var(--accent)}
-.hm-now{margin-top:12px;padding:10px 12px;border-radius:12px;background:var(--tint);font-weight:600}
-.hm-why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
-.hm-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px;align-content:start}
-.hm-card i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-style:normal;font-size:1.2rem;background:var(--tint)}
-.hm-card h4{margin:2px 0 0;font-size:1rem}.hm-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5}
-.hm-day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
-.hm-day ol{margin:6px 0 0;padding-left:1.2rem;line-height:1.7}
+.hm-sec{display:flex;align-items:baseline;gap:10px;margin:6px 2px -4px}
+.hm-sec h3{margin:0;font-size:1.15rem}
+.hm-sec small{color:var(--muted)}
+.hm-sel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.hm-sel h3{margin:0 0 4px;font-size:1.1rem}
+.hm-sel .lab2{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:12px 0 8px;font-weight:600}
+.hm-chips{display:flex;flex-wrap:wrap;gap:10px}
+.hm-chip{position:relative;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer;min-height:48px;text-align:center;transition:transform .15s,box-shadow .15s}
+.hm-chip .e{display:block;font-size:1.25rem;line-height:1.3}
+.hm-chip small{display:block;font-weight:600;font-size:.66rem;color:var(--muted)}
+.hm-chip:hover{transform:translateY(-2px)}
+.hm-chip.on{border-color:var(--accent);background:linear-gradient(160deg,var(--tint),var(--card));color:var(--accent);box-shadow:0 6px 16px rgba(122,31,43,.18)}
+.hm-chip.on small{color:var(--good)}
+.hm-chip.on small:before{content:"\25CF ";}
+.hm-chip.soon{border-style:dashed;opacity:.66}
+.hm-now{margin-top:14px;padding:12px 14px;border-radius:14px;background:linear-gradient(90deg,var(--tint),var(--card));border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700}
+.hm-now button{border:0;border-radius:999px;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));min-height:40px}
+.hm-why{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.hm-card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:grid;gap:8px;align-content:start;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.hm-card:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--k)}
+.hm-card:after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:var(--k);opacity:.08}
+.hm-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(60,30,20,.16)}
+.hm-card i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-style:normal;font-size:1.45rem;background:var(--tint);background:color-mix(in srgb,var(--k) 16%,var(--card));border:1px solid var(--line)}
+.hm-card h4{margin:4px 0 0;font-size:1.05rem}.hm-card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.55}
+.hm-card .ft{margin-top:6px}
+.hm-card .ft button,.hm-card .ft span{display:inline-block;border-radius:999px;padding:7px 14px;font:inherit;font-size:.82rem;font-weight:700;border:1.5px solid var(--k);color:var(--k);background:transparent}
+.hm-card .ft button{cursor:pointer;min-height:36px}
+.hm-card .ft button:hover{background:var(--k);color:#fff}
+.hm-card .ft span{border-style:dashed;color:var(--muted);border-color:var(--line)}
+.hm-day{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.hm-day h3{margin:0}
+.hm-steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:14px;position:relative}
+.hm-steps li{position:relative;padding-left:54px;min-height:40px;line-height:1.45}
+.hm-steps li b{display:block;font-size:1rem}
+.hm-steps li span{color:var(--muted);font-size:.9rem}
+.hm-steps .n{position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:1.15rem;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 4px 12px rgba(122,31,43,.3)}
+.hm-steps li:not(:last-child):before{content:"";position:absolute;left:19px;top:42px;bottom:-14px;width:2px;background:var(--line)}
+@media(min-width:820px){.hm-steps{grid-template-columns:repeat(5,1fr);gap:18px}.hm-steps li{padding:54px 0 0}.hm-steps li:not(:last-child):before{left:44px;right:-18px;top:19px;bottom:auto;width:auto;height:2px}}
+.hm-end{border-radius:22px;padding:22px;text-align:center;color:#fff;background:linear-gradient(120deg,#3F0D17,#7A1F2B 55%,#B8553F);box-shadow:0 12px 30px rgba(90,25,35,.28)}
+.hm-end h3{margin:0 0 6px;font-size:1.3rem;color:#fff}
+.hm-end p{margin:0 0 14px;opacity:.92}
+.hm-end button{border:0;border-radius:999px;padding:12px 24px;font:inherit;font-weight:700;cursor:pointer;background:#F3C86B;color:#4A1019;min-height:46px}
+section.tab>.ph{position:relative;overflow:hidden;border-radius:20px;padding:16px 84px 16px 24px;border:1px solid var(--line);background:linear-gradient(120deg,var(--tint),var(--card) 75%);background:linear-gradient(120deg,color-mix(in srgb,var(--k,#7A1F2B) 15%,var(--card)),var(--card) 75%);box-shadow:var(--shadow)}
+.ph:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(var(--k,#7A1F2B),color-mix(in srgb,var(--k,#7A1F2B) 35%,#fff))}
+.ph:after{content:attr(data-e);position:absolute;right:16px;top:50%;margin-top:-1.9rem;font-size:3.2rem;line-height:1;opacity:.28;animation:hmfloat 5s ease-in-out infinite}
+.ph h2{margin:3px 0 0;font-size:1.5rem}
+@media(max-width:640px){.hm-orb{display:none}.hm-hero{grid-template-columns:1fr;padding:24px 18px}section.tab>.ph{padding-right:62px}.ph:after{font-size:2.4rem;margin-top:-1.4rem}}
+@media(prefers-reduced-motion:reduce){.hmrv{opacity:1;transform:none;transition:none}.hm-orb .g,.hm-orb .g b,.hm-orb .core,.ph:after,main section.tab:not([hidden]){animation:none}}
+header.top .wrap{position:relative;overflow:hidden}
+header.top .wrap:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 62 C100 28 200 96 300 62 S500 28 600 62 S760 92 800 54' fill='none' stroke='white' stroke-opacity='.28' stroke-width='2'/%3E%3Cpath d='M0 80 C120 50 220 104 330 78 S520 52 640 80 S760 96 800 74' fill='none' stroke='white' stroke-opacity='.16' stroke-width='2'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+header.top .brandrow{position:relative;z-index:1}
 .hm-toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#2B1A17;color:#fff;border-radius:12px;padding:10px 16px;z-index:9999;max-width:90vw;font-size:.92rem}
 .bsub{margin-top:6px}.qasteps{margin:8px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:q}.qasteps li{counter-increment:q;background:var(--tint);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px 10px 42px;position:relative;transition:opacity .5s,transform .5s}.qasteps li:before{content:counter(q);position:absolute;left:10px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem system-ui;display:flex;align-items:center;justify-content:center}.qasteps li.off{display:none}.qasteps li.on{animation:qaIn .6s both}@keyframes qaIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}@keyframes qazoom{from{transform:scale(1)}to{transform:scale(1.07)}}.lptg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:10px}.lptier{border-radius:14px;padding:12px 14px;border-top:6px solid #2a9d8f;background:#eef8f6}.lptier.t2{border-top-color:#e9a23b;background:#fdf4e3}.lptier.t3{border-top-color:#c0392b;background:#fbeceb}.lptier h4{margin:0 0 2px;font-size:1.02rem}.lptier ol{margin:8px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:8px}.lptier ul{margin:6px 0 0;padding-left:1rem;display:flex;flex-direction:column;gap:6px}</style>
 
@@ -469,37 +523,62 @@ h2{line-height:1.35}.sbw .streak{max-width:none;overflow:visible}
 
   <div class="hm" id="home">
     <div class="hm-hero">
-      <h2>Everything a Class 12 Physics teacher needs, in one place</h2>
-      <p>Sundarabahu turns the Tamil Nadu State Board textbook into ready-to-teach lessons: slides, lesson plans, activities, quizzes, and a bank of exam questions with answers. It works in English and Tamil, so you can plan in minutes and spend the class time teaching.</p>
-      <div class="hm-go"><button type="button" data-go="teach">Start teaching</button><button type="button" class="g" data-go="exam">Exam practice</button></div>
+      <svg class="hm-wave" viewBox="0 0 800 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 C100 50 200 130 300 90 S500 50 600 90 S760 120 800 80" opacity=".22"/><path d="M0 112 C120 78 230 140 340 110 S540 76 660 108 S770 128 800 104" opacity=".15"/><path d="M0 134 C110 110 220 150 330 132 S560 108 680 132 S780 146 800 128" opacity=".1"/></svg>
+      <div class="hm-hl">
+        <span class="hm-eye">Class 12 Physics &middot; live</span>
+        <h2>Dive deep. Think clearly. <em>Rise brighter.</em></h2>
+        <p>Sundarabahu turns your textbook into ready-to-teach lessons: slides, lesson plans, activities, quizzes, and a bank of exam questions with answers. It works in English and Tamil, so you can plan in minutes and spend the class time teaching.</p>
+        <div class="hm-go"><button type="button" data-go="teach">Start teaching</button><button type="button" class="g" data-go="exam">Exam practice</button></div>
+      </div>
+      <div class="hm-orb" aria-hidden="true">
+        <div class="rg"></div><div class="rg rg2"></div>
+        <div class="g" style="--i:0"><b>&#9883;&#65039;</b></div>
+        <div class="g" style="--i:1"><b>&#129514;</b></div>
+        <div class="g" style="--i:2"><b>&#10133;</b></div>
+        <div class="g" style="--i:3"><b>&#129516;</b></div>
+        <div class="g" style="--i:4"><b>&#127757;</b></div>
+        <div class="core">S</div>
+      </div>
     </div>
     <div class="hm-stats">
-      <div class="hm-stat"><b>11</b><span>units</span></div>
-      <div class="hm-stat"><b>81</b><span>concepts with slides</span></div>
-      <div class="hm-stat"><b>3,300+</b><span>questions with answers</span></div>
-      <div class="hm-stat"><b>6</b><span>question paper sets</span></div>
-      <div class="hm-stat"><b>2</b><span>languages</span></div>
+      <div class="hm-stat" style="--k:#7A1F2B"><b data-n="11">11</b><span>units</span></div>
+      <div class="hm-stat" style="--k:#2F7A78"><b data-n="81">81</b><span>concepts with slides</span></div>
+      <div class="hm-stat" style="--k:#C0841A"><b data-n="3300" data-s="+">3,300+</b><span>questions with answers</span></div>
+      <div class="hm-stat" style="--k:#6B4A8A"><b data-n="6">6</b><span>question paper sets</span></div>
+      <div class="hm-stat" style="--k:#0B6E8E"><b data-n="2">2</b><span>languages</span></div>
     </div>
     <div class="hm-sel">
       <h3>Choose class and subject</h3>
-      <div class="mut" style="color:var(--muted);font-size:.85rem">Class 12 Physics is ready. The others are being prepared and will open one by one.</div>
+      <div class="mut" style="color:var(--muted);font-size:.88rem">Class 12 Physics is ready. The others are being prepared and will open one by one.</div>
       <div class="lab2">Class</div>
       <div class="hm-chips" id="hmCls"></div>
       <div class="lab2">Subject</div>
       <div class="hm-chips" id="hmSub"></div>
-      <div class="hm-now" id="hmNow"></div>
+      <div class="hm-now"><span id="hmNow"></span><button type="button" data-go="teach">Open lessons &rarr;</button></div>
     </div>
+    <div class="hm-sec"><h3>Everything in one place</h3><small>Built for the teacher, made for the student</small></div>
     <div class="hm-why">
-      <div class="hm-card"><i>&#128218;</i><h4>Lessons ready to teach</h4><p>Every concept has slides, an explanation, a lesson plan with timings, questions, a quiz and an activity, built from the textbook.</p></div>
-      <div class="hm-card"><i>&#128221;</i><h4>Question papers in a click</h4><p>Make a full 70-mark paper or a short test in the annual-exam pattern, in six different sets, and download it as Word or PDF.</p></div>
-      <div class="hm-card"><i>&#127919;</i><h4>Questions that matter</h4><p>Previous-year, book-back and practice questions, each with an answer, sorted by lesson and by marks. Add your own and upload papers you receive.</p></div>
-      <div class="hm-card"><i>&#129514;</i><h4>Labs, simulations and VR</h4><p>Virtual practicals, visual simulations and a VR classroom make hard ideas easy to see.</p></div>
-      <div class="hm-card"><i>&#127908;</i><h4>Help for slow learners</h4><p>Students answer by voice or write derivations on a whiteboard, get marked with feedback, and you see every score.</p></div>
-      <div class="hm-card"><i>&#127760;</i><h4>Tamil and English</h4><p>Switch the language of explanations, questions and papers, so every student can follow.</p></div>
+      <div class="hm-card" style="--k:#7A1F2B"><i>&#128218;</i><h4>Lessons ready to teach</h4><p>Every concept has slides, an explanation, a lesson plan with timings, questions, a quiz and an activity, built from the textbook.</p><div class="ft"><button type="button" data-go="teach">Open lessons</button></div></div>
+      <div class="hm-card" style="--k:#2F7A78"><i>&#128221;</i><h4>Question papers in a click</h4><p>Make a full 70-mark paper or a short test in the annual-exam pattern, in six different sets, and download it as Word or PDF.</p><div class="ft"><button type="button" data-go="exam">Make a paper</button></div></div>
+      <div class="hm-card" style="--k:#C0841A"><i>&#127919;</i><h4>Questions that matter</h4><p>Previous-year, book-back and practice questions, each with an answer, sorted by lesson and by marks. Add your own and upload papers you receive.</p><div class="ft"><button type="button" data-go="exam">Browse questions</button></div></div>
+      <div class="hm-card" style="--k:#6B4A8A"><i>&#129514;</i><h4>Labs, simulations and VR</h4><p>Virtual practicals, visual simulations and a VR classroom make hard ideas easy to see.</p><div class="ft"><button type="button" data-go="teach:prac">Try a practical</button></div></div>
+      <div class="hm-card" style="--k:#3E7B4F"><i>&#127908;</i><h4>Help for slow learners</h4><p>Students answer by voice or write derivations on a whiteboard, get marked with feedback, and you see every score.</p><div class="ft"><span>For students</span></div></div>
+      <div class="hm-card" style="--k:#0B6E8E"><i>&#127760;</i><h4>Tamil and English</h4><p>Switch the language of explanations, questions and papers, so every student can follow.</p><div class="ft"><span>Switch any time</span></div></div>
     </div>
     <div class="hm-day">
-      <h3 style="margin:0">A teacher's day with Sundarabahu</h3>
-      <ol><li><b>Plan:</b> open the lesson, check the plan and timings.</li><li><b>Teach:</b> use the slides and the activity.</li><li><b>Check:</b> ask the quiz and book-back questions.</li><li><b>Test:</b> make a question paper for the unit.</li><li><b>Support:</b> let weaker students practise aloud and review their scores.</li></ol>
+      <h3>A teacher's day with Sundarabahu</h3>
+      <ol class="hm-steps">
+        <li><span class="n">&#128197;</span><b>Plan</b><span>Open the lesson, check the plan and timings.</span></li>
+        <li><span class="n">&#127979;</span><b>Teach</b><span>Use the slides and the activity.</span></li>
+        <li><span class="n">&#9989;</span><b>Check</b><span>Ask the quiz and book-back questions.</span></li>
+        <li><span class="n">&#128221;</span><b>Test</b><span>Make a question paper for the unit.</span></li>
+        <li><span class="n">&#129309;</span><b>Support</b><span>Let weaker students practise aloud and review their scores.</span></li>
+      </ol>
+    </div>
+    <div class="hm-end">
+      <h3>Ready for your next class?</h3>
+      <p>Open a lesson and the slides, plan and questions are waiting.</p>
+      <button type="button" data-go="teach">Start teaching</button>
     </div>
   </div>
   <div><div class="lab" id="dateLabel"></div><h2>Today&rsquo;s practice</h2></div>
@@ -16817,14 +16896,15 @@ ready.then(renderSaved);
 (function(){
   function $(i){return document.getElementById(i)}
   var CL=[['12','Class 12',1],['11','Class 11',0],['10','Class 10',0],['9','Class 9',0],['8','Class 8',0],['7','Class 7',0],['6','Class 6',0]];
-  var SB=[['phy','Physics',1],['che','Chemistry',0],['mat','Mathematics',0],['bio','Biology',0],['tam','Tamil',0],['eng','English',0],['sci','Science',0],['soc','Social Science',0]];
+  var SB=[['phy','Physics',1,'\u269B\uFE0F'],['che','Chemistry',0,'\uD83E\uDDEA'],['mat','Mathematics',0,'\u2795'],['bio','Biology',0,'\uD83E\uDDEC'],['tam','Tamil',0,'\uD83D\uDCDC'],['eng','English',0,'\uD83D\uDD24'],['sci','Science',0,'\uD83D\uDD2D'],['soc','Social Science',0,'\uD83C\uDF0D']];
   var sel={c:'12',s:'phy'};
+  var PH=[['ask','#2F7A78','\uD83D\uDCAC'],['english','#0B6E8E','\uD83D\uDDE3\uFE0F'],['teach','#7A1F2B','\uD83C\uDF93'],['passage','#C0841A','\uD83D\uDCD6'],['spark','#B8641C','\u2728'],['tour','#3E7B4F','\uD83C\uDF0D'],['neet','#6B4A8A','\uD83C\uDFAF'],['saved','#A63446','\uD83D\uDD16']];
   function tt(m){var d=document.createElement('div');d.className='hm-toast';d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},2600)}
   function chips(host,list,key){
     host.innerHTML='';
     list.forEach(function(x){
       var b=document.createElement('button');b.type='button';b.className='hm-chip'+(sel[key]===x[0]?' on':'')+(x[2]?'':' soon');
-      b.innerHTML=x[1]+'<small>'+(x[2]?'Ready':'In progress')+'</small>';
+      b.innerHTML=(x[3]?'<span class="e">'+x[3]+'</span>':'')+x[1]+'<small>'+(x[2]?'Ready':'In progress')+'</small>';
       b.onclick=function(){
         if(!x[2]){tt(x[1]+' is in progress. Class 12 Physics is open now.');return}
         sel[key]=x[0];draw();
@@ -16834,16 +16914,37 @@ ready.then(renderSaved);
   }
   function draw(){
     var h=$('hmCls');if(!h)return;chips(h,CL,'c');chips($('hmSub'),SB,'s');
-    $('hmNow').textContent='Now open: Class 12 \u00b7 Physics \u00b7 Tamil Nadu State Board';
+    $('hmNow').textContent='Now open: Class 12 \u00b7 Physics';
   }
   function go(t){var b=$('tb-'+t);if(b)b.click()}
+  function seg(v){go('teach');setTimeout(function(){var a=document.querySelector('#mainSeg button[data-v="'+v+'"]');if(a)a.click()},60)}
+  function count(el){
+    var n=+el.getAttribute('data-n'),s=el.getAttribute('data-s')||'';
+    if(!n||window.matchMedia('(prefers-reduced-motion: reduce)').matches){return}
+    var t0=null;
+    function f(t){if(t0===null)t0=t;var p=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(n*e).toLocaleString('en-US')+(p===1?s:'');
+      if(p!==1)requestAnimationFrame(f)}
+    el.textContent='0';requestAnimationFrame(f);
+  }
   function init(){
     var home=$('home');if(!home)return;draw();
     home.addEventListener('click',function(e){var g=e.target.getAttribute&&e.target.getAttribute('data-go');if(!g)return;
       if(g==='teach')go('teach');
-      else if(g==='exam'){go('teach');setTimeout(function(){var s=document.querySelector('#mainSeg button[data-v="exam"],#mainSeg button[data-v="qb"]');var a=[].slice.call(document.querySelectorAll('#mainSeg button,.seg button')).filter(function(x){return /exam practice/i.test(x.textContent)})[0];if(a)a.click()},60)}
+      else if(g==='exam')seg('exam');
+      else if(g.indexOf('teach:')===0)seg(g.slice(6));
     });
     var tb=$('tb-today');if(tb){var n=tb.lastChild;if(n&&n.nodeType===3&&/Today/.test(n.nodeValue))n.nodeValue='Home'}
+    PH.forEach(function(p){var s=$('tab-'+p[0]),d=s&&s.firstElementChild;
+      if(d&&d.querySelector('.lab')){d.classList.add('ph');d.setAttribute('data-e',p[2]);d.style.setProperty('--k',p[1])}});
+    var dl=$('dateLabel'),dp=dl&&dl.parentNode;if(dp){dp.classList.add('ph');dp.setAttribute('data-e','\uD83D\uDCC5');dp.style.setProperty('--k','#C0841A')}
+    var items=[].slice.call(home.querySelectorAll('.hm-hero,.hm-stat,.hm-sel,.hm-sec,.hm-card,.hm-day,.hm-end'));
+    var stats=[].slice.call(home.querySelectorAll('.hm-stat b'));
+    if(!('IntersectionObserver' in window)){return}
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){
+      if(!en.isIntersecting)return;en.target.classList.add('in');io.unobserve(en.target);
+      var b=en.target.querySelector&&en.target.querySelector('b[data-n]');if(b)count(b)})},{threshold:.15});
+    items.forEach(function(x,i){x.classList.add('hmrv');x.style.transitionDelay=((i%6)*70)+'ms';io.observe(x)});
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
