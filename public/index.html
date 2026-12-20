@@ -13193,12 +13193,12 @@ function memo(b){
     var gr=el('div','mem');gr.style.gridTemplateColumns='repeat('+(n===12?6:4)+',1fr)';
     function upd(){sc.textContent=X('Moves ','நகர்வுகள் ')+moves+'  ·  '+ok+' / '+n+(ok===n?'  ·  '+X('Well done!','பாராட்டுகள்!'):'')}
     cards.forEach(function(e){
-      var c=el('button','gbtn hid',e);c.style.fontSize='26px';
+      var c=el('button','gbtn hid','?');c.style.fontSize='26px';c.style.color='#f3d9a8';c.setAttribute('aria-label',X('Hidden card','மறைந்த அட்டை'));
       c.addEventListener('click',function(){
-        if(lock||!c.classList.contains('hid'))return;c.classList.remove('hid');open.push([c,e]);
+        if(lock||!c.classList.contains('hid'))return;c.classList.remove('hid');c.style.color='';c.textContent=e;open.push([c,e]);
         if(open.length===2){moves++;lock=true;
           if(open[0][1]===open[1][1]){open.forEach(function(o){o[0].classList.add('done')});ok++;open=[];lock=false}
-          else setTimeout(function(){open.forEach(function(o){o[0].classList.add('hid')});open=[];lock=false},900);
+          else setTimeout(function(){open.forEach(function(o){o[0].classList.add('hid');o[0].style.color='#f3d9a8';o[0].textContent='?'});open=[];lock=false},900);
           upd()}
       });gr.append(c);
     });
