@@ -423,6 +423,37 @@ h2{line-height:1.35}.sbw .streak{max-width:none;overflow:visible}
 .twlink:hover{background:var(--tint)}
 .nbrow{margin-top:10px;padding:10px 12px;border:1px dashed var(--accent);border-radius:12px;background:var(--card)}.nbopt{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer}.nbopt input{width:20px;height:20px;accent-color:var(--accent)}.bdg.s-nb{background:#2F7A4F;color:#fff}.bdg.s-bk{background:#8A6D3B;color:#fff}
 .answ{margin-top:10px}.ansbox{width:100%;box-sizing:border-box;min-height:5.5em;padding:10px 12px;border:1px solid var(--line,#d8c8b0);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;line-height:1.5;resize:vertical}.ansbox:focus{outline:2px solid var(--accent);outline-offset:1px}
+
+/* ---------- Home: overview and subject / class chooser ---------- */
+.hm{display:grid;gap:14px;margin:0 0 18px}
+.hm-hero{position:relative;overflow:hidden;border-radius:18px;padding:22px 20px 20px;color:#fff;background:linear-gradient(135deg,#5E1623 0%,#8E2B3A 55%,#B8553F 100%);box-shadow:0 10px 30px rgba(90,25,35,.28)}
+.hm-hero:after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%)}
+.hm-hero h2{margin:0 0 6px;color:#fff;font-size:1.45rem;line-height:1.25}
+.hm-hero p{margin:0 0 12px;max-width:42rem;line-height:1.55;opacity:.95}
+.hm-hero .hm-go{display:flex;gap:8px;flex-wrap:wrap}
+.hm-hero button{border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;background:#fff;color:#6B1D2A}
+.hm-hero button.g{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.hm-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.hm-stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-align:center}
+.hm-stat b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.1}
+.hm-stat span{font-size:.78rem;color:var(--muted)}
+.hm-sel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.hm-sel h3{margin:0 0 4px;font-size:1.02rem}
+.hm-sel .lab2{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 6px}
+.hm-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hm-chip{position:relative;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 13px;font:inherit;font-weight:600;cursor:pointer;min-height:44px}
+.hm-chip small{display:block;font-weight:500;font-size:.68rem;color:var(--muted)}
+.hm-chip.on{border-color:var(--accent);background:var(--tint);color:var(--accent)}
+.hm-chip.soon{opacity:.62}
+.hm-chip.on small{color:var(--accent)}
+.hm-now{margin-top:12px;padding:10px 12px;border-radius:12px;background:var(--tint);font-weight:600}
+.hm-why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.hm-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px;align-content:start}
+.hm-card i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-style:normal;font-size:1.2rem;background:var(--tint)}
+.hm-card h4{margin:2px 0 0;font-size:1rem}.hm-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.hm-day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.hm-day ol{margin:6px 0 0;padding-left:1.2rem;line-height:1.7}
+.hm-toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#2B1A17;color:#fff;border-radius:12px;padding:10px 16px;z-index:9999;max-width:90vw;font-size:.92rem}
 </style>
 
 <header class="top"><div class="wrap">
@@ -435,6 +466,42 @@ h2{line-height:1.35}.sbw .streak{max-width:none;overflow:visible}
 <main><div class="wrap">
 
 <section class="tab" id="tab-today">
+
+  <div class="hm" id="home">
+    <div class="hm-hero">
+      <h2>Everything a Class 12 Physics teacher needs, in one place</h2>
+      <p>Sundarabahu turns the Tamil Nadu State Board textbook into ready-to-teach lessons: slides, lesson plans, activities, quizzes, and a bank of exam questions with answers. It works in English and Tamil, so you can plan in minutes and spend the class time teaching.</p>
+      <div class="hm-go"><button type="button" data-go="teach">Start teaching</button><button type="button" class="g" data-go="exam">Exam practice</button></div>
+    </div>
+    <div class="hm-stats">
+      <div class="hm-stat"><b>11</b><span>units</span></div>
+      <div class="hm-stat"><b>81</b><span>concepts with slides</span></div>
+      <div class="hm-stat"><b>3,300+</b><span>questions with answers</span></div>
+      <div class="hm-stat"><b>6</b><span>question paper sets</span></div>
+      <div class="hm-stat"><b>2</b><span>languages</span></div>
+    </div>
+    <div class="hm-sel">
+      <h3>Choose class and subject</h3>
+      <div class="mut" style="color:var(--muted);font-size:.85rem">Class 12 Physics is ready. The others are being prepared and will open one by one.</div>
+      <div class="lab2">Class</div>
+      <div class="hm-chips" id="hmCls"></div>
+      <div class="lab2">Subject</div>
+      <div class="hm-chips" id="hmSub"></div>
+      <div class="hm-now" id="hmNow"></div>
+    </div>
+    <div class="hm-why">
+      <div class="hm-card"><i>&#128218;</i><h4>Lessons ready to teach</h4><p>Every concept has slides, an explanation, a lesson plan with timings, questions, a quiz and an activity, built from the textbook.</p></div>
+      <div class="hm-card"><i>&#128221;</i><h4>Question papers in a click</h4><p>Make a full 70-mark paper or a short test in the annual-exam pattern, in six different sets, and download it as Word or PDF.</p></div>
+      <div class="hm-card"><i>&#127919;</i><h4>Questions that matter</h4><p>Previous-year, book-back and practice questions, each with an answer, sorted by lesson and by marks. Add your own and upload papers you receive.</p></div>
+      <div class="hm-card"><i>&#129514;</i><h4>Labs, simulations and VR</h4><p>Virtual practicals, visual simulations and a VR classroom make hard ideas easy to see.</p></div>
+      <div class="hm-card"><i>&#127908;</i><h4>Help for slow learners</h4><p>Students answer by voice or write derivations on a whiteboard, get marked with feedback, and you see every score.</p></div>
+      <div class="hm-card"><i>&#127760;</i><h4>Tamil and English</h4><p>Switch the language of explanations, questions and papers, so every student can follow.</p></div>
+    </div>
+    <div class="hm-day">
+      <h3 style="margin:0">A teacher's day with Sundarabahu</h3>
+      <ol><li><b>Plan:</b> open the lesson, check the plan and timings.</li><li><b>Teach:</b> use the slides and the activity.</li><li><b>Check:</b> ask the quiz and book-back questions.</li><li><b>Test:</b> make a question paper for the unit.</li><li><b>Support:</b> let weaker students practise aloud and review their scores.</li></ol>
+    </div>
+  </div>
   <div><div class="lab" id="dateLabel"></div><h2>Today&rsquo;s practice</h2></div>
   <div class="banner" id="noai" hidden>Answers need Claude. Open this page inside the Claude app or on claude.ai while signed in.</div>
   <div id="dailyList" class="tab" style="padding-top:0"></div>
@@ -4579,7 +4646,7 @@ function exEditBar(){
   r.append(rs);p.append(r);return p;
 }
 /* sections for the Word and PDF downloads: one section per mark type and unit, no source or year labels */
-function exFq(q){var f=(q.dg||[]).filter(function(d){return d.fig}).map(function(d){return d.fig});return q.q+(f.length?(isTa()?' [பாடநூல் படம் ':' [See textbook figure ')+f.join(', ')+']':'')}
+function exFq(q){return q.q}
 function exSecsFor(marks,unit,src,nb){
   var S=[];
   marks.forEach(function(mk){
@@ -4607,7 +4674,6 @@ function exDocHtml(all,ttl,word){
     items.forEach(function(q,i){
       if(q.orb)h+='\x3cp style="text-align:center;font-weight:bold;margin:4pt 0">(OR)\x3c/p>';
       h+='\x3cdiv class="b">\x3cp class="q">'+(q.lab||((S.start||1)+i)+'.')+' '+exEsc(ta&&q.qq?q.qq:q.q)+(S.k?' ['+S.k+']':'')+'\x3c/p>';
-      if(q.fig&&q.n&&!ta)h+='\x3cp class="src">Figure: see the textbook book-back exercises, Unit '+q.u+', question '+q.n+'\x3c/p>';
       
       if(q.o&&q.o.length){
         var oo=q.o,seq=oo.every(function(o,j){var m=/^\(?([a-eA-E])\)\s+/.exec(String(o));return m&&m[1].toLowerCase()===String.fromCharCode(97+j)});
@@ -4629,7 +4695,7 @@ function exDocHtml(all,ttl,word){
 
 function docWrap(title,body,ta,word,extra){
   var red='#6B1D2A',ff="'Times New Roman',Times,Vijaya,'Noto Sans Tamil',serif";
-  var css='@page{size:A4;margin:'+(word?'20mm':'12mm')+'}'+
+  var css='@page{size:A4;margin:'+(word?'20mm':'0')+'}'+
    'body{font-family:'+ff+';mso-bidi-font-family:Vijaya;mso-fareast-font-family:Vijaya;font-size:14pt;line-height:1.5;text-align:justify;margin:0}'+
    'p,li,td{font-size:14pt;text-align:justify}'+
    'h1,h2,h3{font-family:'+ff+';text-align:center}'+
@@ -4639,10 +4705,10 @@ function docWrap(title,body,ta,word,extra){
    '.q{margin:10pt 0 2pt;font-weight:bold}.s{margin:3pt 0 8pt 22pt;color:#222}.src{font-size:11pt;color:#555}'+
    'table.ot{width:100%;border-collapse:collapse;margin:1pt 0 3pt 14pt}table.ot td{padding:1pt 10pt 1pt 0;vertical-align:top;text-align:left}'+
    '.sbhead{text-align:right;font-style:italic;font-size:13pt;color:'+red+';margin:0 0 6pt}'+
-   (word?'.sbframe{border:2.25pt double '+red+';padding:12pt}':'.sbframe0{position:fixed;top:0;left:0;right:0;bottom:0;border:2.5pt double '+red+'}table.sbpage{width:100%;border-collapse:collapse}table.sbpage td.sbc{padding:0 9mm}table.sbpage .sbhead{padding:5mm 0 3mm;margin:0}')+
+   (word?'.sbframe{border:2.25pt double '+red+';padding:12pt}':'.sbframe0{position:fixed;top:7mm;left:7mm;right:7mm;bottom:7mm;border:2.5pt double '+red+'}table.sbpage{width:100%;border-collapse:collapse}table.sbpage td.sbc{padding:0 15mm}table.sbpage .sbhead{padding:12mm 0 3mm;margin:0}')+
    '@media print{h2{page-break-after:avoid}.b{page-break-inside:avoid}}'+(extra||'');
   return '\x3c!doctype html>\x3chtml lang="'+(ta?'ta':'en')+'">\x3chead>\x3cmeta charset="utf-8">\x3ctitle>'+exEsc(title)+'\x3c/title>\x3cstyle>'+css+'\x3c/style>\x3c/head>\x3cbody>'+
-    (word?'\x3cdiv class="sbframe">\x3cp class="sbhead">Sundarabahu\x3c/p>'+body+'\x3c/div>':'\x3cdiv class="sbframe0">\x3c/div>\x3ctable class="sbpage">\x3cthead>\x3ctr>\x3ctd class="sbc">\x3cp class="sbhead">Sundarabahu\x3c/p>\x3c/td>\x3c/tr>\x3c/thead>\x3ctfoot>\x3ctr>\x3ctd>\x3cdiv style="height:9mm">\x3c/div>\x3c/td>\x3c/tr>\x3c/tfoot>\x3ctbody>\x3ctr>\x3ctd class="sbc">'+body+'\x3c/td>\x3c/tr>\x3c/tbody>\x3c/table>')+'\x3c/body>\x3c/html>';
+    (word?'\x3cdiv class="sbframe">\x3cp class="sbhead">Sundarabahu\x3c/p>'+body+'\x3c/div>':'\x3cdiv class="sbframe0">\x3c/div>\x3ctable class="sbpage">\x3cthead>\x3ctr>\x3ctd class="sbc">\x3cp class="sbhead">Sundarabahu\x3c/p>\x3c/td>\x3c/tr>\x3c/thead>\x3ctfoot>\x3ctr>\x3ctd>\x3cdiv style="height:16mm">\x3c/div>\x3c/td>\x3c/tr>\x3c/tfoot>\x3ctbody>\x3ctr>\x3ctd class="sbc">'+body+'\x3c/td>\x3c/tr>\x3c/tbody>\x3c/table>')+'\x3c/body>\x3c/html>';
 }
 
 function exPdf(all,ttl){
@@ -16396,5 +16462,41 @@ $('#savedAll').addEventListener('click',function(){
 });
 renderSaved();
 ready.then(renderSaved);
+})();
+</script>
+
+<script>
+(function(){
+  function $(i){return document.getElementById(i)}
+  var CL=[['12','Class 12',1],['11','Class 11',0],['10','Class 10',0],['9','Class 9',0],['8','Class 8',0],['7','Class 7',0],['6','Class 6',0]];
+  var SB=[['phy','Physics',1],['che','Chemistry',0],['mat','Mathematics',0],['bio','Biology',0],['tam','Tamil',0],['eng','English',0],['sci','Science',0],['soc','Social Science',0]];
+  var sel={c:'12',s:'phy'};
+  function tt(m){var d=document.createElement('div');d.className='hm-toast';d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},2600)}
+  function chips(host,list,key){
+    host.innerHTML='';
+    list.forEach(function(x){
+      var b=document.createElement('button');b.type='button';b.className='hm-chip'+(sel[key]===x[0]?' on':'')+(x[2]?'':' soon');
+      b.innerHTML=x[1]+'<small>'+(x[2]?'Ready':'In progress')+'</small>';
+      b.onclick=function(){
+        if(!x[2]){tt(x[1]+' is in progress. Class 12 Physics is open now.');return}
+        sel[key]=x[0];draw();
+      };
+      host.appendChild(b);
+    });
+  }
+  function draw(){
+    var h=$('hmCls');if(!h)return;chips(h,CL,'c');chips($('hmSub'),SB,'s');
+    $('hmNow').textContent='Now open: Class 12 \u00b7 Physics \u00b7 Tamil Nadu State Board';
+  }
+  function go(t){var b=$('tb-'+t);if(b)b.click()}
+  function init(){
+    var home=$('home');if(!home)return;draw();
+    home.addEventListener('click',function(e){var g=e.target.getAttribute&&e.target.getAttribute('data-go');if(!g)return;
+      if(g==='teach')go('teach');
+      else if(g==='exam'){go('teach');setTimeout(function(){var s=document.querySelector('#mainSeg button[data-v="exam"],#mainSeg button[data-v="qb"]');var a=[].slice.call(document.querySelectorAll('#mainSeg button,.seg button')).filter(function(x){return /exam practice/i.test(x.textContent)})[0];if(a)a.click()},60)}
+    });
+    var tb=$('tb-today');if(tb){var n=tb.lastChild;if(n&&n.nodeType===3&&/Today/.test(n.nodeValue))n.nodeValue='Home'}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>

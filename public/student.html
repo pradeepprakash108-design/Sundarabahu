@@ -4579,7 +4579,7 @@ function exEditBar(){
   r.append(rs);p.append(r);return p;
 }
 /* sections for the Word and PDF downloads: one section per mark type and unit, no source or year labels */
-function exFq(q){var f=(q.dg||[]).filter(function(d){return d.fig}).map(function(d){return d.fig});return q.q+(f.length?(isTa()?' [பாடநூல் படம் ':' [See textbook figure ')+f.join(', ')+']':'')}
+function exFq(q){return q.q}
 function exSecsFor(marks,unit,src,nb){
   var S=[];
   marks.forEach(function(mk){
@@ -4607,7 +4607,6 @@ function exDocHtml(all,ttl,word){
     items.forEach(function(q,i){
       if(q.orb)h+='\x3cp style="text-align:center;font-weight:bold;margin:4pt 0">(OR)\x3c/p>';
       h+='\x3cdiv class="b">\x3cp class="q">'+(q.lab||((S.start||1)+i)+'.')+' '+exEsc(ta&&q.qq?q.qq:q.q)+(S.k?' ['+S.k+']':'')+'\x3c/p>';
-      if(q.fig&&q.n&&!ta)h+='\x3cp class="src">Figure: see the textbook book-back exercises, Unit '+q.u+', question '+q.n+'\x3c/p>';
       
       if(q.o&&q.o.length){
         var oo=q.o,seq=oo.every(function(o,j){var m=/^\(?([a-eA-E])\)\s+/.exec(String(o));return m&&m[1].toLowerCase()===String.fromCharCode(97+j)});
@@ -4629,7 +4628,7 @@ function exDocHtml(all,ttl,word){
 
 function docWrap(title,body,ta,word,extra){
   var red='#6B1D2A',ff="'Times New Roman',Times,Vijaya,'Noto Sans Tamil',serif";
-  var css='@page{size:A4;margin:'+(word?'20mm':'12mm')+'}'+
+  var css='@page{size:A4;margin:'+(word?'20mm':'0')+'}'+
    'body{font-family:'+ff+';mso-bidi-font-family:Vijaya;mso-fareast-font-family:Vijaya;font-size:14pt;line-height:1.5;text-align:justify;margin:0}'+
    'p,li,td{font-size:14pt;text-align:justify}'+
    'h1,h2,h3{font-family:'+ff+';text-align:center}'+
@@ -4639,10 +4638,10 @@ function docWrap(title,body,ta,word,extra){
    '.q{margin:10pt 0 2pt;font-weight:bold}.s{margin:3pt 0 8pt 22pt;color:#222}.src{font-size:11pt;color:#555}'+
    'table.ot{width:100%;border-collapse:collapse;margin:1pt 0 3pt 14pt}table.ot td{padding:1pt 10pt 1pt 0;vertical-align:top;text-align:left}'+
    '.sbhead{text-align:right;font-style:italic;font-size:13pt;color:'+red+';margin:0 0 6pt}'+
-   (word?'.sbframe{border:2.25pt double '+red+';padding:12pt}':'.sbframe0{position:fixed;top:0;left:0;right:0;bottom:0;border:2.5pt double '+red+'}table.sbpage{width:100%;border-collapse:collapse}table.sbpage td.sbc{padding:0 9mm}table.sbpage .sbhead{padding:5mm 0 3mm;margin:0}')+
+   (word?'.sbframe{border:2.25pt double '+red+';padding:12pt}':'.sbframe0{position:fixed;top:7mm;left:7mm;right:7mm;bottom:7mm;border:2.5pt double '+red+'}table.sbpage{width:100%;border-collapse:collapse}table.sbpage td.sbc{padding:0 15mm}table.sbpage .sbhead{padding:12mm 0 3mm;margin:0}')+
    '@media print{h2{page-break-after:avoid}.b{page-break-inside:avoid}}'+(extra||'');
   return '\x3c!doctype html>\x3chtml lang="'+(ta?'ta':'en')+'">\x3chead>\x3cmeta charset="utf-8">\x3ctitle>'+exEsc(title)+'\x3c/title>\x3cstyle>'+css+'\x3c/style>\x3c/head>\x3cbody>'+
-    (word?'\x3cdiv class="sbframe">\x3cp class="sbhead">Sundarabahu\x3c/p>'+body+'\x3c/div>':'\x3cdiv class="sbframe0">\x3c/div>\x3ctable class="sbpage">\x3cthead>\x3ctr>\x3ctd class="sbc">\x3cp class="sbhead">Sundarabahu\x3c/p>\x3c/td>\x3c/tr>\x3c/thead>\x3ctfoot>\x3ctr>\x3ctd>\x3cdiv style="height:9mm">\x3c/div>\x3c/td>\x3c/tr>\x3c/tfoot>\x3ctbody>\x3ctr>\x3ctd class="sbc">'+body+'\x3c/td>\x3c/tr>\x3c/tbody>\x3c/table>')+'\x3c/body>\x3c/html>';
+    (word?'\x3cdiv class="sbframe">\x3cp class="sbhead">Sundarabahu\x3c/p>'+body+'\x3c/div>':'\x3cdiv class="sbframe0">\x3c/div>\x3ctable class="sbpage">\x3cthead>\x3ctr>\x3ctd class="sbc">\x3cp class="sbhead">Sundarabahu\x3c/p>\x3c/td>\x3c/tr>\x3c/thead>\x3ctfoot>\x3ctr>\x3ctd>\x3cdiv style="height:16mm">\x3c/div>\x3c/td>\x3c/tr>\x3c/tfoot>\x3ctbody>\x3ctr>\x3ctd class="sbc">'+body+'\x3c/td>\x3c/tr>\x3c/tbody>\x3c/table>')+'\x3c/body>\x3c/html>';
 }
 
 function exPdf(all,ttl){
