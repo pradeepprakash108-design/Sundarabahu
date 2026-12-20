@@ -423,7 +423,7 @@ h2{line-height:1.35}.sbw .streak{max-width:none;overflow:visible}
 .twlink:hover{background:var(--tint)}
 .nbrow{margin-top:10px;padding:10px 12px;border:1px dashed var(--accent);border-radius:12px;background:var(--card)}.nbopt{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer}.nbopt input{width:20px;height:20px;accent-color:var(--accent)}.bdg.s-nb{background:#2F7A4F;color:#fff}.bdg.s-bk{background:#8A6D3B;color:#fff}
 .answ{margin-top:10px}.ansbox{width:100%;box-sizing:border-box;min-height:5.5em;padding:10px 12px;border:1px solid var(--line,#d8c8b0);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;line-height:1.5;resize:vertical}.ansbox:focus{outline:2px solid var(--accent);outline-offset:1px}
-</style>
+.bsub{margin-top:6px}.qasteps{margin:8px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:q}.qasteps li{counter-increment:q;background:var(--tint);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px 10px 42px;position:relative;transition:opacity .5s,transform .5s}.qasteps li:before{content:counter(q);position:absolute;left:10px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem system-ui;display:flex;align-items:center;justify-content:center}.qasteps li.off{display:none}.qasteps li.on{animation:qaIn .6s both}@keyframes qaIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}@keyframes qazoom{from{transform:scale(1)}to{transform:scale(1.07)}}.lptg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:10px}.lptier{border-radius:14px;padding:12px 14px;border-top:6px solid #2a9d8f;background:#eef8f6}.lptier.t2{border-top-color:#e9a23b;background:#fdf4e3}.lptier.t3{border-top-color:#c0392b;background:#fbeceb}.lptier h4{margin:0 0 2px;font-size:1.02rem}.lptier ol{margin:8px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:8px}.lptier ul{margin:6px 0 0;padding-left:1rem;display:flex;flex-direction:column;gap:6px}</style>
 
 <header class="top"><div class="wrap">
   <div class="brandrow">
@@ -750,7 +750,7 @@ function makeDeck(u,sc,part){
   var partTitle={};sc.parts.forEach(function(p){partTitle[p.no]=p.no+'  '+p.title});
   var src=sc.slides.filter(function(s){return !part||s.s===part});
   var slides=src.map(function(s){
-    return {title:s.t,points:s.p,example:s.e||'',ask:s.q||'',board:s.b||'',say:s.y||'',partLabel:part?'':(partTitle[s.s]||'')};
+    return {title:s.t,points:s.p,example:s.e||'',quest:s.q||'',partLabel:part?'':(partTitle[s.s]||'')};
   });
   var pages=sc.pp[0]===sc.pp[1]?'page '+sc.pp[0]:'pages '+sc.pp[0]+'–'+sc.pp[1];
   return {
@@ -769,23 +769,40 @@ function buildDeck(P,D){
   if(sub)s0.addText(sub,{x:.6,y:3.3,w:8.8,h:.9,fontSize:16,color:'D9E8E8',fontFace:'Calibri',valign:'top'});
   D.slides.forEach(function(sl){
     var s=P.addSlide();s.background={color:'FFFFFF'};
+    if(sl.kind==='fig'){
+      s.addShape(P.ShapeType.rect,{x:0,y:0,w:10,h:.14,fill:{color:DK},line:{color:DK}});
+      s.addText(sl.title,{x:.5,y:.3,w:9,h:.6,fontSize:25,bold:true,color:DK,fontFace:'Calibri',fit:'shrink'});
+      try{s.addImage({data:sl.img,x:1.2,y:1.0,w:7.6,h:3.9,sizing:{type:'contain',w:7.6,h:3.9}})}catch(e){}
+      s.addText(sl.cap||'',{x:.5,y:5.0,w:9,h:.4,fontSize:11,italic:true,color:'555555',fontFace:'Calibri'});
+      return;
+    }
+    if(sl.kind==='qa'){
+      var QC=sl.marks>=5?'7A1F2B':sl.marks===3?'B8860B':'0B6B6B';
+      s.addShape(P.ShapeType.rect,{x:0,y:0,w:10,h:.14,fill:{color:QC},line:{color:QC}});
+      s.addText(sl.partLabel,{x:.5,y:.2,w:9,h:.3,fontSize:12,bold:true,color:QC,fontFace:'Calibri'});
+      s.addText(sl.title,{x:.5,y:.5,w:9,h:1.0,fontSize:20,bold:true,color:DK,fontFace:font(sl.title),fit:'shrink',valign:'middle'});
+      var hasImg=!!sl.img,tw=hasImg?5.4:9;
+      s.addText(sl.steps.map(function(p,k){return {text:p,options:{bullet:{type:'number'},breakLine:true,fontFace:font(p),paraSpaceAfter:5}}}),{x:.5,y:1.6,w:tw,h:3.5,fontSize:sl.steps.join('').length>600?13:sl.steps.join('').length>350?15:17,color:'222222',valign:'top',fit:'shrink',fill:{color:'F4F9F9'},margin:8});
+      if(hasImg){try{s.addImage({data:sl.img,x:6.1,y:1.6,w:3.4,h:3.5,sizing:{type:'contain',w:3.4,h:3.5}})}catch(e){}}
+      return;
+    }
     s.addShape(P.ShapeType.rect,{x:0,y:0,w:10,h:.14,fill:{color:DK},line:{color:DK}});
     if(sl.partLabel)s.addText(sl.partLabel,{x:.5,y:.2,w:9,h:.3,fontSize:11,bold:true,color:AC,fontFace:font(sl.partLabel),fit:'shrink'});
     s.addText(sl.title,{x:.5,y:.5,w:9,h:.75,fontSize:25,bold:true,color:DK,fontFace:font(sl.title),fit:'shrink',valign:'middle'});
-    var boxes=!!(sl.example||sl.ask);
+    var boxes=!!(sl.example||sl.quest||sl.ask);
     var chars=sl.points.join('').length;
     var fs=boxes?(chars>270?17:19):(chars>380?20:22);
     s.addText(sl.points.map(function(p){return {text:p,options:{bullet:true,breakLine:true,fontFace:font(p),paraSpaceAfter:5}}}),
       {x:.5,y:1.3,w:9,h:boxes?2.05:3.5,fontSize:fs,color:'222222',valign:'top',fit:'shrink'});
     if(boxes){
-      var both=!!(sl.example&&sl.ask);
+      var qq=sl.quest||sl.ask,both=!!(sl.example&&qq);
       var mk=function(label,text,x,w,fill){
         s.addText([{text:label+'\n',options:{bold:true,color:AC,fontFace:'Calibri',fontSize:11,breakLine:true}},{text:text,options:{fontFace:font(text),color:'222222',fontSize:15}}],
           {x:x,y:3.45,w:w,h:1.45,fill:{color:fill},margin:8,valign:'top',fit:'shrink'});
       };
-      if(both){mk('EXAMPLE',sl.example,.5,4.4,TINT);mk('ASK THE CLASS',sl.ask,5.1,4.4,WARM)}
+      if(both){mk('EXAMPLE',sl.example,.5,4.4,TINT);mk('QUESTION',qq,5.1,4.4,WARM)}
       else if(sl.example)mk('EXAMPLE',sl.example,.5,9,TINT);
-      else mk('ASK THE CLASS',sl.ask,.5,9,WARM);
+      else mk('QUESTION',qq,.5,9,WARM);
     }
     if(sl.board)s.addText('Board: '+sl.board,{x:.5,y:5.0,w:9,h:.45,fontSize:11,italic:true,color:'555555',fontFace:font(sl.board),fit:'shrink',valign:'middle'});
     if(sl.say)s.addNotes(sl.say);
@@ -3770,6 +3787,8 @@ function deckMd(D){
   D.slides.forEach(function(s,i){
     t+='## Slide '+(i+1)+': '+s.title+'\n'+s.points.map(function(p){return '- '+p}).join('\n')+'\n';
     if(s.example)t+='\n**Example:** '+s.example+'\n';
+    if(s.quest)t+='\n**Question:** '+s.quest+'\n';
+    if(s.steps)t+=s.steps.map(function(x,k){return (k+1)+'. '+x}).join('\n')+'\n';
     if(s.ask)t+='\n**Ask the class:** '+s.ask+'\n';
     if(s.board)t+='\n**On the board:** '+s.board+'\n';
     if(s.say)t+='\n**You can say:** '+s.say+'\n';
@@ -3790,8 +3809,17 @@ function viewDeck(host,D,st,regen,more){
   card.append(el('div','lab','Slide '+(st.i+1)+' of '+n));
   if(s.partLabel)card.append(el('div','ptag',s.partLabel));
   card.append(el('h3',null,s.title));
-  var ul=el('ul');s.points.forEach(function(p){ul.append(el('li',null,p))});card.append(ul);
-  [['Example',s.example,''],['Ask the class',s.ask,' ask'],['On the board',s.board,''],['You can say',s.say,'']].forEach(function(x){
+  if(s.kind==='fig'){var fi=el('img');fi.src=s.img;fi.alt=s.title;fi.style.cssText='width:100%;max-height:60vh;object-fit:contain;border-radius:10px;background:#fff';card.append(fi,el('p','muted',s.cap||''))}
+  else if(s.kind==='qa'){
+    if(s.img){var qi=el('img');qi.src=s.img;qi.alt='Diagram';qi.style.cssText='width:100%;max-height:40vh;object-fit:contain;border-radius:10px;background:#fff;animation:qazoom 9s ease-in-out infinite alternate';card.append(qi)}
+    var ol=el('ol','qasteps');s.steps.forEach(function(p,k){var li=el('li',(s._r||0)>k?'on':'off',p);ol.append(li)});card.append(ol);
+    var qr=el('div','actions');
+    if((s._r||0)!==s.steps.length){qr.append(button((s._r||0)?'Next step':'Show the answer step by step','btn small',function(){s._r=(s._r||0)+1;viewDeck(host,D,st,regen,more)}),button('Show all','btn ghost small',function(){s._r=s.steps.length;viewDeck(host,D,st,regen,more)}))}
+    else qr.append(button('Hide the answer','btn ghost small',function(){s._r=0;viewDeck(host,D,st,regen,more)}));
+    card.append(qr);
+  }
+  else{var ul=el('ul');s.points.forEach(function(p){ul.append(el('li',null,p))});card.append(ul)}
+  [['Example',s.example,''],['Question',s.quest,' ask'],['Ask the class',s.ask,' ask'],['On the board',s.board,''],['You can say',s.say,'']].forEach(function(x){
     if(x[1]){var b=el('div','sbox'+x[2]);b.append(el('span','lab',x[0]),el('p',null,x[1]));card.append(b)}
   });
   var x0=0;
@@ -3916,6 +3944,49 @@ function lpZoom(src,cap){
   var o=el('div','lpzoom');var im=el('img');im.src=src;im.alt=cap;o.append(im,el('div','lpzcap',cap+'  ·  tap to close'));
   o.addEventListener('click',function(){o.remove()});document.body.append(o);
 }
+
+/* ---------- Tasks for every learner: three levels, simple words ---------- */
+function lpTiers(K,ex,bl){
+  var q2=K.qb.filter(function(q){return q.m===2}),q3=K.qb.filter(function(q){return q.m===3}),q5=K.qb.filter(function(q){return q.m===5});
+  function it(q){return {q:q.q,a:q.a}}
+  var exn=ex&&ex.n;
+  var core=q2.slice(2).concat(exn?q3.filter(function(q){return q!==exn}).slice(0,1):q3.slice(0,1)).map(it);
+  return [
+    {cls:'t1',name:'Level 1 · I need some help',say:'Start here. Keep the key ideas in front of you. Ask a friend or your teacher when you are stuck.',tasks:[
+      {t:'Read “The idea in simple words” with your partner. Then say it again in your own words.'},
+      bl.length?{t:'Complete the formulas.',items:bl.map(function(x){return {q:x.q+' ______',a:x.a}})}:null,
+      {t:'Answer in one line each.',items:q2.slice(0,2).map(it)}
+    ].filter(Boolean)},
+    {cls:'t2',name:'Level 2 · I am ready',say:'Do these on your own. Then check each answer with the key ideas.',tasks:[
+      {t:'Answer these questions.',items:core},
+      ex?{t:ex.n?'Solve this example.':'Read this example and explain each step.',items:[{q:ex.n?ex.q:'Example',a:ex.a}]}:null,
+      {t:'Play the quick-fire game below. Try to score full marks.'}
+    ].filter(Boolean)},
+    {cls:'t3',name:'Level 3 · Give me more',say:'Think deeper. Write full answers, as you would in the exam.',tasks:[
+      {t:'Answer fully, as in the exam.',items:q5.map(it).concat(q3.length>1&&exn?q3.filter(function(q){return q!==exn}).slice(0,1).map(it):[])},
+      {t:'Teach it back. Explain this concept to a Class 10 student in five lines. Draw one labelled diagram.'},
+      {t:'Look around you. Find one place in daily life where this idea is used. Write two lines about it.'}
+    ]}
+  ];
+}
+function lpTierPanel(K,ex,bl){
+  var P=el('div','panel lptiers'),T=lpTiers(K,ex,bl);
+  P.append(el('h3',null,'Tasks for every learner'),el('p','muted','Choose your level. Everybody works on the same idea. You can move up a level when you are ready.'));
+  var g=el('div','lptg');
+  T.forEach(function(t){
+    var c=el('div','lptier '+t.cls);c.append(el('h4',null,t.name),el('p','muted',t.say));
+    var ol=el('ol');
+    t.tasks.forEach(function(k){var li=el('li');li.append(el('span',null,k.t));
+      if(k.items){var ul=el('ul');k.items.forEach(function(x){var l=el('li');l.append(el('span',null,x.q),lpAns(null,x.a));ul.append(l)});li.append(ul)}
+      ol.append(li)});
+    c.append(ol);g.append(c)});
+  P.append(g);return P;
+}
+function lpTierMd(K,ex,bl){
+  return '## Tasks for every learner\n'+lpTiers(K,ex,bl).map(function(t){
+    return '### '+t.name+'\n'+t.say+'\n'+t.tasks.map(function(k,i){return (i+1)+'. '+k.t+(k.items?'\n'+k.items.map(function(x){return '   - '+x.q+'   (Answer: '+x.a+')'}).join('\n'):'')}).join('\n')+'\n';
+  }).join('\n')+'\n';
+}
 function lpRender(H,sc,K,u){
   var P=planData(sc,K,u),ag=lpAgenda(K),ex=lpEx(K),wt=lpWatch(K),bl=lpBlanks(K);
   var R=el('div','lp');H.append(R);
@@ -3955,6 +4026,7 @@ function lpRender(H,sc,K,u){
   var qs=el('div','panel');qs.append(el('h3',null,'Quick questions'));var ol=el('ol','lpq');
   K.qb.filter(function(q){return q.m===2&&(!ex||!ex.n||q!==ex.n)}).slice(0,3).forEach(function(q){var li=el('li');li.append(el('span',null,q.q),lpAns(null,q.a));ol.append(li)});
   qs.append(ol);R.append(qs);
+  R.append(lpTierPanel(K,ex,bl));
   /* engage */
   var en=el('div','lpengage');en.append(el('h2',null,'Engage: choose one when time allows'));
   var eg=el('div','lpegrid');
@@ -3995,6 +4067,7 @@ function planMd(sc,K,u){
   t+=ex?'## Worked example\n'+(ex.n?ex.q+'\n\n':'')+ex.a+'\n\n':'## Step by step\n'+K.ex[2]+'\n\n';
   if(wt.mistake)t+='## Watch out\nCommon mistake: '+wt.mistake+'\n\n';
   t+='## Quick questions\n'+K.qb.filter(function(q){return q.m===2}).slice(0,3).map(function(q,i){return (i+1)+'. '+q.q+'\n   Answer: '+q.a}).join('\n')+'\n\n';
+  t+=lpTierMd(K,ex,bl);
   t+='## Engage\n### Game: quick-fire\n'+K.qz.map(function(q,i){return (i+1)+'. '+q.q+'\n'+q.o.map(function(o,j){return '   '+'ABCD'[j]+') '+o}).join('\n')+'\n   Answer: '+'ABCD'[q.a]+'. '+q.w}).join('\n')+'\n\n';
   t+='### Worksheet\n';
   if(bl.length)t+='A. Complete the formula\n'+bl.map(function(x,i){return (i+1)+'. '+x.q+'______   (Answer: '+x.a+')'}).join('\n')+'\n\n';
@@ -4161,19 +4234,100 @@ function bookTopic(){
   if(bP.value){var p=sc.parts.filter(function(x){return x.no===bP.value})[0];if(p)t+=' - '+p.title}
   return t;
 }
+
+/* ---- Book slides: content slides for the class, questions with step-by-step answers, and a separate Orientation for the teacher ---- */
+function dkSteps(a){
+  var L=Array.isArray(a)?a.slice():[String(a||'')],out=[];
+  L.forEach(function(t){t=String(t||'').trim();if(!t)return;
+    if(L.length===1){t.split(/(?<=[.;])\s+(?=[A-Z(\u0394\u03b1-\u03c9])/).forEach(function(x){if(x.trim())out.push(x.trim())})}
+    else out.push(t)});
+  while(out.length>8){var m=[];for(var i=0;i!==out.length;i+=2)m.push(out[i]+(out[i+1]?' '+out[i+1]:''));out=m}
+  return out;
+}
+function deckExtend(D,u,sc,part){
+  var K=KITDATA[sc.no],orient=[],i;
+  /* the teacher's guidance for each slide moves to Orientation */
+  var src=sc.slides.filter(function(s){return !part||s.s===part});
+  src.forEach(function(s,k){orient.push({n:k+1,title:s.t,example:s.e||'',ask:s.q||'',board:s.b||'',say:s.y||''})});
+  D.orient=orient;D.agenda=K?K.out.slice():[];
+  if(part)return D;
+  /* textbook figures of this concept */
+  var fk=lpFigIds(sc).slice(0,4);
+  fk.forEach(function(k){D.slides.push({kind:'fig',title:'Figure '+k,points:[],img:FIGIMG[k],cap:'Textbook figure '+k+'. Volume '+sc.vol,partLabel:''})});
+  /* questions and answers: 2, 3 and 5 marks */
+  function qa(m,q,ans,img){return {kind:'qa',marks:m,title:q,points:[],steps:dkSteps(ans),img:img||'',partLabel:m+' '+(m===1?'mark':'marks')+' · Question'}}
+  var seen={},Q=[];
+  if(K){K.qb.forEach(function(q){Q.push(qa(q.m,q.q,q.a));seen[q.q.slice(0,40).toLowerCase()]=1})}
+  try{
+    var ex=exData(),add={3:0,5:0};
+    [3,5].forEach(function(mk){
+      (ex[mk]||[]).filter(function(q){return q.zref&&q.zref.some(function(r){return r.sec===sc.no||String(r.sec).indexOf(sc.no+'.')===0})&&q.p&&q.p.length&&!q.noans&&q.s!=='x'}).forEach(function(q){
+        if(add[mk]>=2||seen[String(q.q).slice(0,40).toLowerCase()])return;
+        var im=q.dg&&q.dg.length&&q.dg[0].f&&ZIMG[q.dg[0].f[isTa()?'ta':'en']]||'';
+        Q.push(qa(mk,exClean(q.q),(q.p||[]).concat((q.eq||[]).length?[q.eq.join('; ')]:[]),im));add[mk]++;seen[String(q.q).slice(0,40).toLowerCase()]=1});
+    });
+  }catch(e){}
+  Q.sort(function(a,b){return a.marks-b.marks});
+  Q.forEach(function(x){D.slides.push(x)});
+  return D;
+}
+
+var bsub='s';
+function bookView(){
+  var H=$('#bookDeck'),D=bdeck;if(!D)return;
+  H.replaceChildren();
+  var sg=el('div','seg bsub');sg.setAttribute('role','group');
+  [['s','Slides'],['o','Orientation']].forEach(function(x){
+    var b=el('button',null,x[1]);b.type='button';b.dataset.v=x[0];b.setAttribute('aria-pressed',bsub===x[0]?'true':'false');
+    b.addEventListener('click',function(){bsub=x[0];bookView()});sg.append(b)});
+  var body=el('div');body.style.cssText='display:flex;flex-direction:column;gap:12px;margin-top:10px';
+  H.append(sg,body);
+  if(bsub==='s'){
+    viewDeck(body,D,bst,null,OFFLINE?null:function(){
+      showTab('ask');
+      send('Explain "'+bookTopic()+'" ('+bookCtx()+') like a scientist, in simple words with everyday examples. I will teach it to Class 12 students, so also tell me where students usually get confused.');
+    });
+  }else bookOrient(body,D);
+}
+function orientMd(D){
+  var t='# Orientation: '+D.topic+'\n\n';
+  if(D.agenda&&D.agenda.length)t+='## How to run the lesson\n'+D.agenda.map(function(x){return '- '+x}).join('\n')+'\n\n';
+  D.orient.forEach(function(o){
+    t+='## Slide '+o.n+': '+o.title+'\n';
+    if(o.example)t+='- Show or do: '+o.example+'\n';
+    if(o.ask)t+='- Ask the class: '+o.ask+'\n';
+    if(o.board)t+='- On the board: '+o.board+'\n';
+    if(o.say)t+='- You can say: '+o.say+'\n';
+    t+='\n';
+  });
+  return t;
+}
+function bookOrient(host,D){
+  host.append(el('p','muted','What to do in the class, slide by slide. The slides themselves carry only the content and the questions, so you can project them as they are.'));
+  if(D.agenda&&D.agenda.length){
+    var a=el('div','panel');a.append(el('h3',null,'How to run the lesson'));
+    var ol=el('ol','lpag');D.agenda.forEach(function(x){var g=/^(\d+)\s*min:?\s*(.*)$/.exec(x),li=el('li');li.append(el('span','lpmin',g?g[1]+' min':''),el('span',null,g?g[2]:x));ol.append(li)});
+    a.append(ol);host.append(a);
+  }
+  D.orient.forEach(function(o){
+    var c=el('div','panel');c.append(el('div','lab','Slide '+o.n),el('h3',null,o.title));
+    [['Show or do',o.example],['Ask the class',o.ask],['On the board',o.board],['You can say',o.say]].forEach(function(x){
+      if(!x[1])return;var b=el('div','sbox'+(x[0]==='Ask the class'?' ask':''));b.append(el('span','lab',x[0]),el('p',null,x[1]));c.append(b)});
+    host.append(c);
+  });
+  var ac=el('div','actions');
+  ac.append(button('Download orientation','btn ghost small',function(){saveFile(D.file+'-orientation.md',orientMd(D))}));
+  host.append(ac);
+}
 function renderBook(){
   var u=curU(),sc=curS();
   var pg=sc.pp[0]===sc.pp[1]?'page '+sc.pp[0]:'pages '+sc.pp[0]+'–'+sc.pp[1];
   $('#bSrc').textContent='Your textbook: Volume '+sc.vol+', '+pg+'. Slides are condensed from the book. Check numbers against it before class.';
   bst.i=0;
   if(window.KT){
-    bdeck=window.KT.makeDeck(u,sc,bP.value);
-    if(!bP.value&&!OFFLINE)bdeck.pre='decks/d'+sc.no+'.txt';
+    bdeck=deckExtend(window.KT.makeDeck(u,sc,bP.value),u,sc,bP.value);
     bdeck.file='class12-'+sc.no+(bP.value?'-'+bP.value:'')+'-'+slug(sc.title).slice(0,24);
-    viewDeck($('#bookDeck'),bdeck,bst,null,OFFLINE?null:function(){
-      showTab('ask');
-      send('Explain "'+bookTopic()+'" ('+bookCtx()+') like a scientist, in simple words with everyday examples. I will teach it to Class 12 students, so also tell me where students usually get confused.');
-    });
+    bookView();
   }
   savePick();renderKit();
 }
@@ -13293,12 +13447,21 @@ function render(D,L,i,stage,ov){
     var s=x.s;
     if(s.partLabel)S.append(el('div','kick',s.partLabel));
     S.append(el('h2',null,s.title));
+    if(s.kind==='fig'){var pi=el('img');pi.src=s.img;pi.style.cssText='max-width:100%;max-height:62vh;display:block;margin:0 auto;border-radius:14px;background:#fff;animation:qazoom 10s ease-in-out infinite alternate';S.append(pi,el('div','sub',s.cap||''));stage.replaceChildren(S);stage.scrollTop=0;return}
+    if(s.kind==='qa'){
+      var wrap=el('div');wrap.style.cssText='display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap';
+      var lt=el('div');lt.style.cssText='flex:1 1 320px;min-width:0';
+      s.steps.forEach(function(p,k){var d=el('div','pt');d.style.animationDelay=(0.8+k*1.6)+'s';d.append(el('span','n',String(k+1)),el('span',null,p));lt.append(d)});
+      wrap.append(lt);
+      if(s.img){var qi=el('img');qi.src=s.img;qi.style.cssText='flex:0 1 38%;max-width:100%;max-height:55vh;object-fit:contain;border-radius:14px;background:#fff;animation:qazoom 10s ease-in-out infinite alternate';wrap.append(qi)}
+      S.append(wrap);stage.replaceChildren(S);stage.scrollTop=0;return;
+    }
     var n=s.points.length,lay=(x.j%3===0)?'flow':(x.j%3===1?'cards':'list');
     if(n>5)lay='list';if(2>n)lay='list';
     if(lay==='flow'&&s.points.join('').length>420)lay='list';
     pts(s.points,lay,S);
     var base=0.5+n*0.5;
-    [['Example',s.example,''],['Ask the class',s.ask,' ask'],['On the board',s.board,''],['You can say',s.say,'']].forEach(function(b,k){
+    [['Example',s.example,''],['Question',s.quest,' ask']].forEach(function(b,k){
       if(!b[1])return;var bx=el('div','box'+b[2]);bx.style.animationDelay=(base+k*0.3)+'s';bx.append(el('b',null,b[0]),document.createTextNode(b[1]));S.append(bx);
     });
   }else if(x.k==='sim'){
