@@ -15812,6 +15812,188 @@ window.labOpen=function(){
   if(!LAB.opened){LAB.opened=true;var sv=mbLoad(LAB.mode);if(sv){MB.S=sv;MB.mode=LAB.mode;MB.E=MBP.newExp(sv.seed)}else mbReset(LAB.mode)}
   labRender();
 };
+/* ===== Digital kit for the PN diode, Zener diode and NPN transistor practicals: every meter is already connected; turn the knobs and read the digital displays ===== */
+var DK_IDS={pn:1,zn:1,tr:1};
+var DKS={id:'',S:null,E:null};
+var DK_VT=0.02585;
+function dkT(s){return s.split('~').join('\x3c')}
+function dkCss(){if(document.getElementById('dkcss'))return;var s=document.createElement('style');s.id='dkcss';s.textContent='.dk-svg{width:100%;max-width:680px;height:auto;display:block;touch-action:none;user-select:none;-webkit-user-select:none;margin:6px 0}.dk-knob{cursor:grab;outline:none}.dk-knob:focus .dk-ring{stroke:#E9C46A;stroke-width:3.5}.dk-tbl{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}.dk-tbl th,.dk-tbl td{border:1px solid var(--line,#ddd);padding:5px 8px;text-align:center}.dk-tbl th{background:var(--tint,#eee)}.dk-g{width:100%;max-width:440px;height:auto;background:#fff;border:1px solid var(--line,#ccc);border-radius:8px;display:block;margin:6px 0}.dk-res{background:var(--tint,#eef);border-radius:10px;padding:10px 12px;margin:8px 0;line-height:1.65;font-size:14px}';document.head.appendChild(s)}
+function dkExp(seed){var r=MBP.rng(seed);return {Is:2.2e-10*(0.9+0.2*r()),vz:5.2+0.1*r(),beta:165+30*r(),Isb:7e-13*(0.85+0.3*r())}}
+function dkSolve(f,a,b){var lo=a,hi=b,i;for(i=0;i!==60;i++){var m=(lo+hi)/2;if(f(m)>0)hi=m;else lo=m}return (lo+hi)/2}
+function dkFwd(vs,E){var R=470.3;if(vs===0)return {v:0,i:0};var vd=dkSolve(function(v){return v+R*E.Is*(Math.exp(Math.min(v,1.2)/(1.9*DK_VT))-1)-vs},0,Math.min(vs,1.2));return {v:vd,i:Math.max(0,(vs-vd)/470)}}
+function dkRev(vs,E,zen){
+  if(!zen){var i=(0.15+0.012*vs)*1e-6;return {v:Math.max(0,vs-i*470),i:i}}
+  var f=function(v){return (0.1+0.02*v)*1e-6+1e-3*Math.exp((v-E.vz)/0.09)};
+  var vd=dkSolve(function(v){return v+470*f(v)-vs},0,Math.max(vs,0));return {v:vd,i:f(vd)}}
+function dkTr(vbb,vcc,E){
+  var RB=47000,RC=100,vce=vcc,ic=0,ib=0,vbe=0,i;
+  for(i=0;i!==40;i++){
+    var k=1-0.002*vce;
+    vbe=dkSolve(function(v){return v+RB*E.Isb*k*(Math.exp(Math.min(v,0.9)/(1.4*DK_VT))-1)-vbb},0,Math.min(vbb,0.9));
+    ib=Math.max(0,(vbb-vbe)/RB);
+    var ica=E.beta*ib*(1+Math.max(vce,0)/90)*Math.tanh(Math.max(vce,0)/0.12);
+    vce=0.5*vce+0.5*Math.max(0,vcc-ica*RC);ic=ica}
+  return {vbe:vbe,ib:ib,vce:vce,ic:ic}}
+/* knob definitions */
+function dkKnobs(id,bias){
+  if(id==='tr')return [{id:'bc',max:5,step:0.1,x:80,y:105,lab:X('BASE  COARSE','அடிப்பகுதி  முரட்டு'),d:1},{id:'bf',max:0.1,step:0.002,x:200,y:105,lab:X('BASE  FINE','அடிப்பகுதி  நுண்'),d:3},
+    {id:'cc',max:15,step:0.5,x:80,y:245,lab:X('COLLECTOR  COARSE','சேகரிப்பான்  முரட்டு'),d:1},{id:'cf',max:0.5,step:0.01,x:200,y:245,lab:X('COLLECTOR  FINE','சேகரிப்பான்  நுண்'),d:2}];
+  var f=bias==='f';
+  return [{id:'c',max:f?5:15,step:f?0.1:0.5,x:95,y:170,lab:X('COARSE','முரட்டு'),d:1},{id:'f',max:f?0.1:0.5,step:f?0.005:0.01,x:240,y:170,lab:X('FINE','நுண்'),d:3}]}
+function dkRead(S){
+  var id=DKS.id,E=DKS.E,K=S.k;
+  if(id==='tr'){var r=dkTr(K.bc+K.bf,K.cc+K.cf,E);return {set:[K.bc+K.bf,K.cc+K.cf],vals:[r.vbe,r.ib,r.vce,r.ic],raw:r}}
+  var vs=K.c+K.f,r2=S.bias==='f'?dkFwd(vs,E):dkRev(vs,E,id==='zn');return {set:[vs],vals:[r2.v,r2.i],raw:r2}}
+function dkDisp(id,bias){
+  if(id==='tr')return [{l:X('V_BE  (voltmeter)','V_BE  (வோல்ட்மீட்டர்)'),u:'V',d:3,f:1},{l:X('I_B  (microammeter)','I_B  (மைக்ரோ அம்மீட்டர்)'),u:'µA',d:1,f:1e6},{l:X('V_CE  (voltmeter)','V_CE  (வோல்ட்மீட்டர்)'),u:'V',d:2,f:1},{l:X('I_C  (milliammeter)','I_C  (மில்லி அம்மீட்டர்)'),u:'mA',d:2,f:1e3}];
+  var zen=id==='zn',fw=bias==='f';
+  return [{l:fw?X('V_F  (voltmeter across diode)','V_F  (டையோடின் குறுக்கே வோல்ட்மீட்டர்)'):X('V_R  (voltmeter across diode)','V_R  (டையோடின் குறுக்கே வோல்ட்மீட்டர்)'),u:'V',d:3,f:1},
+    {l:fw?X('I_F  (milliammeter)','I_F  (மில்லி அம்மீட்டர்)'):(zen?X('I_R  (milliammeter)','I_R  (மில்லி அம்மீட்டர்)'):X('I_R  (microammeter)','I_R  (மைக்ரோ அம்மீட்டர்)')),u:fw||zen?'mA':'µA',d:fw||zen?3:2,f:fw||zen?1e3:1e6}]}
+function dkTitle(id){return id==='pn'?X('DIGITAL KIT · PN JUNCTION DIODE (IN4007)','டிஜிட்டல் கருவி · PN சந்தி டையோடு (IN4007)'):id==='zn'?X('DIGITAL KIT · ZENER DIODE (1Z5.6V)','டிஜிட்டல் கருவி · ஜீனர் டையோடு (1Z5.6V)'):X('DIGITAL KIT · NPN TRANSISTOR BC548 (COMMON EMITTER)','டிஜிட்டல் கருவி · NPN டிரான்சிஸ்டர் BC548 (பொது உமிழ்ப்பான்)')}
+function dkSvg(id,S){
+  var tr=id==='tr',H=tr?360:300,ks=dkKnobs(id,S.bias),ds=dkDisp(id,S.bias),o='';
+  o+='~svg id="dksvg" class="dk-svg" viewBox="0 0 680 '+H+'" role="group" aria-label="'+dkTitle(id)+'">~defs>~radialGradient id="dkg" cx="35%" cy="30%" r="80%">~stop offset="0" stop-color="#e9ebef"/>~stop offset="1" stop-color="#7d838d"/>~/radialGradient>~/defs>';
+  o+='~rect x="2" y="2" width="676" height="'+(H-4)+'" rx="20" fill="#23272e" stroke="#0e1014" stroke-width="3"/>~rect x="2" y="2" width="676" height="38" rx="20" fill="#7A1F2B"/>~text x="340" y="27" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="system-ui,sans-serif">'+dkTitle(id)+'~/text>';
+  ks.forEach(function(k){
+    o+='~g id="dkk-'+k.id+'" class="dk-knob" tabindex="0" role="slider" aria-label="'+k.lab+'" aria-valuemin="0" aria-valuemax="'+k.max+'" transform="translate('+k.x+' '+k.y+')">';
+    for(var t=0;t!==11;t++){var a=(-135+27*t)*Math.PI/180;o+='~line x1="'+(Math.sin(a)*45).toFixed(1)+'" y1="'+(-Math.cos(a)*45).toFixed(1)+'" x2="'+(Math.sin(a)*52).toFixed(1)+'" y2="'+(-Math.cos(a)*52).toFixed(1)+'" stroke="#9aa0aa" stroke-width="2"/>'}
+    o+='~circle class="dk-ring" r="38" fill="url(#dkg)" stroke="#444" stroke-width="2"/>~g id="dkp-'+k.id+'">~line x1="0" y1="-32" x2="0" y2="-12" stroke="#d62839" stroke-width="5" stroke-linecap="round"/>~/g>~circle r="6" fill="#555"/>~/g>';
+    o+='~text x="'+k.x+'" y="'+(k.y+68)+'" text-anchor="middle" fill="#E9C46A" font-size="12" font-weight="700" font-family="system-ui,sans-serif">'+k.lab+'~/text>~text id="dkv-'+k.id+'" x="'+k.x+'" y="'+(k.y+83)+'" text-anchor="middle" fill="#cfd3da" font-size="12" font-family="Consolas,monospace">~/text>'});
+  var n=ds.length+(tr?2:1),y0=tr?56:62,gap=tr?66:92,x0=340;
+  var setLab=tr?[X('BASE SUPPLY SET','அடிப்பகுதி மின்வழங்கி'),X('COLLECTOR SUPPLY SET','சேகரிப்பான் மின்வழங்கி')]:[X('SUPPLY VOLTAGE SET','மின்வழங்கி மின்னழுத்தம்')];
+  var rows=setLab.map(function(l,i){return {l:l,id:'dks'+i,u:'V',s:1}}).concat(ds.map(function(d,i){return {l:d.l,id:'dkd'+i,u:d.u,s:0}}));
+  rows.forEach(function(r,i){var y=y0+i*(tr?47:gap/1.2);
+    o+='~text x="'+x0+'" y="'+(y-3)+'" fill="#cfd3da" font-size="11.5" font-family="system-ui,sans-serif">'+r.l+'~/text>~rect x="'+x0+'" y="'+y+'" width="320" height="'+(tr?34:40)+'" rx="6" fill="'+(r.s?'#101810':'#0b1a10')+'" stroke="#3b4a3b" stroke-width="2"/>~text id="'+r.id+'" x="'+(x0+304)+'" y="'+(y+(tr?25:29))+'" text-anchor="end" fill="'+(r.s?'#9be7b0':'#5CFF8A')+'" font-size="'+(tr?24:28)+'" font-weight="700" font-family="Consolas,Courier New,monospace">0.00~/text>~text x="'+(x0+8)+'" y="'+(y+(tr?22:26))+'" fill="#3f7a52" font-size="13" font-family="Consolas,monospace">'+r.u+'~/text>'});
+  o+='~/svg>';return dkT(o)}
+function dkNum(v,d){return v.toFixed(d)}
+function dkUpdate(){
+  var S=DKS.S,id=DKS.id,ks=dkKnobs(id,S.bias),r=dkRead(S),ds=dkDisp(id,S.bias),g=function(i){return document.getElementById(i)};
+  ks.forEach(function(k){var v=S.k[k.id],a=-135+270*(k.max?v/k.max:0),p=g('dkp-'+k.id);if(p)p.setAttribute('transform','rotate('+a.toFixed(1)+')');var t=g('dkv-'+k.id);if(t)t.textContent=v.toFixed(k.d)+' V';var kn=g('dkk-'+k.id);if(kn)kn.setAttribute('aria-valuenow',v)});
+  r.set.forEach(function(v,i){var t=g('dks'+i);if(t)t.textContent=v.toFixed(id==='tr'&&i===0?3:2)});
+  ds.forEach(function(d,i){var t=g('dkd'+i);if(t)t.textContent=(r.vals[i]*d.f).toFixed(d.d)});
+  var unit=g('dkUnitNote');if(unit)unit.textContent=''}
+function dkKnobWire(){
+  var S=DKS.S,svg=document.getElementById('dksvg');if(!svg)return;
+  dkKnobs(DKS.id,S.bias).forEach(function(k){
+    var el0=document.getElementById('dkk-'+k.id),ring=el0.querySelector('.dk-ring'),drag=false,prev=0;
+    function setV(v){v=Math.max(0,Math.min(k.max,Math.round(v/k.step)*k.step));v=Math.round(v*1e4)/1e4;if(v!==S.k[k.id]){S.k[k.id]=v;dkUpdate();dkSave()}}
+    function ang(e){var b=ring.getBoundingClientRect(),cx=(b.left+b.right)/2,cy=(b.top+b.bottom)/2,a=Math.atan2(e.clientX-cx,-(e.clientY-cy))*180/Math.PI;if(Math.abs(a)>135){a=prev>0?135:-135}prev=a;return a}
+    el0.addEventListener('pointerdown',function(e){drag=true;prev=-135+270*(S.k[k.id]/k.max);try{el0.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault();el0.focus();setV((ang(e)+135)/270*k.max)});
+    el0.addEventListener('pointermove',function(e){if(drag){e.preventDefault();setV((ang(e)+135)/270*k.max)}});
+    el0.addEventListener('pointerup',function(){drag=false});el0.addEventListener('pointercancel',function(){drag=false});
+    el0.addEventListener('wheel',function(e){e.preventDefault();setV(S.k[k.id]+(e.deltaY>0?-k.step:k.step))},{passive:false});
+    el0.addEventListener('keydown',function(e){var s=0;if(e.key==='ArrowRight'||e.key==='ArrowUp')s=1;else if(e.key==='ArrowLeft'||e.key==='ArrowDown')s=-1;else if(e.key==='Home')setV(0);else if(e.key==='End')setV(k.max);if(s){e.preventDefault();setV(S.k[k.id]+s*k.step)}})})}
+function dkSave(){try{store.set('dk_'+DKS.id,{k:DKS.S.k,bias:DKS.S.bias,tab:DKS.S.tab,rows:DKS.S.rows,seed:DKS.S.seed})}catch(e){}}
+function dkFresh(id){var sv=null;try{sv=store.get('dk_'+id,null)}catch(e){}
+  var seed=sv&&sv.seed?sv.seed:Math.floor(Math.random()*1e9),bias=sv&&sv.bias?sv.bias:'f';
+  var S={seed:seed,bias:bias,tab:sv&&sv.tab?sv.tab:'in',k:{},rows:sv&&sv.rows?sv.rows:{a:[],b:[]}};
+  dkKnobs(id,bias).forEach(function(k){S.k[k.id]=sv&&sv.k&&sv.k[k.id]!==undefined&&sv.bias===bias?Math.min(k.max,sv.k[k.id]):0});return S}
+/* tables, graphs and results */
+function dkTables(id){
+  if(id==='tr')return [{key:'a',t:X('Input characteristics (keep V_CE constant)','உள்ளீட்டுச் சிறப்பியல்புகள் (V_CE மாறாமல்)'),h:['V_BE (V)','I_B (µA)','V_CE (V)'],d:[3,1,2],gx:0,gy:1},
+    {key:'b',t:X('Output characteristics (keep I_B constant)','வெளியீட்டுச் சிறப்பியல்புகள் (I_B மாறாமல்)'),h:['V_CE (V)','I_C (mA)','I_B (µA)'],d:[2,2,1],gx:0,gy:1}];
+  var zen=id==='zn';return [{key:'a',t:zen?X('Forward bias (Zener diode)','முன்னோக்கு சார்பு (ஜீனர் டையோடு)'):X('Forward bias','முன்னோக்கு சார்பு'),h:['V_F (V)','I_F (mA)'],d:[3,3],gx:0,gy:1},
+    {key:'b',t:zen?X('Reverse bias (Zener diode)','பின்னோக்கு சார்பு (ஜீனர் டையோடு)'):X('Reverse bias','பின்னோக்கு சார்பு'),h:['V_R (V)',zen?'I_R (mA)':'I_R (µA)'],d:[3,zen?3:2],gx:0,gy:1}]}
+function dkTake(){
+  var S=DKS.S,id=DKS.id,r=dkRead(S),ts=dkTables(id),row;
+  if(id==='tr'){var v=r.raw;if(S.tab==='in')row=['a',[v.vbe,v.ib*1e6,v.vce]];else row=['b',[v.vce,v.ic*1e3,v.ib*1e6]]}
+  else{var u=S.bias==='f'?1e3:(id==='zn'?1e3:1e6);row=[S.bias==='f'?'a':'b',[r.raw.v,r.raw.i*u]]}
+  var T=ts.filter(function(t){return t.key===row[0]})[0],L=S.rows[row[0]];
+  if(L.length>=40){toast(X('The table is full (40 readings). Delete a row first.','அட்டவணை நிரம்பிவிட்டது (40). ஒரு வரிசையை நீக்கவும்.'));return}
+  L.push(row[1].map(function(x,i){return +x.toFixed(T.d[i])}));dkSave();dkRender2()}
+var DKC=['#7A1F2B','#1E7B4C','#1D5FA8','#B8860B','#6A3D9A','#C0392B'];
+function dkGraph(cv,T,rows,id){
+  var c=cv.getContext('2d'),W=cv.width,Hh=cv.height,m={l:52,r:14,t:14,b:38};c.clearRect(0,0,W,Hh);c.fillStyle='#fff';c.fillRect(0,0,W,Hh);
+  var xs=rows.map(function(r){return r[0]}),ys=rows.map(function(r){return r[1]});
+  var mx=Math.max.apply(null,xs.concat([T.minx||0.5])),my=Math.max.apply(null,ys.concat([T.miny||0.5]));
+  function nice(v){var p=Math.pow(10,Math.floor(Math.log(v)/Math.LN10)),f=v/p,n=f>5?10:f>2?5:f>1?2:1;return n*p}
+  mx=nice(mx*1.05);my=nice(my*1.05);
+  function PX(x){return m.l+x/mx*(W-m.l-m.r)}function PY(y){return Hh-m.b-y/my*(Hh-m.t-m.b)}
+  c.strokeStyle='#ddd';c.lineWidth=1;c.fillStyle='#444';c.font='11px system-ui';c.textAlign='center';
+  for(var i=0;i!==6;i++){var gx=mx*i/5,gy=my*i/5;c.beginPath();c.moveTo(PX(gx),m.t);c.lineTo(PX(gx),Hh-m.b);c.stroke();c.beginPath();c.moveTo(m.l,PY(gy));c.lineTo(W-m.r,PY(gy));c.stroke();c.fillText(+gx.toPrecision(3),PX(gx),Hh-m.b+14);c.textAlign='right';c.fillText(+gy.toPrecision(3),m.l-5,PY(gy)+4);c.textAlign='center'}
+  c.strokeStyle='#222';c.lineWidth=1.6;c.beginPath();c.moveTo(m.l,m.t);c.lineTo(m.l,Hh-m.b);c.lineTo(W-m.r,Hh-m.b);c.stroke();
+  c.fillStyle='#222';c.font='12px system-ui';c.fillText(T.h[0],(W+m.l)/2,Hh-6);c.save();c.translate(13,(Hh-m.b)/2);c.rotate(-Math.PI/2);c.fillText(T.h[1],0,0);c.restore();
+  var groups={};rows.forEach(function(r){var k=id==='tr'&&T.key==='b'?String(Math.round(r[2]/5)*5):'all';(groups[k]=groups[k]||[]).push(r)});
+  Object.keys(groups).sort(function(a,b){return a-b}).forEach(function(k,gi){var g=groups[k].slice().sort(function(a,b){return a[0]-b[0]}),col=DKC[gi%DKC.length];
+    c.strokeStyle=col;c.fillStyle=col;c.lineWidth=2;c.beginPath();g.forEach(function(r,i){if(i)c.lineTo(PX(r[0]),PY(r[1]));else c.moveTo(PX(r[0]),PY(r[1]))});c.stroke();
+    g.forEach(function(r){c.beginPath();c.arc(PX(r[0]),PY(r[1]),3.2,0,6.2832);c.fill()});if(k!=='all'){c.font='11px system-ui';c.textAlign='left';c.fillText('I_B ≈ '+k+' µA',PX(g[g.length-1][0])-70,PY(g[g.length-1][1])-7);c.textAlign='center'}})}
+function dkInterp(rows,ix,iy,y0){var s=rows.slice().sort(function(a,b){return a[iy]-b[iy]}),a=null,b=null;for(var i=0;i!==s.length;i++){if(s[i][iy]>=y0){b=s[i];a=s[i-1]||null;break}}if(!b||!a)return null;var f=(y0-a[iy])/(b[iy]-a[iy]);return a[ix]+f*(b[ix]-a[ix])}
+function dkResults(id,S){
+  var o=[],A=S.rows.a,B=S.rows.b;
+  if(id==='tr'){
+    var ri=A.filter(function(r){return r[1]>=5&&100>=r[1]}).sort(function(a,b){return a[1]-b[1]});
+    if(ri.length>1&&ri[ri.length-1][1]!==ri[0][1]){var p=ri[0],q=ri[ri.length-1];o.push(X('Input resistance r_i = ΔV_BE / ΔI_B = ','உள்ளீட்டு மின்தடை r_i = ΔV_BE / ΔI_B = ')+((q[0]-p[0])/((q[1]-p[1])*1e-6)/1000).toFixed(2)+' kΩ')}else o.push(X('Input resistance r_i: take at least two input readings with I_B between 5 and 100 µA.','உள்ளீட்டு மின்தடை r_i: I_B 5 முதல் 100 µA வரை குறைந்தது இரு உள்ளீட்டு அளவீடுகள் எடுக்கவும்.'));
+    var G={};B.filter(function(r){return r[0]>=2}).forEach(function(r){var k=Math.round(r[2]/5)*5;(G[k]=G[k]||[]).push(r)});
+    var ks=Object.keys(G).sort(function(a,b){return a-b});
+    var gk=ks.filter(function(k){return G[k].length>1})[0];
+    if(gk){var g=G[gk].slice().sort(function(a,b){return a[0]-b[0]}),p2=g[0],q2=g[g.length-1];o.push(X('Output resistance r_o = ΔV_CE / ΔI_C = ','வெளியீட்டு மின்தடை r_o = ΔV_CE / ΔI_C = ')+((q2[0]-p2[0])/((q2[1]-p2[1])*1e-3)/1000).toFixed(1)+' kΩ ('+X('curve I_B ≈ ','வளைவு I_B ≈ ')+gk+' µA)')}else o.push(X('Output resistance r_o: take at least two output readings with V_CE above 2 V on one I_B curve.','வெளியீட்டு மின்தடை r_o: ஒரு I_B வளைவில் V_CE 2 V க்கு மேல் குறைந்தது இரு அளவீடுகள் எடுக்கவும்.'));
+    var mean=function(a,i){return a.reduce(function(s,r){return s+r[i]},0)/a.length};
+    if(ks.length>1){var k1=ks[0],k2=ks[ks.length-1];o.push(X('Current gain β = ΔI_C / ΔI_B = ','மின்னோட்ட ஆதாயம் β = ΔI_C / ΔI_B = ')+(((mean(G[k2],1)-mean(G[k1],1))*1e-3)/((mean(G[k2],2)-mean(G[k1],2))*1e-6)).toFixed(0)+' ('+X('between I_B ≈ ','I_B ≈ ')+k1+X(' and ',' மற்றும் ')+k2+' µA)')}
+    else if(ks.length===1)o.push(X('Current gain β ≈ I_C / I_B = ','மின்னோட்ட ஆதாயம் β ≈ I_C / I_B = ')+((mean(G[ks[0]],1)*1e-3)/(mean(G[ks[0]],2)*1e-6)).toFixed(0)+X('. For ΔI_C / ΔI_B, also take a curve at a second I_B.','. ΔI_C / ΔI_B க்கு இரண்டாவது I_B இல் ஒரு வளைவும் எடுக்கவும்.'));
+    return o}
+  var fw=A.filter(function(r){return r[1]>=1}).sort(function(a,b){return a[1]-b[1]});
+  if(fw.length>1){var a1=fw[0],b1=fw[fw.length-1];o.push(X('Forward resistance R_F = ΔV_F / ΔI_F = ','முன்னோக்கு மின்தடை R_F = ΔV_F / ΔI_F = ')+((b1[0]-a1[0])/((b1[1]-a1[1])*1e-3)).toFixed(1)+' Ω')}else o.push(X('Forward resistance R_F: take at least two forward readings with I_F above 1 mA.','முன்னோக்கு மின்தடை R_F: I_F 1 mA க்கு மேல் குறைந்தது இரு அளவீடுகள் எடுக்கவும்.'));
+  var kn=dkInterp(A,0,1,1);o.push(kn!==null?X('Knee voltage (where I_F reaches 1 mA) ≈ ','முழங்கால் மின்னழுத்தம் (I_F = 1 mA) ≈ ')+kn.toFixed(2)+' V':X('Knee voltage: take readings on both sides of 1 mA.','முழங்கால் மின்னழுத்தம்: 1 mA க்கு இருபுறமும் அளவீடுகள் எடுக்கவும்.'));
+  if(id==='zn'){var vz=dkInterp(B,0,1,1);o.push(vz!==null?X('Zener (breakdown) voltage V_Z (where I_R reaches 1 mA) ≈ ','ஜீனர் (முறிவு) மின்னழுத்தம் V_Z (I_R = 1 mA) ≈ ')+vz.toFixed(2)+' V':X('Zener voltage V_Z: in reverse bias take many readings between 4.5 V and 7 V.','ஜீனர் மின்னழுத்தம் V_Z: பின்னோக்கில் 4.5 V முதல் 7 V வரை பல அளவீடுகள் எடுக்கவும்.'))}
+  return o}
+function dkProc(id){
+  if(id==='pn')return [X('The diode, resistor, voltmeter, milliammeter and microammeter are already connected. Choose FORWARD bias. All knobs start at zero.','டையோடு, மின்தடை, வோல்ட்மீட்டர், மில்லி அம்மீட்டர், மைக்ரோ அம்மீட்டர் ஏற்கனவே இணைக்கப்பட்டுள்ளன. முன்னோக்கு சார்பைத் தேர்ந்தெடுக்கவும். எல்லாக் கைப்பிடிகளும் பூச்சியத்தில் உள்ளன.'),
+    X('Turn the COARSE knob a little and use FINE for small steps. Press "Take reading" to record V_F and I_F. Take many readings between 0.5 V and 0.8 V, where the current rises quickly.','COARSE கைப்பிடியைச் சிறிது திருப்பி, சிறு படிகளுக்கு FINE பயன்படுத்தவும். V_F, I_F ஐப் பதிவு செய்ய "அளவீடு எடு" அழுத்தவும். மின்னோட்டம் வேகமாக உயரும் 0.5 V – 0.8 V இடையே அதிக அளவீடுகள் எடுக்கவும்.'),
+    X('Switch to REVERSE bias (the knobs return to zero). Raise the voltage in steps up to 15 V and record V_R and I_R.','பின்னோக்கு சார்புக்கு மாற்றவும் (கைப்பிடிகள் பூச்சியத்திற்குத் திரும்பும்). மின்னழுத்தத்தை 15 V வரை படிப்படியாக உயர்த்தி V_R, I_R பதிவு செய்யவும்.'),
+    X('Look at the two graphs. Read the knee voltage and calculate the forward resistance R_F = ΔV_F / ΔI_F.','இரு வரைபடங்களையும் பாருங்கள். முழங்கால் மின்னழுத்தத்தையும் முன்னோக்கு மின்தடை R_F = ΔV_F / ΔI_F ஐயும் காணுங்கள்.')];
+  if(id==='zn')return [X('The Zener diode, 470 Ω resistor, voltmeter and milliammeter are already connected. Choose FORWARD bias first.','ஜீனர் டையோடு, 470 Ω மின்தடை, வோல்ட்மீட்டர், மில்லி அம்மீட்டர் ஏற்கனவே இணைக்கப்பட்டுள்ளன. முதலில் முன்னோக்கு சார்பைத் தேர்ந்தெடுக்கவும்.'),
+    X('Raise the voltage slowly with COARSE and FINE; record V_F and I_F with "Take reading". The knee is near 0.7 V.','COARSE, FINE மூலம் மின்னழுத்தத்தை மெதுவாக உயர்த்தி, "அளவீடு எடு" மூலம் V_F, I_F பதிவு செய்யவும். முழங்கால் சுமார் 0.7 V.'),
+    X('Switch to REVERSE bias. Raise the voltage from 0 to 15 V. Near 5 to 6 V the current suddenly rises: take many readings there with the FINE knob.','பின்னோக்கு சார்புக்கு மாற்றவும். மின்னழுத்தத்தை 0 இலிருந்து 15 V வரை உயர்த்தவும். 5 – 6 V அருகே மின்னோட்டம் திடீரென உயரும்; அங்கே FINE கைப்பிடியுடன் அதிக அளவீடுகள் எடுக்கவும்.'),
+    X('Find the Zener (breakdown) voltage from the graph. Notice that the voltage across the diode stays almost constant after breakdown.','வரைபடத்திலிருந்து ஜீனர் (முறிவு) மின்னழுத்தத்தைக் காணுங்கள். முறிவுக்குப் பின் டையோடின் மின்னழுத்தம் கிட்டத்தட்ட மாறாமல் இருப்பதைக் கவனியுங்கள்.')];
+  return [X('The transistor, both supplies and all four meters are already connected. Use the BASE knobs to set the base voltage and the COLLECTOR knobs to set the collector voltage.','டிரான்சிஸ்டர், இரு மின்வழங்கிகள், நான்கு மானிகளும் ஏற்கனவே இணைக்கப்பட்டுள்ளன. BASE கைப்பிடிகளால் அடிப்பகுதி மின்னழுத்தத்தையும் COLLECTOR கைப்பிடிகளால் சேகரிப்பான் மின்னழுத்தத்தையும் அமைக்கவும்.'),
+    X('Input characteristics: choose "Input". Set the collector voltage so that V_CE is fixed (for example 2 V). Raise the base voltage step by step and record V_BE and I_B. Check V_CE again each time and correct it if it drifts.','உள்ளீட்டுச் சிறப்பியல்புகள்: "Input" ஐத் தேர்ந்தெடுக்கவும். V_CE மாறாமல் இருக்குமாறு (எ.கா. 2 V) சேகரிப்பான் மின்னழுத்தத்தை அமைக்கவும். அடிப்பகுதி மின்னழுத்தத்தைப் படிப்படியாக உயர்த்தி V_BE, I_B பதிவு செய்யவும். ஒவ்வொரு முறையும் V_CE ஐச் சரிபார்த்துத் திருத்தவும்.'),
+    X('Output characteristics: choose "Output". With the base knobs set I_B to a fixed value (for example 20 µA). Raise V_CE from 0 to 15 V with the COLLECTOR knobs and record V_CE and I_C. Repeat for I_B = 40 µA and 60 µA.','வெளியீட்டுச் சிறப்பியல்புகள்: "Output" ஐத் தேர்ந்தெடுக்கவும். BASE கைப்பிடிகளால் I_B ஐ ஒரு நிலையான மதிப்பில் (எ.கா. 20 µA) அமைக்கவும். COLLECTOR கைப்பிடிகளால் V_CE ஐ 0 இலிருந்து 15 V வரை உயர்த்தி V_CE, I_C பதிவு செய்யவும். I_B = 40 µA, 60 µA க்கும் மீண்டும் செய்யவும்.'),
+    X('Press "Calculate" results: r_i, r_o and the current gain β appear from your readings.','முடிவுகளில் உங்கள் அளவீடுகளிலிருந்து r_i, r_o, β காட்டப்படும்.')]}
+function dkRender2(){var h=document.getElementById('dkdyn');if(h)dkDyn(h)}
+function dkDyn(host){
+  var S=DKS.S,id=DKS.id,ts=dkTables(id);host.textContent='';
+  ts.forEach(function(T){
+    var sec=labDiv('lab-sec');sec.appendChild(el('h3',null,T.t));
+    var tb=document.createElement('table');tb.className='dk-tbl';var hr=document.createElement('tr');['#'].concat(T.h).concat(['']).forEach(function(x){hr.appendChild(el('th',null,x))});tb.appendChild(hr);
+    var rows=S.rows[T.key];
+    rows.forEach(function(r,i){var tr=document.createElement('tr');tr.appendChild(el('td',null,String(i+1)));r.forEach(function(x,j){tr.appendChild(el('td',null,x.toFixed(T.d[j])))});var td=document.createElement('td');td.appendChild(button('✕','btn ghost',function(){S.rows[T.key].splice(i,1);dkSave();dkRender2()}));tr.appendChild(td);tb.appendChild(tr)});
+    if(!rows.length){var e0=document.createElement('tr'),c0=el('td',null,X('No readings yet. Turn the knobs, then press "Take reading".','இன்னும் அளவீடுகள் இல்லை. கைப்பிடிகளைத் திருப்பி "அளவீடு எடு" அழுத்தவும்.'));c0.colSpan=T.h.length+2;c0.style.opacity='.7';e0.appendChild(c0);tb.appendChild(e0)}
+    sec.appendChild(tb);var cv=document.createElement('canvas');cv.width=440;cv.height=290;cv.className='dk-g';sec.appendChild(cv);
+    var tt=id==='tr'?(T.key==='a'?{h:[X('V_BE (V)','V_BE (V)'),X('I_B (µA)','I_B (µA)')],key:'a',minx:0.8,miny:20}:{h:['V_CE (V)','I_C (mA)'],key:'b',minx:15,miny:2}):{h:T.h,key:T.key,minx:T.key==='a'?1:15,miny:T.key==='a'?5:(id==='zn'?5:1)};
+    dkGraph(cv,tt,rows,id);
+    var cl=button(X('Clear this table','இந்த அட்டவணையை அழி'),'btn ghost',function(){S.rows[T.key]=[];dkSave();dkRender2()});sec.appendChild(cl);host.appendChild(sec)});
+  var rs=labDiv('lab-sec');rs.appendChild(el('h3',null,X('Results from your readings','உங்கள் அளவீடுகளின் முடிவுகள்')));var rb=labDiv('dk-res');dkResults(id,S).forEach(function(t){rb.appendChild(el('div',null,t))});rs.appendChild(rb);
+  rs.appendChild(labDiv('lab-add',X('The graphs and results are made from the readings you take. These are simulated instruments; compare your results with the textbook.','வரைபடங்களும் முடிவுகளும் நீங்கள் எடுத்த அளவீடுகளிலிருந்து உருவாகின்றன. இவை உருவகக் கருவிகள்; பாடநூலுடன் ஒப்பிடுங்கள்.')));
+  var ex=labDiv('lab-row');ex.appendChild(button(X('Download my readings (CSV)','என் அளவீடுகளைப் பதிவிறக்கு (CSV)'),'btn ghost',function(){
+    var L=[];ts.forEach(function(T){L.push(T.t);L.push(T.h.join(','));S.rows[T.key].forEach(function(r){L.push(r.join(','))});L.push('')});L.push(dkResults(id,S).join('\n'));saveFile('practical-'+id+'-readings.csv',L.join('\n'))}));
+  rs.appendChild(ex);host.appendChild(rs)}
+function labDkPage(host,e,cfg){
+  dkCss();
+  if(DKS.id!==e.id||!DKS.S){DKS.id=e.id;DKS.S=dkFresh(e.id)}
+  var id=e.id,S=DKS.S;DKS.E=dkExp(S.seed);
+  var hd=labDiv('lab-sec');hd.appendChild(el('h3',null,(e.k==='P'?X('Experiment ','செய்முறை ')+e.no+': ':'')+(isTa()?e.ta:e.en)));
+  hd.appendChild(labDiv('lab-note',X('Digital kit: all meters are already connected. Turn the knobs and read the digital displays. No wiring is needed.','டிஜிட்டல் கருவி: எல்லா மானிகளும் ஏற்கனவே இணைக்கப்பட்டுள்ளன. கைப்பிடிகளைத் திருப்பி டிஜிட்டல் காட்சியில் அளவீடுகளைப் படியுங்கள். கம்பி இணைப்பு தேவையில்லை.')));host.appendChild(hd);
+  var tb=document.createElement('details');tb.className='lab-sec';tb.appendChild(el('summary',null,X('Textbook: aim, apparatus, formula, principle','பாடநூல்: நோக்கம், கருவிகள், சூத்திரம், தத்துவம்')));tb.firstChild.style.cssText='font-weight:700;cursor:pointer';
+  var tc=labDiv();tc.style.fontSize='14px';
+  function P(t,v){if(!v)return;var p=labDiv();p.style.margin='6px 0';p.appendChild(el('b',null,t+': '));p.appendChild(document.createTextNode(v));tc.appendChild(p)}
+  tc.appendChild(labDiv('lab-add',X('Textbook content: ','பாடநூல் உள்ளடக்கம்: ')+(e.pg||'')));
+  P(X('Aim','நோக்கம்'),labXTxt(cfg.aim));P(X('Apparatus','கருவிகள்'),labXTxt(cfg.app));P(X('Formula','சூத்திரம்'),cfg.formula);P(X('Principle','தத்துவம்'),labXTxt(cfg.principle));
+  if(cfg.diagram){var dg=labDiv();dg.innerHTML=cfg.diagram;tc.appendChild(dg)}
+  tb.appendChild(tc);host.appendChild(tb);
+  var pr=labDiv('lab-sec');pr.appendChild(el('h3',null,X('What to do','செய்ய வேண்டியவை')));var ol=el('ol');dkProc(id).forEach(function(s){ol.appendChild(el('li',null,s))});pr.appendChild(ol);host.appendChild(pr);
+  var kit=labDiv('lab-sec');kit.appendChild(el('h3',null,X('Digital kit','டிஜிட்டல் கருவி')));
+  var ctl=labDiv('lab-row');
+  if(id==='tr'){[['in',X('Input characteristics','உள்ளீட்டுச் சிறப்பியல்புகள்')],['out',X('Output characteristics','வெளியீட்டுச் சிறப்பியல்புகள்')]].forEach(function(t){ctl.appendChild(button(t[1],S.tab===t[0]?'btn':'btn ghost',function(){S.tab=t[0];dkSave();labRender()}))})}
+  else{[['f',X('FORWARD bias','முன்னோக்கு சார்பு')],['r',X('REVERSE bias','பின்னோக்கு சார்பு')]].forEach(function(t){ctl.appendChild(button(t[1],S.bias===t[0]?'btn':'btn ghost',function(){if(S.bias===t[0])return;S.bias=t[0];S.k={};dkKnobs(id,S.bias).forEach(function(k){S.k[k.id]=0});dkSave();labRender()}))})}
+  kit.appendChild(ctl);
+  var holder=labDiv();holder.innerHTML=dkSvg(id,S);kit.appendChild(holder);
+  kit.appendChild(labDiv('lab-add',X('Drag round a knob to turn it, use the mouse wheel, or tap a knob and use the arrow keys. COARSE moves in big steps and FINE in small steps; the supply voltage is their sum.','கைப்பிடியைச் சுற்றி இழுத்துத் திருப்புங்கள்; சுட்டிச் சக்கரம் அல்லது தேர்ந்த கைப்பிடியில் அம்புக் குறி விசைகளையும் பயன்படுத்தலாம். COARSE பெரிய படிகள், FINE சிறிய படிகள்; மின்வழங்கி மின்னழுத்தம் இரண்டின் கூட்டுத்தொகை.')));
+  var ar=labDiv('lab-row');ar.appendChild(button(X('Take reading','அளவீடு எடு'),'btn',dkTake));
+  ar.appendChild(button(X('Turn all knobs to zero','எல்லாக் கைப்பிடிகளையும் பூச்சியமாக்கு'),'btn ghost',function(){Object.keys(S.k).forEach(function(k){S.k[k]=0});dkUpdate();dkSave()}));
+  ar.appendChild(button(X('New experiment (clear all)','புதிய செய்முறை (அனைத்தையும் அழி)'),'btn ghost',function(){if(confirm(X('Clear all readings and start again?','எல்லா அளவீடுகளையும் அழித்துப் புதிதாகத் தொடங்கவா?'))){S.rows={a:[],b:[]};S.seed=Math.floor(Math.random()*1e9);Object.keys(S.k).forEach(function(k){S.k[k]=0});dkSave();labRender()}}));
+  kit.appendChild(ar);host.appendChild(kit);
+  var dyn=labDiv();dyn.id='dkdyn';host.appendChild(dyn);
+  dkKnobWire();dkUpdate();dkDyn(dyn)}
 function labRender(){
   var host=LAB.host;if(!host)return;
   if(MB.r){MB.r.stop();MB.r=null}
@@ -15834,7 +16016,7 @@ function labRender(){
   host.appendChild(pn);
   var e=LAB_EXPS.filter(function(x){return x.id===LAB.id})[0];
   if(!e){var q=labDiv('lab-note',X('No experiment is listed under this unit yet.','இந்தப் பாடத்தில் இன்னும் செய்முறை இல்லை.'));host.appendChild(q);return}
-  if(e.id==='mb')labMBPage(host,e);else if(LABX_CFG[e.id]&&e.built)(LABX_CFG[e.id].sim?labYPage:labXPage)(host,e,LABX_CFG[e.id]);else labPlanned(host,e);
+  if(e.id==='mb')labMBPage(host,e);else if(LABX_CFG[e.id]&&e.built)(DK_IDS[e.id]?labDkPage:(LABX_CFG[e.id].sim?labYPage:labXPage))(host,e,LABX_CFG[e.id]);else labPlanned(host,e);
 }
 function labPlanned(host,e){
   var s=labDiv('lab-sec');s.appendChild(el('h3',null,(e.k==='P'?'Experiment '+e.no+': ':'')+(isTa()?e.ta:e.en)));
