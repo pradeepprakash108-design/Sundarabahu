@@ -20671,4 +20671,294 @@ draw:function(a){
 }});
 })();
 
+(function(){
+var R=TA.reg,I=function(n){return TA.id(9,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs,sqrt=Math.sqrt;
+var RAY='#e0892b';
+function ax(a,x0,y0,w,h,xl,yl){a.line(x0,y0,x0+w,y0,C.ink,0.5);a.line(x0,y0,x0,y0-h,C.ink,0.5);a.text(xl||'',x0+w,y0+5,C.ink,5,'center',true);a.text(yl||'',x0-2,y0-h-3,C.ink,5,'center',true)}
+function tube(a,x,y,w,h){a.rect(x,y,w,h,'rgba(180,220,240,0.25)','#6a9cc0',0.8,6)}
+function nuc(a,cx,cy,np,nn,r,t){var i,n=np+nn;for(i=0;i<n;i++){var an=i*2.4+ (t||0)*0.3,rr=r*Math.sqrt((i+0.5)/n);a.circ(cx+rr*cos(an),cy+rr*sin(an),r*0.3,i<np?C.pos:'#8a98a6')}}
+/* T01 discharge through gases */
+R(I(1),{fig:'Figure 9.1 – Section 9.1',dur:38,caps:[
+[0,'A glass tube with gas, two electrodes, a high voltage and a vacuum pump.','வாயு உள்ள கண்ணாடிக் குழாய், இரு மின்வாய், உயர் மின்னழுத்தம், வெற்றிடப் பம்ப்.'],
+[9,'At normal pressure: no current. The gas is an insulator.','சாதாரண அழுத்தம்: மின்னோட்டம் இல்லை; வாயு காப்பான்.'],
+[17,'At low pressure (~10 mm Hg) a glow appears; at very low pressure the glass glows (cathode rays).','குறைந்த அழுத்தத்தில் ஒளிர்வு; மிகக் குறைவில் கண்ணாடி ஒளிரும் (கேத்தோடு கதிர்).'],
+[27,'Gas ions and electrons carry the current.','வாயு அயனிகளும் எலக்ட்ரான்களும் மின்னோட்டத்தைக் கடத்தும்.']],
+draw:function(a){
+  tube(a,14,26,110,34);a.rect(18,32,3,22,'#aab4be',null);a.rect(116,32,3,22,'#7b8895',null);a.text('−',19,24,C.neg,7,'center',true);a.text('+',117,24,C.pos,7,'center',true);a.rect(130,38,16,10,'#8a98a6','#555',0.7);a.text('pump',138,56,C.ink,4.6,'center',true);a.line(124,43,130,43,'#777',1);
+  var s=a.step,i;if(s===0||s===1){for(i=0;i<18;i++)a.circ(26+((i*37)%88),30+((i*13)%26),1.2,'#bbb')}
+  if(s===2){var gl=a.t<22?0.3:1;a.al(gl);a.rect(24,32,90,22,a.t<22?'rgba(255,100,200,0.5)':'rgba(120,230,150,0.55)',null);a.al(1);for(i=0;i<6;i++)a.circ(26+((i*37)%88),32+((i*13)%22),1.2,'#bbb');a.text(a.t<22?'~10 mm Hg':'~0.01 mm Hg',70,70,C.org,5.6,'center',true)}
+  if(s===3){for(i=0;i<5;i++){var f=(a.t*0.3+i/5)%1;a.circ(24+f*90,43+(i%3-1)*5,1.8,C.neg);a.circ(114-f*90,38+(i%3)*5,2.2,C.pos)}a.text('e⁻ →   ← ions',70,70,C.ink,5.6,'center',true)}
+}});
+/* T02 cathode rays */
+R(I(2),{fig:'Section 9.2',dur:36,caps:[
+[0,'Cathode rays travel in straight lines: a shadow of a cross forms.','கேத்தோடு கதிர்கள் நேர்கோட்டில்: சிலுவை நிழல் விழும்.'],
+[9,'They turn a small paddle wheel: they carry momentum, so they are particles.','சிறு சக்கரத்தைச் சுழற்றும்: உந்தம் உண்டு; துகள்கள்.'],
+[18,'A magnetic or electric field deflects them: they are negatively charged.','காந்த/மின்புலம் அவற்றை விலக்கும்: எதிர் மின்னூட்டம்.'],
+[27,'Cathode rays are streams of electrons.','கேத்தோடு கதிர்கள் = எலக்ட்ரான் ஓட்டம்.']],
+draw:function(a){
+  tube(a,10,18,120,52);a.rect(14,34,3,20,'#aab4be',null);a.rect(120,30,3,28,'#7b8895',null);var i,s=a.step;
+  if(s===0){a.line(66,32,66,56,'#444',2);a.line(58,44,74,44,'#444',2);for(i=0;i<6;i++)a.arrow(17,38+i*3,62,38+i*3,C.neg,0.5,0);a.rect(94,30,26,28,'rgba(120,230,150,0.5)',null);a.rect(104,38,8,12,'rgba(0,0,0,0.5)',null);a.text('shadow',108,66,C.ink,5,'center',true)}
+  if(s===1){for(i=0;i<5;i++){var f=(a.t*0.3+i/5)%1;a.circ(18+f*60,44+(i%3-1)*4,1.8,C.neg)}a.c.save();a.c.translate(86,50);a.c.rotate(a.t*3);for(i=0;i<4;i++){a.c.rotate(PI/2);a.rect(0,-1,10,2,'#b87333',null)}a.c.restore();a.text('paddle wheel',86,66,C.ink,5,'center',true)}
+  if(s>=2){var def=s===2?a.s(2):1;for(i=0;i<4;i++){var f=(a.t*0.3+i/4)%1;var x=18+f*100;var y=44+ (f*f)*18*def;a.circ(x,y,1.8,C.neg)}a.rect(60,20,34,2.5,C.pos,null);a.text('+',77,18,C.pos,7,'center',true);a.rect(60,66,34,2.5,C.neg,null);a.text('−',77,76,C.neg,7,'center',true);a.text('bends towards +',100,84,C.org,5.4,'center',true)}
+}});
+/* T03 specific charge e/m */
+R(I(3),{fig:'Figure 9.4 – Section 9.3',dur:42,caps:[
+[0,'Electrons are accelerated by voltage V: speed v from eV = ½ m v².','V ஆல் எலக்ட்ரான் முடுக்கம்: eV = ½ m v².'],
+[10,'They pass between plates with E field: deflected upward (with B = 0).','E புலமுள்ள தகடுகளுக்கிடையே: மேல்நோக்கி விலகும் (B = 0).'],
+[19,'Add a magnetic field B so the spot returns straight: eE = evB → v = E/B.','காந்தப்புலம் B சேர்த்து புள்ளி நேராக வரும்: eE = evB → v = E/B.'],
+[29,'Combine: e/m = E² / (2 V B²) = 1.76 × 10¹¹ C/kg','இணைக்க: e/m = E² / (2VB²) = 1.76 × 10¹¹ C/kg']],
+draw:function(a){
+  tube(a,8,22,140,46);a.circ(18,45,3,null,C.org,1);a.rect(26,34,2,22,'#7b8895',null);a.rect(26,41,2,8,'rgba(0,0,0,0)',null);a.text('V',22,76,C.ink,5.4,'center',true);a.rect(58,28,34,2.5,C.pos,null);a.rect(58,60,34,2.5,C.neg,null);a.rect(120,26,2,38,'rgba(120,230,150,0.5)',null);var s=a.step;
+  var dev=s===0?0:s===1?-14:s===2?a.lerp(-14,0,a.s(2)):0;var i;a.line(28,45,58,45,C.neg,1);if(s>=1)a.line(58,45,92,45+dev*0.45,C.neg,1);a.line(92,45+dev*0.45,120,45+dev,C.neg,1);a.circ(121,45+dev,2.4,C.pos);
+  if(s>=2){var k=a.s(2);for(i=0;i<3;i++)K.dotx(a,64+i*12,45,false,'#b9a3d4',2)}if(s===3)a.tag('e/m = E² / 2VB²',80,86,C.fld,6.4);
+}});
+/* T04 Millikan */
+R(I(4),{fig:'Figure 9.6 – Section 9.4',dur:42,caps:[
+[0,'Tiny oil drops are sprayed between two plates.','சிறு எண்ணெய்த் துளிகள் இரு தகடுகளுக்கிடையே.'],
+[9,'No field: the drop falls at terminal velocity (gravity = drag).','புலம் இல்லை: துளி முடிவு வேகத்தில் விழும்.'],
+[19,'Apply voltage: adjust it until the drop floats. Then qE = mg.','மின்னழுத்தம் செலுத்த; துளி மிதக்கும்போது qE = mg.'],
+[29,'Charge q is always a whole multiple of e: charge is quantised. e = 1.6 × 10⁻¹⁹ C','q எப்போதும் e இன் முழு எண் மடங்கு: மின்னூட்டம் குவாண்டம். e = 1.6 × 10⁻¹⁹ C']],
+draw:function(a){
+  a.rect(40,12,80,3,C.pos,null);a.rect(40,76,80,3,C.neg,null);a.text('+',32,14,C.pos,7,'center',true);a.text('−',32,78,C.neg,7,'center',true);var s=a.step;
+  var y=s===0?a.lerp(20,50,(a.t*0.2)%1):s===1?a.lerp(20,70,(a.t*0.06)%1):45+1.5*sin(a.t*3);var i;a.circ(80,y,3,'rgba(200,150,40,0.9)');
+  if(s===1){a.arrow(80,y+4,80,y+18,C.pos,1,3);a.text('mg',90,y+14,C.pos,5.4,'center',true);a.arrow(80,y-4,80,y-10,C.grn,0.8,2.4);a.text('drag',96,y-8,C.grn,5,'center',true)}
+  if(s===2){a.arrow(80,y+4,80,y+18,C.pos,1.2,3);a.text('mg',90,y+14,C.pos,5.4,'center',true);a.arrow(80,y-4,80,y-18,C.fld,1.2,3);a.text('qE',92,y-14,C.fld,5.4,'center',true)}
+  if(s===3){a.tag('q = n e',80,86,C.fld,7);a.text('1e   2e   3e',125,45,C.org,6,'center',true)}
+  if(s===0)for(i=0;i<5;i++)a.circ(50+i*14,18+((a.t*10+i*9)%12),1,'rgba(200,150,40,0.6)');
+}});
+/* T05 Thomson model */
+R(I(5),{fig:'Figure 9.7 – Section 9.5',dur:28,caps:[
+[0,'Thomson: the atom is a sphere of positive charge.','தாம்சன்: அணு நேர் மின்னூட்டக் கோளம்.'],
+[8,'Electrons are embedded inside, like seeds in a watermelon (plum pudding).','எலக்ட்ரான்கள் உள்ளே பதிந்துள்ளன: தர்பூசணி விதைகள் போல (பிளம் புட்டிங்).'],
+[16,'Total charge is zero, so the atom is neutral.','மொத்த மின்னூட்டம் 0: அணு நடுநிலை.'],
+[22,'This model could not explain Rutherford\'s alpha scattering.','ரூதர்போர்டின் ஆல்ஃபா சிதறலை இது விளக்கவில்லை.']],
+draw:function(a){
+  a.circ(80,45,36,'rgba(240,120,120,0.35)',C.pos,1.2);var i;if(a.step>=1){for(i=0;i<8;i++){var an=i*0.8+0.3,r=i%2?12:24;a.circ(80+r*cos(an),45+r*sin(an),2.6,C.neg)}}
+  if(a.step===0)a.text('+ + + +',80,45,C.pos,9,'center',true);if(a.step===2)a.tag('total charge = 0',80,86,C.fld,6.4);if(a.step===3)a.tag('✗ failed Rutherford test',80,86,C.pos,6);
+}});
+/* T06 Rutherford */
+R(I(6),{fig:'Figure 9.9 – Section 9.6',dur:42,caps:[
+[0,'Alpha particles are fired at a thin gold foil.','ஆல்ஃபா துகள்கள் மெல்லிய தங்கத் தகட்டில் செலுத்தப்படுகின்றன.'],
+[9,'Most pass straight through: the atom is mostly empty space.','பெரும்பாலானவை நேராகச் செல்லும்: அணு பெரும்பாலும் வெற்றிடம்.'],
+[18,'A few bend at large angles. Very few (1 in 8000) bounce back.','சில பெரிய கோணத்தில் வளையும்; மிகச் சில (8000 இல் 1) திரும்பும்.'],
+[28,'So all positive charge and mass sit in a tiny nucleus; electrons orbit around it.','எனவே நேர் மின்னூட்டம், நிறை அனைத்தும் சிறு அணுக்கருவில்; எலக்ட்ரான்கள் சுற்றும்.']],
+draw:function(a){
+  a.rect(60,12,6,66,'rgba(230,190,60,0.45)','#c99a2a',0.7);a.text('gold foil',63,84,C.ink,4.8,'center',true);a.rect(6,40,20,10,'#ddd','#888',0.7);a.text('α source',16,56,C.ink,4.6,'center',true);
+  var tr=[[45,45],[35,45,0],[50,45]];var cols=C.fld;var i;
+  [[40,0],[44,0],[48,0]].forEach(function(p,k){if(a.step>=0){var f=(a.t*0.25+k/3)%1;a.circ(26+f*110,p[0]+ (k-1)*6*0,1.8,C.fld);}});
+  if(a.step>=2){var f=(a.t*0.25)%1;var x=a.lerp(26,63,Math.min(1,f*2.0)),y=45;if(f<0.5){a.circ(x,43,1.8,C.org)}else{var q=(f-0.5)*2;a.circ(63+q*70,43-q*30,1.8,C.org)}var g=(a.t*0.2+0.3)%1;if(g<0.5)a.circ(a.lerp(26,63,g*2),47,1.8,C.pos);else{var q2=(g-0.5)*2;a.circ(63-q2*40,47+q2*14,1.8,C.pos)}}
+  if(a.step>=3){a.circ(110,45,0.1,C.pos);a.circ(110,45,3,C.pos);a.c.save();a.c.setLineDash([2,2]);a.circ(110,45,22,null,C.neg,0.6);a.c.restore();a.circ(110+22*cos(a.t*2),45+22*sin(a.t*2),2,C.neg);a.text('nucleus',110,80,C.pos,5.4,'center',true)}
+}});
+/* T07 Bohr */
+R(I(7),{fig:'Figure 9.12 – Section 9.7',dur:46,caps:[
+[0,'Bohr: electrons move only in certain circular orbits (n = 1, 2, 3 …) without losing energy.','போர்: எலக்ட்ரான்கள் குறிப்பிட்ட வட்டப் பாதைகளில் (n = 1, 2, 3…) ஆற்றல் இழக்காமல் சுற்றும்.'],
+[10,'Angular momentum is quantised: m v r = n h / 2π.','கோண உந்தம் குவாண்டம்: mvr = nh/2π.'],
+[19,'Jumping down from an outer orbit to an inner one, the electron emits a photon: hν = E₂ − E₁.','வெளிப்பாதையிலிருந்து உள்பாதைக்குத் தாவ, ஃபோட்டான் உமிழும்: hν = E₂ − E₁.'],
+[29,'Absorbing a photon of exactly that energy lifts it back up.','அதே ஆற்றல் ஃபோட்டானை உட்கவர்ந்து மேல்பாதைக்குச் செல்லும்.'],
+[38,'Radius rₙ = 0.529 n² Å.   Energy Eₙ = −13.6 / n² eV','ஆரம் rₙ = 0.529 n² Å. ஆற்றல் Eₙ = −13.6 / n² eV']],
+draw:function(a){
+  var cx=62,cy=45;a.circ(cx,cy,3,C.pos);var n,s=a.step;[1,2,3].forEach(function(n){a.circ(cx,cy,n*n*3.2+4,null,'#c9bcd8',0.7)});
+  var jump=s===2?a.p(19,24):s===3?1-a.p(29,34):0;var rn=s<=1?(Math.floor(a.t/3)%3+1):s===2?(a.t<22?3:2):s===3?2:2;var rA=rn*rn*3.2+4;var rr=s===2?a.lerp(3*3*3.2+4,2*2*3.2+4,Math.min(1,jump*1.5)):s===3?a.lerp(2*2*3.2+4,3*3*3.2+4,Math.min(1,(a.t-29)/4)):rA;if(s===2&&a.t<19)rr=3*3*3.2+4;if(s>=4)rr=2*2*3.2+4;
+  a.circ(cx+rr*cos(a.t*(s>=4?1.5:2)),cy+rr*sin(a.t*(s>=4?1.5:2)),2.4,C.neg);
+  if(s===2&&a.t>21){var f=(a.t-21)/3;a.arrow(cx+25,cy-6,cx+25+(f*40),cy-6-f*20,'#8b00ff',1.2,3);a.text('hν',cx+60,cy-26,'#8b00ff',6.5,'center',true)}
+  if(s===3&&a.t<33){var f=(a.t-29)/4;a.arrow(cx+60-f*30,cy-24+f*14,cx+30,cy-10,'#8b00ff',1.2,3);a.text('hν',cx+62,cy-26,'#8b00ff',6.5,'center',true)}
+  var ex=[[-13.6,'n=1'],[-3.4,'n=2'],[-1.5,'n=3']];ax(a,128,80,0,0);[[-13.6,'n=1',72],[-3.4,'n=2',40],[-1.51,'n=3',30]].forEach(function(e){a.line(116,e[2],150,e[2],C.ink,0.8);a.text(e[1],112,e[2],C.ink,4.8,'right',true);a.text(String(e[0]),150,e[2]-3,C.grey,4.4,'right')});
+  if(s===4)a.tag('rₙ = 0.529 n² Å',60,86,C.fld,6);if(s===1)a.tag('m v r = n h/2π',60,86,C.fld,6.4);
+}});
+/* T08 atomic spectra */
+R(I(8),{fig:'Figure 9.14 – Section 9.8',dur:42,caps:[
+[0,'Hydrogen emits only certain wavelengths: line spectrum.','ஹைட்ரஜன் குறிப்பிட்ட அலைநீளங்களை மட்டும் உமிழும்: கோட்டு நிறமாலை.'],
+[9,'Lyman series: jumps down to n = 1 (ultraviolet).','லைமன் தொடர்: n = 1 க்குத் தாவல் (புற ஊதா).'],
+[17,'Balmer series: jumps down to n = 2 (visible light).','பால்மர் தொடர்: n = 2 க்குத் தாவல் (கண்ணுறு ஒளி).'],
+[25,'Paschen series: to n = 3 (infrared). Brackett, Pfund: also infrared.','பாஷன் தொடர்: n = 3 க்கு (அகச்சிவப்பு). பிராக்கெட், ஃபண்ட்: அகச்சிவப்பு.'],
+[33,'1/λ = R (1/n₁² − 1/n₂²)','1/λ = R (1/n₁² − 1/n₂²)']],
+draw:function(a){
+  var lv=[[1,74],[2,56],[3,46],[4,40],[5,36],[6,33]];lv.forEach(function(l){a.line(14,l[1],56,l[1],C.ink,0.8);a.text('n='+l[0],10,l[1],C.ink,4.4,'right',true)});
+  var s=a.step,ser=s===1?1:s===2?2:s===3?3:0;var cols={1:'#8b00ff',2:'#e03a3a',3:'#c0392b'};
+  [1,2,3].forEach(function(n1){if(ser&&ser!==n1&&s<4)return;var m;for(m=n1+1;m<=6;m++){var x=22+ (m-n1)*6+ n1*0;a.arrow(x+8*n1,lv[m-1][1],x+8*n1,lv[n1-1][1],cols[n1]||'#888',0.8,2.2)}});
+  ax(a,70,84,84,0,'λ','');var i;var lines=s===1?[[0.12,0.2,0.25,0.28]]:s===2?[[0.45,0.34,0.31,0.3]]:[[0.9,0.78,0.72,0.7]];
+  var segs={1:[[0.1,'#8b00ff'],[0.12,'#8b00ff'],[0.14,'#8b00ff'],[0.15,'#8b00ff']],2:[[0.55,'#e03a3a'],[0.46,'#00a0c0'],[0.41,'#3a4ae0'],[0.39,'#6a2ae0']],3:[[0.9,'#b0301a'],[0.8,'#b0301a'],[0.75,'#b0301a'],[0.72,'#b0301a']]};
+  a.rect(70,60,84,16,'#111',null);var sel=segs[ser||2];(s===0?segs[2]:sel).forEach(function(l){a.rect(70+l[0]*84,60,1.2,16,l[1],null)});
+  a.text(['','Lyman (UV)','Balmer (visible)','Paschen (IR)','Brackett · Pfund (IR)'][s]||'',112,54,C.fld,5.6,'center',true);if(s===4)a.tag('1/λ = R(1/n₁² − 1/n₂²)',112,86,C.fld,5.4);
+}});
+/* T09 composition of nucleus */
+R(I(9),{fig:'Section 9.9',dur:30,caps:[
+[0,'The nucleus has protons (+) and neutrons (no charge). Both are nucleons.','அணுக்கருவில் புரோட்டான் (+), நியூட்ரான் (0). இரண்டும் நியூக்ளியான்கள்.'],
+[8,'Atomic number Z = number of protons.','அணுவெண் Z = புரோட்டான் எண்ணிக்கை.'],
+[16,'Mass number A = protons + neutrons.','நிறை எண் A = புரோட்டான் + நியூட்ரான்.'],
+[22,'Neutrons N = A − Z. Written ᴬ_Z X.','நியூட்ரான் N = A − Z. ᴬ_Z X என எழுதுவோம்.']],
+draw:function(a){
+  nuc(a,50,45,6,6,16,a.t);a.text('+',20,20,C.pos,6,'center',true);a.text('proton',20,26,C.pos,5,'center',true);a.circ(92,20,3,C.pos);a.text('proton +1',110,20,C.pos,5.4,'left',true);a.circ(92,32,3,'#8a98a6');a.text('neutron 0',110,32,C.ink,5.4,'left',true);
+  if(a.step>=1)a.text('Z = 6',110,50,C.pos,6.6,'left',true);if(a.step>=2)a.text('A = 12',110,60,C.fld,6.6,'left',true);if(a.step===3){a.text('N = A − Z = 6',110,70,C.org,6.6,'left',true);a.tag('¹²₆C',50,86,C.fld,8)}
+}});
+/* T10 isotopes etc */
+R(I(10),{fig:'Section 9.10',dur:34,caps:[
+[0,'Isotopes: same Z (protons), different N and A. Example: ¹H, ²H, ³H.','ஐசோடோப்: Z ஒன்று; N, A வேறு. எ.கா. ¹H, ²H, ³H.'],
+[10,'Isobars: same A, different Z. Example: ¹⁴C and ¹⁴N.','ஐசோபார்: A ஒன்று; Z வேறு. எ.கா. ¹⁴C, ¹⁴N.'],
+[20,'Isotones: same N, different Z. Example: ¹⁴C and ¹⁵N.','ஐசோடோன்: N ஒன்று; Z வேறு. எ.கா. ¹⁴C, ¹⁵N.'],
+[28,'Remember: iso-TOPE = same place (Z); iso-BAR = same mass; iso-TONE = same neutrons.','நினைவு: ஐசோடோப் = Z; ஐசோபார் = A; ஐசோடோன் = N.']],
+draw:function(a){
+  var s=a.step;function nx(x,y,p,n,l){nuc(a,x,y,p,n,9,a.t);a.text(l,x,y+16,C.ink,5.4,'center',true)}
+  if(s===0||s===3){nx(30,40,1,0,'¹H');nx(80,40,1,1,'²H');nx(130,40,1,2,'³H');a.text('same Z = 1',80,76,C.pos,6,'center',true)}
+  if(s===1){nx(50,40,6,8,'¹⁴C  Z=6');nx(110,40,7,7,'¹⁴N  Z=7');a.text('same A = 14',80,76,C.fld,6,'center',true)}
+  if(s===2){nx(50,40,6,8,'¹⁴C  N=8');nx(110,40,7,8,'¹⁵N  N=8');a.text('same N = 8',80,76,C.org,6,'center',true)}
+}});
+/* T11 size density */
+R(I(11),{fig:'Section 9.11',dur:30,caps:[
+[0,'Nuclear radius R = R₀ A^(1/3), R₀ = 1.2 fm (1 fm = 10⁻¹⁵ m).','அணுக்கரு ஆரம் R = R₀ A^(1/3), R₀ = 1.2 fm (1 fm = 10⁻¹⁵ m).'],
+[9,'Volume ∝ A, so heavier nuclei are only slightly bigger.','கனஅளவு ∝ A; கனமானவை சிறிதே பெரியவை.'],
+[17,'Density is the same for all nuclei: about 2.3 × 10¹⁷ kg/m³.','அனைத்து அணுக்கருக்கும் அடர்த்தி ஒன்றே: ≈ 2.3 × 10¹⁷ kg/m³.'],
+[23,'A matchbox of nuclear matter would weigh about 100 million tonnes!','தீப்பெட்டி அளவு அணுக்கருப் பொருள் ≈ 10 கோடி டன்!']],
+draw:function(a){
+  var A=[4,27,64,208],i;var x=24;A.forEach(function(aa,i){var r=1.2*Math.pow(aa,1/3)*2.3;a.circ(26+i*38,45,r,'rgba(240,120,120,0.45)',C.pos,1);a.text('A='+aa,26+i*38,45+r+7,C.ink,4.8,'center',true)});
+  if(a.step>=2)a.text('ρ ≈ 2.3×10¹⁷ kg/m³',80,12,C.fld,6.6,'center',true);if(a.step===3)a.tag('1 match box ≈ 10⁸ tonne',80,86,C.fld,6.4);if(a.step===0)a.tag('R = R₀ A^(1/3)',80,86,C.fld,6.6);
+}});
+/* T12 mass defect */
+R(I(12),{fig:'Section 9.12',dur:34,caps:[
+[0,'Mass of nucleus is less than the sum of its separate protons and neutrons.','அணுக்கரு நிறை, தனித்தனி புரோட்டான், நியூட்ரான் நிறைகளின் கூட்டலை விடக் குறைவு.'],
+[9,'This missing mass is the mass defect Δm.','காணாமல் போன நிறை = நிறைக்குறைவு Δm.'],
+[18,'It became energy that holds the nucleus together: E = Δm c².','அது அணுக்கருவைப் பிணைக்கும் ஆற்றலாக மாறியது: E = Δm c².'],
+[26,'1 u = 931.5 MeV. Binding energy = Δm × 931.5 MeV.','1 u = 931.5 MeV. பிணைப்பாற்றல் = Δm × 931.5 MeV.']],
+draw:function(a){
+  nuc(a,30,40,2,2,10,a.t);a.text('separate nucleons',30,62,C.ink,4.8,'center',true);a.rect(18,70,24,4,'#6a9cc0',null);a.text('2 p + 2 n = 4.0319 u',30,82,C.ink,4.6,'center',true);
+  a.text('→',60,40,C.ink,9,'center',true);nuc(a,98,40,2,2,6,a.t);a.text('⁴He nucleus',98,62,C.ink,4.8,'center',true);a.rect(86,70,24,4,'#6a9cc0',null);a.text('4.0015 u',98,82,C.ink,4.6,'center',true);
+  if(a.step>=1){a.rect(112,70,8,4,C.pos,null);a.text('Δm',116,66,C.pos,5.4,'center',true);a.text('0.0304 u',132,76,C.pos,5.4,'center',true)}
+  if(a.step>=2){a.arrow(106,34,140,22,C.org,1.2,3.4);a.text('energy',140,16,C.org,6,'center',true);a.tag('E = Δm c²',116,50,C.fld,6.4)}
+  if(a.step===3)a.tag('28.3 MeV',116,86,C.fld,6);
+}});
+/* T13 BE curve */
+R(I(13),{fig:'Figure 9.15 – Section 9.13',dur:34,caps:[
+[0,'Plot binding energy per nucleon (BE/A) against mass number A.','ஒரு நியூக்ளியானுக்கான பிணைப்பாற்றல் (BE/A) – நிறை எண் A வரைபடம்.'],
+[9,'It rises quickly, peaks near iron (A ≈ 56, 8.8 MeV): most stable.','விரைவாக உயர்ந்து இரும்பு (A ≈ 56, 8.8 MeV) அருகே உச்சம்: மிக நிலையானது.'],
+[18,'Light nuclei: fusion moves them up the curve, releasing energy.','இலேசான கருக்கள்: இணைவு அவற்றை உயர்த்தி ஆற்றல் வெளிவிடும்.'],
+[26,'Heavy nuclei: fission moves them up too, releasing energy.','கனமான கருக்கள்: பிளவும் உயர்த்தி ஆற்றல் வெளிவிடும்.']],
+draw:function(a){
+  ax(a,22,76,126,56,'A','BE/A');var pts=[],i;for(i=0;i<=60;i++){var A=1+i*4;var y=A<4?1.1+A*0.6:A<20?2.8+ (7.5-2.8)*(1-Math.exp(-(A-4)/6))+(A===16?0.6:0):8.8-(A-56)*0.0095*(A>56?1:0)-(A<56?Math.pow((56-A)/56,2)*1.4:0);pts.push([22+A*0.5,76-Math.max(0,y)*5.2])}
+  var f=a.step===0?a.p(0,8):1;a.poly(pts.slice(0,Math.max(2,Math.floor(61*f))),null,C.fld,1.5,false);
+  if(a.step>=1){a.circ(22+56*0.5,76-8.8*5.2,2.4,C.org);a.text('Fe',22+56*0.5,76-8.8*5.2-6,C.org,5.6,'center',true)}
+  if(a.step===2){a.arrow(34,60,56,36,C.grn,1.1,3.2);a.text('fusion',38,30,C.grn,6,'center',true)}if(a.step===3){a.arrow(136,50,100,36,C.pos,1.1,3.2);a.text('fission',134,44,C.pos,6,'center',true)}
+}});
+/* T14 nuclear force */
+R(I(14),{fig:'Section 9.14',dur:32,caps:[
+[0,'Protons repel each other (Coulomb force). What holds the nucleus together?','புரோட்டான்கள் ஒன்றையொன்று விலக்கும் (கூலூம் விசை). அணுக்கருவைப் பிணைப்பது எது?'],
+[9,'The strong nuclear force: attractive, very strong, but very short range (~ 2 fm).','வலிய அணுக்கரு விசை: கவர்ச்சி, மிக வலிது, ஆனால் மிகக் குறுகிய தொலைவு (~2 fm).'],
+[18,'It acts between all nucleons, the same for p–p, n–n, p–n.','அனைத்து நியூக்ளியான்களுக்கும் இடையே; p–p, n–n, p–n ஒன்றே.'],
+[25,'Stable nuclei need enough neutrons: N ≈ Z for light, N > Z for heavy.','நிலையான கருக்களுக்குப் போதுமான நியூட்ரான்: இலேசானவை N ≈ Z; கனமானவை N > Z.']],
+draw:function(a){
+  var s=a.step;if(s<=2){var d=s===0?30:s===1?a.lerp(30,6,a.p(9,15)):6;a.circ(80-d,45,6,C.pos);a.circ(80+d,45,6,C.pos);a.text('+',80-d,45,'#fff',7,'center',true);a.text('+',80+d,45,'#fff',7,'center',true);
+    if(s===0){a.arrow(74-d*0+0,45,74-d*0-10,45,C.pos,1.2,3);a.arrow(86+d*0,45,96,45,C.pos,1.2,3);a.text('Coulomb repulsion',80,70,C.pos,6,'center',true)}else{a.text(d<12?'strong force ≫ repulsion':'attraction at ~2 fm',80,70,C.grn,6,'center',true)}}
+  else{ax(a,22,76,120,56,'Z','N');a.line(22,76,22+100,76-100*0.56,'#cfd8df',0.5,[2,2]);var pts=[],Z;for(Z=1;Z<=82;Z+=1){var N=Z*(1+0.0075*Z);pts.push([22+Z*1.5,76-N*0.42])}a.poly(pts,null,C.fld,1.6,false);a.text('N = Z',50,36,C.ink,5.2,'center');a.text('stable nuclei',112,32,C.fld,5.4,'center',true)}
+}});
+/* T15 alpha decay */
+R(I(15),{fig:'Section 9.15',dur:30,caps:[
+[0,'A heavy unstable nucleus (e.g. uranium-238).','கனமான நிலையற்ற அணுக்கரு (எ.கா. யுரேனியம்-238).'],
+[8,'It throws out an alpha particle: 2 protons + 2 neutrons (a helium nucleus).','ஆல்ஃபா துகளை வெளியேற்றும்: 2 புரோட்டான் + 2 நியூட்ரான் (ஹீலியம் கரு).'],
+[16,'Z decreases by 2, A decreases by 4.','Z இல் 2, A இல் 4 குறையும்.'],
+[22,'²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He','²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He']],
+draw:function(a){
+  var s=a.step;if(s===0)nuc(a,80,45,10,14,18,a.t);else{nuc(a,70-(s>=1?a.p(8,16)*10:0),45,s>=1?9:10,s>=1?13:14,17,a.t);var f=s===1?a.p(8,16):1;var ax1=80+ f*60;nuc(a,ax1,45-f*18,2,2,6,a.t);if(s>=1)a.text('α',ax1,45-f*18-10,C.org,6,'center',true)}
+  if(s>=2){a.text('Z: 92 → 90',50,80,C.pos,6,'center',true);a.text('A: 238 → 234',110,80,C.fld,6,'center',true)}if(s===3)a.tag('²³⁸U → ²³⁴Th + ⁴He',80,12,C.fld,6.4);
+}});
+/* T16 beta decay */
+R(I(16),{fig:'Section 9.16',dur:34,caps:[
+[0,'Inside the nucleus a neutron changes to a proton.','அணுக்கருவுள் நியூட்ரான் புரோட்டானாக மாறும்.'],
+[9,'It throws out an electron (β⁻ particle) and an antineutrino.','எலக்ட்ரான் (β⁻) மற்றும் எதிர் நியூட்ரினோவை வெளியேற்றும்.'],
+[18,'Z increases by 1; A stays the same.','Z ஒன்று கூடும்; A மாறாது.'],
+[25,'n → p + e⁻ + ν̄    ¹⁴₆C → ¹⁴₇N + e⁻ + ν̄','n → p + e⁻ + ν̄    ¹⁴₆C → ¹⁴₇N + e⁻ + ν̄']],
+draw:function(a){
+  var s=a.step;nuc(a,60,45,6,8,16,a.t);var f=s===0?0:s===1?a.p(9,17):1;
+  if(s===0){a.circ(60,45,5,'#8a98a6');a.text('n',60,45,'#fff',6,'center',true)}
+  if(s>=1){a.circ(60,45,5,C.pos);a.text('p',60,45,'#fff',6,'center',true);a.circ(60+f*60,45-f*14,2.6,C.neg);a.text('e⁻',60+f*60,45-f*14-6,C.neg,5.6,'center',true);a.circ(60+f*50,45+f*24,1.6,'#999');a.text('ν̄',60+f*50,45+f*24+6,'#777',5.4,'center',true)}
+  if(s>=2){a.text('Z: 6 → 7',110,70,C.pos,6.6,'center',true);a.text('A same',110,80,C.fld,6.2,'center',true)}if(s===3)a.tag('n → p + e⁻ + ν̄',60,86,C.fld,6.2);
+}});
+/* T17 gamma */
+R(I(17),{fig:'Section 9.17',dur:28,caps:[
+[0,'After α or β decay the nucleus may be excited (extra energy).','α அல்லது β சிதைவுக்குப் பின் அணுக்கரு கிளர்வு நிலையில் இருக்கும்.'],
+[8,'It drops to a lower level and releases a gamma ray (high-energy photon).','கீழ் நிலைக்கு வந்து காமா கதிர் (உயர் ஆற்றல் ஃபோட்டான்) வெளியிடும்.'],
+[16,'γ has no charge and no mass. Z and A do not change.','γ க்கு மின்னூட்டம், நிறை இல்லை. Z, A மாறாது.'],
+[22,'It is the most penetrating radiation.','இதுவே மிக ஊடுருவும் கதிர்வீச்சு.']],
+draw:function(a){
+  a.line(20,30,70,30,C.ink,1.6);a.line(20,70,70,70,C.ink,1.6);a.text('excited',45,24,C.ink,4.8,'center',true);a.text('ground',45,78,C.ink,4.8,'center',true);var s=a.step;var f=s<=0?0:a.p(8,14);
+  a.circ(45,s===0?30:s>=1&&a.t<10?30:70,3,C.pos);var y=a.t<10||s===0?30:70;a.circ(45,y,3,C.pos);a.arrow(45,50,45,32,'#0000',0,0);if(s>=1&&a.t>10){var g=Math.min(1,(a.t-10)/6);var x=80+g*70;var pts=[],j;for(j=0;j<=20;j++)pts.push([80+ (x-80)*j/20,50-4*sin(j*1.2+a.t*6)]);a.poly(pts,null,C.pos,1,false);a.text('γ',x,40,C.pos,6.5,'center',true)}
+  if(s>=2)a.text('ᴬ_Z X* → ᴬ_Z X + γ',80,86,C.fld,6.4,'center',true);if(s===3)a.text('penetrates lead!',120,70,C.org,5.6,'center',true);
+}});
+/* T18 decay law */
+R(I(18),{fig:'Section 9.18',dur:38,caps:[
+[0,'A sample has N₀ radioactive nuclei. Each decays at random.','மாதிரியில் N₀ கதிரியக்கக் கருக்கள்; ஒவ்வொன்றும் சீரற்று சிதையும்.'],
+[10,'The more nuclei there are, the more decay per second: rate ∝ N.','அதிகக் கருக்கள் → அதிக சிதைவு: வீதம் ∝ N.'],
+[19,'dN/dt = −λ N, where λ is the decay constant.','dN/dt = −λN; λ = சிதைவு மாறிலி.'],
+[28,'N = N₀ e^(−λt): exponential decay.','N = N₀ e^(−λt): படிக்குறிய சிதைவு.']],
+draw:function(a){
+  var i;var N=a.step<=1?Math.exp(-(a.t%30)*0.06):Math.exp(-(a.t%30)*0.07);for(i=0;i<40;i++){var x=14+(i%8)*10,y=16+Math.floor(i/8)*10;var alive=(i*0.025)<N;a.circ(x,y,3,alive?C.pos:'#d0d7de')}
+  ax(a,100,76,50,56,'t','N');var pts=[];for(i=0;i<=40;i++){var t=i/40*30;pts.push([100+i*1.25,76-52*Math.exp(-t*0.07)])}var n=Math.floor(41*Math.min(1,(a.t%30)/30));a.poly(pts.slice(0,Math.max(2,n)),null,C.fld,1.5,false);
+  if(a.step===2)a.tag('dN/dt = −λN',80,86,C.fld,6.6);if(a.step===3)a.tag('N = N₀ e^(−λt)',80,86,C.fld,6.6);
+}});
+/* T19 half life */
+R(I(19),{fig:'Figure 9.20 – Section 9.19',dur:38,caps:[
+[0,'Half-life T½: time for half of the nuclei to decay.','அரை ஆயுள் T½: பாதிக் கருக்கள் சிதைய ஆகும் நேரம்.'],
+[9,'After 1 half-life: ½ N₀ remains.','1 அரை ஆயுள்: ½ N₀ மீதம்.'],
+[17,'After 2: ¼.  After 3: ⅛.','2 இல்: ¼.  3 இல்: ⅛.'],
+[26,'T½ = 0.693 / λ.  After n half-lives N = N₀ / 2ⁿ.','T½ = 0.693/λ. n அரை ஆயுளில் N = N₀/2ⁿ.']],
+draw:function(a){
+  ax(a,20,76,120,56,'t','N');var pts=[],i;for(i=0;i<=60;i++){var t=i/60*3;pts.push([20+i*2,76-52*Math.pow(0.5,t)])}a.poly(pts,null,C.fld,1.5,false);var n=a.step===0?0:a.step===1?1:a.step===2?3:3;var k;for(k=0;k<=n;k++){var x=20+k*40,y=76-52*Math.pow(0.5,k);a.line(x,76,x,y,C.org,0.6,[2,2]);a.line(20,y,x,y,C.org,0.6,[2,2]);a.circ(x,y,2,C.org);a.text(k===0?'N₀':k===1?'N₀/2':k===2?'N₀/4':'N₀/8',x+4,y-4,C.org,5,'left',true);if(k>0)a.text(k+'T½',x,82,C.ink,5,'center',true)}
+  if(a.step===3)a.tag('N = N₀ / 2ⁿ',110,20,C.fld,6.6);
+}});
+/* T20 carbon dating */
+R(I(20),{fig:'Section 9.20',dur:36,caps:[
+[0,'Living things take in carbon, including a little radioactive ¹⁴C from the air.','உயிரினங்கள் காற்றிலிருந்து சிறிது கதிரியக்க ¹⁴C உட்பட கார்பனை எடுக்கும்.'],
+[9,'The ¹⁴C fraction stays constant while alive.','உயிருடன் இருக்கும்வரை ¹⁴C விகிதம் மாறாது.'],
+[18,'After death no new ¹⁴C enters. The old ¹⁴C decays (T½ = 5730 years).','இறந்த பின் புதிய ¹⁴C இல்லை; இருப்பது சிதையும் (T½ = 5730 ஆண்டு).'],
+[27,'Measure the remaining ¹⁴C → find the age of bones, wood, fossils.','மீதமுள்ள ¹⁴C அளந்து எலும்பு, மரம், படிமங்களின் வயதைக் காணலாம்.']],
+draw:function(a){
+  var alive=a.step<2;a.circ(30,22,8,alive?'#4aa84a':'#8a7a5a');a.rect(28,28,4,26,alive?'#7a5a2a':'#6a5a3a',null);a.text(alive?'alive':'dead',30,64,C.ink,5.4,'center',true);var i,frac=alive?1:Math.max(0.15,1-(a.t-18)/12*0.8);for(i=0;i<20;i++){var on=i<20*frac;a.circ(80+(i%5)*10,26+Math.floor(i/5)*10,3,on?C.org:'#d0d7de')}a.text('¹⁴C atoms',100,12,C.ink,5.6,'center',true);
+  if(a.step>=2)a.text('t = 5730 y → ½',110,74,C.pos,5.6,'center',true);if(a.step===3)a.tag('age = (T½/0.693) ln(N₀/N)',80,87,C.fld,5.4);
+}});
+/* T21 neutrons discovery */
+R(I(21),{fig:'Figure 9.21 – Section 9.21',dur:36,caps:[
+[0,'Alpha particles from polonium hit beryllium.','பொலோனியத்தின் ஆல்ஃபா துகள்கள் பெரிலியத்தைத் தாக்கும்.'],
+[9,'A strange, highly penetrating, neutral radiation comes out.','விசித்திரமான, அதிக ஊடுருவும், நடுநிலைக் கதிர்வீச்சு வெளிவரும்.'],
+[18,'It knocks protons out of paraffin wax. Chadwick: it must be neutral particles with mass ≈ proton.','பாரஃபினிலிருந்து புரோட்டான்களை வெளியேற்றும். சாட்விக்: புரோட்டான் நிறை உள்ள நடுநிலைத் துகள் — நியூட்ரான்.'],
+[28,'⁴₂He + ⁹₄Be → ¹²₆C + ¹₀n','⁴₂He + ⁹₄Be → ¹²₆C + ¹₀n']],
+draw:function(a){
+  a.rect(6,38,16,12,'#ddd','#888',0.7);a.text('Po (α)',14,56,C.ink,4.8,'center',true);a.rect(44,36,10,16,'#8a98a6','#555',0.7);a.text('Be',49,58,C.ink,5,'center',true);var i;for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;a.circ(22+f*22,44,1.8,C.fld)}
+  if(a.step>=1){a.line(54,44,90,44,'#999',1,[2,2]);for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;a.circ(56+f*34,44,1.8,'#8a98a6')}a.text('n',72,38,C.ink,6,'center',true)}
+  if(a.step>=2){a.rect(90,30,10,28,'rgba(255,240,180,0.7)','#bba',0.7);a.text('paraffin',95,66,C.ink,4.8,'center',true);for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;a.circ(102+f*34,44-(i-1)*8*f,1.8,C.pos)}a.text('p',130,36,C.pos,6,'center',true)}
+  if(a.step===3)a.tag('He + Be → C + n',90,87,C.fld,6.4);
+}});
+/* T22 fission */
+R(I(22),{fig:'Figure 9.24 – Section 9.22',dur:36,caps:[
+[0,'A slow neutron hits uranium-235.','மெதுவான நியூட்ரான் யுரேனியம்-235 ஐத் தாக்கும்.'],
+[9,'The nucleus becomes unstable, wobbles and splits into two smaller nuclei (Ba and Kr).','அணுக்கரு நிலையற்று அதிர்ந்து இரு சிறு கருக்களாக (Ba, Kr) பிளக்கும்.'],
+[18,'2 or 3 new neutrons come out, and about 200 MeV of energy is released.','2–3 புதிய நியூட்ரான்கள்; ≈ 200 MeV ஆற்றல் வெளிவரும்.'],
+[26,'n + ²³⁵U → ¹⁴¹Ba + ⁹²Kr + 3n + energy','n + ²³⁵U → ¹⁴¹Ba + ⁹²Kr + 3n + ஆற்றல்']],
+draw:function(a){
+  var s=a.step;if(s===0){var f=Math.min(1,a.p(0,8));a.circ(14+f*46,45,2.2,'#8a98a6');nuc(a,80,45,8,10,12,a.t)}
+  if(s===1){var w=1+0.8*sin(a.t*8);a.c.save();a.c.translate(80,45);a.c.scale(1+0.3*Math.min(1,a.p(9,16)),1-0.1*Math.min(1,a.p(9,16)));nuc(a,0,0,8,10,12,a.t);a.c.restore()}
+  if(s>=2){var f=s===2?a.p(18,26):1;nuc(a,80-24*f,45-8*f,6,8,9,a.t);nuc(a,80+24*f,45+8*f,4,6,7,a.t);var i;for(i=0;i<3;i++){a.circ(80+ (i-1)*8+f*40*cos(i*2.1),45-f*26*sin(i*2.1+0.5),1.8,'#8a98a6')}a.text('¹⁴¹Ba',56,70,C.ink,5,'center',true);a.text('⁹²Kr',110,70,C.ink,5,'center',true);a.text('200 MeV',80,12,C.org,6.4,'center',true)}
+  if(s===3)a.tag('n + ²³⁵U → Ba + Kr + 3n',80,87,C.fld,6);
+}});
+/* T23 chain reaction & reactor */
+R(I(23),{fig:'Figures 9.25, 9.26 – Section 9.23',dur:44,caps:[
+[0,'Each fission gives 2–3 neutrons. They cause more fissions: a chain reaction.','ஒவ்வொரு பிளவும் 2–3 நியூட்ரான்கள்; அவை மேலும் பிளவுகள்: சங்கிலி வினை.'],
+[10,'Uncontrolled: atom bomb. Controlled: nuclear reactor.','கட்டுப்பாடற்றது: அணுகுண்டு. கட்டுப்படுத்தப்பட்டது: அணு உலை.'],
+[20,'Reactor: fuel rods, moderator (slows neutrons), control rods (absorb neutrons).','உலை: எரிபொருள் கோல்கள், தணிப்பான் (நியூட்ரானை மெதுவாக்கும்), கட்டுப்பாட்டுக் கோல் (உட்கவரும்).'],
+[30,'Coolant carries heat to make steam → turbine → electricity.','குளிர்விப்பான் வெப்பத்தைக் கடத்தி நீராவி → டர்பைன் → மின்சாரம்.']],
+draw:function(a){
+  var s=a.step;if(s<=1){var gen=Math.min(4,Math.floor((a.t%12)/2.2));var i,j;var lvl=[1,2,4,8,16];var xs=14;var y0=45;var g;for(g=0;g<=Math.min(gen,3);g++){var cnt=lvl[g];for(i=0;i<Math.min(cnt,8);i++){a.circ(20+g*34,45+(i-(Math.min(cnt,8)-1)/2)*9,3,g===gen?C.pos:'#8a98a6')}}a.text('chain reaction',80,84,C.ink,6,'center',true)}
+  else{a.rect(20,16,60,50,'#dde3e8','#7b8895',1);var i;for(i=0;i<4;i++){a.rect(28+i*14,22,5,38,'#c0392b',null)}a.rect(26,12,50,4,'#555',null);a.text('fuel',38,70,C.pos,4.6,'center',true);a.text('control rods',50,10,C.ink,4.6,'center',true);a.text('moderator',50,78,C.fld,4.6,'center',true);
+    if(s===3){a.line(80,40,110,40,C.org,1.8);a.circ(124,40,10,null,C.ink,0.8);a.c.save();a.c.translate(124,40);a.c.rotate(a.t*5);for(i=0;i<4;i++){a.c.rotate(PI/2);a.rect(0,-1,9,2,'#888',null)}a.c.restore();a.text('turbine',124,58,C.ink,4.8,'center',true);a.text('⚡',146,40,C.org,10,'center',true)}}
+}});
+/* T24 fusion */
+R(I(24),{fig:'Section 9.24',dur:34,caps:[
+[0,'Fusion: two light nuclei join to form a heavier one.','இணைவு: இரு இலேசான கருக்கள் இணைந்து கனமானதாகும்.'],
+[9,'Example: hydrogen isotopes ²H + ³H → ⁴He + n + 17.6 MeV.','எ.கா. ²H + ³H → ⁴He + n + 17.6 MeV.'],
+[18,'They repel (both +), so need very high temperature (10⁷–10⁸ K).','இரண்டும் + என்பதால் விலக்கும்; மிக அதிக வெப்பம் (10⁷–10⁸ K) தேவை.'],
+[26,'The Sun and stars make energy by fusion.','சூரியன், விண்மீன்கள் இணைவால் ஆற்றல் பெறும்.']],
+draw:function(a){
+  var s=a.step;if(s<=1){var f=s===0?a.p(0,8):Math.min(1,a.p(9,15));var d=a.lerp(46,0,Math.min(1,(a.t%12)/9));if(s===1)d=a.lerp(40,0,Math.min(1,(a.t-9)/6));if(s===1&&a.t>15)d=0;nuc(a,80-d,45,1,1,7,a.t);nuc(a,80+d,45,1,2,8,a.t);if(d<2&&s===1){nuc(a,70,40,2,2,8,a.t);a.circ(100,30,2.4,'#8a98a6');a.text('n',104,26,C.ink,5.6,'left',true);a.text('17.6 MeV',80,76,C.org,6.4,'center',true)}}
+  if(s===2){var i;for(i=0;i<10;i++){var x=20+ (i*37)%120+8*sin(a.t*6+i),y=20+ (i*23)%50+8*cos(a.t*7+i);a.circ(x,y,3,C.pos)}a.text('10⁷ – 10⁸ K',80,84,C.pos,7,'center',true)}
+  if(s===3){a.circ(80,45,22,'#ffb02e');a.circ(80,45,28,'rgba(255,160,40,0.3)');a.text('Sun',80,45,'#fff',8,'center',true);var i;for(i=0;i<8;i++){var an=i*PI/4+a.t;a.line(80+30*cos(an),45+30*sin(an),80+40*cos(an),45+40*sin(an),'#ffb02e',1.2)}}
+}});
+})();
+
 </script>
