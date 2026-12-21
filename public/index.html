@@ -21596,4 +21596,240 @@ draw:function(a){
 }});
 })();
 
+(function(){
+var R=TA.reg,I=function(n){return TA.id(11,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI;
+function box(a,x,y,w,h,lab,col,on){a.rect(x,y,w,h,on?'rgba(42,107,196,0.15)':'#f0f3f6',on?(col||C.fld):'#c9d2da',on?1.2:0.6,2);a.text(lab,x+w/2,y+h/2,on?(col||C.fld):C.grey,4.6,'center',true)}
+function tag(a,t,y){a.tag(t,80,y||87,C.fld,6)}
+/* T01 */
+R(I(1),{fig:'Section 11.1',dur:32,caps:[
+[0,'1 nanometre = 10⁻⁹ m: one billionth of a metre.','1 நானோமீட்டர் = 10⁻⁹ மீ: மீட்டரின் நூறுகோடியில் ஒரு பங்கு.'],
+[8,'A human hair is about 80,000 nm wide. A virus is about 100 nm.','மனித முடி ≈ 80,000 nm. வைரஸ் ≈ 100 nm.'],
+[17,'Nanoscience studies materials of size 1–100 nm.','நானோ அறிவியல்: 1–100 nm அளவுப் பொருள்களை ஆராயும்.'],
+[25,'Nanotechnology uses them to make useful products.','நானோ தொழில்நுட்பம்: அவற்றால் பயனுள்ள பொருள்கள் உருவாக்கல்.']],
+draw:function(a){
+  var items=[['hair',80000,26],['bacteria',2000,52],['virus',100,70],['atom',0.1,86]];var s=a.step;
+  if(s===0){a.line(30,45,130,45,C.ink,1.4);a.text('1 m',30,36,C.ink,6,'center',true);a.text('1 nm = 10⁻⁹ m',130,36,C.org,6,'center',true);a.circ(130,45,1.5,C.org)}
+  if(s>=1){items.forEach(function(it,i){var y=20+i*16;var w=Math.max(2,Math.log10(it[1]*10)*15);a.rect(50,y,w,8,i===0?'#9aa7b3':i===1?'#6a9cc0':i===2?C.org:C.pos,null,0);a.text(it[0],46,y+4,C.ink,5,'right',true);a.text(it[1]>=1000?(it[1]/1000+'k nm'):it[1]>=1?(it[1]+' nm'):'0.1 nm',54+w,y+4,C.ink,4.6,'left',true)})}
+  if(s>=2){a.rect(50+Math.log10(10)*15,14,Math.log10(1000)*15-Math.log10(10)*15,64,'rgba(224,137,43,0.15)',C.org,0.8);a.text('1 – 100 nm',72,84,C.org,6,'center',true)}if(s===3)tag(a,'nanoscience → nanotechnology',89);
+}});
+/* T02 */
+R(I(2),{fig:'Section 11.2',dur:36,caps:[
+[0,'Small size, large surface area: more atoms are on the surface.','சிறிய அளவு, அதிகப் பரப்பு: அதிக அணுக்கள் மேற்பரப்பில்.'],
+[9,'Colour changes with size (gold nanoparticles look red).','அளவுடன் நிறம் மாறும் (தங்க நானோ துகள் சிவப்பு).'],
+[18,'Melting point is lower and strength is higher.','உருகுநிலை குறைவு; வலிமை அதிகம்.'],
+[27,'Electrical, magnetic and chemical behaviour also change.','மின், காந்த, வேதியியல் பண்புகளும் மாறும்.']],
+draw:function(a){
+  var s=a.step;if(s===0){a.rect(14,24,40,40,'#9aa7b3','#556',1);a.text('1 big cube',34,72,C.ink,5,'center',true);var i,j;for(i=0;i<4;i++)for(j=0;j<4;j++)a.rect(82+i*17,24+j*10,14,8,'#9aa7b3','#556',0.6);a.text('many small cubes',112,72,C.ink,5,'center',true);a.text('same mass, more surface',80,86,C.org,6,'center',true)}
+  if(s===1){[['bulk gold','#e6c34a'],['50 nm','#b85a3c'],['20 nm','#a0243c'],['10 nm','#6a2c8c']].forEach(function(c,i){a.circ(24+i*37,40,12-i*2,c[1]);a.text(c[0],24+i*37,64,C.ink,5,'center',true)})}
+  if(s===2){a.text('Melting point',40,18,C.org,6,'center',true);a.rect(16,24,20,50,'#c9d2da',null);a.rect(42,40,20,34,C.pos,null);a.text('bulk',26,80,C.ink,5,'center',true);a.text('nano',52,80,C.ink,5,'center',true);a.text('Strength',116,18,C.fld,6,'center',true);a.rect(92,50,20,24,'#c9d2da',null);a.rect(118,24,20,50,C.grn,null);a.text('bulk',102,80,C.ink,5,'center',true);a.text('nano',128,80,C.ink,5,'center',true)}
+  if(s===3){['electrical','magnetic','chemical','optical'].forEach(function(t,i){a.rect(20+(i%2)*62,24+Math.floor(i/2)*28,56,20,'rgba(42,107,196,0.12)',C.fld,0.8,3);a.text(t,48+(i%2)*62,34+Math.floor(i/2)*28,C.fld,6,'center',true)})}
+}});
+/* T03 */
+R(I(3),{fig:'Section 11.3',dur:30,caps:[
+[0,'Nanotechnology links many subjects.','நானோ தொழில்நுட்பம் பல பாடங்களை இணைக்கிறது.'],
+[8,'Physics and chemistry: new materials and properties.','இயற்பியல், வேதியியல்: புதிய பொருள்கள், பண்புகள்.'],
+[16,'Biology and medicine: drug delivery, sensors.','உயிரியல், மருத்துவம்: மருந்து எடுத்துச்செல்லல், உணரிகள்.'],
+[23,'Engineering and electronics: tiny chips, machines.','பொறியியல், மின்னணுவியல்: நுண் சில்லுகள், இயந்திரங்கள்.']],
+draw:function(a){
+  var P=[['Physics',80,16],['Chemistry',32,40],['Biology',128,40],['Engineering',44,72],['Medicine',116,72]];P.forEach(function(p,i){var on=a.step===0||(a.step===1&&i<2)||(a.step===2&&(i===2||i===4))||(a.step===3&&(i===3||i===0));a.circ(p[1],p[2],11,on?'rgba(42,107,196,0.18)':'#f0f3f6',on?C.fld:'#c9d2da',on?1.4:0.6);a.text(p[0],p[1],p[2],on?C.fld:C.grey,4.4,'center',true);a.line(p[1],p[2]+11*0,80,46,on?C.org:'#e3e8ec',0.6)});a.circ(80,46,9,C.org);a.text('Nano',80,46,'#fff',5.6,'center',true);
+}});
+/* T04 */
+R(I(4),{fig:'Section 11.4',dur:32,caps:[
+[0,'Nature already uses nanostructures.','இயற்கை ஏற்கனவே நானோ அமைப்புகளைப் பயன்படுத்துகிறது.'],
+[8,'Lotus leaf: tiny bumps repel water; dirt rolls off (self-cleaning).','தாமரை இலை: நுண் புடைப்புகள் நீரை விலக்கும்; அழுக்கு உருண்டோடும்.'],
+[17,'Gecko foot: millions of nano-hairs grip walls.','பல்லிக் கால்: கோடிக்கணக்கான நானோ முடிகள் சுவரைப் பற்றும்.'],
+[25,'Butterfly wing colour comes from nano structures, not pigment.','வண்ணத்துப்பூச்சி இறக்கை நிறம் நானோ அமைப்பால், நிறமியால் அல்ல.']],
+draw:function(a){
+  var s=a.step;if(s===1){a.poly([[30,60],[50,50],[70,60],[90,50],[110,60],[130,50],[130,70],[30,70]],'#7ac28a',null);var i;for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;a.circ(40+i*30,10+f*38,3,'#6ab0e8');}a.text('water rolls off, dirt too',80,82,C.fld,5.6,'center',true)}
+  if(s===2){a.rect(30,56,100,6,'#8a7a64',null);var i;for(i=0;i<20;i++)a.line(36+i*5,56,36+i*5,46-i%3,'#b8a888',0.5);a.rect(40,30,80,16,'#9bbf6a','#6a8a3a',0.8,3);a.text('gecko foot',80,38,C.ink,5.6,'center',true);a.text('nano-hairs',80,70,C.org,5.6,'center',true)}
+  if(s===3){a.poly([[80,45],[40,20],[24,45],[40,72]],'#3a7be0','#245',0.8);a.poly([[80,45],[120,20],[136,45],[120,72]],'#3a7be0','#245',0.8);var i;for(i=0;i<5;i++){a.line(30+i*6,45,30+i*6,50,'#b0d0ff',0.5)}a.text('structural colour',80,84,C.fld,5.6,'center',true)}
+  if(s===0){a.text('🪷  🦎  🦋',80,44,C.ink,16,'center')}
+}});
+/* T05 */
+R(I(5),{fig:'Section 11.5',dur:32,caps:[
+[0,'Ancient: Roman Lycurgus cup and Damascus steel used nano gold and carbon tubes.','பண்டைய: ரோம் லைகர்கஸ் கோப்பை, டமாஸ்கஸ் எஃகு நானோ தங்கம், கார்பன் குழாய் பயன்படுத்தின.'],
+[8,'1959: Richard Feynman, "There\'s plenty of room at the bottom".','1959: ரிச்சர்ட் ஃபெயின்மன், "அடியில் நிறைய இடம் உள்ளது".'],
+[17,'1981: Scanning tunnelling microscope. 1985: C₆₀ fullerene. 1991: carbon nanotubes.','1981: ஸ்கேனிங் டன்னலிங் நுண்ணோக்கி. 1985: C₆₀. 1991: கார்பன் நானோ குழாய்.'],
+[25,'Today: used in electronics, medicine, energy.','இன்று: மின்னணு, மருத்துவம், ஆற்றலில் பயன்.']],
+draw:function(a){
+  a.line(14,50,146,50,C.ink,1);var ev=[[20,'~4th c.',0],[56,'1959',1],[88,'1981-91',2],[130,'today',3]];ev.forEach(function(e,i){var on=a.step>=e[2];a.circ(e[0],50,on?3.4:2,on?C.org:'#c9d2da');a.text(e[1],e[0],62,on?C.ink:C.grey,5.2,'center',true)});
+  var lab=['Lycurgus cup','Feynman','STM · C₆₀ · CNT','chips · medicine'];a.text(lab[a.step],ev[a.step][0],38,C.fld,5.6,'center',true);
+}});
+/* T06 */
+R(I(6),{fig:'Section 11.6',dur:34,caps:[
+[0,'Two ways to make nanomaterials.','நானோ பொருள் உருவாக்க இரு வழிகள்.'],
+[9,'Top-down: break a big piece into nano size (ball milling).','மேலிருந்து கீழ்: பெரிய துண்டை நானோ அளவுக்குச் சிதைத்தல் (பந்து அரைத்தல்).'],
+[18,'Bottom-up: build atom by atom (chemical vapour deposition, sol-gel).','கீழிருந்து மேல்: அணு அணுவாகக் கட்டுதல் (CVD, சோல்-ஜெல்).'],
+[26,'Tools: electron microscope (SEM/TEM) and STM to see and move atoms.','கருவிகள்: SEM/TEM, STM மூலம் அணுக்களைக் காணலாம், நகர்த்தலாம்.']],
+draw:function(a){
+  var s=a.step,i;if(s===1){a.rect(20,30,40,32,'#9aa7b3','#556',1);var f=a.p(9,17);a.text('→',80,46,C.org,10,'center',true);for(i=0;i<12;i++)a.circ(100+(i%4)*10,36+Math.floor(i/4)*10,Math.max(1,3-2*f)*1.2,'#9aa7b3');a.text('big → nano',80,76,C.fld,6,'center',true)}
+  if(s===2){for(i=0;i<20;i++){var f=a.p(18,25);var tx=100+(i%5)*8,ty=28+Math.floor(i/5)*8;var sx=20+(i*37)%50,sy=24+(i*53)%44;a.circ(sx+(tx-sx)*f,sy+(ty-sy)*f,1.8,C.org)}a.text('atoms → structure',80,76,C.fld,6,'center',true)}
+  if(s===3){a.rect(60,24,40,40,'#333','#111',1,3);a.circ(80,44,8,'#888');a.text('SEM · TEM · STM',80,78,C.fld,6,'center',true)}
+  if(s===0){a.text('top-down',40,40,C.fld,8,'center',true);a.text('bottom-up',120,40,C.org,8,'center',true);a.text('↓',40,54,C.fld,9,'center');a.text('↑',120,54,C.org,9,'center')}
+}});
+/* T07 */
+R(I(7),{fig:'Section 11.7',dur:34,caps:[
+[0,'Medicine: nanoparticles carry drugs straight to cancer cells.','மருத்துவம்: நானோ துகள்கள் மருந்தைப் புற்றுச் செல்லுக்கு நேரடியாகக் கொண்டுசெல்லும்.'],
+[9,'Electronics: smaller, faster chips and screens.','மின்னணு: சிறிய, வேகமான சில்லுகள், திரைகள்.'],
+[18,'Energy: better solar cells and batteries.','ஆற்றல்: சிறந்த சூரிய மின்கலம், மின்கலன்.'],
+[26,'Water, textiles, cosmetics: filters, stain-free clothes, sunscreen (ZnO, TiO₂).','நீர், துணி, அழகுசாதனம்: வடிகட்டி, கறைபடாத துணி, சன்ஸ்கிரீன் (ZnO, TiO₂).']],
+draw:function(a){
+  var s=a.step,i;if(s===0){a.circ(100,45,16,'#f0c0c0','#c44',1);a.text('cancer cell',100,68,C.pos,5,'center',true);for(i=0;i<4;i++){var f=(a.t*0.2+i*0.25)%1;a.circ(30+f*54,45+ (i-1.5)*4*(1-f),2.6,C.org)}a.text('drug nanoparticles',50,28,C.org,5.4,'center',true)}
+  if(s===1){a.rect(36,30,50,30,'#333','#111',1,3);for(i=0;i<9;i++)a.rect(40+(i%3)*14,34+Math.floor(i/3)*9,10,6,'#5ad',null);a.rect(98,34,30,22,'#223','#111',1,2);a.text('chip',61,66,C.ink,5,'center',true);a.text('screen',113,66,C.ink,5,'center',true)}
+  if(s===2){a.circ(30,18,7,'#ffc247');for(i=0;i<3;i++)a.line(34+i*3,22,50+i*8,38,'#f0b030',0.8);a.rect(44,38,60,14,'#2a4d8c','#123',1);a.rect(112,32,16,26,'#2ac04a','#173',1);a.text('solar / battery',80,72,C.fld,6,'center',true)}
+  if(s===3){['water filter','clothes','sunscreen','paint'].forEach(function(t,i){a.rect(14+(i%2)*70,22+Math.floor(i/2)*28,64,22,'rgba(42,107,196,0.12)',C.fld,0.8,3);a.text(t,46+(i%2)*70,33+Math.floor(i/2)*28,C.fld,5.6,'center',true)})}
+}});
+/* T08 */
+R(I(8),{fig:'Section 11.8',dur:32,caps:[
+[0,'Nanoparticles are so small they can enter the body through lungs, skin or food.','நானோ துகள்கள் மிகச் சிறியவை; நுரையீரல், தோல், உணவு வழியாக உடலுக்குள் செல்லலாம்.'],
+[9,'They can pass into blood and reach organs, even the brain.','இரத்தத்தில் கலந்து உறுப்புகள், மூளை வரை செல்லலாம்.'],
+[18,'Possible harm: lung damage, toxicity, harm to environment and water life.','சாத்தியத் தீங்கு: நுரையீரல் பாதிப்பு, நச்சுத்தன்மை, சுற்றுச்சூழல், நீர்வாழ் உயிர் பாதிப்பு.'],
+[26,'So we need safe rules and careful use.','எனவே பாதுகாப்பு விதிகளும் கவனமான பயன்பாடும் தேவை.']],
+draw:function(a){
+  var s=a.step,i;a.circ(80,46,18,'#f4d6c4','#b07a5a',1);a.text('body',80,46,C.ink,5.4,'center',true);var ent=[[20,20],[20,70],[140,46]];
+  ent.forEach(function(e,i){var f=s===0?a.p(0,8):1;var x=e[0]+(80-e[0])*0.62*f,y=e[1]+(46-e[1])*0.62*f;a.circ(x,y,2.4,C.pos)});a.text('lungs',20,14,C.ink,5,'center',true);a.text('skin',20,80,C.ink,5,'center',true);a.text('food',140,38,C.ink,5,'center',true);
+  if(s>=1){for(i=0;i<4;i++){var f=(a.t*0.3+i/4)%1;a.circ(80+ (i-1.5)*8*f,46+ (f*10),1.6,C.pos)}}if(s===2){a.text('⚠',80,18,C.pos,10,'center')}if(s===3)tag(a,'safe rules · careful use',88);
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(11,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI;
+function tag(a,t,y){a.tag(t,80,y||87,C.fld,6)}
+function bot(a,x,y,s,col){s=s||1;a.rect(x-8*s,y-6*s,16*s,14*s,col||'#9aa7b3','#556',0.8,2);a.rect(x-5*s,y-14*s,10*s,8*s,col||'#9aa7b3','#556',0.8,2);a.circ(x-2*s,y-10*s,1.2*s,'#fff');a.circ(x+2*s,y-10*s,1.2*s,'#fff');a.line(x,y-14*s,x,y-18*s,'#556',0.8);a.circ(x,y-19*s,1.2*s,C.pos);a.line(x-8*s,y-3*s,x-13*s,y+4*s,'#556',1.2);a.line(x+8*s,y-3*s,x+13*s,y+4*s,'#556',1.2)}
+/* T09 */
+R(I(9),{fig:'Section 11.9',dur:30,caps:[
+[0,'A robot is a machine that does tasks automatically.','ரோபோ என்பது தானாகப் பணிகளைச் செய்யும் இயந்திரம்.'],
+[8,'It senses (sensors), thinks (computer) and acts (motors).','உணரும் (உணரிகள்), சிந்திக்கும் (கணினி), செயல்படும் (மோட்டார்).'],
+[16,'Robotics = design, building and use of robots.','ரோபோடிக்ஸ் = ரோபோ வடிவமைப்பு, உருவாக்கம், பயன்பாடு.'],
+[23,'Robots help where work is dangerous, hard or repetitive.','ஆபத்தான, கடினமான, திரும்பத்திரும்ப வரும் வேலைகளில் ரோபோ உதவும்.']],
+draw:function(a){
+  var s=a.step;bot(a,80,48,1.5+0*s);if(s>=1){[['sense',24,30],['think',80,12],['act',136,30]].forEach(function(b,i){a.text(b[0],b[1],b[2],[C.fld,C.org,C.grn][i],6.4,'center',true)});a.arrow(34,34,62,44,C.fld,0.8,2.5);a.arrow(88,18,86,28,C.org,0.8,2.5);a.arrow(100,44,124,34,C.grn,0.8,2.5)}if(s===3)tag(a,'dangerous · hard · repetitive',88);
+}});
+/* T10 */
+R(I(10),{fig:'Section 11.10',dur:36,caps:[
+[0,'Sensors: eyes and ears of the robot (camera, touch, distance).','உணரிகள்: ரோபோவின் கண், காது (கேமரா, தொடு, தூரம்).'],
+[9,'Controller: the brain (computer, microprocessor).','கட்டுப்படுத்தி: மூளை (கணினி, நுண்செயலி).'],
+[18,'Actuators: muscles (motors) move the parts.','இயக்கிகள்: தசை (மோட்டார்) உறுப்புகளை நகர்த்தும்.'],
+[26,'Power supply (battery) and end effector (gripper, tool).','மின்சாரம் (மின்கலன்), முனைக் கருவி (பிடி, கருவி).']],
+draw:function(a){
+  var s=a.step;bot(a,80,52,1.6);var hl=function(on,x,y,t,c){if(on){a.circ(x,y,7,'rgba(224,137,43,0.2)',C.org,1.2);a.text(t,x,y+11,c||C.org,5.4,'center',true)}};
+  hl(s===0,80,38,'sensors',C.fld);hl(s===1,80,25,'controller',C.org);hl(s===2,64,52,'actuators',C.grn);hl(s===2,96,52,'',C.grn);hl(s===3,56,72,'gripper',C.pos);hl(s===3,104,52,'battery',C.pos);
+}});
+/* T11 */
+R(I(11),{fig:'Section 11.11',dur:36,caps:[
+[0,'Industrial robot arm: welding, painting, assembly in factories.','தொழிற்சாலை ரோபோ கை: வெல்டிங், வண்ணம், பொருத்துதல்.'],
+[9,'Mobile robot: moves on wheels or legs (rovers, delivery).','நகரும் ரோபோ: சக்கரம்/கால் (ரோவர், டெலிவரி).'],
+[18,'Humanoid: looks and moves like a human.','மனித வடிவ ரோபோ: மனிதன் போல் தோற்றம், இயக்கம்.'],
+[26,'Others: drones (flying), underwater, medical robots.','மற்றவை: ட்ரோன் (பறக்கும்), நீர்மூழ்கி, மருத்துவ ரோபோ.']],
+draw:function(a){
+  var s=a.step;if(s===0){var th=sin(a.t*1.5)*0.4;a.rect(50,70,30,8,'#556',null);a.line(65,70,65-10*cos(th+1),70-24*sin(th+1.2),'#e0892b',4);var ex=65-10*cos(th+1),ey=70-24*sin(th+1.2);a.line(ex,ey,ex+26*cos(th-0.5),ey-6-18*sin(th+0.6),'#2a6bc4',3.4);a.circ(ex,ey,3,'#333');a.text('industrial arm',100,70,C.ink,5.4,'left',true)}
+  if(s===1){var x=40+((a.t*8)%70);a.rect(x,50,34,12,'#2a6bc4','#123',1,3);a.circ(x+7,64,5,'#333');a.circ(x+27,64,5,'#333');a.rect(x+10,42,14,8,'#9aa7b3','#556',0.8);a.text('rover',80,82,C.ink,5.6,'center',true)}
+  if(s===2){bot(a,80,52,2);a.text('humanoid',80,84,C.ink,5.6,'center',true)}
+  if(s===3){var y=28+3*sin(a.t*3);a.circ(40,y,3,'#556');a.line(30,y-3,50,y+3,'#556',0.8);a.line(30,y+3,50,y-3,'#556',0.8);a.text('drone',40,44,C.ink,5,'center',true);a.rect(70,52,28,10,'#2a6bc4','#123',0.8,4);a.text('underwater',84,70,C.ink,5,'center',true);a.circ(128,46,10,'rgba(196,60,60,0.2)',C.pos,0.8);a.text('medical',128,64,C.ink,5,'center',true)}
+}});
+/* T12 */
+R(I(12),{fig:'Section 11.12',dur:34,caps:[
+[0,'Industry: robots assemble cars faster and more exactly.','தொழில்: கார் பொருத்துதல் வேகமாக, துல்லியமாக.'],
+[9,'Space and sea: Chandrayaan rover, Mars rovers, underwater robots.','விண்வெளி, கடல்: சந்திரயான் ரோவர், செவ்வாய் ரோவர், நீர்மூழ்கி.'],
+[18,'Home and farm: vacuum cleaners, harvesting, spraying.','வீடு, விவசாயம்: தூசி உறிஞ்சி, அறுவடை, தெளிப்பு.'],
+[26,'Medicine and rescue: surgery, entering dangerous places.','மருத்துவம், மீட்பு: அறுவை, ஆபத்தான இடங்களுக்குள் செல்லல்.']],
+draw:function(a){
+  var L=[['🏭','car assembly'],['🚀','space · sea'],['🌾','home · farm'],['🏥','surgery · rescue']];a.text(L[a.step][0],80,40,C.ink,22,'center');a.text(L[a.step][1],80,70,C.fld,7,'center',true);var i;for(i=0;i<4;i++)a.circ(60+i*14,86,i===a.step?3:1.6,i===a.step?C.org:'#c9d2da');
+}});
+/* T13 */
+R(I(13),{fig:'Section 11.13',dur:34,caps:[
+[0,'Physics gives medicine its tools.','இயற்பியல் மருத்துவத்துக்குக் கருவிகள் தருகிறது.'],
+[8,'X-ray and CT: see inside the body using X-rays.','X-கதிர், CT: X-கதிரால் உடலுக்குள் பார்த்தல்.'],
+[16,'MRI and ultrasound: magnetic field/radio waves and sound waves make images.','MRI, அல்ட்ராசவுண்ட்: காந்தப்புலம்/ரேடியோ அலை, ஒலி அலை படமாக்கும்.'],
+[24,'Laser, radiotherapy and ECG treat and monitor the body.','லேசர், கதிர்வீச்சு சிகிச்சை, ECG: சிகிச்சை, கண்காணிப்பு.']],
+draw:function(a){
+  var s=a.step;if(s===0){a.text('Physics',40,45,C.fld,8,'center',true);a.text('→',80,45,C.org,10,'center',true);a.text('Medicine',122,45,C.grn,8,'center',true)}
+  if(s===1){a.circ(30,45,5,C.org);var i;for(i=0;i<4;i++)a.line(35,45+(i-1.5)*3,100,45+(i-1.5)*8,'rgba(224,137,43,0.5)',0.6);a.rect(70,28,12,34,'#f4d6c4','#b07a5a',1,3);a.rect(104,26,20,38,'#222','#000',0.5);a.text('X-ray film',114,72,C.ink,4.8,'center',true);a.text('source',30,56,C.ink,4.8,'center',true)}
+  if(s===2){a.circ(40,45,18,null,C.fld,2);a.circ(40,45,8,'#f4d6c4');a.text('MRI',40,70,C.fld,5.6,'center',true);var f=(a.t*0.4)%1;a.arrow(100,28,100,28+0*f,C.org,0,0);var i;for(i=0;i<3;i++)a.circ(104+((a.t*10+i*14)%40),36+i*6,0,0);a.line(100,38,140,38,C.org,0.8,[2,2]);a.text('ultrasound',120,30,C.org,5.4,'center',true);var j;for(j=0;j<3;j++)a.circ(104+((a.t*14+j*12)%32),50,2,C.org);a.circ(136,50,6,'#f4d6c4','#b07a5a',0.8)}
+  if(s===3){a.text('laser',32,30,C.pos,6.4,'center',true);a.text('radiotherapy',80,30,C.org,6.4,'center',true);a.text('ECG',128,30,C.grn,6.4,'center',true);var i,pts=[];for(i=0;i<40;i++){var x=108+i*0.9;var k=i%20;var y=60-(k===8?-3:k===9?-16:k===10?10:k>=14&&k<=16?-4:0);pts.push([x,y])}a.poly(pts,null,C.grn,1.2,false);a.circ(32,58,3,C.pos)}
+}});
+/* T14 */
+R(I(14),{fig:'Section 11.14',dur:30,caps:[
+[0,'VR: a headset shows a 3D computer world; sensors track head movement.','VR: தலைக்கவசம் 3D கணினி உலகைக் காட்டும்; உணரிகள் தலை அசைவைப் பின்தொடரும்.'],
+[8,'Training: students practise surgery in VR without risk.','பயிற்சி: மாணவர் ஆபத்தின்றி VR இல் அறுவை பழகுவர்.'],
+[16,'Therapy: VR helps in pain relief, phobia and rehabilitation.','சிகிச்சை: வலி நீக்கம், பயம், மறுவாழ்வில் VR உதவும்.'],
+[23,'Planning: doctors "walk through" a 3D model of the organ before surgery.','திட்டமிடல்: அறுவைக்கு முன் உறுப்பின் 3D மாதிரியில் மருத்துவர் "நடந்து" பார்ப்பார்.']],
+draw:function(a){
+  var s=a.step;a.rect(52,30,56,26,'#333','#111',1,6);a.circ(68,43,6,'#6ab0e8');a.circ(92,43,6,'#6ab0e8');a.line(52,40,40,36,'#555',2);a.line(108,40,120,36,'#555',2);
+  var lab=['3D world','surgery practice','pain · phobia','3D organ model'][s];a.text(lab,80,70,C.fld,6.6,'center',true);if(s>=1){var i;for(i=0;i<3;i++)a.circ(80+ (i-1)*8+3*sin(a.t*2+i),18,2,C.org)}
+}});
+/* T15 */
+R(I(15),{fig:'Section 11.15',dur:34,caps:[
+[0,'Scan the patient (CT or MRI) to get a 3D digital model.','நோயாளியை ஸ்கேன் (CT/MRI) செய்து 3D மாதிரி பெறுதல்.'],
+[9,'The printer builds the part layer by layer from plastic, metal or living cells.','அச்சுப்பொறி பிளாஸ்டிக், உலோகம், உயிர்ச்செல் மூலம் அடுக்கடுக்காகப் பாகத்தை உருவாக்கும்.'],
+[18,'Result: custom implants, prosthetics, models of organs.','விளைவு: தனிப்பயன் உள்வைப்பு, செயற்கை உறுப்பு, உறுப்பு மாதிரி.'],
+[26,'Cheaper, fitted exactly to each patient.','மலிவு; ஒவ்வொருவருக்கும் சரியாகப் பொருந்தும்.']],
+draw:function(a){
+  var s=a.step;if(s===0){a.circ(40,45,18,null,C.fld,2);a.circ(40,45,8,'#f4d6c4');a.text('→',80,45,C.org,10,'center',true);a.poly([[100,60],[110,30],[130,30],[140,60]],null,C.org,1,true);a.text('3D model',120,70,C.ink,5.4,'center',true)}
+  if(s>=1){a.rect(40,70,80,4,'#556',null);var n=s===1?Math.floor(a.p(9,17)*10):10;var i;for(i=0;i<n;i++)a.rect(64,66-i*3,32,3,i%2?'#e0892b':'#f0a050',null);var hx=60+ ((a.t*30)%40);if(s===1){a.rect(hx,66-n*3-6,10,6,'#2a6bc4',null);a.line(30,66-n*3-6,130,66-n*3-6,'#9aa7b3',0.6)}}
+  if(s>=2)a.text('implant',80,18,C.grn,6.4,'center',true);if(s===3)tag(a,'cheap · exact fit',88);
+}});
+/* T16 */
+R(I(16),{fig:'Section 11.16',dur:34,caps:[
+[0,'Robotic surgery: the surgeon sits at a console and controls robot arms.','ரோபோ அறுவை: அறுவை மருத்துவர் கன்சோலில் அமர்ந்து ரோபோ கைகளை இயக்குவார்.'],
+[9,'Arms hold tiny tools and a 3D camera through small cuts.','கைகள் சிறு கருவிகள், 3D கேமராவைச் சிறு துளையுள் பிடிக்கும்.'],
+[18,'Hand tremor is filtered; movements become very precise.','கை நடுக்கம் வடிகட்டப்படும்; அசைவு மிகத் துல்லியம்.'],
+[26,'Benefits: small cuts, less pain, fast recovery. Da Vinci system.','நன்மை: சிறு வெட்டு, குறைவலி, விரைவு குணம். டா வின்சி அமைப்பு.']],
+draw:function(a){
+  var s=a.step;a.rect(14,50,34,18,'#556','#223',1,3);a.circ(26,44,5,'#f4d6c4');a.text('surgeon',31,76,C.ink,5,'center',true);a.line(48,56,84,40,C.fld,1,[2,2]);var i;for(i=0;i<2;i++){var th=0.2*sin(a.t*2+i);a.line(100+i*18,14,100+i*18-4,38,'#9aa7b3',3);a.line(100+i*18-4,38,92+i*18+8*th,52,'#6a7a8a',2.4)}a.rect(78,60,64,14,'#f4d6c4','#b07a5a',1,3);
+  if(s===1)a.text('3D camera + tools',112,10,C.org,5.4,'center',true);if(s===2)a.text('tremor filtered ✓',112,10,C.grn,5.6,'center',true);if(s===3)tag(a,'small cuts · fast recovery',88);
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(11,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI;
+function tag(a,t,y){a.tag(t,80,y||87,C.fld,6)}
+/* T17 */
+R(I(17),{fig:'Section 11.17',dur:36,caps:[
+[0,'Particle physics studies the smallest building blocks of matter.','துகள் இயற்பியல்: பொருளின் மிகச் சிறிய கட்டுமானக் கூறுகளை ஆராயும்.'],
+[9,'Atom → nucleus → proton/neutron → quarks.','அணு → கரு → புரோட்டான்/நியூட்ரான் → குவார்க்.'],
+[18,'Quarks and leptons (electron, neutrino) are fundamental particles.','குவார்க், லெப்டான் (எலக்ட்ரான், நியூட்ரினோ) அடிப்படைத் துகள்கள்.'],
+[26,'Particles are studied by smashing them in accelerators (LHC) and detecting what comes out. Higgs boson found 2012.','முடுக்கிகளில் (LHC) மோதவைத்துக் கண்டறிவர். ஹிக்ஸ் போசான் 2012 இல்.']],
+draw:function(a){
+  var s=a.step;if(s<=1){var lv=s===0?0:Math.floor(a.p(9,17)*3.99);var R_=[34,20,10,4];var lab=['atom','nucleus','proton','quark'];var cols=['#cfe3f7','#f4c8a0','#e08a8a','#c44'];var i;for(i=0;i<=Math.max(lv,0);i++)a.circ(80,45,R_[i],cols[i],'#445',0.6);if(s===1){a.text(lab[lv],80,86,C.fld,6.4,'center',true)}else a.text('atom',80,86,C.fld,6.4,'center',true)}
+  if(s===2){['u','d','e','ν'].forEach(function(t,i){a.circ(30+i*34,45,10,i<2?'#e08a8a':'#8ab0e0','#445',0.8);a.text(t,30+i*34,45,'#fff',7,'center',true)});a.text('quarks',47,66,C.pos,5.4,'center',true);a.text('leptons',115,66,C.fld,5.4,'center',true)}
+  if(s===3){a.circ(80,45,28,null,'#c9d2da',1);var f=(a.t*0.5)%1;a.circ(80+28*cos(f*2*PI),45+28*sin(f*2*PI),2.6,C.org);a.circ(80+28*cos(f*2*PI+PI),45+28*sin(f*2*PI+PI),2.6,C.fld);if(f>0.46&&f<0.54)a.circ(80,45,9,'rgba(224,60,60,0.5)');a.text('LHC',80,86,C.ink,6,'center',true)}
+}});
+/* T18 */
+R(I(18),{fig:'Section 11.18',dur:38,caps:[
+[0,'Cosmology studies the origin, structure and future of the universe.','பிரபஞ்சத்தின் தோற்றம், அமைப்பு, எதிர்காலத்தை அண்டவியல் ஆராயும்.'],
+[9,'Big Bang: about 13.8 billion years ago, a hot dense point began to expand.','பெருவெடிப்பு: ≈ 13.8 பில்லியன் ஆண்டுகளுக்கு முன் சூடான அடர் புள்ளி விரியத் தொடங்கியது.'],
+[19,'Galaxies move away from each other: the universe is expanding (Hubble).','விண்மீன் திரள்கள் விலகுகின்றன: பிரபஞ்சம் விரிகிறது (ஹப்பிள்).'],
+[28,'Dark matter and dark energy make up about 95 % of the universe.','கரும்பொருள், கருப்பு ஆற்றல் ≈ 95 % பிரபஞ்சம்.']],
+draw:function(a){
+  var s=a.step,i;if(s===0){for(i=0;i<30;i++){var x=(i*53)%150+5,y=(i*37)%80+5;a.circ(x,y,0.9,'#556')}a.text('universe',80,46,C.fld,8,'center',true)}
+  if(s===1){var f=Math.min(1,a.p(9,18));a.circ(80,45,2+f*36,'rgba(224,137,43,'+(0.9-0.6*f)+')');a.text('Big Bang',80,86,C.org,6.4,'center',true)}
+  if(s===2){var k=1+0.5*sin(a.t*0.8)+0.3;var gs=[[-1,-0.5],[0,0.7],[1,0],[-0.5,0.9],[0.6,-0.8],[-1.2,0.5]];gs.forEach(function(g){a.circ(80+g[0]*28*k,45+g[1]*22*k,2.4,'#b8a8e8','#557',0.5)});a.text('galaxies move apart',80,86,C.fld,6,'center',true)}
+  if(s===3){[['normal 5%',5,C.org],['dark matter 27%',27,'#6a6aa8'],['dark energy 68%',68,'#333']].forEach(function(p,k){a.rect(54,20+k*20,p[1]*0.9,10,p[2],null);a.text(p[0],50,25+k*20,C.ink,5,'right',true)})}
+}});
+/* T19 */
+R(I(19),{fig:'Section 11.19',dur:36,caps:[
+[0,'A massive star runs out of fuel at the end of its life.','பெரிய விண்மீன் வாழ்வின் முடிவில் எரிபொருள் தீரும்.'],
+[9,'It collapses under its own gravity into a tiny, very dense point.','சொந்த ஈர்ப்பால் சுருங்கி மிகச் சிறிய அடர்புள்ளி ஆகும்.'],
+[18,'Black hole: gravity so strong that even light cannot escape.','கருந்துளை: ஈர்ப்பு மிக வலிது; ஒளியும் தப்ப முடியாது.'],
+[27,'Event horizon is the boundary; Schwarzschild radius R_s = 2GM / c².','நிகழ்வு எல்லை: எல்லைக்கோடு; R_s = 2GM/c².']],
+draw:function(a){
+  var s=a.step;if(s===0)a.circ(80,45,26,'#ffcf55','#e09020',1);if(s===1){var f=a.p(9,17);a.circ(80,45,26-22*f,'#ffcf55','#e09020',1)}
+  if(s>=2){a.circ(80,45,26,null,'#7a5ac8',0.9);a.circ(80,45,14,'#000');var i;for(i=0;i<3;i++){var f=(a.t*0.2+i/3)%1;a.circ(110-f*30,20+f*22,1.6,'#ffcf55')}a.circ(130,28,0,0)}
+  if(s===3){a.tag('R_s = 2GM / c²',80,87,C.fld,6.4);a.text('event horizon',80,14,'#7a5ac8',5.6,'center',true)}
+}});
+/* T20 */
+R(I(20),{fig:'Section 11.20',dur:34,caps:[
+[0,'LIGO: gravitational waves from colliding black holes were detected in 2015.','LIGO: மோதும் கருந்துளைகளின் ஈர்ப்பலைகள் 2015 இல் கண்டறியப்பட்டன.'],
+[9,'Exoplanets: thousands of planets around other stars found.','புறக்கோள்கள்: பிற விண்மீன்களைச் சுற்றும் ஆயிரக்கணக்கான கோள்கள்.'],
+[18,'Quantum computers use qubits (0 and 1 together).','குவாண்டம் கணினி: க்யூபிட் (0, 1 இரண்டும் ஒரே நேரத்தில்).'],
+[26,'Superconductors, graphene and fusion energy are active research.','மீக்கடத்தி, கிராஃபீன், இணைவு ஆற்றல்: தொடரும் ஆராய்ச்சி.']],
+draw:function(a){
+  var s=a.step,i;if(s===0){var p=[];for(i=0;i<=120;i++){var x=20+i;var A=Math.exp(-Math.abs(i-60)/30)*10*(i>40?1:0.3);p.push([x,45+A*sin(i*0.5-a.t*4)])}a.poly(p,null,C.fld,1.4,false);a.circ(50,24,4,'#222');a.circ(66,24,4,'#222');a.text('2 black holes merge',80,80,C.ink,5.6,'center',true)}
+  if(s===1){a.circ(40,45,10,'#ffcf55');a.circ(40+26*cos(a.t),45+8*sin(a.t),3,'#3a7be0');a.circ(110,45,8,'#ffa855');a.circ(110+22*cos(a.t*1.4),45+7*sin(a.t*1.4),2.6,'#4a9');a.text('exoplanets',80,80,C.ink,5.6,'center',true)}
+  if(s===2){['0','1','0+1'].forEach(function(t,i){a.circ(40+i*40,45,13,i===2?'rgba(224,137,43,0.3)':'rgba(42,107,196,0.2)',i===2?C.org:C.fld,1.2);a.text(t,40+i*40,45,C.ink,8,'center',true)});a.text('qubit',120,70,C.org,6,'center',true)}
+  if(s===3){['superconductor','graphene','fusion'].forEach(function(t,i){a.rect(14+i*48,30,44,22,'rgba(42,107,196,0.12)',C.fld,0.8,3);a.text(t,36+i*48,41,C.fld,4.6,'center',true)})}
+}});
+})();
+
 </script>
