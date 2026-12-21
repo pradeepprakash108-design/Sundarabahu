@@ -7269,7 +7269,7 @@ var G={
   }
 };
 /* ---------- registry ---------- */
-window.VL={reg:function(n,f){ENG[n]=f},G:G,L:L,topics:TOP,map:MAP,status:status,_open:null};
+window.VL={ENG:ENG,reg:function(n,f){ENG[n]=f},G:G,L:L,topics:TOP,map:MAP,status:status,_open:null};
 /* ---------- navigation ---------- */
 var navEl,uSel,cSel,stage,opticsHost,legend,trackerEl,langBtn,labs=[];
 function lab(tag,cls,en,ta){var n=el(tag,cls,en);labs.push([n,en,ta]);return n}
@@ -17118,5 +17118,252 @@ ready.then(renderSaved);
   };
   var ar0=G.arrow;
   G.arrow=function(c,x1,y1,x2,y2,col,w,dash){return ar0(c,x1,y1,x2,y2,col,w||3.2,dash)};
+})();
+</script>
+<script>
+/* Visual Learning: clearer, PhET-style drawings for Van de Graaff, Cyclotron, Nuclear reactor, Thomson's e/m experiment */
+(function(){
+  if(!window.VL||!VL.H||!VL.G||!VL.ENG)return;
+  var H=VL.H,G=VL.G,PI=Math.PI;
+  var C={ink:'#17364d',mut:'#58728a',blue:'#2f7bff',red:'#e5484d',org:'#f08c00',grn:'#10a37f',yel:'#f2b400',pur:'#7a5cff'};
+  function nm(c,f){var o=c._noMap;c._noMap=1;try{f()}finally{c._noMap=o}}
+  function T(c,s,x,y,col,sz,al,b){nm(c,function(){G.txt(c,s,x,y,col||C.ink,sz||12,al||'center',b)})}
+  function TB(c,s,x,y,col,sz,al,b){nm(c,function(){c.font=(b?'700 ':'')+Math.max(11.5,(sz||12)*1.12)+'px system-ui,-apple-system,Segoe UI,Noto Sans Tamil,sans-serif';var tw=c.measureText(s).width,x0=al==='left'?x:al==='right'?x-tw:x-tw/2;c.fillStyle='rgba(228,242,251,.92)';c.fillRect(x0-3,y-9,tw+6,18)});T(c,s,x,y,col,sz,al,b)}
+  function WT(c,s,x,y,col,sz,b,maxw,lh){var words=String(s).split(' '),lines=[],cur='',fs=Math.max(11.5,(sz||12)*1.12);lh=lh||fs*1.3;
+    nm(c,function(){c.font=(b?'700 ':'')+fs+'px system-ui,-apple-system,Segoe UI,Noto Sans Tamil,sans-serif';words.forEach(function(w0){var t=cur?cur+' '+w0:w0;if(cur&&c.measureText(t).width>maxw){lines.push(cur);cur=w0}else cur=t});if(cur)lines.push(cur)});
+    lines.forEach(function(l,i){T(c,l,x,y+i*lh,col,sz,'center',b)});return y+lines.length*lh}
+  function lead(c,x1,y1,x2,y2,s,al){
+    nm(c,function(){c.strokeStyle='#7f93a5';c.lineWidth=1.4;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();c.fillStyle='#7f93a5';c.beginPath();c.arc(x1,y1,2.8,0,7);c.fill()});
+    T(c,s,x2+(al==='right'?-4:4),y2,C.ink,11,al||'left',true)}
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+  function tri(u){return Math.abs(((u%2)+2)%2-1)}
+  function sup(n){var m={'-':'\u207B','0':'\u2070','1':'\u00B9','2':'\u00B2','3':'\u00B3','4':'\u2074','5':'\u2075','6':'\u2076','7':'\u2077','8':'\u2078','9':'\u2079'};return String(n).split('').map(function(ch){return m[ch]||ch}).join('')}
+  function ex(v,u){if(!isFinite(v)||v===0)return '0 '+u;var e=Math.floor(Math.log10(Math.abs(v))),mt=v/Math.pow(10,e);return mt.toFixed(2)+'\u00D710'+sup(e)+' '+u}
+  function asp(d,n,wd){Object.defineProperty(d,'aspect',{configurable:true,get:function(){return window.innerWidth<640?n:wd}})}
+  function over(eng,preset,fn){
+    var prev=VL.ENG[eng];if(!prev)return;
+    VL.ENG[eng]=function(p,x){var d=prev(p,x);if(p===preset)fn(d);return d};
+  }
+  function plus(c,x,y,r,col){
+    nm(c,function(){c.fillStyle=col||C.red;c.beginPath();c.arc(x,y,r,0,7);c.fill();c.strokeStyle='#fff';c.lineWidth=Math.max(1.2,r*0.28);c.beginPath();c.moveTo(x-r*0.5,y);c.lineTo(x+r*0.5,y);c.moveTo(x,y-r*0.5);c.lineTo(x,y+r*0.5);c.stroke()})}
+  function metal(c,x,y,r){var g=c.createRadialGradient(x-r*0.35,y-r*0.4,r*0.1,x,y,r);g.addColorStop(0,'#ffffff');g.addColorStop(0.45,'#cfd9e2');g.addColorStop(1,'#8497a7');return g}
+
+  /* ---------------- Van de Graaff ---------------- */
+  over('es2','vdg',function(d){
+    asp(d,1.25,0.9);
+    d.anim=function(S,dt){var m=d.calc(S);S.bt=(S.bt||0)+dt;if(S.t>=m.tf*1.05){S.hold=(S.hold||0)+dt;if(S.hold>2.6){S.t=0;S.hold=0}}else S.t=Math.min(m.tf*1.05,S.t+dt*m.tf/6);return true};
+    d.reset=function(S){S.t=0;S.bt=0;S.hold=0};
+    d.draw=function(c,w,h,S){
+      var m=d.calc(S),k=clamp(m.Q/m.Qmax,0,1),cx=w*0.46,Rd=Math.min(h*0.15,w*0.17)*(0.55+0.45*(S.R-5)/35),cy=h*0.04+Rd,pw=Math.max(Rd*0.55,20),yb=h*0.46,rr=Math.max(6,pw*0.3),t=S.bt||0,i;
+      var yt=cy+Rd*0.2,ybot=yb-rr*2.4;
+      nm(c,function(){
+        /* earth line and base */
+        c.fillStyle='#e8eef3';c.fillRect(cx-pw*1.9,yb,pw*3.8,h*0.045);c.strokeStyle='#8fa3b4';c.lineWidth=2;c.strokeRect(cx-pw*1.9,yb,pw*3.8,h*0.045);
+        /* dome: hollow shell */
+        c.fillStyle='#f3f9fd';c.beginPath();c.arc(cx,cy,Rd,0,7);c.fill();
+        c.strokeStyle=metal(c,cx,cy,Rd);c.lineWidth=Math.max(6,Rd*0.09);c.beginPath();c.arc(cx,cy,Rd,0,7);c.stroke();
+        /* column */
+        var g=c.createLinearGradient(cx-pw,0,cx+pw,0);g.addColorStop(0,'#d3dde6');g.addColorStop(0.5,'#f7fafc');g.addColorStop(1,'#bccad6');
+        c.fillStyle=g;c.fillRect(cx-pw,cy+Rd*0.42,pw*2,yb-cy-Rd*0.42);c.strokeStyle='#8fa3b4';c.lineWidth=2;c.strokeRect(cx-pw,cy+Rd*0.42,pw*2,yb-cy-Rd*0.42);
+        /* belt */
+        c.strokeStyle='#33424f';c.lineWidth=3;c.beginPath();c.moveTo(cx-rr,yt);c.lineTo(cx-rr,ybot);c.moveTo(cx+rr,yt);c.lineTo(cx+rr,ybot);c.stroke();
+        c.fillStyle='#b9c4ce';c.strokeStyle='#33424f';c.lineWidth=2.4;c.beginPath();c.arc(cx,yt,rr,0,7);c.fill();c.stroke();c.beginPath();c.arc(cx,ybot,rr,0,7);c.fill();c.stroke();
+        /* motor */
+        c.fillStyle='#fff';c.strokeStyle='#33424f';c.beginPath();c.arc(cx-pw*1.15,yb+h*0.022,h*0.024,0,7);c.fill();c.stroke();
+        /* spray comb (right, bottom) */
+        c.strokeStyle='#d17a00';c.lineWidth=2;c.beginPath();c.moveTo(cx+pw*1.5,ybot-rr*1.2);c.lineTo(cx+rr+rr*0.8,ybot-rr*1.2);c.stroke();
+        for(i=-1;i<=1;i++){c.beginPath();c.moveTo(cx+rr+rr*0.8,ybot-rr*1.2+i*rr*0.9);c.lineTo(cx+rr+2,ybot-rr*1.2+i*rr*0.9);c.stroke()}
+        c.fillStyle='#fff3d6';c.strokeStyle='#d17a00';c.fillRect(cx+pw*1.5,ybot-rr*1.2-9,pw*0.9,18);c.strokeRect(cx+pw*1.5,ybot-rr*1.2-9,pw*0.9,18);
+        /* collecting comb (inside dome) */
+        c.strokeStyle='#17806b';c.lineWidth=2;c.beginPath();for(i=-1;i<=1;i++){c.moveTo(cx+rr+rr*1.4,yt+i*rr*0.9);c.lineTo(cx+rr+3,yt+i*rr*0.9)}c.moveTo(cx+rr+rr*1.4,yt-rr*0.9);c.lineTo(cx+rr+rr*1.4,yt+rr*0.9);c.moveTo(cx+rr+rr*1.4,yt);c.lineTo(cx+Rd*0.78,yt-Rd*0.42);c.stroke();
+      });
+      T(c,'+HV',cx+pw*1.95,ybot-rr*1.2,C.org,11,'center',true);T(c,'M',cx-pw*1.15,yb+h*0.022,C.ink,11,'center',true);
+      /* charges on belt (right side goes up) */
+      var ph=(t*0.7)%1;for(i=0;i<5;i++){var f=((i+ph)%5)/5,yy=ybot-f*(ybot-yt);plus(c,cx+rr,yy,rr*0.62)}
+      /* arrow on belt */
+      nm(c,function(){c.strokeStyle='#33424f';c.fillStyle='#33424f';c.lineWidth=2;c.beginPath();c.moveTo(cx+rr+pw*0.45,yb-h*0.1);c.lineTo(cx+rr+pw*0.45,yb-h*0.1-14);c.stroke();c.beginPath();c.moveTo(cx+rr+pw*0.45,yb-h*0.1-20);c.lineTo(cx+rr+pw*0.45-5,yb-h*0.1-12);c.lineTo(cx+rr+pw*0.45+5,yb-h*0.1-12);c.fill()});
+      /* charge on OUTER surface */
+      var n=Math.round(k*26);for(i=0;i<n;i++){var a=i/Math.max(1,n)*2*PI+0.3;plus(c,cx+Math.cos(a)*(Rd+1),cy+Math.sin(a)*(Rd+1),Math.max(5,Rd*0.085))}
+      T(c,'inside: E = 0',cx-Rd*0.5,cy-Rd*0.05,C.mut,10.5,'center',false);
+      /* labels */
+      lead(c,cx-Rd*0.92,cy-Rd*0.4,cx-Rd-8,cy-Rd*0.4,'hollow metal dome','right');
+      lead(c,cx-pw,(cy+Rd*0.42+yb)/2,cx-pw-12,(cy+Rd*0.42+yb)/2,'insulating column','right');
+      lead(c,cx-rr,(yt+ybot)/2,cx-pw-12,(yt+ybot)/2+h*0.07,'belt','right');
+      lead(c,cx+pw*1.5,ybot-rr*1.2+14,cx+pw*1.5,ybot+h*0.06,'spray comb','left');
+      lead(c,cx+rr+rr*1.4,yt+rr*1.2,cx+pw*1.0,yt+h*0.2,'collecting comb','left');
+      lead(c,cx-pw*1.15,yb+h*0.046,cx-pw*1.15-h*0.03,yb+h*0.075,'motor','right');
+      if(!m.full){T(c,'charge sits on',cx+Rd+10,cy-Rd*0.5,C.red,11,'left',true);T(c,'the OUTER surface',cx+Rd+10,cy-Rd*0.5+14,C.red,11,'left',true)}
+      /* spark */
+      if(m.full){
+        var tx=Math.min(w-22,cx+Rd+Math.max(60,w*0.13)),ty=cy+Rd*0.25,x1=cx+Rd,y1=cy,pts=[[x1,y1]];
+        for(i=1;i<8;i++){pts.push([x1+(tx-14-x1)*i/8,y1+(ty-y1)*i/8+Math.sin(t*41+i*5.3)*Math.min(14,Rd*0.2)])}pts.push([tx-14,ty]);
+        nm(c,function(){c.fillStyle=metal(c,tx,ty,14);c.beginPath();c.arc(tx,ty,14,0,7);c.fill();c.strokeStyle='#5f7284';c.lineWidth=2;c.stroke();c.beginPath();c.moveTo(tx,ty+14);c.lineTo(tx,yb);c.stroke();
+          [[10,'rgba(255,214,64,.35)'],[4,'#ffd43b'],[1.6,'#ffffff']].forEach(function(q){c.strokeStyle=q[1];c.lineWidth=q[0];c.lineJoin='round';c.beginPath();pts.forEach(function(p,j){j?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.stroke()})});
+        TB(c,'SPARK! air breaks down',Math.min(tx,w-6),ty+34,C.red,11.5,tx>w-90?'right':'center',true);TB(c,'earthed sphere',Math.min(tx,w-6),ty+52,C.mut,10.5,tx>w-90?'right':'center',false);
+      }
+      /* readouts */
+      var ry=yb+h*0.115;T(c,'V = '+G.si(m.V,'V')+'      Q = '+G.si(m.Q,'C'),w/2,ry,C.ink,13,'center',true);WT(c,'field at dome E = V/R = '+G.si(m.E,'V/m')+'  (air sparks at 3 MV/m)',w/2,ry+h*0.045,m.full?C.red:C.mut,11.5,false,w-16);
+      H.bot(c,w,h,0.64,{xmin:0,xmax:m.tf*1.05,ymin:0,ymax:m.Vmax*1.1,xlabel:'t (s)',ylabel:'V (V)',title:'V rises steadily, then the spark limits it',series:[{fn:function(tt){return Math.min(S.I*1e-6*tt,m.Qmax)/m.C}}],markers:[{x:S.t,y:m.V,col:'#FFD43B'}],yfmt:function(v){return G.si(v,'')},xfmt:function(v){return G.num(v,3)}});
+    };
+  });
+
+  /* ---------------- Cyclotron ---------------- */
+  over('mg2','cyc',function(d){
+    asp(d,1.25,0.88);
+    d.anim=function(S,dt){S.ph=(S.ph||0)+dt;return true};
+    d.draw=function(c,w,h,S){
+      var m=d.calc(S),cx=w*0.5,Rr=Math.min(w*0.31,h*0.26),cy=Rr+h*0.075,g=Rr*0.085,nv=Math.max(4,Math.min(m.turns,20)),s=((S.ph||0)*0.8)%nv,i,j;
+      function pos(q){var r=q<=0?0:Rr*0.92*Math.sqrt(q/nv),a=PI*q;return [cx+r*Math.sin(a),cy-r*Math.cos(a)]}
+      nm(c,function(){
+        var gr=c.createLinearGradient(0,cy-Rr,0,cy+Rr);gr.addColorStop(0,'#e3f2ff');gr.addColorStop(1,'#bcdcf7');
+        c.fillStyle=gr;c.strokeStyle='#2f7bff';c.lineWidth=3;
+        c.beginPath();c.arc(cx-g,cy,Rr,PI/2,PI*1.5);c.closePath();c.fill();c.stroke();
+        c.beginPath();c.arc(cx+g,cy,Rr,-PI/2,PI/2);c.closePath();c.fill();c.stroke();
+      });
+      /* magnetic field crosses */
+      var st=Math.max(20,Rr*0.2);for(i=-6;i<=6;i++)for(j=-6;j<=6;j++){var xx=cx+i*st,yy=cy+j*st;if(Math.hypot(xx-cx,yy-cy)<Rr-8&&Math.abs(xx-cx)>g+7)T(c,'\u00D7',xx,yy,'#7fa7d6',11,'center',false)}
+      T(c,'D\u2081',cx-Rr*0.62,cy-Rr*0.72,'#2f7bff',15,'center',true);T(c,'D\u2082',cx+Rr*0.62,cy-Rr*0.72,'#2f7bff',15,'center',true);
+      /* gap field */
+      var near=Math.abs(s-Math.round(s)),k0=Math.round(s),dir=(k0%2===0)?1:-1;
+      if(near<0.16)nm(c,function(){c.fillStyle='rgba(255,214,64,'+(0.45*(1-near/0.16))+')';c.fillRect(cx-g-3,cy-Rr,2*g+6,2*Rr)});
+      for(i=0;i<5;i++){var ay=cy+(i-2)*Rr*0.34;G.arrow(c,cx-dir*(g+5),ay,cx+dir*(g+5),ay,'#e8590c',2.6)}
+      T(c,'gap: E reverses every half-turn',cx,cy-Rr-14,C.org,11.5,'center',true);
+      /* path */
+      nm(c,function(){
+        c.lineJoin='round';c.setLineDash([4,5]);c.strokeStyle='rgba(240,140,0,.4)';c.lineWidth=2;c.beginPath();for(var q=0;q<=nv+0.001;q+=0.04){var p=pos(q);q===0?c.moveTo(p[0],p[1]):c.lineTo(p[0],p[1])}c.stroke();c.setLineDash([]);
+        c.strokeStyle='#f08c00';c.lineWidth=3.4;c.beginPath();for(var q2=0;q2<=s;q2+=0.04){var p2=pos(q2);q2===0?c.moveTo(p2[0],p2[1]):c.lineTo(p2[0],p2[1])}c.stroke();
+        var hp=pos(s),gg=c.createRadialGradient(hp[0],hp[1],1,hp[0],hp[1],14);gg.addColorStop(0,'rgba(255,214,64,.9)');gg.addColorStop(1,'rgba(255,214,64,0)');c.fillStyle=gg;c.beginPath();c.arc(hp[0],hp[1],14,0,7);c.fill()});
+      var hp2=pos(s);plus(c,hp2[0],hp2[1],6.5);
+      /* source / exit labels */
+      nm(c,function(){c.fillStyle=C.yel;c.beginPath();c.arc(cx,cy,3.5,0,7);c.fill()});
+      lead(c,cx,cy,cx-Rr-g-6,cy,'ion source','right');
+      G.arrow(c,cx+Rr+g-4,cy-Rr*0.32,cx+Rr+g+26,cy-Rr*0.32,'#7f93a5',2.6);T(c,'beam out',cx+Rr+g+8,cy-Rr*0.32-12,C.mut,10.5,'left',true);
+      /* AC supply */
+      var sy=cy+Rr+h*0.07;
+      nm(c,function(){c.strokeStyle='#33424f';c.lineWidth=2.2;var xl=cx-g-Rr*0.45,xr=cx+g+Rr*0.45,yl=cy+Math.sqrt(Rr*Rr-Rr*Rr*0.2025);c.beginPath();c.moveTo(xl,yl);c.lineTo(xl,sy);c.lineTo(cx-14,sy);c.moveTo(xr,yl);c.lineTo(xr,sy);c.lineTo(cx+14,sy);c.stroke();c.fillStyle='#fff';c.beginPath();c.arc(cx,sy,14,0,7);c.fill();c.stroke()});
+      T(c,'~',cx,sy,C.ink,17,'center',true);T(c,'AC supply, f = '+G.si(m.f,'Hz'),cx,sy+26,C.ink,12,'center',true);
+      /* readouts */
+      var ry=sy+h*0.095;
+      var y2=WT(c,'\u00D7 = uniform B into the page.  f = qB/2\u03C0m stays the same.  Path drawn with '+nv+' half-turns; the real machine makes '+m.turns+'.',w/2,ry,C.mut,10.5,false,w-20,13);
+      var bw=w*0.6,bx=w*0.2,by=y2-2,fr=clamp(s/nv,0,1);
+      nm(c,function(){c.fillStyle='#e1ebf3';c.fillRect(bx,by,bw,11);var gg=c.createLinearGradient(bx,0,bx+bw,0);gg.addColorStop(0,'#69db7c');gg.addColorStop(1,'#f08c00');c.fillStyle=gg;c.fillRect(bx,by,bw*fr,11);c.strokeStyle='#8fa3b4';c.lineWidth=1.4;c.strokeRect(bx,by,bw,11)});
+      WT(c,'ion energy grows every gap crossing: final K = '+G.num(m.eV/1e6,4)+' MeV,  v = '+G.si(m.vm,'m/s'),w/2,by+24,C.ink,11.5,true,w-16);
+    };
+  });
+
+  /* ---------------- Nuclear reactor / chain reaction ---------------- */
+  over('nu2','chain',function(d){
+    asp(d,1.3,0.98);
+    d.anim=function(S,dt){S.ph=(S.ph||0)+dt;return true};
+    d.reset=function(S){S.ph=0};
+    d.draw=function(c,w,h,S){
+      var m=d.calc(S),t=S.ph||0,wide=w>=700,i,act=Math.min(1.6,Math.pow(m.k,6)),P=clamp(0.62*Math.pow(m.k,8),0,1);
+      var x0,y0,cw,ch,rowY,rx0,rw;
+      if(wide){x0=w*0.03;y0=h*0.1;cw=w*0.34;ch=h*0.34;rowY=y0+ch*0.55;rx0=x0+cw+w*0.02;rw=w*0.97-rx0}
+      else{cw=w*0.8;x0=(w-cw)/2;y0=h*0.07;ch=h*0.25;rowY=y0+ch+h*0.14;rx0=w*0.04;rw=w*0.92}
+      /* vessel */
+      nm(c,function(){
+        var g=c.createLinearGradient(0,y0,0,y0+ch);g.addColorStop(0,'#d3ecfc');g.addColorStop(1,'#a9d6f5');
+        c.fillStyle=g;c.strokeStyle='#2f7bff';c.lineWidth=4;c.beginPath();if(c.roundRect)c.roundRect(x0,y0,cw,ch,14);else c.rect(x0,y0,cw,ch);c.fill();c.stroke();
+        c.fillStyle='#8a97a3';c.fillRect(x0+6,y0-8,cw-12,8)});
+      var nf=7,fw=Math.max(9,cw*0.045),gap=(cw-20)/nf,rods=[];
+      for(i=0;i<nf;i++){
+        var fx=x0+10+gap*(i+0.5)-fw/2,gl=0.35+0.5*clamp(act,0,1);
+        nm(c,function(){var g2=c.createLinearGradient(fx,0,fx+fw,0);g2.addColorStop(0,'#c75c00');g2.addColorStop(0.5,'rgb(255,'+Math.round(150+70*gl)+',40)');g2.addColorStop(1,'#c75c00');
+          c.fillStyle='rgba(255,170,40,'+(0.35*gl)+')';c.fillRect(fx-5,y0+8,fw+10,ch-16);c.fillStyle=g2;c.fillRect(fx,y0+10,fw,ch-20);c.strokeStyle='#7a3b00';c.lineWidth=1.3;c.strokeRect(fx,y0+10,fw,ch-20)});
+        if(i%2===1)rods.push(x0+10+gap*i);
+      }
+      /* control rods between fuel rods */
+      var cl=(ch-8)*S.rod/100;
+      nm(c,function(){rods.forEach(function(rx){c.fillStyle='#3d4b58';c.fillRect(rx-4,y0-9,8,9+cl);c.strokeStyle='#1b252e';c.lineWidth=1.2;c.strokeRect(rx-4,y0-9,8,9+cl)})});
+      /* neutrons */
+      var nn=Math.max(3,Math.min(34,Math.round(9*Math.pow(m.k,6))));
+      for(i=0;i<nn;i++){
+        var sx=tri(Math.sin(i*12.9898)*7+t*(0.25+0.35*((i*7)%5)/5)),sy=tri(Math.sin(i*78.233)*5+t*(0.2+0.3*((i*3)%5)/5)),nx=x0+8+sx*(cw-16),ny=y0+8+sy*(ch-16),dead=false;
+        rods.forEach(function(rx){if(Math.abs(nx-rx)<6&&ny<y0+cl)dead=true});
+        if(!dead)nm(c,function(){c.fillStyle='#f4f8fb';c.strokeStyle=C.ink;c.lineWidth=1.5;c.beginPath();c.arc(nx,ny,4,0,7);c.fill();c.stroke()});
+      }
+      /* legend */
+      var lg=y0-18;function sw(x,col,txt){nm(c,function(){c.fillStyle=col;c.fillRect(x,lg-6,11,11);c.strokeStyle='#33424f';c.lineWidth=1;c.strokeRect(x,lg-6,11,11)});T(c,txt,x+15,lg,C.ink,10.5,'left',true)}
+      var lw=wide?cw/3:cw/3;sw(x0,'#ff9f1a','fuel (\u00B2\u00B3\u2075U)');sw(x0+lw,'#3d4b58','rods '+S.rod+'% in');sw(x0+lw*2,'#a9d6f5','water');
+      /* steam generator, turbine, generator, bulb, cooling */
+      var slots=4,sw2=rw/slots,xs=[],py=rowY+(wide?0:0);for(i=0;i<slots;i++)xs.push(rx0+sw2*(i+0.5));
+      var pr=Math.min(sw2*0.32,h*0.055);
+      function flow(xa,ya,xb,yb2,col,sp){for(var q=0;q<5;q++){var u=((q/5)+t*sp)%1;nm(c,function(){c.fillStyle=col;c.beginPath();c.arc(xa+(xb-xa)*u,ya+(yb2-ya)*u,3.2,0,7);c.fill()})}}
+      nm(c,function(){c.lineCap='round';c.lineWidth=7;c.strokeStyle='#f3a3a3';c.beginPath();
+        if(wide){c.moveTo(x0+cw,rowY);c.lineTo(xs[0]-pr,rowY)}else{c.moveTo(xs[0],y0+ch);c.lineTo(xs[0],py-pr)}c.stroke();
+        c.strokeStyle='#ffd0a1';c.beginPath();c.moveTo(xs[0]+pr,py);c.lineTo(xs[1]-pr,py);c.stroke();
+        c.strokeStyle='#8a97a3';c.lineWidth=5;c.beginPath();c.moveTo(xs[1]+pr,py);c.lineTo(xs[2]-pr,py);c.stroke();
+        c.strokeStyle='#33424f';c.lineWidth=3;c.beginPath();c.moveTo(xs[2]+pr,py);c.lineTo(xs[3]-pr*0.9,py);c.stroke();
+        c.strokeStyle='#a9d6f5';c.lineWidth=6;c.beginPath();c.moveTo(xs[1],py+pr);c.lineTo(xs[1],py+pr*2.0);c.lineTo(xs[0],py+pr*2.0);c.lineTo(xs[0],py+pr);c.stroke()});
+      var sp=0.18+0.35*act;
+      if(wide)flow(x0+cw,rowY,xs[0]-pr,rowY,'#e5484d',sp);else flow(xs[0],y0+ch,xs[0],py-pr,'#e5484d',sp);
+      flow(xs[0]+pr,py,xs[1]-pr,py,'#f08c00',sp);flow(xs[1],py+pr*2,xs[0],py+pr*2,'#2f7bff',sp);
+      /* steam generator */
+      nm(c,function(){c.fillStyle='#fff3e3';c.strokeStyle='#d17a00';c.lineWidth=3;c.fillRect(xs[0]-pr,py-pr,2*pr,2*pr);c.strokeRect(xs[0]-pr,py-pr,2*pr,2*pr);c.strokeStyle='#e5484d';c.lineWidth=2.2;c.beginPath();for(var q=0;q<4;q++){var xx=xs[0]-pr*0.65+q*pr*0.43;c.moveTo(xx,py-pr*0.7);c.lineTo(xx,py+pr*0.7)}c.stroke()});
+      /* turbine */
+      nm(c,function(){c.fillStyle='#eef3f7';c.strokeStyle='#33424f';c.lineWidth=3;c.beginPath();c.arc(xs[1],py,pr,0,7);c.fill();c.stroke();c.lineWidth=3;c.strokeStyle='#4f6272';var a0=t*(1+4*act);for(var q=0;q<6;q++){var a=a0+q*PI/3;c.beginPath();c.moveTo(xs[1],py);c.lineTo(xs[1]+Math.cos(a)*pr*0.85,py+Math.sin(a)*pr*0.85);c.stroke()}});
+      /* generator */
+      nm(c,function(){c.fillStyle='#e9f7ef';c.strokeStyle='#14865f';c.lineWidth=3;c.beginPath();c.arc(xs[2],py,pr,0,7);c.fill();c.stroke()});T(c,'G',xs[2],py,'#14865f',Math.max(13,pr*0.9),'center',true);
+      H.lamp(c,xs[3],py,pr*0.7,P);
+      TB(c,'steam generator',xs[0],py-pr-11,C.ink,10.5,'center',true);TB(c,'turbine',xs[1],py-pr-11,C.ink,10.5,'center',true);TB(c,'generator',xs[2],py-pr-11,C.ink,10.5,'center',true);TB(c,'electricity',xs[3],py-pr-11,C.ink,10.5,'center',true);
+      TB(c,'cooling water returns',(xs[0]+xs[1])/2,py+pr*2.0+13,'#1c6ea4',10.5,'center',true);
+      var ty=Math.max(py+pr*2+36,y0+ch+28);
+      var col=m.state==='critical'?'#10a37f':m.state==='supercritical'?'#e5484d':'#2f7bff';
+      T(c,'k = '+G.num(m.k,4)+'  \u2192  '+m.state.toUpperCase(),w/2,ty,col,15,'center',true);
+      WT(c,m.state==='critical'?'steady power: each fission causes exactly one more':m.state==='supercritical'?'power grows: doubling every '+G.num(m.dbl,3)+' generations':'power dies away: halving every '+G.num(m.hl,3)+' generations',w/2,ty+h*0.04,C.ink,11.5,false,w-16);
+      H.bot(c,w,h,(ty+h*0.075)/h,{xmin:0,xmax:20,ymin:0,ymax:Math.max(2,Math.min(8,m.n20*1.1)),xlabel:'generation g',ylabel:'neutrons N/N\u2080',title:'N = N\u2080 k\u1D4D  (green dashed: critical, k = 1)',series:[{fn:function(g){return m.N(g)}},{fn:function(g){return 1},col:'#63e6be',dash:[5,4],w:1}],markers:[{x:10,y:m.n10,col:'#FFD43B'}],xfmt:function(v){return G.num(v,2)}});
+    };
+  });
+
+  /* ---------------- J. J. Thomson e/m ---------------- */
+  over('nu','sc',function(d){
+    asp(d,1.15,0.72);
+    d.anim=function(S,dt){S.ph=(S.ph||0)+dt;return true};
+    d.reset=function(S){S.ph=0};
+    d.draw=function(c,w,h,S){
+      var m=d.calc(S),r=m.r,Lt=w*0.9,xL=w*0.05,yc=h*0.27,th=Math.min(h*0.3,120),i;
+      var xc=xL,xa=xL+Lt*0.1,xp0=xL+Lt*0.24,xp1=xp0+Lt*0.14,xs=xp1+Lt*0.56,pl=xp1-xp0,dl=xs-xp1,ys=(th*0.42)/0.05,pg=th*0.28,LPm=0.04;
+      /* tube */
+      nm(c,function(){var g=c.createLinearGradient(0,yc-th/2,0,yc+th/2);g.addColorStop(0,'#f2f8fd');g.addColorStop(1,'#dcebf6');c.fillStyle=g;c.strokeStyle='#9bb6c9';c.lineWidth=3;c.beginPath();if(c.roundRect)c.roundRect(xL-12,yc-th/2,Lt+30,th,th*0.4);else c.rect(xL-12,yc-th/2,Lt+30,th);c.fill();c.stroke()});
+      /* B crosses */
+      for(i=0;i<5;i++)for(var j=0;j<3;j++)if(Math.abs(xp0+pl*(i+0.5)/5-(xp0+pl*0.5))>pl*0.15)T(c,'\u00D7',xp0+pl*(i+0.5)/5,yc+(j-1)*pg*0.62,'#6f9bd6',13,'center',false);
+      /* plates: top negative, bottom positive */
+      nm(c,function(){c.fillStyle='#f08c00';c.fillRect(xp0,yc-pg-4,pl,5);c.fillRect(xp0,yc+pg-1,pl,5)});
+      T(c,'\u2212',xp0-10,yc-pg-2,C.org,16,'center',true);T(c,'+',xp0-10,yc+pg+2,C.org,16,'center',true);
+      /* gun */
+      nm(c,function(){c.strokeStyle='#e8590c';c.lineWidth=2.4;c.beginPath();for(i=0;i<7;i++){var yy=yc-9+i*3;c.lineTo(xc+(i%2?6:-2),yy)}c.stroke();c.fillStyle='#7f93a5';c.fillRect(xa-3,yc-th*0.4,6,th*0.4-4);c.fillRect(xa-3,yc+4,6,th*0.4-4)});
+      /* beam path points (px) */
+      var P=[[xa,yc],[xp0,yc]];
+      r.pts.forEach(function(p){P.push([xp0+p[0]/LPm*pl,yc-clamp(p[1]*ys,-th*0.46,th*0.46)])});
+      var yEnd=yc-clamp(r.y*ys,-th*0.46,th*0.46);P.push([xs,yEnd]);
+      var cum=[0];for(i=1;i<P.length;i++)cum.push(cum[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));var tot=cum[cum.length-1];
+      nm(c,function(){c.lineJoin='round';c.strokeStyle='rgba(60,170,255,.28)';c.lineWidth=9;c.beginPath();P.forEach(function(p,j){j?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.stroke();c.strokeStyle='#2f9bff';c.lineWidth=2.4;c.stroke()});
+      function at(u){var L=u*tot,j=1;while(j<cum.length-1&&cum[j]<L)j++;var f=(L-cum[j-1])/Math.max(1e-6,cum[j]-cum[j-1]);return [P[j-1][0]+(P[j][0]-P[j-1][0])*f,P[j-1][1]+(P[j][1]-P[j-1][1])*f]}
+      for(i=0;i<14;i++){var u=(i/14+(S.ph||0)*0.22)%1,q=at(u);nm(c,function(){c.fillStyle='#1b5fd1';c.beginPath();c.arc(q[0],q[1],3.6,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(q[0]-1,q[1]-1,1.2,0,7);c.fill()})}
+      /* force arrows on an electron in the plates */
+      var mid=at((cum[Math.floor(P.length/2)])/tot),fe=-1,E=S.E*1e3,B=S.B*1e-3,lenE=36,lenB=clamp(36*(r.v*B)/E,6,80);
+      fe=m.rE.y>=0?-1:1;
+      G.arrow(c,mid[0],mid[1],mid[0],mid[1]+fe*lenE,'#e5484d',3);G.arrow(c,mid[0],mid[1],mid[0],mid[1]-fe*lenB,'#2f7bff',3);
+      TB(c,'eE',mid[0]+14,mid[1]+fe*lenE*0.6,C.red,11.5,'left',true);TB(c,'evB',mid[0]+14,mid[1]-fe*lenB*0.6,C.blue,11.5,'left',true);
+      /* screen */
+      nm(c,function(){var g=c.createLinearGradient(xs,0,xs+16,0);g.addColorStop(0,'#7de8c1');g.addColorStop(1,'#17a37a');c.fillStyle=g;c.fillRect(xs,yc-th/2+4,10,th-8);c.strokeStyle='#127a5b';c.lineWidth=1.5;c.strokeRect(xs,yc-th/2+4,10,th-8);c.strokeStyle='#1b3a52';c.lineWidth=1.4;c.beginPath();c.moveTo(xs-6,yc);c.lineTo(xs+16,yc);c.stroke();
+        var gg=c.createRadialGradient(xs+5,yEnd,1,xs+5,yEnd,16);gg.addColorStop(0,'rgba(255,255,160,1)');gg.addColorStop(0.5,'rgba(190,255,120,.7)');gg.addColorStop(1,'rgba(190,255,120,0)');c.fillStyle=gg;c.beginPath();c.arc(xs+5,yEnd,16,0,7);c.fill()});
+      /* labels */
+      var ly=yc-th/2-8;
+      T(c,'cathode',4,yc+th/2+16,C.ink,10.5,'left',true);T(c,'(heated)',4,yc+th/2+29,C.mut,10,'left',false);
+      T(c,'anode slit',xa,ly,C.ink,10.5,'center',true);T(c,'plates: E',(xp0+xp1)/2,ly,C.org,11,'center',true);T(c,'+ B (\u00D7 into page)',(xp0+xp1)/2,ly-13,C.blue,10.5,'center',true);
+      T(c,'screen',w-4,yc+th/2+16,C.grn,10.5,'right',true);
+      T(c,'vertical scale exaggerated',w/2,yc+th/2+29,C.mut,10,'center',false);
+      /* gun speed label and results */
+      var ty=h*0.52,mw=w-16;
+      ty=WT(c,'electrons accelerated by V = '+G.num(S.V,4)+' V:  v = '+G.si(r.v,'m/s'),w/2,ty,C.ink,12,true,mw)+6;
+      ty=WT(c,m.bal?'spot at the centre: the forces balance, so v = E/B':'spot off-centre ('+G.num(r.y*1000,3)+' mm): adjust E or B until it returns to zero',w/2,ty,m.bal?C.grn:C.org,13,true,mw)+2;
+      ty=WT(c,'E alone would push the spot by '+G.num(m.rE.y*1000,3)+' mm',w/2,ty,C.org,11.5,false,mw)+4;
+      ty=WT(c,'e/m = yE / (B\u00B2 L (L/2 + D)) = '+ex(m.emRec,'C/kg')+(m.bal?'':'  (valid only at balance)'),w/2,ty,m.bal?C.grn:C.mut,12,true,mw);
+      ty=WT(c,'accepted value 1.759\u00D710\u00B9\u00B9 C/kg',w/2,ty,C.mut,11,false,mw)+6;
+      WT(c,'Steps: 1) E only: measure the deflection.  2) Add B until the spot returns to zero.  3) Compute e/m.',w/2,ty,C.ink,11,false,mw);
+    };
+  });
 })();
 </script>
