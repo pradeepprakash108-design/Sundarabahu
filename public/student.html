@@ -19562,4 +19562,447 @@ draw:function(a){
 }});
 })();
 
+(function(){
+var R=TA.reg,I=function(n){return TA.id(6,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs;
+var RAY='#e0892b';
+function ax(a,x0,x1,y){a.line(x0,y||45,x1,y||45,'#9aa7b3',0.4,[2,2])}
+function mir(a,xv,Rr,con,half){half=half||26;var cx=con?xv-Rr:xv+Rr;var an=Math.asin(half/Rr);a.c.save();a.c.strokeStyle='#4a5a6b';a.c.lineWidth=1.6;a.c.beginPath();if(con)a.c.arc(cx,45,Rr,-an,an);else a.c.arc(cx,45,Rr,PI-an,PI+an);a.c.stroke();var d=con?1:-1;a.c.lineWidth=0.5;var y;for(y=-half;y<=half;y+=4){var xx=cx+(con?1:-1)*Math.sqrt(Rr*Rr-y*y);a.c.beginPath();a.c.moveTo(xx,45+y);a.c.lineTo(xx+(con?3:-3)*-1*-1*0+(con?3:-3),45+y+2);a.c.stroke()}a.c.restore()}
+function arr(a,x,y,h,col){a.arrow(x,y,x,y-h,col||C.grn,1.4,3.2)}
+function pt(a,x,y,l,col){a.circ(x,y,1.3,col||C.ink);if(l)a.text(l,x,y+6,col||C.ink,5.2,'center',true)}
+/* T01 ray optics */
+R(I(1),{fig:'Section 6.1',dur:26,caps:[
+[0,'Light travels in straight lines. We draw it as a ray with an arrow.','ஒளி நேர்கோட்டில் செல்லும். அம்புக் கோடாக (கதிர்) வரைவோம்.'],
+[7,'A beam is a bundle of rays: parallel, diverging or converging.','கற்றை = கதிர்களின் தொகுப்பு: இணை, விரியும், குவியும்.'],
+[16,'Ray optics works when objects are much bigger than the wavelength.','பொருள் அலைநீளத்தை விடப் பெரிதாக இருந்தால் கதிர் ஒளியியல் பொருந்தும்.']],
+draw:function(a){
+  if(a.step===0){var x=a.lerp(20,140,(a.t*0.2)%1);a.circ(14,45,5,'#ffc247');a.arrow(20,45,x,45,RAY,1.3,3.4);a.circ(x,45,0.1,RAY)}
+  else{var k=a.step===1?a.s(1):1,i;[[20,'par'],[80,'div'],[140,'con']].forEach(function(g,ix){var x0=[10,60,112][ix],i;for(i=-2;i<=2;i++){var y0=45+i*5,y1=ix===0?45+i*5:ix===1?45+i*5:45;if(ix===1){a.arrow(x0,45,x0+40*k,45+i*7*k,RAY,1,3)}else if(ix===0){a.arrow(x0,y0,x0+40*k,y0,RAY,1,3)}else{a.arrow(x0,45+i*9,x0+40*k,45+i*9*(1-k),RAY,1,3)}}a.text(['parallel','diverging','converging'][ix],x0+20,82,C.ink,5.4,'center',true)})}
+  if(a.step===2)a.tag('object ≫ λ',80,10,C.fld,6.6);
+}});
+/* T02 reflection */
+R(I(2),{fig:'Figure 6.2 – Section 6.2',dur:28,caps:[
+[0,'A ray (incident) hits a mirror at point O. The normal is ⟂ to the mirror.','படுகதிர் ஆடியில் O புள்ளியில் படும். செங்கோடு ஆடிக்குச் செங்குத்து.'],
+[8,'The ray bounces off: the reflected ray.','கதிர் எதிரொளிக்கும்: எதிரொளிப்புக் கதிர்.'],
+[16,'Law 1: angle of incidence i = angle of reflection r.','விதி 1: படுகோணம் i = எதிரொளிப்புக் கோணம் r.'],
+[22,'Law 2: incident ray, normal and reflected ray lie in one plane.','விதி 2: படுகதிர், செங்கோடு, எதிரொளிப்புக் கதிர் ஒரே தளத்தில்.']],
+draw:function(a){
+  var th=0.7+0.3*sin(a.t*0.5);var O=[80,62];a.line(30,62,130,62,'#4a5a6b',1.8);var y;for(y=32;y<=128;y+=6)a.line(y,62,y-3,66,'#4a5a6b',0.5);
+  a.line(80,18,80,62,C.ink,0.6,[2,2]);a.text('N',84,16,C.ink,5.4,'center',true);var L=44;
+  var k=a.step===0?a.p(0,5):1;a.arrow(O[0]-L*sin(th)*k,O[1]-L*cos(th)*k,O[0]-6*sin(th),O[1]-6*cos(th),RAY,1.3,3.4);if(k>0.7)a.line(O[0]-L*sin(th),O[1]-L*cos(th),O[0],O[1],RAY,1.3);
+  if(a.step>=1){var k2=a.step===1?a.s(1):1;a.arrow(O[0],O[1],O[0]+L*sin(th)*k2,O[1]-L*cos(th)*k2,C.grn,1.3,3.4)}
+  if(a.step>=2){a.c.save();a.c.strokeStyle=C.org;a.c.lineWidth=0.7;a.c.beginPath();a.c.arc(O[0],O[1],18,-PI/2-th,-PI/2);a.c.stroke();a.c.beginPath();a.c.arc(O[0],O[1],22,-PI/2,-PI/2+th);a.c.stroke();a.c.restore();a.text('i',O[0]-14,O[1]-24,C.org,6,'center',true);a.text('r',O[0]+16,O[1]-28,C.org,6,'center',true);a.tag('i = r',80,84,C.fld,7)}
+  if(a.step===3)a.text('same plane',118,30,C.ink,5.4,'center',true);
+}});
+/* T03 angle of deviation reflection */
+R(I(3),{fig:'Section 6.3',dur:24,caps:[
+[0,'A ray strikes a mirror at angle of incidence i.','கதிர் படுகோணம் i இல் ஆடியில் படும்.'],
+[7,'It turns from its original path. That turn is the deviation d.','அது தன் பாதையிலிருந்து திரும்புகிறது; அந்தத் திருப்பம் விலகல் கோணம் d.'],
+[15,'d = 180° − 2i','d = 180° − 2i']],
+draw:function(a){
+  var th=0.6;var O=[80,62];a.line(30,62,130,62,'#4a5a6b',1.8);var L=40;a.line(O[0],18,O[0],62,C.ink,0.5,[2,2]);
+  a.arrow(O[0]-L*sin(th),O[1]-L*cos(th),O[0],O[1],RAY,1.2,3.2);a.arrow(O[0],O[1],O[0]+L*sin(th),O[1]-L*cos(th),C.grn,1.2,3.2);
+  if(a.step>=1){var ex=O[0]+L*sin(th)*0.0,k=1;a.line(O[0],O[1],O[0]+30*sin(th),O[1]+30*cos(th),RAY,0.8,[2,2]);a.c.save();a.c.strokeStyle=C.pos;a.c.lineWidth=0.9;a.c.beginPath();a.c.arc(O[0],O[1],16,PI/2-th,PI/2-th+ (PI-2*th)*0+ (PI-2*th));a.c.stroke();a.c.restore();a.text('d',O[0]+22,O[1]+16,C.pos,6.4,'center',true)}
+  if(a.step===2)a.tag('d = 180° − 2i',80,86,C.fld,7);
+}});
+/* T04 plane mirror image */
+R(I(4),{fig:'Figure 6.5 – Section 6.4',dur:30,caps:[
+[0,'An object O in front of a plane mirror.','தளவாடியின் முன் ஒரு பொருள் O.'],
+[7,'Two rays from the object reflect and spread out.','பொருளிலிருந்து இரு கதிர்கள் எதிரொளித்து விரியும்.'],
+[15,'Traced backwards, they seem to meet behind the mirror: the image I.','பின்னோக்கி நீட்ட, ஆடிக்குப் பின் சந்திக்கும்: பிம்பம் I.'],
+[22,'Image: virtual, upright, same size, as far behind as the object is in front.','பிம்பம்: மாயப் பிம்பம், நேர், சம அளவு, பொருள் முன்னே உள்ள தொலைவிலேயே பின்னே.']],
+draw:function(a){
+  a.rect(78,10,3,70,'#4a5a6b',null);var y;for(y=10;y<80;y+=6)a.line(81,y+3,84,y,'#4a5a6b',0.5);var ox=44,oy=56,ix=116;
+  arr(a,ox,oy+8,18,C.grn);a.text('O',ox,oy+14,C.grn,6,'center',true);
+  if(a.step>=1){var k=a.step===1?a.s(1):1;[0,1].forEach(function(j){var ty=j?58:38;var hx=78,hy=oy-10+(ty-(oy-10))*0+ (j? 20:-10)*0;var Y=j?64:30;var s=(Y-(oy-10))/(78-ox);var ry=Y;a.arrow(ox,oy-10,78,Y,RAY,1,3);a.arrow(78,Y,78-(78-ox)*0.5*k*0+78-(78-ox)*0.0-0+(0),Y,RAY,0,0);var ex=78-40*k*0;var dx=-(78-ox)*(a.step>=1?k:0);a.arrow(78,Y,78-34*(1)*k*1+0,Y+(Y-(oy-10))/(78-ox)*(-34)*(-1)*k*(-1)*(-1)*0+ -(Y-(oy-10))/(78-ox)*(34)*(-1)*(-1)*k*0+ (Y-(oy-10))/(78-ox)*34*k,RAY,1,3)})}
+  if(a.step>=2){var k3=a.step===2?a.s(2):1;[30,64].forEach(function(Y){var s=(Y-(oy-10))/(78-ox);a.line(78,Y,78+(ix-78)*k3,Y+s*(ix-78)*k3*-1*-1*-1*-1,'#8f96a3',0.7,[2,2])});if(k3>0.9){arr(a,ix,oy+8,18,C.pos);a.text('I',ix,oy+14,C.pos,6,'center',true)}}
+  if(a.step===3){a.line(ox,86,78,86,C.ink,0.6);a.line(78,86,ix,86,C.ink,0.6);a.text('u',61,83,C.ink,5.5,'center',true);a.text('v = u',97,83,C.ink,5.5,'center',true)}
+}});
+/* T05 spherical mirrors */
+R(I(5),{fig:'Figure 6.7 – Section 6.5',dur:26,caps:[
+[0,'A spherical mirror is a part of a hollow sphere.','கோளக ஆடி = வெற்றுக் கோளத்தின் ஒரு பகுதி.'],
+[7,'Concave mirror: the inner (hollow) face reflects.','குழி ஆடி: உட்புறம் (குழிவு) ஒளியை எதிரொளிக்கும்.'],
+[15,'Convex mirror: the outer (bulging) face reflects.','குவி ஆடி: வெளிப்புறம் (வீக்கம்) எதிரொளிக்கும்.'],
+[21,'Terms: pole P, centre of curvature C, radius R, principal axis.','சொற்கள்: முனை P, வளைவு மையம் C, ஆரம் R, முதன்மை அச்சு.']],
+draw:function(a){
+  var Rr=40;if(a.step===0){a.c.save();a.c.strokeStyle='#c9d2da';a.c.lineWidth=0.7;a.c.beginPath();a.c.arc(80,45,34,0,PI*2);a.c.stroke();a.c.restore();a.c.save();a.c.strokeStyle='#4a5a6b';a.c.lineWidth=2;a.c.beginPath();a.c.arc(80,45,34,-0.7,0.7);a.c.stroke();a.c.restore();a.text('part of a sphere',70,45,C.grey,5.6,'center',true)}
+  else if(a.step===1){mir(a,120,Rr,true);ax(a,20,130);var i;for(i=0;i<4;i++)a.arrow(30,28+i*12,50,28+i*12,RAY,0.8,2.4);a.text('concave',60,86,C.ink,6,'center',true)}
+  else if(a.step===2){mir(a,40,Rr,false);ax(a,30,150);for(i=0;i<4;i++)a.arrow(140,28+i*12,120,28+i*12,RAY,0.8,2.4);a.text('convex',100,86,C.ink,6,'center',true)}
+  else{mir(a,130,Rr,true);ax(a,20,140);pt(a,130,45,'P');pt(a,90,45,'C');pt(a,110,45,'F');a.line(90,52,130,52,C.org,0.7);a.text('R',110,57,C.org,5.6,'center',true);a.text('principal axis',50,40,C.grey,5,'center')}
+}});
+/* T06 paraxial and marginal */
+R(I(6),{fig:'Section 6.6',dur:24,caps:[
+[0,'Rays near the axis (paraxial) meet at one point F.','அச்சுக்கு அருகிலுள்ள கதிர்கள் (அச்சருகு) ஒரே புள்ளி F இல் சந்திக்கும்.'],
+[8,'Rays far from the axis (marginal) meet closer to the mirror.','அச்சிலிருந்து தொலைவிலுள்ள கதிர்கள் ஆடிக்கு அருகில் சந்திக்கும்.'],
+[16,'This blur is spherical aberration. We use only small apertures.','இந்த மங்கல் கோளப் பிறழ்ச்சி. சிறிய துளைகளையே பயன்படுத்துவோம்.']],
+draw:function(a){
+  var Rr=70;mir(a,130,Rr,true,32);ax(a,10,140);var cx=130-Rr;
+  [6,12].forEach(function(h){if(a.step>=0){var y=45-h;var xx=cx+Math.sqrt(Rr*Rr-h*h);var th=Math.asin(h/Rr);var fx=cx+Rr/(2*cos(th));a.arrow(14,y,xx,y,RAY,0.9,2.6);a.line(xx,y,fx,45,C.grn,0.9);a.line(xx,45+h,fx,45,C.grn,0.9);a.arrow(14,45+h,xx,45+h,RAY,0.9,2.6)}});
+  if(a.step===1||a.step===2){var h=28;var y=45-h,xx=cx+Math.sqrt(Rr*Rr-h*h),th=Math.asin(h/Rr),fx=cx+Rr/(2*cos(th));a.arrow(14,y,xx,y,C.pos,0.9,2.6);a.line(xx,y,fx,45,C.pos,0.9);a.arrow(14,45+h,xx,45+h,C.pos,0.9,2.6);a.line(xx,45+h,fx,45,C.pos,0.9);a.circ(fx,45,1.4,C.pos)}
+  a.circ(cx+Rr/2,45,1.4,C.grn);a.text('F',cx+Rr/2+3,52,C.grn,5.4,'center',true);if(a.step===2)a.tag('spherical aberration',80,86,C.fld,5.8);
+}});
+/* T07 f and R */
+R(I(7),{fig:'Figure 6.9 – Section 6.7',dur:24,caps:[
+[0,'A ray parallel to the axis hits the mirror at M. C is the centre of curvature.','அச்சுக்கு இணையான கதிர் M இல் படும். C வளைவு மையம்.'],
+[8,'CM is the normal. So i = r, and the reflected ray crosses the axis at F.','CM செங்கோடு; i = r; எதிரொளிக் கதிர் F இல் அச்சை வெட்டும்.'],
+[16,'In a small angle, F is exactly halfway between P and C.','சிறிய கோணத்தில் F ஆனது P, C க்கு நடுவில்.'],
+[21,'f = R / 2','f = R / 2']],
+draw:function(a){
+  var Rr=64;mir(a,130,Rr,true,24);ax(a,10,140);var cx=130-Rr;var h=16;var xx=cx+Math.sqrt(Rr*Rr-h*h);var y=45-h;var th=Math.asin(h/Rr);var fx=cx+Rr/(2*cos(th));
+  a.arrow(14,y,xx,y,RAY,1.1,3);if(a.step>=1){a.line(cx,45,xx,y,C.ink,0.6,[2,2]);a.arrow(xx,y,fx,45,C.grn,1.1,3.2);a.text('M',xx+3,y-3,C.ink,5.6,'center',true)}
+  pt(a,cx,45,'C');pt(a,130,45,'P');if(a.step>=2){a.circ((cx+130)/2,45,1.6,C.pos);a.text('F',(cx+130)/2,53,C.pos,5.8,'center',true);a.line(cx,60,130,60,C.org,0.7);a.line(cx,58,cx,62,C.org,0.7);a.line((cx+130)/2,58,(cx+130)/2,62,C.org,0.7);a.line(130,58,130,62,C.org,0.7);a.text('R',(cx+130)/2,67,C.org,5.6,'center',true)}
+  if(a.step===3)a.tag('f = R / 2',60,86,C.fld,7);
+}});
+/* generic ray diagram for spherical mirrors */
+function mrays(a,xv,f,u,ho,prog){var v=1/(1/f-1/u),xo=xv-u,xi=xv-v,m=-v/u,yt=45-ho,yi=45-m*ho,real=v>0;
+  arr(a,xo,45,ho,C.grn);var cols=[RAY,'#d43b8a',C.fld];
+  function seg(py,col,n){var slope=(yi-py)/(xi-xv),xe=real?xi:xv-48;var k=Math.min(1,Math.max(0,prog*3-n));var xx=xv+(xe-xv)*k;a.line(xv,py,xx,py+slope*(xx-xv),col,0.9);if(!real&&k>0.9)a.line(xv,py,xi,yi,'#8f96a3',0.8,[2,2])}
+  var k0=Math.min(1,prog*3);a.line(xo,yt,xv,yt,cols[0],0.9);a.line(xo,yt,xv,45,cols[1],0.9);
+  seg(yt,cols[0],0);seg(45,cols[1],1);
+  if(prog>0.95){a.arrow(xi,45,xi,yi,C.pos,1.4,3.2)}
+  return {v:v,m:m}}
+function fcpts(a,xv,f,col){a.circ(xv-f,45,1.2,C.ink);a.text('F',xv-f,52,C.ink,5.2,'center',true);a.circ(xv-2*f,45,1.2,C.ink);a.text('C',xv-2*f,52,C.ink,5.2,'center',true)}
+/* T08 image formation in spherical mirrors */
+R(I(8),{fig:'Figures 6.11, 6.12 – Section 6.8',dur:44,caps:[
+[0,'Concave mirror. Two easy rays: parallel → through F; and the ray hitting the pole P.','குழி ஆடி: எளிய கதிர்கள்: இணை → F வழியே; முனை P இல் படும் கதிர்.'],
+[10,'Object beyond C: image between F and C, real, inverted, smaller.','பொருள் C க்கு அப்பால்: பிம்பம் F, C இடையே; மெய், தலைகீழ், சிறியது.'],
+[19,'Object between F and P: image behind the mirror, virtual, upright, larger.','பொருள் F, P இடையே: பிம்பம் ஆடிக்குப் பின்; மாயம், நேர், பெரியது.'],
+[28,'Convex mirror: always virtual, upright, smaller, behind the mirror.','குவி ஆடி: எப்போதும் மாயம், நேர், சிறியது, ஆடிக்குப் பின்.'],
+[37,'Concave: real or virtual. Convex: only virtual.','குழி: மெய்/மாய. குவி: மாயம் மட்டும்.']],
+draw:function(a){
+  var xv,f,u,con=a.step<=2||a.step===4&&false;
+  if(a.step<=2){xv=130;mir(a,xv,60,true);ax(a,6,150);f=30;u=a.step===2?18:75;fcpts(a,xv,f);var p=a.step===0?a.p(0,9):1;mrays(a,xv,f,u,8,p);
+    if(a.step===1)a.tag('real · inverted · smaller',80,87,C.fld,5.8);if(a.step===2)a.tag('virtual · upright · larger',80,87,C.fld,5.8)}
+  else if(a.step===3){xv=110;mir(a,xv,60,false);ax(a,6,152);f=-30;u=50;a.circ(xv+30,45,1.2,C.ink);a.text('F',xv+30,52,C.ink,5.2,'center',true);mrays(a,xv,f,u,10,a.p(28,33));a.tag('virtual · upright · smaller',90,87,C.fld,5.8)}
+  else{var k=(Math.floor(a.t/3.4)%2);if(k===0){xv=130;mir(a,xv,60,true);ax(a,6,150);f=30;fcpts(a,xv,f);mrays(a,xv,f,75,8,1);a.text('concave',60,12,C.ink,6,'center',true)}else{xv=110;mir(a,xv,60,false);ax(a,6,152);f=-30;mrays(a,xv,f,50,10,1);a.text('convex',60,12,C.ink,6,'center',true)}}
+}});
+/* T09 sign convention */
+R(I(9),{fig:'Figure 6.14 – Section 6.9',dur:30,caps:[
+[0,'Put the pole P at the origin. The incident light travels left → right.','முனை P ஐ ஆதியில் வைக்க. படும் ஒளி இடமிருந்து வலம்.'],
+[7,'Distances in the direction of light are positive (+).','ஒளி செல்லும் திசையில் தூரம் நேர் (+).'],
+[14,'Distances against the light (left of P) are negative (−): object distance u is negative.','ஒளிக்கு எதிர்த்திசையில் (P இன் இடப்பக்கம்) எதிர் (−): பொருள் தூரம் u எதிர்.'],
+[21,'Heights above the axis are +, below the axis are −.','அச்சுக்கு மேல் உயரம் +, கீழ் −.']],
+draw:function(a){
+  var xv=80;ax(a,10,150);a.arrow(10,45,150,45,'#9aa7b3',0.4,2);mir(a,xv,50,true);pt(a,xv,45,'P');a.line(xv,10,xv,80,C.ink,0.3,[2,2]);
+  a.arrow(18,76,60,76,RAY,1,3);a.text('light',39,70,RAY,5.4,'center',true);
+  if(a.step>=1){var k=a.step===1?a.s(1):1;a.arrow(xv,38,xv+54*k,38,C.pos,1,3);a.text('+',xv+54,33,C.pos,8,'center',true)}
+  if(a.step>=2){var k2=a.step===2?a.s(2):1;a.arrow(xv,52,xv-54*k2,52,C.neg,1,3);a.text('− (u)',xv-54,58,C.neg,6.4,'center',true)}
+  if(a.step>=3){a.arrow(124,45,124,22,C.pos,1,3);a.text('+',130,24,C.pos,8,'center',true);a.arrow(124,45,124,68,C.neg,1,3);a.text('−',130,68,C.neg,8,'center',true)}
+}});
+/* T10 mirror equation */
+R(I(10),{fig:'Section 6.10',dur:30,caps:[
+[0,'Object at u, image at v, focal length f (all with signs).','பொருள் u, பிம்பம் v, குவியத்தூரம் f (குறிகளுடன்).'],
+[8,'Move the object closer: the image moves away and grows.','பொருளை அருகில் கொண்டு வர: பிம்பம் விலகி வளரும்.'],
+[18,'The three are linked by one rule.','மூன்றும் ஒரே விதியால் இணைந்தவை.'],
+[23,'1/v + 1/u = 1/f','1/v + 1/u = 1/f']],
+draw:function(a){
+  var xv=130;mir(a,xv,60,true);ax(a,6,150);var f=30;fcpts(a,xv,f);var u=a.step===0?75:a.step===1?a.lerp(75,40,a.s(1)):a.step===2?40:40;if(a.step>=2)u=40;
+  var uu=u;mrays(a,xv,f,uu,8,1);var v=1/(1/f-1/uu);a.text('u = −'+uu.toFixed(0),50,82,C.ink,5.4,'center',true);a.text('v = −'+v.toFixed(0),110,82,C.pos,5.4,'center',true);
+  if(a.step===3)a.tag('1/v + 1/u = 1/f',80,12,C.fld,7);
+}});
+/* T11 lateral magnification */
+R(I(11),{fig:'Section 6.11',dur:26,caps:[
+[0,'Magnification m = image height / object height.','உருப்பெருக்கம் m = பிம்ப உயரம் / பொருள் உயரம்.'],
+[8,'m is also −v/u.','m = −v/u எனவும் எழுதலாம்.'],
+[15,'m > 1: bigger.  m < 1: smaller.  Negative m: inverted. Positive m: upright.','m > 1: பெரியது. m < 1: சிறியது. m எதிர்: தலைகீழ். m நேர்: நேர்.'],
+[21,'m = h′ / h = − v / u','m = h′ / h = − v / u']],
+draw:function(a){
+  var xv=130;mir(a,xv,60,true);ax(a,6,150);var f=30;fcpts(a,xv,f);var u=a.step<2?75:18;var r=mrays(a,xv,f,u,8,1);
+  a.text('h',xv-u-5,35,C.grn,5.5,'center',true);a.text("h'",xv-(1/(1/f-1/u))+5,(45-r.m*8)-5,C.pos,5.5,'center',true);
+  a.text('m = '+r.m.toFixed(2),30,10,C.fld,6.4,'center',true);if(a.step===3)a.tag("m = h'/h = −v/u",80,87,C.fld,6.4);
+}});
+/* T12 Fizeau */
+R(I(12),{fig:'Figure 6.17 – Section 6.12',dur:36,caps:[
+[0,'Light from a source passes through a gap of a rotating toothed wheel.','ஒளி சுழலும் பல்சக்கரத்தின் இடைவெளி வழியே செல்லும்.'],
+[8,'It travels a long distance d to a mirror and returns.','நீண்ட தூரம் d சென்று ஆடியில் பட்டுத் திரும்பும்.'],
+[16,'At the right speed the returning light meets a tooth: it is blocked.','சரியான வேகத்தில் திரும்பும் ஒளி பல்லைச் சந்தித்துத் தடுக்கப்படும்.'],
+[25,'Time = 2d/c = time for the wheel to turn by one tooth. So c = 2 d / t.','நேரம் = 2d/c = சக்கரம் ஒரு பல் நகரும் நேரம். எனவே c = 2d / t.']],
+draw:function(a){
+  var cx=26,cy=45,r=16,n=12,i;var spin=a.step<2?a.t*0.6:a.step===2?a.t*0.6:0.5;
+  a.c.save();a.c.translate(cx,cy);a.c.rotate(spin);for(i=0;i<n;i++){a.c.rotate(PI*2/n);a.c.fillStyle='#6a7b8c';a.c.fillRect(r-1,-1.6,5,3.2)}a.c.restore();a.circ(cx,cy,r,null,'#6a7b8c',1.2);
+  a.circ(6,45,3,'#ffc247');a.arrow(10,45,cx-2,45,RAY,0.9,0);
+  var x=a.step===0?a.lerp(cx+r,cx+r+0,0):0;
+  if(a.step>=0){var p=a.step===0?a.p(0,6):1;var e=a.lerp(cx+r+2,128,Math.min(1,p));a.line(cx+r+2,45,e,45,RAY,1.1)}
+  a.rect(130,30,4,30,'#4a5a6b',null);a.text('mirror',132,26,C.ink,5.2,'center',true);a.line(cx+r+4,72,126,72,C.ink,0.6);a.text('d',78,80,C.ink,6,'center',true);
+  if(a.step>=1){var ph=(a.t*0.35)%1;var px=cx+r+2+ph*100;var back=ph>0.5;a.circ(px,45,1.6,back?C.org:C.org)}
+  if(a.step===2){a.tag('light blocked by tooth',80,12,C.pos,6)}
+  if(a.step===3){a.tag('c = 2d / t',80,12,C.fld,7)}
+}});
+/* T13 refractive index */
+R(I(13),{fig:'Section 6.13',dur:26,caps:[
+[0,'In vacuum light goes at c. In glass it goes slower: speed v.','வெற்றிடத்தில் ஒளி c; கண்ணாடியில் மெதுவாக v.'],
+[8,'Refractive index n = c / v.','ஒளிவிலகல் எண் n = c / v.'],
+[15,'Glass n ≈ 1.5: light is 1.5 times slower. Water n = 1.33. Diamond 2.42.','கண்ணாடி n ≈ 1.5: ஒளி 1.5 மடங்கு மெதுவு. நீர் 1.33. வைரம் 2.42.'],
+[21,'The bigger n, the slower the light.','n அதிகம் → ஒளி மெதுவு.']],
+draw:function(a){
+  a.rect(70,20,50,50,'rgba(120,180,220,0.3)','#6a9cc0',0.8);var t=a.t;var xa=a.lerp(10,70,Math.min(1,t*0.2%1.6));a.circ(10+((t*18)%140)*0+xa,30,2,C.org);
+  var p=(t*0.25)%1;var x1=10+p*140;var x=x1<70?x1:x1<120?70+(x1-70)/1.5:120+(x1-120);var xx;if(p<0.43)xx=10+p/0.43*60;else xx=70+((p-0.43)/0.57)*(a.lerp(0,1,1))*80;a.circ(x1<70?x1:70+ (x1-70)*0.6,32,2.2,C.org);
+  a.text('vacuum  c',34,14,C.ink,5.6,'center',true);a.text('glass  v = c/1.5',100,14,C.ink,5.4,'center',true);
+  if(a.step>=1)a.tag('n = c / v',80,86,C.fld,7);
+  if(a.step>=2){a.text('water 1.33',30,60,C.fld,5.6,'left',true);a.text('glass 1.5',30,68,C.fld,5.6,'left',true);a.text('diamond 2.42',30,76,C.fld,5.6,'left',true)}
+}});
+/* T14 optical path */
+R(I(14),{fig:'Section 6.14',dur:24,caps:[
+[0,'Light crosses a thickness d of a medium with index n.','ஒளி n ஒளிவிலகல் எண் கொண்ட ஊடகத்தில் தடிமன் d கடக்கும்.'],
+[8,'In the same time it would cover n × d in vacuum.','அதே நேரத்தில் வெற்றிடத்தில் n × d தூரம் செல்லும்.'],
+[16,'Optical path = n d  (longer than the actual path)','ஒளிப்பாதை = n d  (உண்மைப் பாதையை விட நீளம்)']],
+draw:function(a){
+  a.rect(50,30,50,30,'rgba(120,180,220,0.3)','#6a9cc0',0.8);a.arrow(10,45,150,45,RAY,0.8,2.6);a.line(50,66,100,66,C.ink,0.7);a.text('d',75,73,C.ink,6,'center',true);a.text('medium n',75,26,C.ink,5.6,'center',true);
+  if(a.step>=1){var k=a.step===1?a.s(1):1;a.line(50,80,50+75*k,80,C.org,1.4);a.text('n d',50+37*k,86,C.org,6.4,'center',true)}
+  if(a.step===2)a.tag('optical path = n d',112,14,C.fld,6.4);
+}});
+/* T15 refraction */
+R(I(15),{fig:'Figure 6.20 – Section 6.15',dur:36,caps:[
+[0,'A ray goes from air to glass. N is the normal.','கதிர் காற்றிலிருந்து கண்ணாடிக்கு. N செங்கோடு.'],
+[8,'It bends towards the normal: slower medium, so it bends in.','அது செங்கோட்டை நோக்கி வளையும்: மெதுவான ஊடகம்.'],
+[17,'Snell\'s law: n₁ sin i = n₂ sin r','ஸ்நெல் விதி: n₁ sin i = n₂ sin r'],
+[25,'Glass to air: the ray bends away from the normal.','கண்ணாடியிலிருந்து காற்றுக்கு: செங்கோட்டை விட்டு விலகும்.']],
+draw:function(a){
+  var O=[80,45];a.rect(20,45,120,40,'rgba(120,180,220,0.3)',null);a.line(20,45,140,45,'#6a9cc0',1);a.line(80,8,80,84,C.ink,0.5,[2,2]);a.text('N',84,10,C.ink,5.4,'center',true);a.text('air  n₁',30,12,C.ink,5.4,'left',true);a.text('glass  n₂',30,82,C.ink,5.4,'left',true);
+  var th=0.9;if(a.step<3){var rr=Math.asin(sin(th)/1.5);var L=36;a.arrow(O[0]-L*sin(th),O[1]-L*cos(th),O[0],O[1],RAY,1.2,3.2);if(a.step>=1){var k=a.step===1?a.s(1):1;a.arrow(O[0],O[1],O[0]+L*sin(rr)*k,O[1]+L*cos(rr)*k,C.grn,1.2,3.2)}
+    if(a.step>=2){a.text('i',O[0]-16,O[1]-14,C.org,6,'center',true);a.text('r',O[0]+8,O[1]+22,C.org,6,'center',true);a.tag('n₁ sin i = n₂ sin r',80,87,C.fld,5.8)}}
+  else{var rr=0.45;var ii=Math.asin(1.5*sin(rr));var L=36;a.arrow(O[0]-L*sin(rr),O[1]+L*cos(rr),O[0],O[1],RAY,1.2,3.2);a.arrow(O[0],O[1],O[0]+L*sin(ii),O[1]-L*cos(ii),C.grn,1.2,3.2);a.text('away from N',120,12,C.grn,5.6,'center',true)}
+}});
+/* T16 deviation due to refraction */
+R(I(16),{fig:'Section 6.16',dur:24,caps:[
+[0,'A ray refracts at a surface. Its path is turned.','கதிர் மேற்பரப்பில் ஒளிவிலகும்; பாதை திரும்பும்.'],
+[8,'Angle of deviation d = i − r (the turn from the original direction).','விலகல் கோணம் d = i − r (முதல் திசையிலிருந்து திருப்பம்).'],
+[16,'d = i − r','d = i − r']],
+draw:function(a){
+  var O=[80,45];a.rect(20,45,120,40,'rgba(120,180,220,0.3)',null);a.line(20,45,140,45,'#6a9cc0',1);a.line(80,8,80,84,C.ink,0.5,[2,2]);var th=0.9,rr=Math.asin(sin(th)/1.5),L=36;
+  a.arrow(O[0]-L*sin(th),O[1]-L*cos(th),O[0],O[1],RAY,1.2,3.2);a.arrow(O[0],O[1],O[0]+L*sin(rr),O[1]+L*cos(rr),C.grn,1.2,3.2);
+  if(a.step>=1){a.line(O[0],O[1],O[0]+L*sin(th),O[1]+L*cos(th),RAY,0.9,[2,2]);a.c.save();a.c.strokeStyle=C.pos;a.c.lineWidth=0.9;a.c.beginPath();a.c.arc(O[0],O[1],22,PI/2-th,PI/2-rr);a.c.stroke();a.c.restore();a.text('d',O[0]+26,O[1]+14,C.pos,6.4,'center',true)}
+  if(a.step===2)a.tag('d = i − r',80,87,C.fld,7);
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(6,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs;
+var RAY='#e0892b',GL='rgba(120,180,220,0.3)',GE='#6a9cc0';
+function ax(a,x0,x1,y){a.line(x0,y||45,x1,y||45,'#9aa7b3',0.4,[2,2])}
+function arr(a,x,y,h,col){a.arrow(x,y,x,y-h,col||C.grn,1.4,3.2)}
+function N(a,x,y0,y1){a.line(x,y0,x,y1,C.ink,0.5,[2,2])}
+/* T17 simultaneous reflection and refraction */
+R(I(17),{fig:'Section 6.17',dur:24,caps:[
+[0,'A ray meets an air–glass surface.','கதிர் காற்று–கண்ணாடி மேற்பரப்பில் படும்.'],
+[8,'Part of the light reflects (i = r).','ஒளியின் ஒரு பகுதி எதிரொளிக்கும் (i = r).'],
+[14,'The rest refracts into the glass.','மீதம் கண்ணாடிக்குள் ஒளிவிலகும்.'],
+[19,'Both happen together: the energy is shared.','இரண்டும் ஒரே நேரத்தில்: ஆற்றல் பகிரப்படும்.']],
+draw:function(a){
+  var O=[80,45],th=0.8,rr=Math.asin(sin(th)/1.5),L=36;a.rect(20,45,120,40,GL,null);a.line(20,45,140,45,GE,1);N(a,80,8,84);
+  a.arrow(O[0]-L*sin(th),O[1]-L*cos(th),O[0],O[1],RAY,1.4,3.4);
+  if(a.step>=1){a.al(a.step>=3?0.5:1);a.arrow(O[0],O[1],O[0]+L*sin(th),O[1]-L*cos(th),C.grn,a.step>=3?0.8:1.2,3.2);a.al(1)}
+  if(a.step>=2){a.arrow(O[0],O[1],O[0]+L*sin(rr),O[1]+L*cos(rr),C.pos,a.step>=3?1.4:1.2,3.2)}
+  if(a.step>=3){a.text('reflected',118,14,C.grn,5.4,'center',true);a.text('refracted',112,72,C.pos,5.4,'center',true)}
+}});
+/* T18 reversibility */
+R(I(18),{fig:'Section 6.18',dur:24,caps:[
+[0,'A ray goes air → glass along a path.','கதிர் காற்று → கண்ணாடி வழியே செல்கிறது.'],
+[8,'Reverse the ray: it retraces the same path exactly.','கதிரைத் திருப்ப: அதே பாதையில் திரும்பும்.'],
+[16,'So n₁₂ × n₂₁ = 1','எனவே n₁₂ × n₂₁ = 1']],
+draw:function(a){
+  var O=[80,45],th=0.9,rr=Math.asin(sin(th)/1.5),L=38;a.rect(20,45,120,40,GL,null);a.line(20,45,140,45,GE,1);N(a,80,8,84);
+  var x1=O[0]-L*sin(th),y1=O[1]-L*cos(th),x2=O[0]+L*sin(rr),y2=O[1]+L*cos(rr);
+  a.line(x1,y1,O[0],O[1],RAY,1.2);a.line(O[0],O[1],x2,y2,RAY,1.2);
+  var p=(a.t*0.2)%1;var fw=a.step===0||(a.step>=1&&false);var rev=a.step>=1;
+  var q=p<0.5?p*2:(p-0.5)*2;
+  function pos(f){return f<0.5?[x1+(O[0]-x1)*f*2,y1+(O[1]-y1)*f*2]:[O[0]+(x2-O[0])*(f-0.5)*2,O[1]+(y2-O[1])*(f-0.5)*2]}
+  var pp=pos(rev?1-p:p);a.circ(pp[0],pp[1],2.2,rev?C.grn:C.org);
+  a.text(rev?'← reversed':'forward →',112,14,rev?C.grn:C.org,6,'center',true);if(a.step===2)a.tag('n₁₂ × n₂₁ = 1',80,87,C.fld,6.6);
+}});
+/* T19 apparent depth */
+R(I(19),{fig:'Figure 6.23 – Section 6.19',dur:30,caps:[
+[0,'A coin lies at real depth d in water.','நாணயம் நீரில் உண்மையான ஆழம் d இல்.'],
+[8,'Light from it bends away from the normal as it leaves the water.','நீரை விட்டு வெளியேறும்போது ஒளி செங்கோட்டை விட்டு விலகும்.'],
+[17,'Your eye traces the rays back in straight lines: the coin looks higher.','கண் கதிர்களை நேராகப் பின்னோக்கிப் பார்க்கும்: நாணயம் மேலே தெரியும்.'],
+[24,'Apparent depth = real depth / n','தோற்ற ஆழம் = உண்மை ஆழம் / n']],
+draw:function(a){
+  a.rect(20,36,120,50,GL,null);a.line(20,36,140,36,GE,1);var cx=70,cy=76;a.circ(cx,cy,3,'#e2b73a');a.text('coin',cx,84,C.ink,5.2,'center',true);
+  var xs=cx+ 16;var hx=cx+16*1.0;var th1=0.35;var yh=36;var x0=cx+(cy-yh)*Math.tan(th1);var rr=Math.asin(1.33*sin(th1));
+  if(a.step>=1){a.arrow(cx,cy,x0,yh,RAY,1,3);a.arrow(x0,yh,x0+30*sin(rr),yh-30*cos(rr),RAY,1,3);var x1=cx-14*0;var th2=0.15;var x0b=cx+(cy-yh)*Math.tan(th2);var rb=Math.asin(1.33*sin(th2));a.arrow(cx,cy,x0b,yh,RAY,1,3);a.arrow(x0b,yh,x0b+30*sin(rb),yh-30*cos(rb),RAY,1,3)}
+  if(a.step>=2){var ixp=cx-0;var th=0.35;var x0=cx+(cy-yh)*Math.tan(th);var xa=x0+30*sin(rr),ya=yh-30*cos(rr);var s=(ya-yh)/(xa-x0);var xi=cx+ (x0-cx)*0;var yi=yh+(cx-x0)*s*-1*-1*0;
+    var th2=0.15,x0b=cx+(cy-yh)*Math.tan(th2),rb=Math.asin(1.33*sin(th2)),xb=x0b+30*sin(rb),yb=yh-30*cos(rb);var sb=(yb-yh)/(xb-x0b);var sa=(ya-yh)/(xa-x0);var xI=(yh-sa*x0-(yh-sb*x0b))/(sb-sa)*-1*0+ ( (yh-sb*x0b)-(yh-sa*x0) )/(sa-sb);var yI=yh+sa*(xI-x0);
+    if(xI>20&&xI<140&&yI>yh-0&&yI<cy){a.line(x0,yh,xI,yI,'#8f96a3',0.8,[2,2]);a.line(x0b,yh,xI,yI,'#8f96a3',0.8,[2,2]);a.circ(xI,yI,2.4,null,C.pos,1);a.text('image',xI-10,yI+3,C.pos,5.2,'center',true)}}
+  a.line(14,36,14,76,C.ink,0.6);a.text('d',9,56,C.ink,5.4,'center',true);if(a.step>=3)a.tag('apparent = real / n',70,14,C.fld,6);
+  a.text('eye',134,14,C.ink,5.4,'center',true);a.circ(130,20,2.4,'#fff','#222',0.8);
+}});
+/* T20 TIR */
+R(I(20),{fig:'Figure 6.24 – Section 6.20',dur:34,caps:[
+[0,'Light goes from glass (dense) to air (rare). It bends away from the normal.','ஒளி கண்ணாடியிலிருந்து (அடர்) காற்றுக்கு (மெலிந்த). செங்கோட்டை விட்டு விலகும்.'],
+[8,'Increase the angle of incidence: the refracted ray bends more.','படுகோணத்தை அதிகரிக்க: விலகுகதிர் மேலும் வளையும்.'],
+[16,'At the critical angle C the refracted ray skims the surface (r = 90°).','அளவுக்கோணம் C இல் விலகுகதிர் மேற்பரப்பை உரசும் (r = 90°).'],
+[24,'Beyond C: no refraction, all light reflects: total internal reflection. sin C = 1/n','C க்கு மேல்: ஒளிவிலகல் இல்லை; முழு எதிரொளிப்பு: முழு அகஎதிரொளிப்பு. sin C = 1/n']],
+draw:function(a){
+  var O=[80,45],L=40,nC=Math.asin(1/1.5);a.rect(20,45,120,40,GL,null);a.line(20,45,140,45,GE,1);N(a,80,8,84);
+  var th=a.step===0?0.3:a.step===1?a.lerp(0.3,nC-0.05,a.s(1)):a.step===2?nC:0.95;
+  a.arrow(O[0]-L*sin(th)*-1,O[1]+L*cos(th),O[0],O[1],RAY,1.3,3.4);
+  if(a.step<3){var rr=a.step===2?PI/2-0.02:Math.asin(Math.min(1,1.5*sin(th)));a.arrow(O[0],O[1],O[0]+L*sin(rr)*-1,O[1]-L*cos(rr),C.grn,1.2,3.2);a.al(0.5);a.arrow(O[0],O[1],O[0]+L*sin(th),O[1]+L*cos(th),C.grn,0.6,0);a.al(1)}
+  else{a.arrow(O[0],O[1],O[0]+L*sin(th),O[1]+L*cos(th),C.pos,1.3,3.2)}
+  a.line(80,45,80+0,45,C.ink,0.1);if(a.step>=2)a.text('C = 42°',112,34,C.org,6,'center',true);
+  if(a.step===3)a.tag('sin C = 1/n',80,87,C.fld,7);a.text('air',30,14,C.ink,5.4,'left',true);a.text('glass',30,82,C.ink,5.4,'left',true);
+}});
+/* T21 effects of TIR */
+R(I(21),{fig:'Section 6.21',dur:38,caps:[
+[0,'Diamond: high n, small C, so light bounces inside many times and sparkles.','வைரம்: அதிக n, சிறிய C; ஒளி உள்ளே பலமுறை எதிரொளித்து மின்னும்.'],
+[10,'Optical fibre: light bounces along the core and follows the bends.','ஒளியிழை: ஒளி உள்ளகத்தில் எதிரொளித்து வளைவுகளையும் பின்தொடரும்.'],
+[20,'Prism: a 90° prism turns light by 90° or 180° with no loss.','பட்டகம்: 90° பட்டகம் ஒளியை இழப்பின்றி 90° அல்லது 180° திருப்பும்.'],
+[29,'Mirage: hot air near the road bends light up. It looks like water.','கானல் நீர்: சூடான காற்று ஒளியை மேலே வளைக்கும்; நீர் போலத் தெரியும்.']],
+draw:function(a){
+  var s=a.step;if(s===0){var P=[[80,14],[112,40],[96,70],[64,70],[48,40]];a.poly([[80,12],[116,38],[100,74],[60,74],[44,38]],'rgba(150,210,240,0.3)',GE,1.2);var pts=[[80,12],[80,20],[104,44],[70,70],[56,46],[84,20]];pts=[[60,8],[70,30],[96,50],[66,66],[56,48],[78,30],[96,10]];var k=Math.min(pts.length-1,Math.floor(a.p(0,9)*(pts.length-1)));a.poly(pts.slice(0,k+2),null,RAY,1.2,false)}
+  if(s===1){a.rect(10,34,140,22,'rgba(150,200,230,0.35)',GE,1);var pts=[[10,45],[40,38],[70,52],[100,38],[130,52],[150,45]];var k=a.p(10,19)*5;var i;for(i=0;i<5;i++){if(k>i)a.line(pts[i][0],pts[i][1],pts[i+1][0],pts[i+1][1],RAY,1.3)}a.text('core',80,66,C.ink,5.4,'center',true)}
+  if(s===2){a.poly([[50,70],[110,70],[80,28]],GL,GE,1.2);var k=a.p(20,28);a.arrow(60,86,60,70,RAY,1.2,0);a.line(66,86,66,60,RAY,1.2);a.line(66,60,92,50*0+62-0,RAY,0);a.line(66,60,94,60-0,RAY,1);a.arrow(94,60,126,60,RAY,0,0);a.arrow(94,60,94,60,RAY,0,0);a.line(94,60,94,86,RAY,0);a.text('90° / 180°',80,18,C.fld,6,'center',true)}
+  if(s===3){a.rect(10,60,140,22,'#d9c28a',null);var i;for(i=0;i<4;i++){a.al(0.3);a.rect(10,60+i*3,140,2,'rgba(255,100,60,0.4)',null);a.al(1)}a.circ(26,18,5,'#ffc247');a.line(26,18,100,52,RAY,1);a.line(100,52,126,38,RAY,1);a.text('looks like water',120,66,'#2a7be3',5.2,'center',true)}
+}});
+/* T22 glass slab */
+R(I(22),{fig:'Figure 6.27 – Section 6.22',dur:30,caps:[
+[0,'A ray enters a parallel glass slab: it bends towards the normal.','கதிர் இணைப்பக்க கண்ணாடிப் பலகையில் நுழைந்து செங்கோட்டை நோக்கி வளையும்.'],
+[8,'At the other face it bends away by the same amount.','மறுபக்கம் அதே அளவு செங்கோட்டை விட்டு விலகும்.'],
+[16,'Emergent ray ∥ incident ray: only shifted sideways (lateral shift).','வெளிவரும் கதிர் ∥ படுகதிர்: பக்கவாட்டில் நகர்வு மட்டும்.'],
+[23,'Lateral shift grows with thickness t and angle i.','நகர்வு தடிமன் t, கோணம் i உடன் அதிகரிக்கும்.']],
+draw:function(a){
+  a.rect(50,12,56,66,GL,GE,1);var th=0.75,rr=Math.asin(sin(th)/1.5);var t=56;var yA=30;var xA=78;
+  var x0=xA-38*sin(th)*0.0;var xi=50,yi=34;var yo=yi+56*Math.tan(rr);var xs=50-30*Math.tan(th)*0,ys=yi-30/Math.tan(th)*0;
+  var sx=xi-24,sy=yi-24/Math.tan(th)*0.0*0-24*0 ;a.arrow(xi-24*Math.tan(th)*0-30*sin(th),yi-30*cos(th),xi,yi,RAY,1.2,3.2);N(a,50,10,80);N(a,106,10,80);
+  if(a.step>=0){a.line(xi,yi,106,yi+56*Math.tan(rr),C.grn,1.2)}
+  if(a.step>=1){var xo=106,yo=yi+56*Math.tan(rr);a.arrow(xo,yo,xo+30*sin(th),yo+30*cos(th),RAY,1.2,3.2);}
+  if(a.step>=2){a.line(xi-30*sin(th),yi-30*cos(th),xi-30*sin(th)+ (106+30*sin(th)-xi+30*sin(th))*1,yi-30*cos(th)+ (106+30*sin(th)-xi+30*sin(th))/Math.tan(th)*0+ (106-xi+60*sin(th))*0 + 0,'#8f96a3',0);var yo=yi+56*Math.tan(rr);var ex=106+30*sin(th),ey=yo+30*cos(th);var back=(ey-yi+30*cos(th));var bx=xi-30*sin(th);var by=yi-30*cos(th);
+    var sl=cos(th)/sin(th);a.line(bx,by,bx+ (ey-by)*Math.tan(th),ey,'#8f96a3',0.8,[2,2]);a.line(ex,ey,ex,ey,C.ink,0);a.line(bx+(ey-by)*Math.tan(th),ey,ex,ey,C.pos,1.2);a.text('shift',ex-14,ey+6,C.pos,5.4,'center',true)}
+  if(a.step===3)a.tag('shift ∝ t · sin(i−r)/cos r',80,87,C.fld,5.4);
+}});
+/* T23 refraction at single spherical surface */
+R(I(23),{fig:'Figure 6.29 – Section 6.23',dur:30,caps:[
+[0,'A curved surface separates air (n₁) from glass (n₂). C is the centre of curvature.','வளைந்த பரப்பு காற்று (n₁), கண்ணாடி (n₂) ஐப் பிரிக்கும். C வளைவு மையம்.'],
+[8,'A ray from the object O bends at the surface (Snell\'s law).','பொருள் O இலிருந்து கதிர் பரப்பில் வளையும் (ஸ்நெல் விதி).'],
+[16,'The rays meet at the image I inside the glass.','கதிர்கள் கண்ணாடிக்குள் பிம்பம் I இல் சந்திக்கும்.'],
+[23,'n₂/v − n₁/u = (n₂ − n₁)/R','n₂/v − n₁/u = (n₂ − n₁)/R']],
+draw:function(a){
+  var xv=70,Rr=30;a.c.save();a.c.fillStyle=GL;a.c.beginPath();a.c.arc(xv+Rr,45,Rr,PI-1.2,PI+1.2);a.c.lineTo(140,45-Rr*sin(1.2));a.c.lineTo(140,45+Rr*sin(1.2));a.c.closePath();a.c.fill();a.c.restore();
+  a.c.save();a.c.strokeStyle=GE;a.c.lineWidth=1.3;a.c.beginPath();a.c.arc(xv+Rr,45,Rr,PI-1.0,PI+1.0);a.c.stroke();a.c.restore();ax(a,6,150);a.circ(xv+Rr,45,1.4,C.ink);a.text('C',xv+Rr,52,C.ink,5.2,'center',true);a.circ(xv,45,1.4,C.ink);a.text('P',xv,52,C.ink,5.2,'center',true);
+  a.circ(24,45,2.6,C.grn);a.text('O',24,53,C.grn,5.6,'center',true);a.text('n₁',34,22,C.ink,5.4,'center',true);a.text('n₂',112,22,C.ink,5.4,'center',true);
+  var hs=[10,-10],iv=130;hs.forEach(function(h){var an=Math.asin(h/Rr);var px=xv+Rr-Rr*cos(an),py=45+h;if(a.step>=1){var k=a.step===1?a.s(1):1;a.line(24,45,px,py,RAY,1);var ex=a.lerp(px,iv,k);a.line(px,py,ex,45+(py-45)*(1-(ex-px)/(iv-px)),C.grn,1)}});
+  if(a.step>=2){a.circ(iv,45,2.4,C.pos);a.text('I',iv,53,C.pos,5.6,'center',true)}if(a.step===3)a.tag('n₂/v − n₁/u = (n₂−n₁)/R',80,87,C.fld,5.4);
+}});
+/* generic lens helper (thin lens at x=80) */
+function lens(a,x,conv,h){h=h||30;a.c.save();a.c.strokeStyle=GE;a.c.fillStyle=GL;a.c.lineWidth=1.2;a.c.beginPath();if(conv){a.c.moveTo(x,45-h);a.c.quadraticCurveTo(x+7,45,x,45+h);a.c.quadraticCurveTo(x-7,45,x,45-h)}else{a.c.moveTo(x-4,45-h);a.c.quadraticCurveTo(x+1,45,x-4,45+h);a.c.lineTo(x+4,45+h);a.c.quadraticCurveTo(x-1,45,x+4,45-h);a.c.closePath()}a.c.fill();a.c.stroke();a.c.restore()}
+/* T24 focus of lenses */
+R(I(24),{fig:'Figures 6.31, 6.32 – Section 6.24',dur:34,caps:[
+[0,'Convex lens: parallel rays from the left meet at the secondary focus F₂.','குவி லென்ஸ்: இணைக்கதிர்கள் இரண்டாம் குவியம் F₂ இல் சந்திக்கும்.'],
+[8,'Rays from the primary focus F₁ come out parallel.','முதல் குவியம் F₁ இலிருந்து கதிர்கள் இணையாக வெளிவரும்.'],
+[16,'Concave lens: parallel rays spread out, as if from F₂ on the same side.','குழி லென்ஸ்: இணைக்கதிர்கள் விரியும்; அதே பக்க F₂ இலிருந்து வருவது போல.'],
+[25,'Convex: real focus, f positive.  Concave: virtual focus, f negative.','குவி: மெய்க்குவியம், f நேர்.  குழி: மாயக்குவியம், f எதிர்.']],
+draw:function(a){
+  ax(a,6,154);var x=80,f=30,i;
+  if(a.step===0||a.step===3&&Math.floor(a.t/3.5)%2===0){lens(a,x,true);[-12,-6,6,12].forEach(function(h){a.arrow(14,45+h,x,45+h,RAY,0.9,2.6);a.arrow(x,45+h,x+f,45,C.grn,0.9,0)});a.circ(x+f,45,1.4,C.pos);a.text('F₂',x+f,53,C.pos,5.6,'center',true);a.circ(x-f,45,1.2,C.ink);a.text('F₁',x-f,53,C.ink,5.6,'center',true);if(a.step===3)a.text('f > 0',110,16,C.fld,6,'center',true)}
+  if(a.step===1){lens(a,x,true);[-12,-6,6,12].forEach(function(h){a.line(x-f,45,x,45+h*1.0*0+h,RAY,0.9);a.arrow(x,45+h,146,45+h,C.grn,0.9,2.6)});a.circ(x-f,45,1.4,C.pos);a.text('F₁',x-f,53,C.pos,5.6,'center',true)}
+  if(a.step===2||a.step===3&&Math.floor(a.t/3.5)%2===1){lens(a,x,false);[-12,-6,6,12].forEach(function(h){a.arrow(14,45+h,x,45+h,RAY,0.9,2.6);var sl=h/f;a.line(x,45+h,146,45+h+sl*(146-x)*1,C.grn,0.9);a.line(x,45+h,x-f,45,'#8f96a3',0.7,[2,2])});a.circ(x-f,45,1.4,C.pos);a.text('F₂',x-f,53,C.pos,5.6,'center',true);if(a.step===3)a.text('f < 0',110,16,C.fld,6,'center',true)}
+}});
+/* T25 lens maker */
+R(I(25),{fig:'Section 6.25',dur:28,caps:[
+[0,'A lens has two curved faces with radii R₁ and R₂, made of glass n in air.','லென்சின் இரு வளைவு முகங்கள் ஆரம் R₁, R₂; n கண்ணாடி; காற்றில்.'],
+[8,'Thicker curvature (smaller R) → shorter focal length.','அதிக வளைவு (சிறிய R) → குறைந்த குவியத்தூரம்.'],
+[16,'Higher n → shorter focal length.','அதிக n → குறைந்த குவியத்தூரம்.'],
+[22,'1/f = (n − 1)(1/R₁ − 1/R₂)','1/f = (n − 1)(1/R₁ − 1/R₂)']],
+draw:function(a){
+  var x=80;ax(a,6,154);var g=a.step===1?a.lerp(0.5,1,a.s(1)):a.step===0?0.6:1;var h=30;var bulge=7*g;a.c.save();a.c.strokeStyle=GE;a.c.fillStyle=GL;a.c.lineWidth=1.2;a.c.beginPath();a.c.moveTo(x,45-h);a.c.quadraticCurveTo(x+bulge*1.6,45,x,45+h);a.c.quadraticCurveTo(x-bulge*1.6,45,x,45-h);a.c.fill();a.c.stroke();a.c.restore();
+  var f=a.step===1?a.lerp(46,30,a.s(1)):a.step===2?a.lerp(30,22,a.s(2)):a.step===3?22:46;
+  [-10,10].forEach(function(h){a.arrow(14,45+h,x,45+h,RAY,0.9,2.6);a.arrow(x,45+h,x+f,45,C.grn,0.9,0)});a.circ(x+f,45,1.4,C.pos);a.text('f',x+f,53,C.pos,5.6,'center',true);
+  a.text('R₁',x-26,18,C.ink,5.6,'center',true);a.text('R₂',x+26,18,C.ink,5.6,'center',true);if(a.step===3)a.tag('1/f = (n−1)(1/R₁ − 1/R₂)',80,87,C.fld,5.6);
+}});
+/* thin lens ray diagram. lens at x, focal f (+ convex, - concave), object distance U (to the left), height ho */
+function lrays(a,x,f,U,ho,p){var vv=1/(1/f+1/U*-1);vv=1/(1/f-1/U);var xo=x-U,xi=x+vv,yt=45-ho,yI=45+(vv/U)*ho,real=vv>0;
+  arr(a,xo,45,ho,C.grn);
+  function ray(sy,col,n){var k=Math.min(1,Math.max(0,p*3-n));a.line(xo,yt,x,sy,col,0.9);var sl=(yI-sy)/(xi-x);if(real){var xx=x+(xi-x)*k;a.line(x,sy,xx,sy+sl*(xx-x),col,0.9)}else{var xx2=x+52*k;a.line(x,sy,xx2,sy+sl*(xx2-x),col,0.9);if(k>0.9)a.line(x,sy,xi,yI,'#8f96a3',0.8,[2,2])}}
+  ray(yt,RAY,0);ray(45,'#d43b8a',1);if(p>0.95)a.arrow(xi,45,xi,yI,C.pos,1.4,3.2);
+  return {v:vv,m:vv/U*-1*-1}}
+function fpts(a,x,f){a.circ(x-f,45,1.2,C.ink);a.text('F₁',x-f,53,C.ink,5,'center',true);a.circ(x+f,45,1.2,C.ink);a.text('F₂',x+f,53,C.ink,5,'center',true);a.circ(x-2*f,45,1.2,C.ink);a.text('2F₁',x-2*f,53,C.ink,5,'center',true);a.circ(x+2*f,45,1.2,C.ink);a.text('2F₂',x+2*f,53,C.ink,5,'center',true)}
+/* T26 lens equation and image formation */
+R(I(26),{fig:'Figure 6.34 – Section 6.26',dur:46,caps:[
+[0,'Convex lens. Two rays: parallel → through F₂; and the ray through the centre goes straight.','குவி லென்ஸ்: இணை → F₂ வழியே; மையம் வழி கதிர் நேராகச் செல்லும்.'],
+[10,'Object beyond 2F₁: image between F₂ and 2F₂, real, inverted, smaller.','பொருள் 2F₁ க்கு அப்பால்: பிம்பம் F₂, 2F₂ இடையே; மெய், தலைகீழ், சிறியது.'],
+[19,'Object between F₁ and 2F₁: image beyond 2F₂, real, inverted, bigger.','பொருள் F₁, 2F₁ இடையே: பிம்பம் 2F₂ க்கு அப்பால்; மெய், தலைகீழ், பெரியது.'],
+[28,'Object inside F₁: virtual, upright, bigger image (magnifying glass).','பொருள் F₁ க்குள்: மாய, நேர், பெரிய பிம்பம் (உருப்பெருக்கி).'],
+[37,'1/v − 1/u = 1/f   (u is negative)','1/v − 1/u = 1/f   (u எதிர்)']],
+draw:function(a){
+  var x=70,f=20;lens(a,x,true,32);ax(a,4,156);fpts(a,x,f);var U=a.step<=1?55:a.step===2?30:12;var p=a.step===0?a.p(0,9):1;
+  if(a.step===4){U=[55,30,12][Math.floor(a.t/3)%3]}
+  lrays(a,x,f,U,8,p);
+  if(a.step===1)a.tag('real · inverted · smaller',80,87,C.fld,5.8);if(a.step===2)a.tag('real · inverted · bigger',80,87,C.fld,5.8);if(a.step===3)a.tag('virtual · upright · bigger',80,87,C.fld,5.8);if(a.step===4)a.tag('1/v − 1/u = 1/f',80,87,C.fld,6.4);
+}});
+/* T27 magnification and power */
+R(I(27),{fig:'Section 6.27',dur:30,caps:[
+[0,'Magnification m = h′/h = v/u (for a lens).','உருப்பெருக்கம் m = h′/h = v/u (லென்சுக்கு).'],
+[8,'m negative: inverted.  m positive: upright.','m எதிர்: தலைகீழ்.  m நேர்: நேர்.'],
+[16,'Power P = 1/f (f in metres). Unit: dioptre (D).','திறன் P = 1/f (f மீட்டரில்). அலகு: டையாப்டர் (D).'],
+[22,'Short f = strong lens. Convex P is +, concave P is −.','குறைந்த f = வலிய லென்ஸ். குவி P +, குழி P −.']],
+draw:function(a){
+  var x=70,f=20;lens(a,x,true,32);ax(a,4,156);if(a.step<2){var r=lrays(a,x,f,a.step===0?55:12,8,1);a.text('m = '+r.m.toFixed(2),130,14,C.fld,6.4,'center',true)}
+  else{var ff=a.step===2?20:12;var ff2=a.step===3?(Math.floor(a.t/2.5)%2?12:30):20;lens(a,x,true,32);[-10,10].forEach(function(h){a.arrow(10,45+h,x,45+h,RAY,0.9,2.6);a.arrow(x,45+h,x+ff2,45,C.grn,0.9,0)});a.circ(x+ff2,45,1.4,C.pos);a.text('f = '+(ff2*0.5).toFixed(0)+' cm',x+ff2+14,40,C.pos,5.6,'left',true);a.tag('P = 1/f = '+(100/(ff2*0.5)).toFixed(1)+' D',90,87,C.fld,6.4)}
+}});
+/* T28 lenses in contact */
+R(I(28),{fig:'Figure 6.37 – Section 6.28',dur:28,caps:[
+[0,'Two thin lenses f₁ and f₂ placed in contact.','இரு மெல்லிய லென்சுகள் f₁, f₂ தொடுமாறு.'],
+[8,'The first lens makes an image; the second lens treats it as its object.','முதல் லென்ஸ் பிம்பம் தரும்; இரண்டாம் லென்ஸ் அதைப் பொருளாகக் கொள்ளும்.'],
+[16,'Together they act as one lens: 1/f = 1/f₁ + 1/f₂','இணைந்து ஒரு லென்ஸாக: 1/f = 1/f₁ + 1/f₂'],
+[22,'Powers simply add: P = P₁ + P₂','திறன்கள் கூடும்: P = P₁ + P₂']],
+draw:function(a){
+  ax(a,4,156);var x=70;lens(a,x-2,true,30);lens(a,x+2,true,30);
+  var f=a.step<2?18:12;if(a.step===0){[-10,10].forEach(function(h){a.arrow(10,45+h,x,45+h,RAY,0.9,2.6)})}
+  if(a.step===1){[-10,10].forEach(function(h){a.arrow(10,45+h,x,45+h,RAY,0.9,2.6);a.line(x,45+h,x+18,45,'#8f96a3',0.8,[2,2]);a.line(x,45+h,x+16*a.s(1)+0.1,45+h-(h/18)*16*a.s(1)*0.0 -h*(1-0)*a.s(1)*0.0 + (-h/(1))*0.0 + h*(1-a.s(1)*0.55)*0,C.grn,0.9)});a.circ(x+18,45,1.4,C.pos);a.text('I₁',x+18,53,C.pos,5.2,'center',true)}
+  if(a.step>=2){[-10,10].forEach(function(h){a.arrow(10,45+h,x,45+h,RAY,0.9,2.6);a.arrow(x,45+h,x+12,45,C.grn,0.9,0)});a.circ(x+12,45,1.4,C.pos);a.text('f',x+12,53,C.pos,5.2,'center',true)}
+  a.text('f₁',x-12,18,C.ink,5.4,'center',true);a.text('f₂',x+12,18,C.ink,5.4,'center',true);if(a.step===3)a.tag('P = P₁ + P₂',112,87,C.fld,6.6);if(a.step===2)a.tag('1/f = 1/f₁ + 1/f₂',112,87,C.fld,6);
+}});
+/* T29 silvered lens */
+R(I(29),{fig:'Section 6.29',dur:28,caps:[
+[0,'A thin lens with one face silvered (mirror).','ஒரு முகம் வெள்ளிப்பூச்சு (ஆடி) கொண்ட மெல்லிய லென்ஸ்.'],
+[8,'Light passes through the lens, reflects, and passes the lens again.','ஒளி லென்ஸ் வழியே சென்று எதிரொளித்து மீண்டும் லென்ஸ் வழியே.'],
+[17,'So it acts as lens + mirror + lens.','எனவே லென்ஸ் + ஆடி + லென்ஸ் போலச் செயல்படும்.'],
+[22,'1/F = 2/f_lens + 1/f_mirror','1/F = 2/f_லென்ஸ் + 1/f_ஆடி']],
+draw:function(a){
+  var x=100;ax(a,4,150);a.c.save();a.c.fillStyle=GL;a.c.strokeStyle=GE;a.c.lineWidth=1.2;a.c.beginPath();a.c.moveTo(x-4,15);a.c.quadraticCurveTo(x+10,45,x-4,75);a.c.quadraticCurveTo(x-12,45,x-4,15);a.c.fill();a.c.stroke();a.c.restore();a.c.save();a.c.strokeStyle='#8a98a6';a.c.lineWidth=2.4;a.c.beginPath();a.c.moveTo(x-4,15);a.c.quadraticCurveTo(x+10,45,x-4,75);a.c.stroke();a.c.restore();a.text('silvered',x+14,22,C.ink,5,'left',true);
+  var p=a.step===0?0:a.step===1?a.p(8,16):1;[-10,10].forEach(function(h){a.arrow(10,45+h,x-8,45+h,RAY,0.9,2.6);if(p>0){var q=Math.min(1,p*2);a.line(x-8,45+h,x-8-0,45+h,RAY,0);a.line(x-8,45+h,x+0,45+h*0.4,RAY,0.9);if(p>0.5){var k=(p-0.5)*2;a.line(x+0,45+h*0.4,x-8-62*k,45+h*0.4-h*0.4*0+ (-h*0.4)*k*0+ (h*0.4*(-0.0)) + (-h*0.4*(1)) *k*0 + (h*0.0),C.grn,0.9)}}});
+  if(a.step===3)a.tag('1/F = 2/f_lens + 1/f_mirror',80,87,C.fld,5.4);
+}});
+/* T30 prism */
+function prism(a,th,A){a.poly([[60,76],[100,76],[80,76-40/ Math.tan(A/2)*0.5*0+ (40/(2*Math.tan(A/2)))]],GL,GE,1.2)}
+R(I(30),{fig:'Figure 6.40 – Section 6.30',dur:36,caps:[
+[0,'A prism with apex angle A. A ray enters one face.','சிகர கோணம் A உள்ள பட்டகம்; கதிர் ஒரு முகத்தில் நுழையும்.'],
+[8,'It bends towards the base at both faces. The total turn is the deviation δ.','இரு முகங்களிலும் அடிப்பக்கம் நோக்கி வளையும். மொத்த திருப்பம் விலகல் கோணம் δ.'],
+[17,'Change the angle of incidence: δ first falls, then rises.','படுகோணத்தை மாற்ற: δ முதலில் குறையும், பின் உயரும்.'],
+[26,'Minimum deviation: the ray passes symmetrically, parallel to the base.','மீச்சிறு விலகல்: கதிர் சமச்சீராக, அடிப்பக்கத்துக்கு இணையாகச் செல்லும்.'],
+[31,'n = sin((A + δm)/2) / sin(A/2)','n = sin((A + δm)/2) / sin(A/2)']],
+draw:function(a){
+  a.poly([[50,74],[110,74],[80,22]],GL,GE,1.2);a.text('A',80,34,C.ink,5.6,'center',true);a.text('base',80,82,C.ink,5,'center',true);
+  var mode=a.step<=1?0:a.step===2?1:2;var inc=a.step===0?0.95:a.step===1?0.95:a.step===2?a.lerp(0.5,1.3,(sin(a.t*0.5)+1)/2):0.0;
+  var p1=[66,50],p2=[94,50];if(a.step>=3)p2=[94,50];
+  var ra=a.step>=3?[50,52]:a.step===2?[50+ 0,50+ (0.9-inc)*30 -0]:[50,60];var e=a.step>=3?[46,50]:null;
+  if(a.step<=2){var yi=a.step===2?50+ (0.9-inc)*22:58;a.arrow(10,yi+ (yi-50)*0 + 8*0 +0,66,50+(yi-50)*0.35*0+ (yi-50)*0.1+0,RAY,1.1,3);var dy=(a.step===2?inc*0+(yi-50):yi-50);a.line(66,50+0,94,50+10,RAY,1.1);a.arrow(94,60,148,80-(a.step===2?(yi-45)*0.5:0),C.grn,1.2,3.4);}
+  else{a.arrow(10,64,67,56,RAY,1.1,3);a.line(67,56,93,56,RAY,1.1);a.arrow(93,56,148,76,C.grn,1.2,3.4);a.line(93,56,150,56,'#aaa',0.5,[2,2]);a.text('δm',130,60,C.pos,6,'center',true);a.text('∥ base',80,62,C.org,5,'center',true)}
+  if(a.step>=1&&a.step<3){a.text('δ',130,70,C.pos,6.6,'center',true)}
+  if(a.step===4)a.tag('n = sin((A+δm)/2)/sin(A/2)',90,87,C.fld,5.4);
+}});
+/* T31 dispersion */
+R(I(31),{fig:'Figure 6.42 – Section 6.31',dur:34,caps:[
+[0,'White light is a mixture of colours. It enters a prism.','வெண்ணொளி பல நிறங்களின் கலவை; பட்டகத்தில் நுழையும்.'],
+[8,'Each colour has a different n, so each bends by a different amount.','ஒவ்வொரு நிறத்துக்கும் n வேறு; வேறு அளவு வளையும்.'],
+[16,'Violet bends most, red bends least: a spectrum (VIBGYOR).','ஊதா அதிகம், சிவப்பு குறைவாக வளையும்: நிறமாலை (VIBGYOR).'],
+[24,'Dispersive power ω = (n_v − n_r) / (n_y − 1)','நிறப்பிரிகைத் திறன் ω = (n_v − n_r) / (n_y − 1)']],
+draw:function(a){
+  a.poly([[56,72],[100,72],[78,26]],GL,GE,1.2);a.arrow(8,56,66,50,'#f0f0f0',2.4,0);a.line(8,56,66,50,'#e8e8e8',2.2);a.line(8,56,66,50,'#999',0.4);
+  var cols=['#8b00ff','#4b0082','#0000ff','#00a000','#e8d000','#ff8000','#ff0000'];var k=a.step===0?0:a.step===1?a.s(1):1;
+  var i;for(i=0;i<7;i++){var ang=a.lerp(0,1,k)*(i-3)*0.045;var y2=60+ 0;var x1=88,y1=52;var yend=y1+ 14+(3-i)*-6*0*k + (i-3)*-4*k*-1*0+(i-3)*-1* -4*k*0 + 0;var ye=60+(i-3)*6*k*-1*-1;var yy=60+(3-i)*-1*0;var yE=58+(i-3)*5*k*-1*-1*0 + (i-3)*5*k;a.line(88,54,148,70+(3-i)*5*k,a.step===0?'#e8e8e8':cols[i],a.step===0?2.2:1.4)}
+  if(a.step>=2){a.text('V',150,92,'#8b00ff',5.5,'center',true);a.text('R',150,64,'#ff0000',5.5,'center',true)}
+  if(a.step===3)a.tag('ω = (n_v − n_r)/(n_y − 1)',80,87,C.fld,5.6);
+}});
+/* T32 scattering */
+R(I(32),{fig:'Section 6.32',dur:36,caps:[
+[0,'Sunlight passes through air full of tiny molecules.','சூரிய ஒளி சிறு மூலக்கூறுகள் நிறைந்த காற்றில் செல்லும்.'],
+[8,'Short wavelengths (blue) scatter much more: ∝ 1/λ⁴. So the sky is blue.','குறுகிய அலைநீளம் (நீலம்) அதிகம் சிதறும்: ∝ 1/λ⁴. எனவே வானம் நீலம்.'],
+[17,'At sunset the light travels a long path. Blue is scattered away; red reaches us.','மாலையில் ஒளி நீண்ட பாதை; நீலம் சிதறிவிடும்; சிவப்பு நம்மை அடையும்.'],
+[26,'Clouds have big droplets: they scatter all colours, so they look white.','மேகத்தில் பெரிய நீர்த்துளிகள்: எல்லா நிறமும் சிதறும்; வெண்மை.']],
+draw:function(a){
+  var s=a.step;if(s<=1){a.circ(16,20,8,'#ffc247');a.line(24,24,150,60,'#f4e6a0',2.4);var i;for(i=0;i<9;i++){var x=40+i*12,y=28+i*3.6;var ph=(a.t*1.2+i*0.7)%2;if(s>=1){a.circ(x,y-14-ph*4,1.6,'#2a7be3');a.circ(x,y+14+ph*4,1.6,'#2a7be3');a.al(0.4);a.line(x,y,x+0,y-18,'#2a7be3',0.5);a.al(1)}a.circ(x,y,1.2,'#999')}a.text('eye',140,70,C.ink,5.4,'center',true);if(s===1)a.tag('scatter ∝ 1/λ⁴',90,87,C.fld,6.4)}
+  if(s===2){a.rect(0,66,160,24,'#6a7b5a',null);a.circ(20,66,9,'#ff6a2a');a.line(30,66,130,60,'#ff6a2a',2.6);var i;for(i=0;i<6;i++)a.circ(46+i*14,52-i,1.4,'#2a7be3');a.text('blue scattered away',80,30,'#2a7be3',5.6,'center',true);a.text('red reaches us',130,50,'#d33',5.6,'center',true)}
+  if(s===3){a.circ(60,36,12,'#fafafa','#ddd',0.6);a.circ(76,30,14,'#fafafa','#ddd',0.6);a.circ(92,36,12,'#fafafa','#ddd',0.6);a.arrow(12,20,44,34,'#f4e6a0',1.4,3);var i;for(i=0;i<5;i++)a.arrow(100,50+i*5,130,56+i*6,['#d33','#e80','#8a2','#2a7be3','#82c'][i],1,2.6);a.text('all colours → white',100,86,C.ink,5.6,'center',true)}
+}});
+})();
+
 </script>
