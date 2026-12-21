@@ -19520,7 +19520,7 @@ R(I(24),{fig:'Figure 4.31 – Section 4.24',dur:26,caps:[
 [7,'Voltage and current rise and fall together: they are in phase.','மின்னழுத்தமும் மின்னோட்டமும் ஒன்றாக உயர்ந்து தாழும்: ஒரே கட்டம்.'],
 [15,'Phase difference = 0°. I = V / R','கட்ட வேறுபாடு = 0°. I = V / R']],
 draw:function(a){
-  a.circ(20,30,9,null,C.ink,0.8);a.text('~',20,31,C.ink,8,'center',true);K.res(a,16,66,28,8);a.wire([[20,39],[20,66],[16,66]]);a.wire([[44,66],[50,66],[50,30],[29,30]]);a.text('R',30,80,C.ink,5.6,'center',true);
+  a.circ(20,30,9,null,C.ink,0.8);a.text('~',20,31,C.ink,8,'center',true);K.res(a,16,66,28,'');a.wire([[20,39],[20,66],[16,66]]);a.wire([[44,66],[50,66],[50,30],[29,30]]);a.text('R',30,80,C.ink,5.6,'center',true);
   axes(a,62,45,92,28);var f=a.step===0?0.01:Math.min(1,(a.t*0.5%1.3)/1);var l=sinw(a,62,45,92,22,Math.min(1,f),C.pos,0,1.3);sinw(a,62,45,92,18,Math.min(1,f),C.fld,0,1.3);
   a.text('V',66,14,C.pos,5.6,'center',true);a.text('I',76,14,C.fld,5.6,'center',true);if(a.step>=2)a.tag('φ = 0°',108,86,C.fld,7);
 }});
@@ -19553,7 +19553,7 @@ R(I(27),{fig:'Figures 4.36, 4.38 – Section 4.27',dur:34,caps:[
 [17,'Change frequency: current is largest when X_L = X_C. This is resonance.','அதிர்வெண்ணை மாற்ற: X_L = X_C ஆகும்போது மின்னோட்டம் அதிகம்: ஒத்ததிர்வு.'],
 [26,'f₀ = 1 / 2π√(LC). Q = ω₀L / R (a sharp peak = high Q)','f₀ = 1 / 2π√(LC). Q = ω₀L / R (கூர்மையான உச்சம் = அதிக Q)']],
 draw:function(a){
-  a.circ(14,30,7,null,C.ink,0.8);a.text('~',14,31,C.ink,7,'center',true);K.res(a,28,18,16,6);K.coil(a,50,14,16,10,4);a.line(80,15,80,22,C.ink,1.4);a.line(84,15,84,22,C.ink,1.4);a.wire([[14,23],[14,19],[28,19]]);a.wire([[44,19],[50,19]]);a.wire([[66,19],[80,19]]);a.wire([[84,19],[96,19],[96,38],[14,38],[14,37]]);a.text('R',36,30,C.ink,5,'center',true);a.text('L',58,30,C.ink,5,'center',true);a.text('C',82,30,C.ink,5,'center',true);
+  a.circ(14,30,7,null,C.ink,0.8);a.text('~',14,31,C.ink,7,'center',true);K.res(a,28,18,16,'');K.coil(a,50,14,16,10,4);a.line(80,15,80,22,C.ink,1.4);a.line(84,15,84,22,C.ink,1.4);a.wire([[14,23],[14,19],[28,19]]);a.wire([[44,19],[50,19]]);a.wire([[66,19],[80,19]]);a.wire([[84,19],[96,19],[96,38],[14,38],[14,37]]);a.text('R',36,30,C.ink,5,'center',true);a.text('L',58,30,C.ink,5,'center',true);a.text('C',82,30,C.ink,5,'center',true);
   axes(a,16,80,120,0);a.line(16,80,148,80,C.ink,0.5);a.line(16,80,16,42,C.ink,0.5);a.text('f',150,83,C.ink,5.2,'center');a.text('I',12,44,C.ink,5.6,'center',true);
   var i,pts=[],Q=a.step>=3?(Math.floor(a.t/3)%2?8:3):4;for(i=0;i<=60;i++){var u=i/60,x=0.3+u*1.4;var amp=1/Math.sqrt(1+Q*Q*Math.pow(x-1/x,2));pts.push([16+u*130,80-36*amp])}
   if(a.step>=1){var ff=a.step===1?1:a.step===2?a.p(17,24):1;a.poly(pts.slice(0,Math.max(2,Math.floor(61*(a.step===1?1:ff)))),null,C.fld,1.4,false)}
@@ -21141,6 +21141,458 @@ draw:function(a){
   var s=a.step;if(s<=1){var f=s===0?a.p(0,8):Math.min(1,a.p(9,15));var d=a.lerp(46,0,Math.min(1,(a.t%12)/9));if(s===1)d=a.lerp(40,0,Math.min(1,(a.t-9)/6));if(s===1&&a.t>15)d=0;nuc(a,80-d,45,1,1,7,a.t);nuc(a,80+d,45,1,2,8,a.t);if(d<2&&s===1){nuc(a,70,40,2,2,8,a.t);a.circ(100,30,2.4,'#8a98a6');a.text('n',104,26,C.ink,5.6,'left',true);a.text('17.6 MeV',80,76,C.org,6.4,'center',true)}}
   if(s===2){var i;for(i=0;i<10;i++){var x=20+ (i*37)%120+8*sin(a.t*6+i),y=20+ (i*23)%50+8*cos(a.t*7+i);a.circ(x,y,3,C.pos)}a.text('10⁷ – 10⁸ K',80,84,C.pos,7,'center',true)}
   if(s===3){a.circ(80,45,22,'#ffb02e');a.circ(80,45,28,'rgba(255,160,40,0.3)');a.text('Sun',80,45,'#fff',8,'center',true);var i;for(i=0;i<8;i++){var an=i*PI/4+a.t;a.line(80+30*cos(an),45+30*sin(an),80+40*cos(an),45+40*sin(an),'#ffb02e',1.2)}}
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(10,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs;
+function ax(a,x0,y0,w,h,xl,yl,neg){a.line(x0-(neg||0),y0,x0+w,y0,C.ink,0.5);a.line(x0,y0+(neg?h*0:0),x0,y0-h,C.ink,0.5);a.text(xl||'',x0+w,y0+5,C.ink,5,'center',true);a.text(yl||'',x0-2,y0-h-3,C.ink,5,'center',true)}
+function lat(a,x,y,w,h,n,m,col){var i,j;for(i=0;i<n;i++)for(j=0;j<m;j++)a.circ(x+i*w/(n-1||1),y+j*h/(m-1||1),2,col||'#9aa7b3')}
+function bands(a,x,y,w,vbT,gap,cbH,opts){a.rect(x,y+vbT,w,cbH,'rgba(224,137,43,0.25)',null);a.rect(x,y,w,vbT*0+0,null,null)}
+function bd(a,x,w,cTop,cBot,vTop,vBot,cfill,vfill){a.rect(x,cTop,w,cBot-cTop,cfill||'rgba(224,137,43,0.3)','#b86b1b',0.8);a.rect(x,vTop,w,vBot-vTop,vfill||'rgba(42,123,227,0.3)','#2a6bc4',0.8)}
+function diode(a,x,y,col,dir){var d=dir||1;a.poly([[x-5*d,y-6],[x-5*d,y+6],[x+5*d,y]],col||'#fff',C.ink,1);a.line(x+5*d,y-6,x+5*d,y+6,C.ink,1.4)}
+/* T01 energy bands */
+R(I(1),{fig:'Figure 10.1 – Section 10.1',dur:32,caps:[
+[0,'In one atom electrons sit in sharp energy levels.','ஒரு அணுவில் எலக்ட்ரான்கள் தனித்த ஆற்றல் நிலைகளில்.'],
+[8,'Many atoms close together in a solid: levels spread into bands.','திடப்பொருளில் பல அணுக்கள்: நிலைகள் பட்டைகளாக விரியும்.'],
+[16,'Valence band (full of electrons) and conduction band (free electrons).','இணைதிறன் பட்டை (எலக்ட்ரான் நிறைவு), கடத்தும் பட்டை (தன்னிச்சை எலக்ட்ரான்).'],
+[23,'The gap between them is the forbidden energy gap E_g.','இடைவெளி = தடையுறு ஆற்றல் இடைவெளி E_g.']],
+draw:function(a){
+  ax(a,14,84,0,70,'','E');var s=a.step;var n=s===0?1:s===1?5:5;if(s===0){[40,50,60].forEach(function(y){a.line(40,y,120,y,C.ink,1.6)});a.text('1s  2s  2p',130,50,C.grey,5,'center')}
+  if(s===1){var k=a.p(8,15);[40,50,60].forEach(function(y){var i;for(i=0;i<5;i++)a.line(40,y+(i-2)*4*k,120,y+(i-2)*4*k,C.ink,1)})}
+  if(s>=2){a.rect(40,14,80,22,'rgba(224,137,43,0.35)','#b86b1b',0.9);a.rect(40,52,80,24,'rgba(42,123,227,0.35)','#2a6bc4',0.9);a.text('conduction band',80,25,'#b86b1b',6,'center',true);a.text('valence band',80,64,'#2a6bc4',6,'center',true)}
+  if(s===3){a.line(130,36,130,52,C.org,1);a.arrow(130,36,130,52,C.org,0.01,0.1);a.text('E_g',140,44,C.org,7,'left',true)}
+}});
+/* T02 classification */
+R(I(2),{fig:'Figure 10.2 – Section 10.2',dur:34,caps:[
+[0,'Conductor: bands overlap, no gap. Many free electrons.','கடத்தி: பட்டைகள் மேல்படியும்; இடைவெளி இல்லை; பல தன்னிச்சை எலக்ட்ரான்கள்.'],
+[9,'Insulator: a large gap (> 3 eV). No free electrons.','காப்பான்: பெரிய இடைவெளி (> 3 eV); தன்னிச்சை எலக்ட்ரான் இல்லை.'],
+[18,'Semiconductor: a small gap (~1 eV). Few electrons jump with a little energy.','குறைகடத்தி: சிறிய இடைவெளி (~1 eV); சிறிது ஆற்றலுடன் சில எலக்ட்ரான் தாவும்.'],
+[27,'Silicon 1.1 eV, Germanium 0.7 eV, Diamond 5.4 eV.','சிலிக்கன் 1.1 eV, ஜெர்மானியம் 0.7 eV, வைரம் 5.4 eV.']],
+draw:function(a){
+  [[16,'Conductor',0],[66,'Insulator',22],[116,'Semiconductor',6]].forEach(function(b,i){var x=b[0],g=b[2];var show=a.step===i||a.step===3;a.al(show?1:0.25);var cTop=14,cBot=34-(i===0?10:0);var vTop=cBot+ (i===0?-6:g+10),vBot=vTop+26;if(i===0){a.rect(x,14,32,30,'rgba(224,137,43,0.35)','#b86b1b',0.8);a.rect(x,34,32,28,'rgba(42,123,227,0.35)','#2a6bc4',0.8)}else{a.rect(x,14,32,20,'rgba(224,137,43,0.35)','#b86b1b',0.8);a.rect(x,34+g+10,32,24,'rgba(42,123,227,0.35)','#2a6bc4',0.8)}
+    a.text(b[1],x+16,76,C.ink,5.2,'center',true);if(i===2&&show){var f=(a.t*0.4)%1;a.circ(x+8,34+g+10-f*(g+10),1.8,C.neg);a.circ(x+22,34+g+10-((f+0.5)%1)*(g+10),1.8,C.neg)}if(i===0&&show){var j;for(j=0;j<3;j++)a.circ(x+6+((a.t*10+j*10)%22),32,1.8,C.neg)}a.al(1)});
+  if(a.step===3)a.tag('Si 1.1 · Ge 0.7 · C 5.4 eV',80,87,C.fld,5.6);
+}});
+/* T03 intrinsic */
+R(I(3),{fig:'Figure 10.3 – Section 10.3',dur:36,caps:[
+[0,'Pure silicon: each atom shares 4 electrons with 4 neighbours (covalent bonds).','தூய சிலிக்கன்: ஒவ்வோர் அணுவும் 4 அண்டை அணுக்களுடன் 4 எலக்ட்ரான்களைப் பகிரும்.'],
+[10,'At 0 K all electrons are bound: an insulator.','0 K இல் எல்லாம் பிணைப்பில்: காப்பான்.'],
+[18,'At room temperature heat breaks a few bonds: a free electron and a hole.','அறை வெப்பத்தில் சில பிணைப்புகள் உடையும்: தன்னிச்சை எலக்ட்ரான் + துளை.'],
+[27,'Electrons move one way, holes the other. n_e = n_h.','எலக்ட்ரான் ஒரு பக்கம், துளை மறுபக்கம். n_e = n_h.']],
+draw:function(a){
+  var i,j;for(i=0;i<4;i++)for(j=0;j<3;j++){var x=36+i*30,y=22+j*24;a.circ(x,y,5,'#9aa7b3');a.text('Si',x,y,'#fff',4.4,'center',true);if(i<3)a.line(x+5,y,x+25,y,C.neg,0.6,[1,2]);if(j<2)a.line(x,y+5,x,y+19,C.neg,0.6,[1,2])}
+  if(a.step>=2){var x=66,y=46;a.circ(x+15,y,5,'rgba(0,0,0,0)');a.circ(x+15,y+0,2.2,null,C.pos,0.8);a.text('hole',x+15,y+10,C.pos,5,'center',true);var f=a.step===2?a.p(18,26):1;var mx=x+15+ f*40*(a.step===3?1:1)*0.0 +0;a.circ(x+30+ (a.step===3?(a.t*6%30):f*10),y-10,2,C.neg);a.text('e⁻',x+30,y-16,C.neg,5,'center',true)}
+  if(a.step===3){a.arrow(70,78,110,78,C.neg,1,3);a.arrow(110,84,70,84,C.pos,1,3);a.text('e⁻ →',120,78,C.neg,5,'left',true);a.text('← hole',120,84,C.pos,5,'left',true)}
+}});
+/* T04 extrinsic */
+R(I(4),{fig:'Figures 10.5, 10.6 – Section 10.4',dur:40,caps:[
+[0,'Doping: add a tiny amount of impurity to silicon.','முக்கலப்பு (டோப்பிங்): சிலிக்கனில் சிறிது மாசு சேர்த்தல்.'],
+[9,'n-type: add phosphorus (5 valence electrons). One extra electron is free.','n-வகை: பாஸ்பரஸ் (5 இணைதிறன் எலக்ட்ரான்) சேர்க்க; ஒரு எலக்ட்ரான் மிகுதி.'],
+[19,'p-type: add boron (3 electrons). One bond is missing: a hole.','p-வகை: போரான் (3 எலக்ட்ரான்) சேர்க்க; ஒரு பிணைப்பு குறை: துளை.'],
+[29,'n-type: majority electrons. p-type: majority holes. Both stay neutral.','n: பெரும்பான்மை எலக்ட்ரான். p: பெரும்பான்மை துளை. இரண்டும் நடுநிலை.']],
+draw:function(a){
+  function crystal(x,imp,lab,col){var i,j;for(i=0;i<3;i++)for(j=0;j<3;j++){var xx=x+i*22,yy=24+j*22;var isI=i===1&&j===1;a.circ(xx,yy,5,isI?col:'#9aa7b3');a.text(isI?lab:'Si',xx,yy,'#fff',4.2,'center',true);if(i<2)a.line(xx+5,yy,xx+17,yy,C.neg,0.5,[1,2]);if(j<2)a.line(xx,yy+5,xx,yy+17,C.neg,0.5,[1,2])}}
+  var s=a.step;if(s===0||s===1||s===3){crystal(10,1,'P','#e0892b');if(s>=1){a.circ(54+ (a.t*5%14)*0.0+8*sin(a.t*2),46-10*cos(a.t*2)*0 -9,2.2,C.neg);a.text('free e⁻',72,32,C.neg,5,'left',true);a.text('n-type',30,82,C.org,6,'center',true)}}
+  if(s===2||s===3){crystal(s===3?84:44,1,'B','#2a6bc4');a.circ((s===3?84:44)+22+ 11,46,2.4,null,C.pos,1);a.text('hole',(s===3?84:44)+36,60,C.pos,5,'left',true);a.text('p-type',s===3?104:64,82,C.fld,6,'center',true)}
+}});
+/* T05 pn junction */
+R(I(5),{fig:'Figure 10.8 – Section 10.5',dur:44,caps:[
+[0,'Join a p-type and an n-type crystal.','p-வகை, n-வகைப் படிகங்களை இணைக்க.'],
+[9,'Diffusion: electrons go to p-side, holes go to n-side.','விரவல்: எலக்ட்ரான் p-பக்கம், துளை n-பக்கம் செல்லும்.'],
+[19,'Near the junction they meet and cancel: leaves fixed ions, the depletion layer.','சந்திப்பு அருகே சந்தித்து அழிகின்றன; நிலையான அயனிகள்: வறிதாக்கப்பட்ட அடுக்கு.'],
+[29,'These ions make an electric field: barrier potential (Si 0.7 V, Ge 0.3 V).','இவ்வயனிகள் மின்புலம்: தடை மின்னழுத்தம் (Si 0.7 V, Ge 0.3 V).'],
+[38,'Field stops further diffusion: equilibrium.','புலம் மேலும் விரவலைத் தடுக்கும்: சமநிலை.']],
+draw:function(a){
+  a.rect(20,24,60,40,'rgba(42,123,227,0.18)','#2a6bc4',0.8);a.rect(80,24,60,40,'rgba(224,137,43,0.18)','#b86b1b',0.8);a.text('p',50,20,C.fld,6,'center',true);a.text('n',110,20,C.org,6,'center',true);var s=a.step,i;
+  var dep=s<2?0:s===2?a.p(19,27):1;var w=dep*16;
+  for(i=0;i<6;i++){var y=30+(i%3)*14,x=24+ (i<3?0:20)*1;var hx=26+ (i*13)%48;if(hx<80-w)a.circ(hx,30+ (i%3)*14,2,null,C.pos,0.9)}for(i=0;i<6;i++){var ex=84+(i*13)%48;if(ex>80+w)a.circ(ex,30+(i%3)*14,2,C.neg)}
+  if(s>=1&&s<=2){for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;a.arrow(76-f*16,36+i*10,70-f*0,36+i*10,'#0000',0,0);a.circ(84-f*20,34+i*12,1.8,C.neg);a.circ(76+f*20,40+i*12,1.8,C.pos)}}
+  if(s>=2){a.rect(80-w,24,w*2,40,'rgba(150,150,150,0.25)',null);var k;for(k=0;k<3;k++){a.text('−',80-w/2,32+k*13,C.neg,6,'center',true);a.text('+',80+w/2,32+k*13,C.pos,6,'center',true)}a.text('depletion',80,72,C.ink,5,'center',true)}
+  if(s>=3){a.arrow(80+w,50,80-w,50,C.org,1,3);a.text('E',80,46,C.org,6,'center',true)}if(s===3)a.tag('V_b: Si 0.7 V',80,87,C.fld,6.2);
+}});
+/* T06 pn diode */
+R(I(6),{fig:'Figures 10.10, 10.11 – Section 10.6',dur:40,caps:[
+[0,'Diode symbol: arrow (p side, anode) → bar (n side, cathode).','டையோடு குறியீடு: அம்பு (p-பக்கம், அனோடு) → கோடு (n-பக்கம், கேத்தோடு).'],
+[9,'Forward bias: + to p, − to n. The barrier shrinks; current flows.','முன்னோக்கு: + → p, − → n. தடை குறையும்; மின்னோட்டம்.'],
+[19,'Reverse bias: − to p, + to n. The barrier grows; almost no current.','பின்னோக்கு: − → p, + → n. தடை அதிகரிக்கும்; மின்னோட்டம் இல்லை.'],
+[29,'A diode conducts in one direction only.','டையோடு ஒரே திசையில் மட்டும் கடத்தும்.']],
+draw:function(a){
+  var s=a.step;if(s===0){diode(a,80,45,'#fff');a.text('p  anode',60,62,C.fld,5.6,'center',true);a.text('n  cathode',104,62,C.org,5.6,'center',true)}
+  else{var fw=s===1||(s===3&&Math.floor(a.t/3)%2===0);a.rect(36,30,38,20,'rgba(42,123,227,0.2)','#2a6bc4',0.8);a.rect(76,30,38,20,'rgba(224,137,43,0.2)','#b86b1b',0.8);var w=fw?3:12;a.rect(75-w,30,w*2,20,'rgba(150,150,150,0.35)',null);K.cell(a,76,74,'');a.wire([[36,40],[22,40],[22,74],[70,74]]);a.wire([[114,40],[128,40],[128,74],[82,74]]);a.text(fw?'+':'−',70,70,fw?C.pos:C.neg,6,'center',true);
+    if(fw){a.flow([[22,74],[22,40],[36,40],[114,40],[128,40],[128,74]],6,0.05,C.pos,1.1);a.text('current flows',80,90,C.grn,6,'center',true)}else{a.text('≈ no current',80,90,C.pos,6,'center',true)}}
+}});
+/* T07 diode characteristics */
+R(I(7),{fig:'Figures 10.12, 10.13 – Section 10.7',dur:36,caps:[
+[0,'Forward bias: current is tiny until the knee voltage (Si 0.7 V).','முன்னோக்கு: முழங்கால் மின்னழுத்தம் (Si 0.7 V) வரை மின்னோட்டம் மிகச் சிறிது.'],
+[9,'After the knee, current rises steeply.','முழங்காலுக்குப் பின் மின்னோட்டம் விரைந்து உயரும்.'],
+[18,'Reverse bias: a very small leakage current (μA).','பின்னோக்கு: மிகச் சிறிய கசிவு மின்னோட்டம் (μA).'],
+[26,'At a large reverse voltage: breakdown, current suddenly large.','அதிகப் பின்னோக்கு மின்னழுத்தத்தில்: முறிவு; மின்னோட்டம் திடீரென உயரும்.']],
+draw:function(a){
+  a.line(20,60,148,60,C.ink,0.5);a.line(86,86,86,8,C.ink,0.5);a.text('V',150,66,C.ink,5.5,'center',true);a.text('I',90,10,C.ink,5.5,'center',true);var pts=[],i;for(i=0;i<=60;i++){var V=-1+i/60*2.2;var I;if(V>0.65)I=Math.pow((V-0.65)*6,1.6)*4;else if(V>0)I=0.2*V;else I=-0.5;pts.push([86+V*52,60-I*5])}
+  var f=a.step===0?0.6:a.step===1?1:1;var shown=a.step===0?pts.filter(function(p){return p[0]>=86&&p[0]<=86+0.7*52}):a.step===1?pts.filter(function(p){return p[0]>=86}):pts;a.poly(shown,null,C.fld,1.6,false);
+  if(a.step>=0)a.text('knee 0.7 V',86+0.7*52,66,C.org,5,'center',true);if(a.step>=2){a.text('leakage',48,66,C.ink,5,'center',true)}if(a.step===3){var bp=[[26,60],[26,84]];a.line(26,60,26,84,C.pos,1.6);a.text('breakdown',36,84,C.pos,5.4,'left',true)}
+}});
+/* T08 half-wave rectification */
+R(I(8),{fig:'Figure 10.15 – Section 10.8',dur:36,caps:[
+[0,'AC input: positive half, then negative half.','AC உள்ளீடு: நேர் அரை, எதிர் அரைச் சுற்று.'],
+[9,'In the positive half the diode conducts: current flows through the load.','நேர் அரையில் டையோடு கடத்தும்; சுமை வழியே மின்னோட்டம்.'],
+[18,'In the negative half the diode blocks: no output.','எதிர் அரையில் டையோடு தடுக்கும்; வெளியீடு இல்லை.'],
+[26,'Output: pulsating DC (half-wave rectifier).','வெளியீடு: துடிப்பு DC (அரை அலை திருத்தி).']],
+draw:function(a){
+  a.circ(16,30,7,null,C.ink,0.8);a.text('~',16,31,C.ink,7,'center',true);a.wire([[16,23],[16,14],[40,14]]);diode(a,46,14,'#fff');a.wire([[52,14],[70,14],[70,24]]);a.rect(66,24,8,20,'#fbe8d2','#c2701b',0.9,1.5);a.wire([[70,44],[70,50],[16,50],[16,37]]);a.text('R',80,34,C.ink,5.4,'left',true);
+  ax(a,92,26,60,16,'t','');ax(a,92,66,60,16,'t','');var i,p1=[],p2=[];var n=Math.floor(60*Math.min(1,(a.t%18)/12+0.05));for(i=0;i<=60;i++){var v=sin(i*0.21);p1.push([92+i,26-12*v]);p2.push([92+i,66-12*Math.max(0,v)])}
+  var up=a.step===0?1:a.step===3?60:Math.min(60,Math.floor((a.t%18)/18*60));a.poly(p1.slice(0,up+1),null,C.fld,1.2,false);if(a.step>=1)a.poly(p2.slice(0,up+1),null,C.org,1.4,false);a.text('in',90,12,C.fld,5,'center',true);a.text('out',90,52,C.org,5,'center',true);
+}});
+/* T09 full-wave */
+R(I(9),{fig:'Figure 10.17 – Section 10.9',dur:36,caps:[
+[0,'Bridge rectifier: four diodes.','பிரிட்ஜ் திருத்தி: நான்கு டையோடுகள்.'],
+[9,'Positive half: two diodes conduct; current goes through the load downwards.','நேர் அரை: இரு டையோடு கடத்தும்; சுமையில் கீழ்நோக்கி மின்னோட்டம்.'],
+[18,'Negative half: the other two conduct; the current still goes the same way.','எதிர் அரை: மற்ற இரண்டு கடத்தும்; திசை மாறாது.'],
+[26,'Output: both halves used, always in one direction (full-wave).','வெளியீடு: இரு அரையும் பயன்; ஒரே திசை (முழு அலை).']],
+draw:function(a){
+  a.circ(14,45,7,null,C.ink,0.8);a.text('~',14,46,C.ink,7,'center',true);var pos=(a.step===1)||(a.step>=2&&Math.floor(a.t*0.5)%2===0);a.wire([[14,38],[14,22],[42,22]]);a.wire([[14,52],[14,68],[42,68]]);
+  a.poly([[42,22],[56,12],[70,22],[56,32]],null,C.ink,0.8);a.poly([[42,68],[56,58],[70,68],[56,78]],null,C.ink,0.8);
+  [[49,17,1],[63,17,1],[49,73,1],[63,73,1]].forEach(function(d,i){var on=(pos&&(i===1||i===2))||(!pos&&(i===0||i===3));a.circ(d[0],d[1],3,on?C.grn:'#d0d7de')});
+  a.wire([[70,22],[84,22],[84,30]]);a.rect(80,30,8,20,'#fbe8d2','#c2701b',0.9,1.5);a.wire([[84,50],[84,68],[70,68]]);a.text('R',94,40,C.ink,5.4,'left',true);
+  ax(a,104,30,48,14,'','');ax(a,104,72,48,14,'','');var i,p1=[],p2=[];for(i=0;i<=48;i++){var v=sin(i*0.26);p1.push([104+i,30-11*v]);p2.push([104+i,72-11*abs(v)])}var up=a.step===3?48:Math.min(48,Math.floor((a.t%18)/18*48));a.poly(p1.slice(0,up+1),null,C.fld,1.2,false);a.poly(p2.slice(0,up+1),null,C.org,1.4,false);
+}});
+/* T10 breakdown */
+R(I(10),{fig:'Section 10.10',dur:34,caps:[
+[0,'Large reverse voltage across a junction.','சந்திப்பில் அதிகப் பின்னோக்கு மின்னழுத்தம்.'],
+[9,'Zener breakdown: very strong field pulls electrons out of bonds (thin, heavily doped junction, < 5 V).','செனர் முறிவு: வலிய புலம் பிணைப்பிலிருந்து எலக்ட்ரான்களை இழுக்கும் (மெல்லிய, அடர் டோப் சந்திப்பு, < 5 V).'],
+[19,'Avalanche breakdown: fast carriers knock out more electrons, like a chain (> 6 V).','அவலாஞ்சு முறிவு: வேகத் துகள்கள் மேலும் எலக்ட்ரான்களைத் தட்டும்; சங்கிலி (> 6 V).'],
+[27,'Both give a sudden large current at the breakdown voltage.','இரண்டிலும் முறிவு மின்னழுத்தத்தில் திடீர் பெரிய மின்னோட்டம்.']],
+draw:function(a){
+  a.rect(30,26,50,24,'rgba(42,123,227,0.2)','#2a6bc4',0.8);a.rect(80,26,50,24,'rgba(224,137,43,0.2)','#b86b1b',0.8);a.text('p',55,22,C.fld,5.6,'center',true);a.text('n',105,22,C.org,5.6,'center',true);a.arrow(60,62,100,62,C.org,1,3);a.text('E strong',80,70,C.org,5.4,'center',true);var s=a.step,i;
+  if(s===1){for(i=0;i<4;i++){var f=(a.t*0.4+i/4)%1;a.circ(60+f*40,36+i*3,1.8,C.neg)}}
+  if(s>=2){for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;var x=60+f*40;a.circ(x,34+i*5,2,C.neg);if(f>0.5){a.circ(x+4,40+i*5,1.6,C.neg);a.circ(x+8,30+i*5,1.6,C.neg)}}}
+  if(s===3){ax(a,40,84,90,16,'','');a.line(40,84,100,84,C.fld,1.2);a.line(100,84,102,60,C.pos,1.6)}
+}});
+/* T11 zener */
+R(I(11),{fig:'Figures 10.20, 10.21 – Section 10.11',dur:36,caps:[
+[0,'Zener diode symbol. It is used in reverse bias.','செனர் டையோடு குறியீடு; பின்னோக்கு மின்னழுத்தத்தில் பயன்படும்.'],
+[9,'At the Zener voltage V_z the current rises sharply but the voltage stays nearly constant.','V_z இல் மின்னோட்டம் விரைந்து உயரும்; மின்னழுத்தம் கிட்டத்தட்ட மாறாது.'],
+[18,'Use: voltage regulator. Input V changes, output stays at V_z.','பயன்: மின்னழுத்த ஒழுங்குபடுத்தி. உள்ளீடு மாறினும் வெளியீடு V_z.'],
+[27,'A series resistor R_s limits the current.','தொடர் மின்தடை R_s மின்னோட்டத்தை வரம்பிடும்.']],
+draw:function(a){
+  if(a.step===0){diode(a,80,45,'#fff');a.line(75,38,72,36,C.ink,1.4);a.line(85,52,88,54,C.ink,1.4)}
+  if(a.step===1){a.line(40,50,148,50,C.ink,0.5);a.line(100,10,100,86,C.ink,0.5);a.line(100,50,50,50,C.fld,1.2);a.line(50,50,48,80,C.pos,1.6);a.text('V_z',48,46,C.org,6,'center',true)}
+  if(a.step>=2){K.cell(a,14,70,'');a.wire([[14,62],[14,30],[40,30]]);K.res(a,40,26,24,'');a.wire([[64,30],[100,30]]);a.circ(100,30,1.2,C.ink);a.wire([[100,30],[100,40]]);diode(a,100,50,'#fff',1);a.c.save();a.c.translate(100,50);a.c.rotate(PI/2);a.c.restore();a.wire([[100,60],[100,70],[14,70]]);a.wire([[100,30],[130,30],[130,70],[100,70]]);a.text('R_s',52,20,C.ink,5.4,'center',true);a.text('load',136,50,C.ink,5.2,'left',true);var vin=a.step===2?(sin(a.t*1.4)>0?12:8):10;a.text('V_in '+vin+' V',24,14,C.pos,5.4,'left',true);a.text('V_out = 5.6 V',110,14,C.grn,5.4,'left',true)}
+}});
+/* T12 LED */
+R(I(12),{fig:'Figure 10.22 – Section 10.12',dur:34,caps:[
+[0,'LED = light emitting diode, forward biased.','LED = ஒளி உமிழும் டையோடு; முன்னோக்கு.'],
+[9,'Electrons cross the junction and meet holes: they drop to a lower energy.','எலக்ட்ரான்கள் சந்திப்பைக் கடந்து துளைகளுடன் இணைந்து குறைந்த ஆற்றலுக்கு வரும்.'],
+[18,'The extra energy comes out as a photon of light: hν ≈ E_g.','மிகுந்த ஆற்றல் ஒளி ஃபோட்டானாக: hν ≈ E_g.'],
+[26,'Colour depends on E_g. Uses: indicators, displays, lamps.','நிறம் E_g ஐப் பொறுத்தது. பயன்: காட்டி, திரை, விளக்கு.']],
+draw:function(a){
+  a.rect(36,34,42,18,'rgba(42,123,227,0.2)','#2a6bc4',0.8);a.rect(78,34,42,18,'rgba(224,137,43,0.2)','#b86b1b',0.8);K.cell(a,78,74,'');a.wire([[36,44],[22,44],[22,74],[72,74]]);a.wire([[120,44],[134,44],[134,74],[84,74]]);var s=a.step,i;
+  if(s>=1){for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;a.circ(120-f*40,40+i*5,1.8,C.neg);a.circ(40+f*40,40+i*5,1.8,null,C.pos,0.9)}}
+  if(s>=2){for(i=0;i<3;i++){var f=(a.t*0.5+i/3)%1;a.arrow(78,34,78+f*20-6,34-f*24,'#e83a3a',0.01,0.1);a.circ(78+f*22,34-f*26,1.6,'#e83a3a')}a.text('light',92,8,'#e83a3a',6,'center',true)}
+  if(s===3){['#e83a3a','#2ac04a','#2a6bf0'].forEach(function(c,i){a.circ(56+i*24,18,5,c)});a.text('red · green · blue',80,84,C.ink,5.6,'center',true)}
+}});
+/* T13 photodiode */
+R(I(13),{fig:'Section 10.13',dur:30,caps:[
+[0,'Photodiode: reverse biased. In the dark: tiny current.','ஃபோட்டோடையோடு: பின்னோக்கு; இருளில் மிகச் சிறு மின்னோட்டம்.'],
+[8,'Light with hν > E_g falls on the junction: electron–hole pairs form.','hν > E_g ஒளி சந்திப்பில்: எலக்ட்ரான்–துளை ஜோடி உருவாகும்.'],
+[16,'The field sweeps them apart: current rises with light intensity.','புலம் அவற்றைப் பிரிக்கும்: ஒளி செறிவுடன் மின்னோட்டம் உயரும்.'],
+[23,'Uses: light sensors, remote receivers, optical communication.','பயன்: ஒளி உணரி, ரிமோட் பெறுவி, ஒளித் தொடர்பு.']],
+draw:function(a){
+  a.rect(36,34,42,18,'rgba(42,123,227,0.2)','#2a6bc4',0.8);a.rect(78,34,42,18,'rgba(224,137,43,0.2)','#b86b1b',0.8);K.cell(a,78,74,'');a.wire([[36,44],[22,44],[22,74],[84,74]]);a.wire([[120,44],[134,44],[134,74],[72,74]]);a.text('−',90,70,C.neg,6,'center',true);var s=a.step,i;
+  if(s>=1){for(i=0;i<3;i++){var f=(a.t*0.5+i/3)%1;var x=70+i*4;a.circ(x,34- (1-f)*0,0,'#000');a.line(60+i*10,6,74+i*3,34,'#f0b030',0.8)}a.text('light',50,8,'#d09020',5.6,'center',true)}
+  if(s>=2){for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;a.circ(78+f*30,40+i*4,1.8,C.neg);a.circ(78-f*30,40+i*4,1.8,null,C.pos,0.9)}a.text('I ∝ light',130,60,C.org,6,'center',true)}
+}});
+/* T14 solar cell */
+R(I(14),{fig:'Figure 10.24 – Section 10.14',dur:36,caps:[
+[0,'A solar cell is a large p–n junction with a thin top layer.','சூரிய மின்கலம் = மெல்லிய மேல் அடுக்குடன் பெரிய p–n சந்திப்பு.'],
+[9,'Sunlight makes electron–hole pairs in the depletion region.','சூரிய ஒளி வறிதாக்கப் பகுதியில் எலக்ட்ரான்–துளை ஜோடிகளை உருவாக்கும்.'],
+[18,'The junction field pushes electrons to n, holes to p: a voltage appears.','சந்திப்புப் புலம் எலக்ட்ரான்களை n-க்கும், துளைகளை p-க்கும் தள்ளும்: மின்னழுத்தம்.'],
+[27,'Connect a load: current flows. Sunlight → electricity.','சுமை இணைக்க: மின்னோட்டம். சூரிய ஒளி → மின்சாரம்.']],
+draw:function(a){
+  a.circ(20,16,8,'#ffc247');a.rect(40,34,80,10,'rgba(224,137,43,0.3)','#b86b1b',0.8);a.rect(40,44,80,22,'rgba(42,123,227,0.25)','#2a6bc4',0.8);a.text('n',46,39,C.org,5,'left',true);a.text('p',46,56,C.fld,5,'left',true);var s=a.step,i;
+  for(i=0;i<4;i++){a.line(30+i*4,18+i*3,60+i*14,42,'#f0b030',0.8)}if(s>=1){for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;if(s>=2){a.circ(60+i*14,42-f*6,1.8,C.neg);a.circ(60+i*14,42+f*10,1.8,null,C.pos,0.9)}else a.circ(60+i*14,42,1.8,C.neg)}}
+  if(s===3){a.wire([[40,38],[28,38],[28,74],[74,74]]);K.bulb(a,86,74,6,1,'');a.wire([[92,74],[130,74],[130,56],[120,56]]);a.flow([[28,74],[28,38],[40,38]],3,0.05,C.pos,0.9)}
+}});
+/* T15 BJT */
+R(I(15),{fig:'Figure 10.26 – Section 10.15',dur:36,caps:[
+[0,'A bipolar junction transistor: three layers and three terminals.','BJT: மூன்று அடுக்குகள், மூன்று முனைகள்.'],
+[9,'n-p-n: thin p base between n emitter and n collector.','n-p-n: n உமிழ்வி, n சேகரிப்பிக்கு இடையே மெல்லிய p அடிவாய்.'],
+[19,'Emitter: heavily doped, emits carriers. Base: thin, lightly doped. Collector: larger, collects.','உமிழ்வி: அடர் டோப், கடத்தி வழங்கும். அடிவாய்: மெல்லிய, குறைவு டோப். சேகரிப்பி: பெரியது, சேகரிக்கும்.'],
+[27,'Symbols: arrow on emitter points out for n-p-n, in for p-n-p.','குறியீடு: உமிழ்வி அம்பு n-p-n இல் வெளியே, p-n-p இல் உள்ளே.']],
+draw:function(a){
+  var s=a.step;if(s<=2){a.rect(24,30,32,28,'rgba(224,137,43,0.3)','#b86b1b',0.8);a.rect(56,30,12,28,'rgba(42,123,227,0.3)','#2a6bc4',0.8);a.rect(68,30,44,28,'rgba(224,137,43,0.3)','#b86b1b',0.8);a.text('n',40,44,C.org,7,'center',true);a.text('p',62,44,C.fld,6.5,'center',true);a.text('n',90,44,C.org,7,'center',true);
+    if(s>=1){a.text('E',40,70,C.ink,6,'center',true);a.text('B',62,70,C.ink,6,'center',true);a.text('C',90,70,C.ink,6,'center',true)}if(s===2){a.text('heavy',40,24,C.org,5,'center',true);a.text('thin',62,24,C.fld,5,'center',true);a.text('large',90,24,C.org,5,'center',true)}}
+  else{[[44,'n-p-n',1],[118,'p-n-p',-1]].forEach(function(t){var x=t[0];a.circ(x,45,12,null,C.ink,0.8);a.line(x-4,35,x-4,55,C.ink,1.6);a.line(x-16,45,x-4,45,C.ink,1.2);a.line(x-4,40,x+8,32,C.ink,1.2);a.line(x-4,50,x+8,58,C.ink,1.2);if(t[2]>0)a.arrow(x+0,52.5,x+8,58,C.ink,1.2,3.2);else a.arrow(x+8,58,x,52.5,C.ink,1.2,3.2);a.text(t[1],x,78,C.ink,6,'center',true);a.text('B',x-20,41,C.ink,5,'center');a.text('C',x+10,28,C.ink,5,'center');a.text('E',x+10,64,C.ink,5,'center')})}
+}});
+/* T16 configs */
+R(I(16),{fig:'Section 10.16',dur:34,caps:[
+[0,'A transistor has 3 terminals, but a circuit needs 2 input + 2 output.','டிரான்சிஸ்டருக்கு 3 முனை; சுற்றுக்கு 2 உள்ளீடு + 2 வெளியீடு.'],
+[8,'So one terminal is common: Common Base (CB).','எனவே ஒரு முனை பொது: பொது அடிவாய் (CB).'],
+[16,'Common Emitter (CE): most used; gives voltage and current gain.','பொது உமிழ்வி (CE): அதிகம் பயன்; மின்னழுத்த, மின்னோட்ட ஈட்டம்.'],
+[24,'Common Collector (CC): emitter follower, used for matching.','பொது சேகரிப்பி (CC): உமிழ்வி பின்தொடர்பி; பொருத்தத்துக்கு.']],
+draw:function(a){
+  var s=a.step;function tr(x){a.circ(x,45,12,null,C.ink,0.8);a.line(x-4,35,x-4,55,C.ink,1.6);a.line(x-16,45,x-4,45,C.ink,1.2);a.line(x-4,40,x+8,32,C.ink,1.2);a.line(x-4,50,x+8,58,C.ink,1.2);a.arrow(x,52.5,x+8,58,C.ink,1.2,3.2)}
+  tr(80);var com=s===1?'B':s===2?'E':s===3?'C':'';var lab={B:[80-20,45],C:[90,30],E:[90,62]};
+  if(s>=1){var pt=com==='B'?[60,45]:com==='C'?[88,32]:[88,58];a.circ(pt[0],pt[1],4,null,C.org,1.6);a.text('common',pt[0]+ (com==='B'?-18:18),pt[1]+ (com==='B'?8:0),C.org,5.2,'center',true);a.text(com==='B'?'CB':com==='E'?'CE':'CC',80,84,C.fld,8,'center',true)}
+  if(s===0){a.text('B',62,41,C.ink,5.4,'center');a.text('C',92,28,C.ink,5.4,'center');a.text('E',92,64,C.ink,5.4,'center')}
+}});
+/* T17 common base action */
+R(I(17),{fig:'Figure 10.31 – Section 10.17',dur:44,caps:[
+[0,'n-p-n transistor: emitter–base junction forward biased, base–collector reverse biased.','n-p-n: உமிழ்வி–அடிவாய் முன்னோக்கு, அடிவாய்–சேகரிப்பி பின்னோக்கு.'],
+[10,'Emitter pushes electrons into the base.','உமிழ்வி எலக்ட்ரான்களை அடிவாய்க்குள் தள்ளும்.'],
+[19,'The base is thin: only ~1–5 % recombine; the rest cross to the collector.','அடிவாய் மெல்லியது: ~1–5% மட்டும் இணையும்; மீதம் சேகரிப்பிக்குச் செல்லும்.'],
+[29,'Current gain α = I_C / I_E  (about 0.95–0.99).','மின்னோட்ட ஈட்டம் α = I_C / I_E (≈ 0.95–0.99).'],
+[37,'I_E = I_B + I_C','I_E = I_B + I_C']],
+draw:function(a){
+  a.rect(20,30,36,26,'rgba(224,137,43,0.3)','#b86b1b',0.8);a.rect(56,30,8,26,'rgba(42,123,227,0.3)','#2a6bc4',0.8);a.rect(64,30,40,26,'rgba(224,137,43,0.3)','#b86b1b',0.8);a.text('E',38,44,C.org,6.4,'center',true);a.text('B',60,24,C.fld,5.6,'center',true);a.text('C',84,44,C.org,6.4,'center',true);
+  K.cell(a,34,76,'');K.cell(a,86,76,'');var s=a.step,i;if(s>=1){for(i=0;i<6;i++){var f=(a.t*0.3+i/6)%1;var x=24+f*80;var lost=i%6===0&&s>=2&&x>60;if(!lost)a.circ(x,38+(i%3)*8,1.8,C.neg);else a.circ(60,50+ (f*10)%10,1.8,C.neg)}}
+  if(s>=2){a.text('few recombine',60,70,C.pos,5.2,'center',true);a.arrow(60,62,60,70,C.pos,0.01,0)}
+  if(s>=3){a.text('I_E',20,20,C.org,6,'left',true);a.text('I_C',100,20,C.org,6,'left',true);a.text('I_B',60,16,C.pos,5.6,'center',true);a.tag('α = I_C / I_E',130,40,C.fld,5.6)}if(s===4)a.tag('I_E = I_B + I_C',130,60,C.fld,5.6);
+}});
+/* T18 CE characteristics */
+R(I(18),{fig:'Figures 10.34, 10.35 – Section 10.18',dur:44,caps:[
+[0,'Common emitter circuit: input at base, output at collector.','பொது உமிழ்வி: உள்ளீடு அடிவாயில், வெளியீடு சேகரிப்பியில்.'],
+[10,'Input characteristic: I_B vs V_BE. Like a forward diode with a knee at 0.7 V.','உள்ளீட்டு சிறப்பியல்பு: I_B–V_BE; 0.7 V இல் முழங்காலுடன் டையோடு போல.'],
+[20,'Output characteristic: I_C vs V_CE for different I_B.','வெளியீட்டு சிறப்பியல்பு: வெவ்வேறு I_B க்கு I_C–V_CE.'],
+[30,'Flat parts: I_C almost independent of V_CE. Larger I_B → larger I_C.','தட்டையான பகுதி: I_C ≈ V_CE சார்பற்றது. I_B அதிகம் → I_C அதிகம்.'],
+[38,'β = I_C / I_B (current gain)','β = I_C / I_B (மின்னோட்ட ஈட்டம்)']],
+draw:function(a){
+  if(a.step===0){a.circ(80,45,12,null,C.ink,0.8);a.line(76,35,76,55,C.ink,1.6);a.line(64,45,76,45,C.ink,1.2);a.line(76,40,88,32,C.ink,1.2);a.line(76,50,88,58,C.ink,1.2);a.arrow(80,52.5,88,58,C.ink,1.2,3.2);a.text('B',58,41,C.ink,5,'center');a.text('C',92,28,C.ink,5,'center');a.text('E',92,64,C.ink,5,'center');a.text('input',40,50,C.fld,5.6,'center',true);a.text('output',120,45,C.org,5.6,'center',true)}
+  else if(a.step===1){ax(a,34,76,100,60,'V_BE','I_B');var pts=[],i;for(i=0;i<=40;i++){var V=i/40*1.0;var I=V<0.6?V*0.05:Math.pow((V-0.6)*8,1.7);pts.push([34+V*100,76-I*5])}a.poly(pts,null,C.fld,1.6,false);a.text('0.7',34+0.7*100,82,C.org,5,'center',true)}
+  else{ax(a,34,76,100,60,'V_CE','I_C');var cols=['#8a98a6','#2a6bc4','#2a9d4a','#c0392b'];var i,k;for(k=0;k<4;k++){var pts=[];for(i=0;i<=30;i++){var V=i/30;var I=(k+1)*10*(1-Math.exp(-V*7))+V*k*1.4;pts.push([34+V*100,76-I])}var show=a.step===2?(a.t>20+k*1.5):true;if(show)a.poly(pts,null,cols[k],1.4,false);if(show)a.text('I_B'+k,136,76-pts[30][1]*0+ (76-(pts[30][1]))*0-0+ (pts[30][1]-76)*-1+ (0)*0 -0*0 + 0 - (76-pts[30][1]) + (76-pts[30][1]) - (76 - pts[30][1]) +0,cols[k],4.2,'left',true)}if(a.step===4)a.tag('β = I_C / I_B',80,87,C.fld,6.6)}
+}});
+/* T19 alpha beta */
+R(I(19),{fig:'Section 10.19',dur:30,caps:[
+[0,'α = I_C / I_E  and  β = I_C / I_B.','α = I_C / I_E மற்றும் β = I_C / I_B.'],
+[8,'Use I_E = I_B + I_C. Divide by I_C: 1/α = 1/β + 1.','I_E = I_B + I_C. I_C ஆல் வகுக்க: 1/α = 1/β + 1.'],
+[16,'So β = α / (1 − α) and α = β / (1 + β).','எனவே β = α/(1−α), α = β/(1+β).'],
+[22,'α = 0.98 gives β = 49: a small base current controls a large collector current.','α = 0.98 → β = 49: சிறிய அடிவாய் மின்னோட்டம் பெரிய சேகரிப்பி மின்னோட்டத்தைக் கட்டுப்படுத்தும்.']],
+draw:function(a){
+  var s=a.step;a.text('α = I_C / I_E',80,20,C.fld,8,'center',true);a.text('β = I_C / I_B',80,34,C.org,8,'center',true);if(s>=1)a.text('I_E = I_B + I_C',80,50,C.ink,7.4,'center',true);if(s>=1)a.text('1/α = 1/β + 1',80,62,C.pos,7.4,'center',true);if(s>=2)a.text('β = α / (1 − α)',80,76,C.grn,7.4,'center',true);if(s===3)a.tag('α = 0.98 → β = 49',80,88,C.fld,6.4);
+}});
+/* T20 operating point */
+R(I(20),{fig:'Figure 10.38 – Section 10.20',dur:36,caps:[
+[0,'DC load line: the line of all possible (V_CE, I_C) values for the circuit.','DC சுமைக்கோடு: சுற்றுக்குச் சாத்தியமான (V_CE, I_C) மதிப்புகளின் கோடு.'],
+[10,'Operating point Q: where the load line meets the I_B curve, set by the bias.','செயல் புள்ளி Q: சுமைக்கோடு, I_B வளைவைச் சந்திக்கும் இடம்.'],
+[20,'Q at the middle: a signal swings up and down without distortion.','Q நடுவில்: சைகை சிதைவின்றி மேலும் கீழும் ஆடும்.'],
+[28,'Q too high or too low: the signal gets clipped (distortion).','Q மிக உயர்வு/தாழ்வு: சைகை வெட்டப்படும் (சிதைவு).']],
+draw:function(a){
+  ax(a,24,76,110,62,'V_CE','I_C');a.line(24,18,134,76,C.org,1.3);a.text('load line',92,34,C.org,5.4,'center',true);var i;[1,2,3].forEach(function(k){var pts=[];for(i=0;i<=30;i++){var V=i/30;pts.push([24+V*110,76-(k*12)*(1-Math.exp(-V*7))])}a.poly(pts,null,'#9aa7b3',0.9,false)});
+  var qx=a.step<3?78:(Math.floor(a.t/3)%2?112:44);var qy=18+(qx-24)*(76-18)/110;if(a.step>=1){a.circ(qx,qy,2.6,C.pos);a.text('Q',qx+5,qy-4,C.pos,6.5,'center',true)}
+  if(a.step>=2){var sw=a.step===2?8:14;var th=sin(a.t*3)*sw;a.line(qx+th,qy-th*(58/110)*0.0,qx+th,76,C.fld,0.6,[2,2]);a.circ(qx+th,18+(qx+th-24)*(76-18)/110,1.6,C.fld)}
+  if(a.step===3)a.text(qx>100?'clipped (saturation)':'clipped (cut-off)',80,86,C.pos,5.6,'center',true);
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(10,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs;
+function ax(a,x0,y0,w,h,xl,yl){a.line(x0,y0,x0+w,y0,C.ink,0.5);a.line(x0,y0,x0,y0-h,C.ink,0.5);a.text(xl||'',x0+w,y0+5,C.ink,5,'center',true);a.text(yl||'',x0-2,y0-h-3,C.ink,5,'center',true)}
+function npn(a,x,y,s){s=s||1;a.circ(x,y,12*s,null,C.ink,0.8);a.line(x-4*s,y-10*s,x-4*s,y+10*s,C.ink,1.6);a.line(x-16*s,y,x-4*s,y,C.ink,1.2);a.line(x-4*s,y-5*s,x+8*s,y-13*s,C.ink,1.2);a.line(x-4*s,y+5*s,x+8*s,y+13*s,C.ink,1.2);a.arrow(x,y+7.5*s,x+8*s,y+13*s,C.ink,1.2,3.2)}
+function sq(a,x,y,lab,col,on){a.rect(x,y,10,6,on?'#d0eed0':'#fff',col||C.ink,0.8);a.text(lab,x+5,y+3,C.ink,3.6,'center',true)}
+/* T21 switch */
+R(I(21),{fig:'Figure 10.41 – Section 10.21',dur:30,caps:[
+[0,'Transistor as a switch: small base current controls a large load.','டிரான்சிஸ்டர் சுவிட்ச்: சிறிய அடிவாய் மின்னோட்டம் பெரிய சுமையைக் கட்டுப்படுத்தும்.'],
+[8,'Input LOW (0 V): transistor OFF (cut-off). Lamp off.','உள்ளீடு LOW (0 V): டிரான்சிஸ்டர் OFF; விளக்கு அணைவு.'],
+[15,'Input HIGH: transistor ON (saturation). Lamp on.','உள்ளீடு HIGH: டிரான்சிஸ்டர் ON (செறிவு); விளக்கு எரியும்.'],
+[22,'The output is the opposite of the input: used in logic circuits.','வெளியீடு உள்ளீட்டுக்கு எதிர்: தர்க்கச் சுற்றில் பயன்.']],
+draw:function(a){
+  var on=a.step===0?false:a.step===1?false:a.step===2?true:(Math.floor(a.t/2)%2===0);var x=80,y=50;npn(a,x,y,1.2);a.line(60,y,40,y,C.wire,1);a.text(on?'HIGH':'LOW',34,y-6,on?C.grn:C.pos,6,'center',true);
+  a.wire([[x+10,y-16],[x+10,22],[110,22]]);K.bulb(a,110,32,7,on?1:0,'');a.wire([[110,40],[110,26]]);a.wire([[x+10,y+16],[x+10,80],[110,80],[110,40]]);a.rect(78,10,10,5,'#f8dd88',null);a.text('+V',100,12,C.ink,5.4,'center',true);
+  if(on)a.flow([[x+10,22],[x+10,38]],3,0.05,C.pos,0.9);a.text(on?'ON':'OFF',60,80,on?C.grn:C.pos,7,'center',true);
+}});
+/* T22 amplifier */
+R(I(22),{fig:'Figure 10.43 – Section 10.22',dur:38,caps:[
+[0,'A small AC signal is added to the base bias.','சிறிய AC சைகை அடிவாய் ஒற்றுமின்னழுத்தத்துடன் சேரும்.'],
+[10,'Base current changes a little; collector current changes a lot (β times).','அடிவாய் மின்னோட்டம் சிறிது மாறும்; சேகரிப்பி மின்னோட்டம் பெரிதாக (β மடங்கு).'],
+[20,'The load resistor turns this into a large voltage swing.','சுமை மின்தடை அதை பெரிய மின்னழுத்த ஆட்டமாக்கும்.'],
+[29,'Output is bigger and upside down (180° phase shift). A_v = −β R_L / R_in','வெளியீடு பெரியது; தலைகீழ் (180°). A_v = −βR_L/R_in']],
+draw:function(a){
+  npn(a,80,45,1.2);a.line(60,45,40,45,C.wire,1);a.line(100,31,110,20,C.wire,1);var i,p1=[],p2=[];ax(a,6,30,32,14,'','');for(i=0;i<=30;i++)p1.push([6+i,30-4*sin(i*0.4-a.t*3)]);a.poly(p1,null,C.fld,1.2,false);a.text('in',22,10,C.fld,5.4,'center',true);
+  if(a.step>=1){for(i=0;i<=30;i++)p2.push([124+i,52-16*sin(i*0.4-a.t*3+PI)])}a.poly(p2,null,C.org,1.4,false);a.text('out',138,26,C.org,5.4,'center',true);
+  if(a.step===3)a.tag('A_v = −β R_L / R_in',80,87,C.fld,6);
+}});
+/* T23 oscillator */
+R(I(23),{fig:'Section 10.23',dur:32,caps:[
+[0,'An oscillator makes AC from DC with no input signal.','அலைவி உள்ளீடு இல்லாமல் DC யிலிருந்து AC தருகிறது.'],
+[9,'An LC tank circuit gives natural oscillations that slowly die out.','LC தொட்டிச் சுற்று இயற்கை அலைவுகளைத் தரும்; அவை மெதுவாக அடங்கும்.'],
+[18,'A transistor amplifies and feeds a part of the output back in phase (positive feedback).','டிரான்சிஸ்டர் பெருக்கி, வெளியீட்டின் ஒரு பகுதியை ஒரே கட்டத்தில் திரும்ப அளிக்கும் (நேர் பின்னூட்டம்).'],
+[25,'Now the oscillations are sustained. f = 1 / 2π√(LC)','இப்போது அலைவுகள் நிலைக்கும். f = 1/2π√(LC)']],
+draw:function(a){
+  var i,pts=[];ax(a,60,70,90,0,'t','');a.line(60,45,150,45,C.ink,0.4);var damp=a.step===1;for(i=0;i<=90;i++){var amp=a.step===0?0:a.step===1?30*Math.exp(-i*0.04):30;pts.push([60+i,45-amp*sin(i*0.35-a.t*0)])}if(a.step>=1)a.poly(pts,null,C.fld,1.4,false);
+  K.coil(a,14,26,26,12,5);a.line(14,45,14,60,C.wire,1);a.line(40,45,40,60,C.wire,1);a.line(10,60,44,60,C.wire,1);a.line(22,64,22,72,C.ink,1.4);a.line(32,64,32,72,C.ink,1.4);a.text('L',26,22,C.ink,5.4,'center',true);a.text('C',27,80,C.ink,5.4,'center',true);
+  if(a.step>=2){a.circ(34,10,3,null,C.org,1);a.text('Tr',34,10,C.org,4.6,'center',true);a.arrow(60,16,40,12,C.org,0.9,2.6);a.text('feedback',54,10,C.org,4.6,'center',true)}if(a.step===3)a.tag('f = 1/2π√LC',108,87,C.fld,6);
+}});
+/* T24 analog digital */
+R(I(24),{fig:'Section 10.24',dur:28,caps:[
+[0,'Analog signal: value changes smoothly and continuously (sound, temperature).','அனலாக் சைகை: மதிப்பு தொடர்ச்சியாக மாறும் (ஒலி, வெப்பநிலை).'],
+[8,'Digital signal: only two levels, 0 and 1 (LOW, HIGH).','டிஜிட்டல் சைகை: 0, 1 என இரு நிலைகள் மட்டும் (LOW, HIGH).'],
+[16,'Digital is easier to store and resists noise.','டிஜிட்டல் சேமிக்க எளிது; இரைச்சலை எதிர்க்கும்.'],
+[22,'Computers use digital signals; binary numbers 0 and 1.','கணினி டிஜிட்டல் சைகை; இருமம் 0, 1.']],
+draw:function(a){
+  ax(a,14,40,132,26,'','');ax(a,14,82,132,26,'','');var i,p=[],q=[];for(i=0;i<=130;i++)p.push([14+i,40-18*sin(i*0.09)*Math.cos(i*0.03)]);a.poly(p,null,C.fld,1.5,false);a.text('analog',34,14,C.fld,5.6,'center',true);
+  if(a.step>=1){var bits=[1,0,1,1,0,0,1,0,1,1],k;var f=a.step===1?a.p(8,15):1;for(k=0;k<10*f;k++){var x=14+k*13;a.line(x,bits[k]?60:82,x+13,bits[k]?60:82,C.org,1.6);if(k>0&&bits[k]!==bits[k-1])a.line(x,60,x,82,C.org,1.6);a.text(String(bits[k]),x+6.5,56+ (bits[k]?-0:0)+0,C.ink,5,'center')}a.text('digital',134,52,C.org,5.6,'center',true)}
+}});
+/* T25 logic gates */
+R(I(25),{fig:'Section 10.25',dur:48,caps:[
+[0,'OR gate: output 1 if at least one input is 1. Y = A + B.','OR: குறைந்தது ஒரு உள்ளீடு 1 ஆயின் வெளியீடு 1. Y = A + B.'],
+[9,'AND gate: output 1 only if both inputs are 1. Y = A · B.','AND: இரண்டும் 1 ஆயின் மட்டும் 1. Y = A·B.'],
+[18,'NOT gate: output is the opposite. Y = Ā.','NOT: எதிர் வெளியீடு. Y = Ā.'],
+[26,'NAND = AND then NOT. NOR = OR then NOT. Universal gates.','NAND = AND பின் NOT. NOR = OR பின் NOT. அனைத்தும் உருவாக்கும் வாயில்கள்.'],
+[35,'XOR: output 1 when inputs are different.','XOR: உள்ளீடுகள் வேறுபடும்போது 1.']],
+draw:function(a){
+  var g=['OR','AND','NOT','NAND/NOR','XOR'][a.step];var rows=a.step===2?[[0,1],[1,0]]:a.step===3?[[0,0,1,1],[0,1,1,0],[0,1,1,0],[1,0,0,0]]:null;
+  var tt={OR:[[0,0,0],[0,1,1],[1,0,1],[1,1,1]],AND:[[0,0,0],[0,1,0],[1,0,0],[1,1,1]],XOR:[[0,0,0],[0,1,1],[1,0,1],[1,1,0]],NAND:[[0,0,1],[0,1,1],[1,0,1],[1,1,0]],NOR:[[0,0,1],[0,1,0],[1,0,0],[1,1,0]]};
+  var sh=function(x,y,type){a.c.save();a.c.strokeStyle=C.ink;a.c.lineWidth=1.2;a.c.fillStyle='#fff';a.c.beginPath();if(type==='AND'||type==='NAND'){a.c.moveTo(x,y-10);a.c.lineTo(x+12,y-10);a.c.arc(x+12,y,10,-PI/2,PI/2);a.c.lineTo(x,y+10);a.c.closePath()}else if(type==='NOT'){a.c.moveTo(x,y-10);a.c.lineTo(x,y+10);a.c.lineTo(x+20,y);a.c.closePath()}else{a.c.moveTo(x,y-10);a.c.quadraticCurveTo(x+12,y-10,x+22,y);a.c.quadraticCurveTo(x+12,y+10,x,y+10);a.c.quadraticCurveTo(x+7,y,x,y-10)}a.c.fill();a.c.stroke();a.c.restore();if(type==='NAND'||type==='NOR'||type==='NOT')a.circ(x+(type==='NOT'?22:23),y,2,'#fff',C.ink,0.8);if(type==='XOR')a.line(x-4,y-10,x+3,y,C.ink,0.8)};
+  var type=a.step===3?(Math.floor(a.t/3)%2?'NAND':'NOR'):g;sh(26,45,type);a.line(8,38,28,38,C.wire,1);if(type!=='NOT')a.line(8,52,28,52,C.wire,1);a.line(48,45,70,45,C.wire,1);a.text(type,36,70,C.fld,7,'center',true);a.text('A',6,34,C.ink,5,'center');if(type!=='NOT')a.text('B',6,56,C.ink,5,'center');a.text('Y',74,45,C.ink,5.4,'left',true);
+  var tab=type==='NOT'?[[0,1],[1,0]]:tt[type];a.text(type==='NOT'?'A  Y':'A  B  Y',118,12,C.ink,5,'center',true);tab.forEach(function(r,i){a.text(r.join('  '),118,24+i*10,C.org,5.6,'center',true)});
+}});
+/* T26 Boolean */
+R(I(26),{fig:'Section 10.26',dur:34,caps:[
+[0,'Boolean algebra: variables are 0 or 1.','பூலியன் இயற்கணிதம்: மாறிகள் 0 அல்லது 1.'],
+[8,'A + 0 = A,  A + 1 = 1,  A · 0 = 0,  A · 1 = A.','A + 0 = A, A + 1 = 1, A·0 = 0, A·1 = A.'],
+[16,'A + A = A,  A · A = A,  A + Ā = 1,  A · Ā = 0.','A + A = A, A·A = A, A + Ā = 1, A·Ā = 0.'],
+[24,'Commutative: A + B = B + A.  Distributive: A(B + C) = AB + AC.','பரிமாற்று: A + B = B + A. பங்கீடு: A(B + C) = AB + AC.']],
+draw:function(a){
+  var L=[['A + 0 = A','A + 1 = 1','A · 0 = 0','A · 1 = A'],['A + A = A','A · A = A','A + Ā = 1','A · Ā = 0'],['A + B = B + A','A · B = B · A','A(B + C) = AB + AC','(A + B)′ = Ā · B̄']];var set=a.step<=1?L[0]:a.step===2?L[1]:L[2];
+  set.forEach(function(s,i){a.text(s,80,18+i*17,[C.fld,C.org,C.grn,C.pos][i],8,'center',true)});if(a.step===0)a.text('0 and 1 only',80,86,C.ink,6,'center',true);
+}});
+/* T27 De Morgan */
+R(I(27),{fig:'Section 10.27',dur:30,caps:[
+[0,'De Morgan 1: (A + B)′ = Ā · B̄  — NOR equals bubbled AND.','டி மார்கன் 1: (A + B)′ = Ā·B̄ — NOR = AND (எதிர் உள்ளீடு).'],
+[9,'De Morgan 2: (A · B)′ = Ā + B̄  — NAND equals bubbled OR.','டி மார்கன் 2: (A·B)′ = Ā + B̄ — NAND = OR (எதிர் உள்ளீடு).'],
+[18,'Check with a truth table: both sides match for every case.','உண்மை அட்டவணையில் சரிபார்க்க: அனைத்திலும் இருபக்கமும் ஒன்றே.'],
+[24,'Break the bar, change the sign.','கோட்டை உடை; குறியை மாற்று.']],
+draw:function(a){
+  var s=a.step;if(s<=1){a.text(s===0?'(A + B)′  =  Ā · B̄':'(A · B)′  =  Ā + B̄',80,36,C.fld,10,'center',true);a.text(s===0?'NOR = bubbled AND':'NAND = bubbled OR',80,60,C.org,7,'center',true)}
+  else{var rows=[[0,0],[0,1],[1,0],[1,1]];a.text('A B  (A+B)′  Ā·B̄',80,12,C.ink,5.4,'center',true);rows.forEach(function(r,i){var l=1-(r[0]|r[1]);var rr=(1-r[0])&(1-r[1]);a.text(r[0]+' '+r[1]+'     '+l+'       '+rr,80,26+i*12,l===rr?C.grn:C.pos,6,'center',true)});if(s===3)a.tag('break the bar, change the sign',80,86,C.fld,6)}
+}});
+/* T28 IC */
+R(I(28),{fig:'Section 10.28',dur:30,caps:[
+[0,'An integrated circuit (IC): thousands to billions of transistors on one tiny silicon chip.','ஒருங்கிணைந்த சுற்று (IC): ஒரு சிறு சிலிக்கன் சில்லில் ஆயிரம் முதல் பில்லியன் டிரான்சிஸ்டர்கள்.'],
+[8,'Types: SSI, MSI, LSI, VLSI by number of components.','வகைகள்: SSI, MSI, LSI, VLSI (கூறுகளின் எண்ணிக்கை).'],
+[16,'Advantages: small size, low power, cheap, reliable, fast.','நன்மை: சிறிய அளவு, குறைந்த மின்செலவு, மலிவு, நம்பகம், வேகம்.'],
+[22,'Used in computers, phones and every modern device.','கணினி, கைப்பேசி, அனைத்து நவீன கருவிகளிலும்.']],
+draw:function(a){
+  var s=a.step;a.rect(56,24,48,40,'#333','#111',1,3);var i;for(i=0;i<5;i++){a.rect(50,28+i*7,6,3,'#bbb',null);a.rect(104,28+i*7,6,3,'#bbb',null)}if(s>=0){a.circ(64,32,2,'#999')}a.text('IC',80,44,'#ddd',9,'center',true);
+  if(s===1){a.text('SSI · MSI · LSI · VLSI',80,76,C.fld,6.4,'center',true)}
+  if(s===2)a.text('small · cheap · fast · reliable',80,76,C.grn,6.4,'center',true);if(s===3)a.text('📱  💻  🚗',80,80,C.ink,9,'center');
+}});
+/* T29 communication system */
+R(I(29),{fig:'Section 10.29',dur:32,caps:[
+[0,'Communication = sending information from one place to another.','தகவல் தொடர்பு = ஒரு இடத்திலிருந்து மற்றொன்றுக்குத் தகவல் அனுப்புதல்.'],
+[8,'Transmitter: converts the message into a signal and sends it.','அனுப்பி: செய்தியைச் சைகையாக்கி அனுப்பும்.'],
+[16,'Channel: the path (wire, air, fibre). Noise can enter here.','ஊடகம்: பாதை (கம்பி, காற்று, இழை). இரைச்சல் இங்கு சேரலாம்.'],
+[24,'Receiver: picks up the signal and recovers the message.','பெறுவி: சைகையைப் பெற்று செய்தியை மீட்கும்.']],
+draw:function(a){
+  var s=a.step;[[8,'Source'],[52,'Transmitter'],[96,'Channel'],[126,'Receiver']].forEach(function(b,i){var on=s===0?i===0:(s===1?i<=1:s===2?i<=2:true);a.rect(b[0],34,i===0?30:i===2?24:28,22,on?'rgba(42,107,196,0.15)':'#f0f3f6',on?C.fld:'#c9d2da',on?1.4:0.6,3);a.text(b[1],b[0]+(i===0?15:i===2?12:14),45,on?C.fld:C.grey,4.4,'center',true)});
+  var i;for(i=0;i<3;i++){var x=40+((a.t*14+i*30)%110);if(s>=1)a.circ(x,45,1.8,C.org)}if(s===2){a.text('noise',108,22,C.pos,5.6,'center',true)}
+}});
+/* T30 AM */
+R(I(30),{fig:'Figure 10.52 – Section 10.30',dur:40,caps:[
+[0,'Message signal: low frequency (e.g. voice).','செய்திச் சைகை: குறைந்த அதிர்வெண் (குரல்).'],
+[9,'Carrier wave: high frequency (radio frequency).','ஏந்தி அலை: உயர் அதிர்வெண் (ரேடியோ).'],
+[18,'Amplitude Modulation: the carrier\'s amplitude follows the message.','வீச்சுப் பண்பேற்றம்: ஏந்தியின் வீச்சு செய்தியைப் பின்பற்றும்.'],
+[28,'Modulation index m = A_m / A_c  (keep ≤ 1). Used in AM radio.','பண்பேற்றக் குறியீடு m = A_m/A_c (≤ 1). AM ரேடியோவில்.'],
+[34,'Side bands: f_c ± f_m. Bandwidth = 2 f_m.','பக்கப்பட்டைகள்: f_c ± f_m. அலைக்கற்றை = 2f_m.']],
+draw:function(a){
+  var s=a.step,i;function row(y,lab){a.line(10,y,150,y,'#cfd8df',0.3);a.text(lab,8,y-12,C.ink,5,'left',true)}
+  var f=function(i){return i/130};row(18,'message');row(46,'carrier');row(76,'AM');
+  var p1=[],p2=[],p3=[];for(i=0;i<=130;i++){var x=10+i;var m=sin(i*0.07);var c=sin(i*0.9);p1.push([x,18-8*m]);p2.push([x,46-8*c]);p3.push([x,76-12*(1+0.8*m)*0.5*1*c*1])}
+  a.poly(p1,null,C.fld,1.4,false);if(s>=1)a.poly(p2,null,C.org,0.9,false);if(s>=2){a.poly(p3,null,C.grn,0.9,false);var e1=[],e2=[];for(i=0;i<=130;i++){var m=sin(i*0.07);e1.push([10+i,76-12*(1+0.8*m)*0.5]);e2.push([10+i,76+12*(1+0.8*m)*0.5])}a.poly(e1,null,C.pos,0.9,false);a.poly(e2,null,C.pos,0.9,false)}
+  if(s===3)a.tag('m = A_m / A_c',120,88,C.fld,6);if(s===4)a.tag('BW = 2 f_m',120,88,C.fld,6.4);
+}});
+/* T31 FM PM */
+R(I(31),{fig:'Section 10.31',dur:36,caps:[
+[0,'Frequency Modulation: the carrier\'s frequency follows the message; amplitude is constant.','அதிர்வெண் பண்பேற்றம்: ஏந்தியின் அதிர்வெண் செய்தியைப் பின்பற்றும்; வீச்சு மாறாது.'],
+[10,'Message high → waves close together; message low → waves spread.','செய்தி உயர்வு → அலைகள் நெருக்கம்; தாழ்வு → விரிவு.'],
+[20,'FM is less affected by noise: better quality (FM radio).','FM க்கு இரைச்சல் பாதிப்பு குறைவு: தரம் அதிகம் (FM ரேடியோ).'],
+[27,'Phase Modulation: the phase of the carrier changes with the message.','கட்டப் பண்பேற்றம்: ஏந்தியின் கட்டம் செய்தியுடன் மாறும்.']],
+draw:function(a){
+  var i,p1=[],p2=[];for(i=0;i<=130;i++){p1.push([10+i,18-8*sin(i*0.07)])}a.poly(p1,null,C.fld,1.4,false);a.text('message',8,8,C.ink,5,'left',true);
+  var ph=0;var step=0.06;for(i=0;i<=130;i++){var m=sin(i*0.07);var fr=a.step<3?0.55+0.35*m:0.7;ph+=fr;var phase=a.step===3?0.9*m:0;p2.push([10+i,60-14*sin(ph+(a.step===3?phase*3:0))])}a.poly(p2,null,C.org,1,false);a.text(a.step<3?'FM':'PM',8,44,C.org,6,'left',true);
+  if(a.step===2)a.tag('constant amplitude → less noise',100,88,C.fld,5.6);
+}});
+/* T32 elements */
+R(I(32),{fig:'Figure 10.55 – Section 10.32',dur:40,caps:[
+[0,'Transmitter: transducer (mic) → amplifier → modulator → antenna.','அனுப்பி: மாற்றி (மைக்) → பெருக்கி → பண்பேற்றி → ஆண்டெனா.'],
+[10,'Channel: guided (wires, cables, fibre) or unguided (air, space).','ஊடகம்: வழிகாட்டப்பட்ட (கம்பி, இழை) அல்லது வழிகாட்டாத (காற்று, விண்வெளி).'],
+[20,'Receiver: antenna → amplifier → demodulator → speaker.','பெறுவி: ஆண்டெனா → பெருக்கி → பண்பிறக்கி → ஒலிப்பெருக்கி.'],
+[30,'Attenuation (loss), noise and distortion affect the signal on the way.','தேய்வு, இரைச்சல், சிதைவு சைகையைப் பாதிக்கும்.']],
+draw:function(a){
+  var T=['mic','amp','mod','ant'],Rr=['ant','amp','demod','speaker'];var s=a.step;T.forEach(function(t,i){var on=s===0;a.rect(6+i*20,18,17,14,on?'rgba(42,107,196,0.15)':'#f0f3f6',on?C.fld:'#c9d2da',on?1.2:0.6,2);a.text(t,14.5+i*20,25,on?C.fld:C.grey,4.2,'center',true)});Rr.forEach(function(t,i){var on=s===2;a.rect(76+i*20,58,17,14,on?'rgba(224,137,43,0.15)':'#f0f3f6',on?C.org:'#c9d2da',on?1.2:0.6,2);a.text(t,84.5+i*20,65,on?C.org:C.grey,4.2,'center',true)});
+  a.arrow(88,32,100,52,'#9aa7b3',0.7,2.6);if(s>=1){var i;for(i=0;i<3;i++){var f=(a.t*0.25+i/3)%1;a.circ(86+f*0,0,0);a.circ(84+ f*10,34+f*16,1.8,C.org)}a.text('channel',112,44,C.ink,5.2,'center',true)}if(s===3){a.text('noise',50,50,C.pos,6,'center',true);a.text('attenuation',50,60,C.pos,5.4,'center',true)}
+}});
+/* T33 propagation */
+R(I(33),{fig:'Figure 10.58 – Section 10.33',dur:42,caps:[
+[0,'Ground (surface) wave: follows the Earth\'s surface. Low frequency (< 2 MHz): AM radio.','தரை அலை: புவிப்பரப்பைப் பின்பற்றும்; குறைந்த அதிர்வெண் (< 2 MHz): AM ரேடியோ.'],
+[10,'Sky wave: bounces off the ionosphere. 3–30 MHz: shortwave, long distance.','வான் அலை: அயனிக்கோளத்திலிருந்து எதிரொளிக்கும்; 3–30 MHz: குறுகலை, நீண்ட தூரம்.'],
+[20,'Space (line-of-sight) wave: straight lines. > 30 MHz: TV, FM, mobile. Needs tall towers.','விண்வெளி (நேர்பார்வை) அலை: நேர்கோடு; > 30 MHz: TV, FM, கைப்பேசி; உயர் கோபுரம் தேவை.'],
+[30,'Range d = √(2 R h) for a tower of height h.','உயரம் h கோபுரத்துக்கு வீச்சு d = √(2Rh).']],
+draw:function(a){
+  a.c.save();a.c.fillStyle='#bfe0c5';a.c.beginPath();a.c.arc(80,200,130,PI,PI*2);a.c.fill();a.c.restore();a.line(0,70,160,70,'#cfd8df',0.4);a.rect(0,26,160,8,'rgba(150,120,230,0.25)',null);a.text('ionosphere',130,32,'#7a5ac8',4.6,'center',true);
+  a.rect(18,56,3,14,'#555',null);a.rect(140,62,3,8,'#555',null);var s=a.step,i;
+  if(s===0){for(i=0;i<4;i++){var x=20+((a.t*10+i*20)%110);a.circ(x,70-3*sin(x*0.06)+4,1.6,C.org)}a.line(20,70,130,76,C.org,0.8,[2,2])}
+  if(s===1){var f=(a.t*0.2)%1;var x,y;if(f<0.5){x=20+f*2*55;y=58-f*2*30}else{x=75+(f-0.5)*2*55;y=28+(f-0.5)*2*30}a.circ(x,y,2,C.org);a.line(20,58,75,28,C.org,0.7,[2,2]);a.line(75,28,140,64,C.org,0.7,[2,2])}
+  if(s>=2){a.line(21,58,140,64,C.org,0.9,[2,2]);var f=(a.t*0.3)%1;a.circ(21+f*119,58+f*6,2,C.org);a.text('TV tower',20,50,C.ink,4.6,'center',true)}if(s===3)a.tag('d = √(2Rh)',80,87,C.fld,6.6);
+}});
+/* T34 satellite */
+R(I(34),{fig:'Section 10.34',dur:38,caps:[
+[0,'Geostationary satellite: 36,000 km above the equator; period = 24 h, so it stays above one spot.','புவிநிலைச் செயற்கைக்கோள்: நிலநடுக்கோட்டுக்கு 36,000 km மேல்; சுற்றுக்காலம் 24 h; ஒரே இடத்தின் மேல் நிற்கும்.'],
+[10,'Uplink: Earth station sends signals up. The satellite amplifies them.','மேல்இணைப்பு: தரை நிலையம் மேலே அனுப்பும்; செயற்கைக்கோள் பெருக்கும்.'],
+[20,'Downlink: sends them to a different frequency back to Earth.','கீழ்இணைப்பு: வேறு அதிர்வெண்ணில் பூமிக்குத் திருப்பும்.'],
+[28,'Uses: TV broadcast, phone, weather, GPS (other orbits), INSAT, GSAT.','பயன்: TV, தொலைபேசி, வானிலை, GPS, இன்சாட், ஜிசாட்.']],
+draw:function(a){
+  a.circ(48,60,22,'#5ba8e8','#2a6bc4',1);a.text('Earth',48,60,'#fff',5.6,'center',true);a.c.save();a.c.setLineDash([2,3]);a.circ(48,60,52,null,'#c9bcd8',0.6);a.c.restore();var an=-1.0;var sx=48+52*cos(an),sy=60+52*sin(an);a.rect(sx-4,sy-3,8,6,'#f0b030','#a67c10',0.6);a.rect(sx-10,sy-1,5,2,'#2a6bc4',null);a.rect(sx+5,sy-1,5,2,'#2a6bc4',null);
+  var s=a.step;if(s>=1){var f=(a.t*0.4)%1;var ex=48+22*cos(0.2),ey=60+22*sin(0.2)*0-6;a.line(ex,ey,sx,sy,C.org,0.8,[2,2]);a.circ(ex+ (sx-ex)*f,ey+(sy-ey)*f,1.8,s>=2&&f>0?C.org:C.org)}
+  if(s>=2){a.line(sx,sy,100,70,C.grn,0.8,[2,2]);a.circ(sx+(100-sx)*((a.t*0.4)%1),sy+(70-sy)*((a.t*0.4)%1),1.8,C.grn);a.rect(98,68,8,8,'#ccc','#888',0.5);a.text('home',102,84,C.ink,4.6,'center',true)}
+  if(s===3)a.text('📡 TV · phone · weather',116,22,C.fld,5.6,'center',true);
+}});
+/* T35 fibre */
+R(I(35),{fig:'Figure 10.60 – Section 10.35',dur:36,caps:[
+[0,'Optical fibre: a thin glass core with a cladding of lower refractive index.','ஒளி இழை: மெல்லிய கண்ணாடி உள்ளகம்; குறைந்த ஒளிவிலகல் எண் உறை.'],
+[9,'Light entering the core hits the boundary beyond the critical angle: total internal reflection.','உள்ளகத்தில் ஒளி அளவுக்கோணத்தை மீறி எல்லையில் பட: முழு அகஎதிரொளிப்பு.'],
+[18,'It bounces along the fibre even around bends, with very little loss.','வளைவுகளிலும் இழப்பு மிகக் குறைவாக எதிரொளித்துச் செல்லும்.'],
+[27,'Uses: internet, telephone, endoscopy. Very high bandwidth, no EM interference.','பயன்: இணையம், தொலைபேசி, எண்டோஸ்கோப்பி. அதிக அலைக்கற்றை; மின்காந்தத் தொந்தரவு இல்லை.']],
+draw:function(a){
+  a.rect(10,28,140,34,'rgba(150,200,230,0.3)','#6a9cc0',1);a.rect(10,38,140,14,'rgba(255,255,255,0.8)','#6a9cc0',0.6);a.text('cladding (n₂)',30,33,C.ink,4.8,'center',true);a.text('core (n₁ > n₂)',80,45,C.ink,4.8,'center',true);var s=a.step;
+  if(s>=1){var pts=[[10,45],[40,38],[70,52],[100,38],[130,52],[150,45]];var k=s===1?a.p(9,16)*5:5;var i;for(i=0;i<5;i++){if(k>i){var fr=Math.min(1,k-i);a.line(pts[i][0],pts[i][1],pts[i][0]+(pts[i+1][0]-pts[i][0])*fr,pts[i][1]+(pts[i+1][1]-pts[i][1])*fr,C.org,1.4)}}if(s>=2){var f=(a.t*0.3)%1;var seg=Math.min(4,Math.floor(f*5));var u=f*5-seg;a.circ(pts[seg][0]+(pts[seg+1][0]-pts[seg][0])*u,pts[seg][1]+(pts[seg+1][1]-pts[seg][1])*u,2,C.org)}}
+  if(s===3)a.text('🌐 internet · ☎ phone · 🏥 endoscope',80,80,C.fld,5.6,'center',true);if(s===1)a.text('TIR',80,74,C.org,6,'center',true);
+}});
+/* T36 RADAR */
+R(I(36),{fig:'Figure 10.61 – Section 10.36',dur:34,caps:[
+[0,'RADAR = Radio Detection And Ranging.','RADAR = ரேடியோ கண்டறிதல் மற்றும் தூரமறிதல்.'],
+[8,'The antenna sends a short pulse of microwaves.','ஆண்டெனா நுண்ணலைத் துடிப்பை அனுப்பும்.'],
+[16,'It hits an aircraft and reflects back (echo).','அது விமானத்தில் பட்டு எதிரொலிக்கும்.'],
+[24,'Time t for the round trip gives distance: d = c t / 2.','சென்று வரும் நேரம் t தூரம் தரும்: d = ct/2.']],
+draw:function(a){
+  a.rect(14,52,10,18,'#888',null);a.circ(19,46,6,null,C.ink,1.2);a.line(19,40,28,34,C.ink,1.2);a.text('radar',19,78,C.ink,5,'center',true);a.text('✈',120,30,C.ink,12,'center');var s=a.step;
+  var f=(a.t*0.25)%1;if(s>=1){var x=28+Math.min(1,f*2)*86;if(f<0.5)a.circ(x,36-Math.min(1,f*2)*4,2,C.org);else{a.circ(114-(f-0.5)*2*86,32+(f-0.5)*2*4,2,C.grn)}}
+  if(s>=1)a.line(28,36,114,32,'#cfd8df',0.5,[2,2]);if(s===3){a.tag('d = c t / 2',80,86,C.fld,7)}if(s===2)a.text('echo',70,50,C.grn,6,'center',true);
+}});
+/* T37 mobile */
+R(I(37),{fig:'Section 10.37',dur:36,caps:[
+[0,'The area is divided into hexagonal cells; each has a base station (tower).','பரப்பு அறுகோணக் கலங்களாகப் பிரிக்கப்படும்; ஒவ்வொன்றுக்கும் அடிநிலையம் (கோபுரம்).'],
+[9,'Your phone talks to the nearest tower by radio waves.','உங்கள் கைப்பேசி அருகிலுள்ள கோபுரத்துடன் ரேடியோ அலையில் பேசும்.'],
+[18,'Moving to the next cell: the call is handed over automatically (handoff).','அடுத்த கலத்துக்குச் சென்றால் அழைப்பு தானாக மாற்றப்படும் (ஹேண்ட்ஆஃப்).'],
+[26,'Same frequencies are reused in distant cells. 2G, 3G, 4G, 5G = faster data.','தொலைவு கலங்களில் அதே அதிர்வெண் மீண்டும் பயன். 2G → 5G: வேகமான தரவு.']],
+draw:function(a){
+  var cells=[[50,30],[80,30],[110,30],[35,50],[65,50],[95,50],[125,50],[50,70],[80,70],[110,70]];function hex(x,y,r,col,f){a.c.save();a.c.beginPath();var i;for(i=0;i<6;i++){var an=PI/6+i*PI/3;var px=x+r*cos(an),py=y+r*sin(an);i?a.c.lineTo(px,py):a.c.moveTo(px,py)}a.c.closePath();if(f){a.c.fillStyle=f;a.c.fill()}a.c.strokeStyle=col;a.c.lineWidth=0.8;a.c.stroke();a.c.restore()}
+  cells.forEach(function(c){hex(c[0],c[1],16,'#9aa7b3',null);a.circ(c[0],c[1],1.8,'#444')});var s=a.step;var px=s<2?65:a.lerp(65,95,a.p(18,26));var py=s<2?50:50;if(s>=2&&a.t>26)px=95;
+  if(s>=0){a.rect(px-2,py+8,4,7,'#222',null);a.rect(px-3,py+8,6,5,'#1a1a1a',null)}
+  if(s>=1){var near=px<80?[65,50]:[95,50];a.line(near[0],near[1],px,py+8,C.org,0.9,[2,2]);hex(near[0],near[1],16,C.org,'rgba(224,137,43,0.18)')}
+  if(s===3){hex(50,30,16,C.fld,'rgba(42,107,196,0.15)');hex(110,70,16,C.fld,'rgba(42,107,196,0.15)');a.text('f₁',50,30,C.fld,5,'center',true);a.text('f₁',110,70,C.fld,5,'center',true)}
+}});
+/* T38 internet */
+R(I(38),{fig:'Section 10.38',dur:36,caps:[
+[0,'Internet: a network of billions of computers joined together.','இணையம்: பில்லியன் கணினிகளின் வலையமைப்பு.'],
+[9,'Information is split into small packets. Each has an address (IP).','தகவல் சிறு பொட்டலங்களாகப் பிரிக்கப்படும்; ஒவ்வொன்றுக்கும் முகவரி (IP).'],
+[18,'Routers send the packets by different paths to the destination.','ரூட்டர்கள் பொட்டலங்களை வெவ்வேறு பாதைகளில் இலக்குக்கு அனுப்பும்.'],
+[26,'At the destination they are put back together. TCP/IP are the rules.','இலக்கில் மீண்டும் இணைக்கப்படும். TCP/IP விதிகள்.']],
+draw:function(a){
+  var N=[[14,45],[44,22],[44,68],[80,16],[80,45],[80,76],[116,22],[116,68],[146,45]];var E=[[0,1],[0,2],[1,3],[1,4],[2,4],[2,5],[3,6],[4,6],[4,7],[5,7],[6,8],[7,8]];E.forEach(function(e){a.line(N[e[0]][0],N[e[0]][1],N[e[1]][0],N[e[1]][1],'#c9d2da',0.7)});N.forEach(function(n,i){a.circ(n[0],n[1],4,i===0||i===8?C.fld:'#fff',C.ink,0.8)});a.text('A',14,54,C.ink,5,'center',true);a.text('B',146,54,C.ink,5,'center',true);
+  var paths=[[0,1,3,6,8],[0,2,5,7,8],[0,1,4,7,8]];var s=a.step;if(s>=1){paths.forEach(function(p,i){var f=((a.t*0.2+i*0.25)%1);if(s===1&&i>0)return;var seg=Math.min(3,Math.floor(f*4));var u=f*4-seg;var x=N[p[seg]][0]+(N[p[seg+1]][0]-N[p[seg]][0])*u,y=N[p[seg]][1]+(N[p[seg+1]][1]-N[p[seg]][1])*u;a.rect(x-2.5,y-2,5,4,[C.org,C.grn,C.pos][i],null)})}
+  if(s===3)a.text('reassembled',140,70,C.fld,5,'center',true);
 }});
 })();
 
