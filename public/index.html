@@ -17690,6 +17690,23 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 (function(){
+var C=TA.COL,PI=Math.PI,sin=Math.sin,cos=Math.cos,K=TA.K={};
+K.res=function(a,x,y,w,lab,col){var n=6,s=w/(n+1),i,c=a.c;c.save();c.strokeStyle=col||'#c2701b';c.lineWidth=1.1;c.lineJoin='round';c.beginPath();c.moveTo(x,y);c.lineTo(x+s*0.5,y);for(i=0;i<n;i++)c.lineTo(x+s*(i+1),y+(i%2?-3:3));c.lineTo(x+w-s*0.5,y);c.lineTo(x+w,y);c.stroke();c.restore();if(lab)a.text(lab,x+w/2,y-6,col||'#c2701b',5,'center',true)};
+K.cell=function(a,x,y,lab){a.line(x,y-7,x,y+7,C.gold,1.5);a.line(x+3,y-4,x+3,y+4,C.gold,1.5);if(lab)a.text(lab,x+1.5,y-11,C.ink,4.8,'center',true)};
+K.bulb=function(a,x,y,r,on,lab){a.circ(x,y,r*(1+on*0.5),'rgba(255,214,70,'+(0.12+0.35*on)+')');a.circ(x,y,r,'rgba(255,230,120,'+(0.25+0.7*on)+')',C.gold,0.8);a.line(x-r*0.65,y-r*0.65,x+r*0.65,y+r*0.65,C.gold,0.7);a.line(x+r*0.65,y-r*0.65,x-r*0.65,y+r*0.65,C.gold,0.7);if(lab)a.text(lab,x,y+r+5,C.ink,4.8,'center',true)};
+K.meter=function(a,x,y,t,col,r){r=r||6;a.circ(x,y,r,'#fff',col||C.grn,0.9);a.text(t,x,y,col||C.grn,r*0.95,'center',true)};
+K.gal=function(a,x,y,ang,r){r=r||9;a.circ(x,y,r,'#fff',C.ink,0.8);a.line(x-r*0.8,y,x+r*0.8,y,'#ddd',0.4);var c=a.c;c.save();c.translate(x,y+r*0.5);c.rotate(ang);a.line(0,0,0,-r*0.85,C.pos,0.8);c.restore();a.text('G',x,y-r-3,C.ink,4.6,'center',true)};
+K.magnet=function(a,x,y,w,h,flip){var ln=flip?'S':'N',rn=flip?'N':'S';a.rect(x,y,w/2,h,flip?C.neg:C.pos,null);a.rect(x+w/2,y,w/2,h,flip?C.pos:C.neg,null);a.text(ln,x+w/4,y+h/2,'#fff',h*0.6,'center',true);a.text(rn,x+w*0.75,y+h/2,'#fff',h*0.6,'center',true)};
+K.coil=function(a,x,y,w,h,n,col){var i,c=a.c;c.save();c.strokeStyle=col||'#b87333';c.lineWidth=1.1;for(i=0;i<n;i++){var cx=x+w*(i+0.5)/n;c.beginPath();c.ellipse(cx,y+h/2,w/n*0.5,h/2,0,0,PI*2);c.stroke()}c.restore()};
+K.dotx=function(a,x,y,out,col,r){r=r||2.2;a.circ(x,y,r,null,col||C.fld,0.6);if(out)a.circ(x,y,r*0.35,col||C.fld);else{a.line(x-r*0.65,y-r*0.65,x+r*0.65,y+r*0.65,col||C.fld,0.6);a.line(x+r*0.65,y-r*0.65,x-r*0.65,y+r*0.65,col||C.fld,0.6)}};
+K.axes=function(a,x,y,w,h,xl,yl){a.line(x,y,x,y-h,C.ink,0.6);a.line(x,y,x+w,y,C.ink,0.6);a.text(xl,x+w+1,y+5,C.ink,5.4,'right',true);a.text(yl,x-2,y-h-2,C.ink,5.4,'right',true)};
+K.box=function(a,x0,y0,x1,y1,col){a.wire([[x0,y0],[x1,y0],[x1,y1],[x0,y1],[x0,y0]],col)};
+K.gnd=function(a,x,y){a.line(x,y,x,y+3,C.ink,0.9);a.line(x-5,y+3,x+5,y+3,C.ink,0.9);a.line(x-3,y+5.5,x+3,y+5.5,C.ink,0.8);a.line(x-1.2,y+8,x+1.2,y+8,C.ink,0.7)};
+K.thermo=function(a,x,y,h,lv,lab){a.rect(x-2,y,4,h,'#fff',C.ink,0.6,2);var col=lv>0.6?C.pos:lv>0.3?C.org:C.neg;a.rect(x-1,y+h-h*lv,2,h*lv,col);a.circ(x,y+h+1.5,3,col);if(lab)a.text(lab,x,y-4,C.ink,4.6,'center',true)};
+K.shuf=function(n,seed){var r=seed||7,o=[];for(var i=0;i<n;i++){r=(r*9301+49297)%233280;o.push(r/233280)}return o};
+})();
+
+(function(){
 var R=TA.reg,I=function(n){return TA.id(1,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI;
 /* helpers */
 function rod(a,x,y,w,h,col,ts){a.rect(x,y,w,h,col,'#fff',0.4,h/2)}
@@ -18315,6 +18332,392 @@ draw:function(a){
   var acc=a.step<3?0:a.step===3?a.s(3):1;var n=Math.round(acc*18);for(i=0;i<n;i++){var th=PI*2*i/18+0.2;a.text('+',cx+22*cos(th)*0.92,cy+22*sin(th)*0.92,C.pos,5.4,'center',true)}
   if(a.step>=3){a.rect(132,16,16,60,'#eef3f7','#9ab',0.5);var vv=a.step===3?a.s(3)*0.8:0.8+0.2*a.p(29,34);a.rect(132,76-60*vv,16,60*vv,C.org);a.text('V',140,10,C.ink,6,'center',true)}
   if(a.step>=4){a.circ(112,40,6,'#c9d3dc','#6b7a88',1);a.text('earthed',112,52,C.ink,4.4,'center');if(a.t>31){var fl=Math.floor(a.t*9)%2;if(fl){var bolt=[[92,30],[98,36],[102,32],[107,38]];a.poly(bolt,null,'#ffd000',2.2,false);a.poly(bolt,null,'#fff',0.6,false)}}}
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(2,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+var RN=K.shuf(60,11);
+/* T01 current */
+R(I(1),{fig:'Figure 2.1 – Section 2.1',dur:28,caps:[
+[0,'A metal wire: free electrons move in all directions. No net flow.','உலோகக் கம்பி: தனித்த எலக்ட்ரான்கள் எல்லாத் திசையிலும். நிகர ஓட்டம் இல்லை.'],
+[6,'Connect a battery: an electric field is set up in the wire.','மின்கலம் இணைக்க: கம்பியில் மின்புலம் உருவாகும்.'],
+[12,'Electrons drift slowly towards the + terminal.','எலக்ட்ரான்கள் + முனை நோக்கி மெதுவாக நகரும்.'],
+[19,'Conventional current I is drawn the opposite way (+ to −).','வழக்க மின்னோட்டம் I எதிர்த்திசையில் (+ இலிருந்து −).'],
+[24,'I = Q / t : charge passing in one second.','I = Q / t : ஒரு நொடியில் கடக்கும் மின்னூட்டம்.']],
+draw:function(a){
+  var i;a.rect(30,34,100,20,'#dfe6ec','#7b8895',1,10);
+  var on=a.step>=1?a.s(1):0,dr=a.step<2?0:a.step===2?a.s(2):1;
+  for(i=0;i<16;i++){var bx=38+(i%8)*11.5,by=39+((i/8)|0)*10;var x=bx+sin(a.t*2+i*1.7)*3-dr*(a.t*2.2%11.5)*(1)+0,y=by+cos(a.t*2.3+i)*2.4;if(dr>0.02){x=((bx-a.t*dr*4.2-30)%96+96)%96+32;}a.e(x,y,1.5)}
+  K.cell(a,18,44,'');a.text('+',12,37,C.pos,6,'center',true);a.text('−',24,37,C.neg,6,'center',true);
+  a.wire([[30,44],[24,44]]);a.wire([[21,44],[10,44],[10,70],[148,70],[148,44],[130,44]]);
+  a.wire([[10,44],[12,44]]);
+  if(a.step>=1){a.al(on);a.arrow(40,24,120,24,C.fld,1,3.4);a.text('E',80,19,C.fld,6,'center',true);a.al(1)}
+  if(a.step>=3){var k=a.step===3?a.s(3):1;a.arrow(60+0,62,100*k+(1-k)*60,62,C.org,1.6,4);a.text('I',80,60,C.org,6.5,'center',true)}
+  if(a.step>=4){a.tag('I = Q / t',112,84,C.fld,7)}
+}});
+/* T02 drift velocity */
+R(I(2),{fig:'Figure 2.2 – Section 2.2',dur:26,caps:[
+[0,'An electron bounces randomly between the metal ions (thermal motion).','எலக்ட்ரான் உலோக அயனிகளுடன் மோதி தறிகெட்டு அலையும் (வெப்ப இயக்கம்).'],
+[7,'Apply E: between collisions the electron is pushed against E.','E செலுத்த: மோதல்களுக்கிடையே எலக்ட்ரான் E க்கு எதிராகத் தள்ளப்படும்.'],
+[15,'Result: a slow average motion, the drift velocity v_d.','விளைவு: மெதுவான சராசரி இயக்கம் – இழுப்பு வேகம் v_d.'],
+[21,'v_d = e E τ / m  (τ = time between collisions)','v_d = e E τ / m  (τ = மோதல்களுக்கிடையேயான நேரம்)']],
+draw:function(a){
+  var i,j;for(i=0;i<7;i++)for(j=0;j<3;j++)a.circ(20+i*20,22+j*22,3.4,'#f4b8b8','#c86a6a',0.5),a.text('+',20+i*20,22+j*22,C.pos,4.4,'center',true);
+  var E=a.step>=1?1:0;
+  var pts=[[12,34]],x=12,y=34,k;for(k=0;k<20;k++){x+=(RN[k]-0.5)*14+E*(4+1.5*k*0.05)*(-1)*-1*(-1)*-1;y+=(RN[k+20]-0.5)*16;x=Math.max(8,Math.min(150,x+(a.step>=1?-4.5:0)*-1));y=Math.max(10,Math.min(80,y));pts.push([x,y])}
+  /* path positions use deterministic zigzag; with E the path is biased to the left */
+  var pp=[[130,44]],cx=130,cy=44;for(k=0;k<18;k++){cx+=(RN[k]-0.5)*22-(a.step>=1?3.2:0);cy+=(RN[k+20]-0.5)*24;cy=Math.max(12,Math.min(78,cy));cx=Math.max(8,Math.min(152,cx));pp.push([cx,cy])}
+  var prog=a.p(0,26)*0+((a.t*0.55)%1),show=Math.floor(prog*17)+1;if(a.step>=1){show=17}
+  var seg=pp.slice(0,Math.max(2,show));a.poly(seg,null,'#4a7fc7',0.8,false);var cur=a.at(pp.slice(0,Math.max(2,show)),1);a.e(cur[0],cur[1],2);
+  if(a.step>=1){a.arrow(70,88,30,88,C.org,0.01,0.1);a.arrow(50,6,110,6,C.fld,1.1,3.4);a.text('E',80,2,C.fld,5.5,'center',true);a.arrow(110,12,60,12,C.org,1.1,3.4);a.text('force on e⁻',85,16,C.org,4.6,'center',true)}
+  if(a.step>=2){a.arrow(125,50,35,50+0,C.grn,1.8,4.4);a.tag('v_d (net drift)',80,62,C.grn,5.6)}
+  if(a.step>=3)a.tag('v_d = eEτ / m',80,84,C.fld,7)
+}});
+/* T03 microscopic model */
+R(I(3),{fig:'Figure 2.3 – Section 2.3',dur:26,caps:[
+[0,'A wire of area A. Electrons drift with speed v_d.','A பரப்புள்ள கம்பி. எலக்ட்ரான்கள் v_d வேகத்தில் நகரும்.'],
+[6,'In time Δt, electrons in the length v_d Δt cross the end.','Δt நேரத்தில் v_d Δt நீளத்திலுள்ள எலக்ட்ரான்கள் முனையைக் கடக்கும்.'],
+[13,'Number = n A v_d Δt  (n = electrons per m³)','எண்ணிக்கை = n A v_d Δt  (n = ஒரு m³ இல் எலக்ட்ரான்கள்)'],
+[19,'I = n A v_d e','I = n A v_d e']],
+draw:function(a){
+  var i,j;a.rect(18,26,124,32,'#dfe6ec','#7b8895',1,6);
+  var off=(a.t*7)%12;for(i=0;i<12;i++)for(j=0;j<3;j++){var x=((26+i*10-off)%124+124)%124+18,y=33+j*10;a.e(x,y,1.5)}
+  a.line(120,22,120,62,C.org,1.2,[2,2]);a.text('A',126,20,C.org,6,'center',true);
+  if(a.step>=1){var k=a.step===1?a.s(1):1;a.al(0.9);a.rect(120-60*k,26,60*k,32,'rgba(217,148,26,0.28)',C.org,0.8);a.al(1);a.arrow(60,70,40,70,C.grn,0.01,0.1);a.line(60,66,120,66,C.org,0.7);a.arrow(100,66,120,66,C.org,0.7,2.5);a.text('v_d Δt',90,73,C.org,6,'center',true)}
+  if(a.step>=2)a.tag('N = n A v_d Δt',60,12,C.fld,6.6);
+  if(a.step>=3)a.tag('I = n A v_d e',110,84,C.fld,7.5);
+}});
+/* T04 Ohm's law */
+R(I(4),{fig:'Figure 2.5 – Section 2.4',dur:28,caps:[
+[0,'A circuit: battery, resistor R, ammeter, voltmeter.','மின்சுற்று: மின்கலம், மின்தடை R, அம்மீட்டர், வோல்ட்மீட்டர்.'],
+[5,'V = 2 volt gives I = 1 A.','V = 2 வோல்ட் → I = 1 A.'],
+[11,'V = 4 volt gives I = 2 A.','V = 4 வோல்ட் → I = 2 A.'],
+[17,'V = 6 volt gives I = 3 A.','V = 6 வோல்ட் → I = 3 A.'],
+[23,'I is proportional to V, so V / I = R is constant.','I ∝ V , எனவே V / I = R மாறிலி.']],
+draw:function(a){
+  var V=a.step<=1?2:a.step===2?4:6;if(a.step>=4)V=6;var Ia=V/2;
+  K.box(a,14,26,92,70);K.cell(a,14,48,'');a.rect(10,40,10,16,C.bg,null);K.cell(a,14,48,'V');K.res(a,40,26,34,'R = 2 Ω');
+  a.rect(48,62,0,0);K.meter(a,53,70,'A',C.grn,6);a.rect(40,64,26,12,C.bg,null);K.meter(a,53,70,'A',C.grn,6);
+  K.meter(a,53,50,'V',C.neg,6);a.wire([[40,26],[40,50],[46,50]]);a.wire([[74,26],[74,50],[60,50]]);
+  a.text(Ia.toFixed(0)+' A',53,81,C.grn,5.4,'center',true);a.text(V+' V',53,59,C.neg,5.4,'center',true);
+  K.axes(a,108,76,46,58,'V','I');
+  var pts=[[108,76],[108+V*7.4,76-V*9]];a.line(108,76,108+6*7.4,76-6*9,'#d6c9ea',0.7);
+  var n=a.step>=4?3:a.step-0;var i;for(i=1;i<=Math.min(3,a.step>=4?3:a.step);i++){a.circ(108+i*2*7.4,76-i*2*9,1.9,C.org)}
+  if(a.step>=4){a.line(108,76,108+6*7.4,76-6*9,C.fld,1.1);a.tag('V / I = R',130,18,C.fld,6.4)}
+}});
+/* T05 resistivity */
+R(I(5),{fig:'Section 2.5',dur:28,caps:[
+[0,'A wire of length L and area A has resistance R.','L நீளம், A பரப்புள்ள கம்பியின் மின்தடை R.'],
+[6,'Double the length: electrons collide more. R doubles.','நீளம் இரு மடங்கு: மோதல் அதிகம்; R இரு மடங்கு.'],
+[13,'Double the area: more paths side by side. R halves.','பரப்பு இரு மடங்கு: பக்கவாட்டில் அதிகப் பாதைகள்; R பாதி.'],
+[20,'R = ρ L / A  (ρ = resistivity of the material)','R = ρ L / A  (ρ = பொருளின் மின்தடை எண்)']],
+draw:function(a){
+  var L=44,A=14;if(a.step===1)L=a.lerp(44,88,a.s(1));if(a.step>=2)L=a.step===2?a.lerp(88,44,0)+0:44;if(a.step===2)L=a.lerp(88,44,a.s(2)>0.01?a.s(2):0);
+  if(a.step===2){L=44;A=a.lerp(14,28,a.s(2))}if(a.step>=3){L=44;A=14}
+  var x0=20,y=40;a.rect(x0,y-A/2,L,A,'#cfd8df','#7b8895',1,3);
+  var i;for(i=0;i<5;i++){var f=(a.t*0.3+i/5)%1;a.e(x0+f*L,y+sin(f*20+i)*A*0.25,1.4)}
+  a.line(x0,y+22,x0+L,y+22,C.org,0.7);a.text('L',x0+L/2,y+28,C.org,6,'center',true);a.text('A',x0-5,y,C.grn,6,'center',true);
+  var Rv=(L/44)/(A/14);a.rect(120,12,18,66,'#eef3f7','#9ab',0.5);a.rect(120,78-Math.min(60,30*Rv),18,Math.min(60,30*Rv),C.org);a.text('R',129,8,C.ink,6,'center',true);a.text(Rv.toFixed(1)+'×',129,84,C.org,5.5,'center',true);
+  if(a.step>=3)a.tag('R = ρL / A',70,84,C.fld,7.5);
+}});
+/* T06 resistors in series and parallel */
+R(I(6),{fig:'Figures 2.9 and 2.10 – Section 2.6',dur:34,caps:[
+[0,'Series: one path. The same current I flows through all.','தொடர்: ஒரே பாதை. எல்லாவற்றிலும் ஒரே மின்னோட்டம் I.'],
+[6,'Voltages add up: V = V₁ + V₂ + V₃','மின்னழுத்தங்கள் கூடும்: V = V₁ + V₂ + V₃'],
+[12,'R = R₁ + R₂ + R₃  (bigger than each)','R = R₁ + R₂ + R₃  (ஒவ்வொன்றையும் விடப் பெரியது)'],
+[18,'Parallel: many paths. Same voltage V across each.','பக்க இணைப்பு: பல பாதைகள். ஒவ்வொன்றிலும் ஒரே V.'],
+[25,'Currents add up: I = I₁ + I₂ + I₃','மின்னோட்டங்கள் கூடும்: I = I₁ + I₂ + I₃'],
+[30,'1/R = 1/R₁ + 1/R₂ + 1/R₃  (smaller than each)','1/R = 1/R₁ + 1/R₂ + 1/R₃  (ஒவ்வொன்றையும் விடச் சிறியது)']],
+draw:function(a){
+  if(a.step<=2){K.box(a,12,24,148,66);K.cell(a,12,45,'');a.rect(8,38,10,14,C.bg,null);K.cell(a,12,45,'');
+    [30,68,106].forEach(function(x,i){a.rect(x-1,19,34,10,C.bg,null);K.res(a,x,24,32,'R'+(i+1));if(a.step>=1)a.text('V'+(i+1),x+16,32,C.neg,5,'center',true)});
+    a.flow([[12,24],[148,24],[148,66],[12,66],[12,24]],12,0.04,C.pos,1);a.text('I',150,45,C.org,6,'left',true);
+    if(a.step===1)a.tag('V = V₁ + V₂ + V₃',80,82,C.neg,6.4);if(a.step===2)a.tag('R = R₁ + R₂ + R₃',80,82,C.fld,7)}
+  else{a.wire([[14,20],[146,20]]);a.wire([[14,70],[146,70]]);a.wire([[14,20],[14,38]]);K.cell(a,14,45,'');a.wire([[14,52],[14,70]]);a.wire([[146,20],[146,70]]);
+    [50,80,110].forEach(function(x,i){a.wire([[x,20],[x,32]]);K.res(a,x-1,0,0);a.rect(x-4,32,8,26,'#fbe8d2','#c2701b',0.9,1.5);a.text('R'+(i+1),x+12,45,C.ink,5.2,'center',true);a.wire([[x,58],[x,70]]);
+      if(a.step>=4)a.text('I'+(i+1),x-9,27,C.org,4.8,'center',true);a.flow([[x,20],[x,70]],3,0.12*(1+i*0.4),C.pos,0.9)});
+    if(a.step===3)a.tag('Same V across each',80,84,C.neg,6.2);if(a.step===4)a.tag('I = I₁ + I₂ + I₃',80,84,C.org,6.4);if(a.step===5)a.tag('1/R = 1/R₁ + 1/R₂ + 1/R₃',80,84,C.fld,6.2)}
+}});
+/* T07 colour code */
+R(I(7),{fig:'Figure 2.13 – Section 2.7',dur:26,caps:[
+[0,'A carbon resistor has 4 coloured bands.','கார்பன் மின்தடையில் 4 வண்ணப் பட்டைகள்.'],
+[5,'Band 1 and 2 are digits: yellow = 4, violet = 7.','பட்டை 1, 2 இலக்கங்கள்: மஞ்சள் = 4, ஊதா = 7.'],
+[11,'Band 3 is the multiplier: red = ×100.','பட்டை 3 பெருக்கல்: சிவப்பு = ×100.'],
+[17,'Band 4 is tolerance: gold = ±5 %.','பட்டை 4 சகிப்புத்தன்மை: தங்கம் = ±5 %.'],
+[22,'R = 47 × 100 = 4700 Ω = 4.7 kΩ ± 5 %','R = 47 × 100 = 4700 Ω = 4.7 kΩ ± 5 %']],
+draw:function(a){
+  a.line(8,40,38,40,C.ink,1.2);a.line(122,40,152,40,C.ink,1.2);a.rect(38,28,84,24,'#e8cf9e','#a98a4a',1,10);
+  var cols=['#f2c200','#7b2cbf','#d62828','#d4a017'],xs=[52,68,84,104],nm=['4','7','×100','±5%'];
+  cols.forEach(function(c,i){var on=a.step===0||a.step>=4||(i<2&&a.step===1)||(i===2&&a.step===2)||(i===3&&a.step===3);a.al(on?1:0.25);a.rect(xs[i]-3.5,28,7,24,c,null);a.al(1);var sh=(a.step===1&&i<2)||(a.step===2&&i===2)||(a.step===3&&i===3)||a.step===4;if(sh){a.text(nm[i],xs[i],64,C.ink,7,'center',true);a.arrow(xs[i],62.5-3,xs[i],54,C.grey,0.01,0.1)}});
+  if(a.step>=1)a.text('1  2  3  4',68,18,C.grey,5,'center',true);
+  if(a.step>=4)a.tag('4.7 kΩ ± 5 %',80,84,C.fld,8);
+}});
+/* T08 temperature dependence */
+R(I(8),{fig:'Figure 2.14 – Section 2.8',dur:30,caps:[
+[0,'Metal at low T: ions vibrate little; few collisions.','உலோகம் தாழ்வெப்பநிலை: அயனிகள் சிறிது அதிர்வு; மோதல் குறைவு.'],
+[6,'Metal at high T: ions shake more; more collisions. Resistivity rises.','உலோகம் உயர்வெப்பநிலை: அயனிகள் அதிகம் அதிரும்; மோதல் அதிகம்; மின்தடை எண் உயரும்.'],
+[14,'ρ = ρ₀ [1 + α (T − T₀)]','ρ = ρ₀ [1 + α (T − T₀)]'],
+[19,'Semiconductor: heat frees more charge carriers, so resistivity falls.','குறைகடத்தி: வெப்பம் அதிகக் கடத்திகளை விடுவிக்கும்; மின்தடை எண் குறையும்.']],
+draw:function(a){
+  var amp=a.step===0?1.1:a.step===1?a.lerp(1.1,4,a.s(1)):a.step===2?4:2.5;
+  var i,j;if(a.step<=2){for(i=0;i<6;i++)for(j=0;j<3;j++){var x=18+i*14+sin(a.t*(8+i)+j)*amp,y=22+j*20+cos(a.t*(9+j)+i)*amp;a.circ(x,y,3.4,'#f4b8b8','#c86a6a',0.5)}
+    var f=(a.t*0.5)%1;a.e(10+f*80,40+sin(f*18)*amp*1.2,1.6);
+    var T=a.step===0?0.1:a.step===1?a.lerp(0.1,0.9,a.s(1)):0.9;K.thermo(a,104,16,56,T,'T')}
+  else{for(i=0;i<8;i++){var cnt=Math.round(2+6*a.s(3));if(i<cnt)a.e(16+(i%4)*14+sin(a.t*3+i)*3,26+((i/4)|0)*20+cos(a.t*3+i)*3,1.8);a.circ(16+(i%4)*14,26+((i/4)|0)*20,3.4,null,'#c86a6a',0.4)}
+    K.thermo(a,104,16,56,a.lerp(0.2,0.9,a.s(3)),'T');a.lbl('more free e⁻','அதிக தனித்த e⁻',32,6,C.neg,5,'center',true)}
+  K.axes(a,118,76,38,56,'T','ρ');
+  if(a.step<=2){var p=[];for(i=0;i<=10;i++)p.push([118+i*3.4,66-i*3.4*0.9-0]);a.poly(p,null,C.fld,1,false);var kx=118+(a.step===0?0.5:a.step===1?0.5+a.s(1)*8.5:9)*3.4,ky=66-(a.step===0?0.5:a.step===1?0.5+a.s(1)*8.5:9)*3.4*0.9;a.circ(kx,ky,2,C.org)}
+  else{var q=[];for(i=0;i<=10;i++)q.push([118+i*3.4,24+i*3.4*1.2]);a.poly(q,null,C.fld,1,false);a.circ(118+a.s(3)*34,24+a.s(3)*34*1.2,2,C.org)}
+  if(a.step===2)a.tag('ρ = ρ₀ [1 + α (T − T₀)]',70,84,C.fld,6.2);
+}});
+/* T09 energy and power */
+R(I(9),{fig:'Section 2.9',dur:26,caps:[
+[0,'A bulb in a circuit: electrical energy turns into light and heat.','மின்சுற்றிலுள்ள மின்விளக்கு: மின்னாற்றல் ஒளி, வெப்பமாக மாறும்.'],
+[6,'Power P = V I (energy per second).','திறன் P = V I (ஒரு நொடிக்கான ஆற்றல்).'],
+[12,'With Ohm\'s law: P = I² R = V² / R','ஓம் விதியுடன்: P = I² R = V² / R'],
+[18,'Double the voltage: current doubles, power becomes 4 times.','மின்னழுத்தம் 2 மடங்கு: மின்னோட்டம் 2 மடங்கு; திறன் 4 மடங்கு.']],
+draw:function(a){
+  var V=a.step<3?1:a.lerp(1,2,a.s(3));var P=V*V;K.box(a,14,24,92,68);K.cell(a,14,46,'');a.rect(10,40,10,14,C.bg,null);K.cell(a,14,46,'');
+  K.bulb(a,53,24,8,Math.min(1,P/4*1.0),'');a.rect(40,16,26,0,null);
+  a.flow([[14,24],[92,24],[92,68],[14,68],[14,24]],10,0.03*V,C.pos,1);
+  K.meter(a,36,68,'A',C.grn,5);K.meter(a,70,68,'V',C.neg,5);
+  a.rect(112,12,22,66,'#eef3f7','#9ab',0.5);var h=Math.min(62,P*15);a.rect(112,78-h,22,h,C.org);a.text('P',123,8,C.ink,6,'center',true);a.text(P.toFixed(1)+'×',123,84,C.org,5.5,'center',true);
+  if(a.step===1)a.tag('P = V I',53,84,C.fld,7);if(a.step===2)a.tag('P = I²R = V²/R',53,84,C.fld,6.4);if(a.step===3)a.text('V ×2 → P ×4',53,84,C.org,6.2,'center',true);
+}});
+/* T10 emf and internal resistance */
+R(I(10),{fig:'Figure 2.19 – Section 2.10',dur:28,caps:[
+[0,'A cell has emf ε and a small internal resistance r.','மின்கலத்திற்கு மின்னியக்கு விசை ε மற்றும் சிறு அகத்தடை r உண்டு.'],
+[6,'Open circuit: no current. Voltmeter shows the full ε.','திறந்த சுற்று: மின்னோட்டம் இல்லை. வோல்ட்மீட்டர் முழு ε.'],
+[13,'Close the switch: current I flows; some voltage is lost inside (Ir).','சுற்றை மூட: I பாயும்; உள்ளே Ir மின்னழுத்தம் இழப்பு.'],
+[20,'Terminal voltage V = ε − I r  (less than ε)','முனை மின்னழுத்தம் V = ε − I r  (ε ஐ விடக் குறைவு)']],
+draw:function(a){
+  var closed=a.step>=2;a.rect(14,34,44,24,'#fff6dd','#d9941a',0.9,3);K.cell(a,28,46,'');a.rect(24,40,14,12,'#fff6dd',null);K.cell(a,28,46,'ε');K.res(a,38,46,16,'r','#8a97a3');a.rect(36,41,20,8,'#fff6dd',null);K.res(a,38,46,16,'r','#8a97a3');
+  a.wire([[14,46],[26,46]]);a.wire([[58,46],[70,46],[70,24],[116,24]]);a.wire([[14,46],[14,70],[116,70]]);
+  a.rect(108,28,0,0);K.res(a,0,0,0);a.rect(114,24,0,0);a.wire([[116,24],[130,24],[130,70],[116,70]]);a.rect(124,36,12,22,'#fbe8d2','#c2701b',0.8,1.5);a.text('R',130,47,'#c2701b',5.5,'center',true);
+  if(closed)a.flow([[14,46],[14,70],[130,70],[130,24],[70,24],[70,46],[58,46]],10,0.05,C.pos,1);
+  K.meter(a,92,47,'V',C.neg,6);a.wire([[70,46],[70,47],[86,47]]);a.wire([[98,47],[102,47],[102,70]]);
+  var Vt=closed?(a.step>=2?7.4:10):10;a.text(a.step===1?'ε = 10 V':closed?'V = 8 V':'',92,59,C.neg,6,'center',true);
+  if(a.step>=2){a.text('Ir = 2 V lost',34,66,C.pos,5,'center',true)}
+  if(a.step>=3)a.tag('V = ε − I r',80,84,C.fld,7.5);
+}});
+/* T11 determination of internal resistance */
+R(I(11),{fig:'Figure 2.20 – Section 2.11',dur:28,caps:[
+[0,'Vary the rheostat: note voltmeter V and ammeter I.','ரியோஸ்டாட்டை மாற்றி V , I அளவிடுக.'],
+[6,'Plot V against I: points lie on a straight line.','V ஐ I க்கு எதிராக வரைக: புள்ளிகள் நேர்கோட்டில்.'],
+[14,'The line cuts the V axis at ε.','கோடு V அச்சை ε இல் வெட்டும்.'],
+[19,'Slope of the line = − r (internal resistance).','கோட்டின் சரிவு = − r (அகத்தடை).']],
+draw:function(a){
+  K.box(a,10,26,64,70);K.cell(a,10,48,'ε');a.rect(6,42,10,12,C.bg,null);K.cell(a,10,48,'');K.res(a,24,26,28,'rheostat');
+  K.meter(a,37,70,'A',C.grn,6);K.meter(a,37,48,'V',C.neg,6);
+  K.axes(a,84,76,68,58,'I','V');
+  var k=a.step===0?a.p(0.5,5):1,i,n=6;for(i=0;i<n;i++){if(i/n<k){var I=0.3+i*0.5,V=9-1.6*I;a.circ(84+I*18,76-V*5.4,1.7,C.org)}}
+  if(a.step>=1){var f=a.step===1?a.s(1):1;a.line(84,76-9.5*5.4,84+f*5.6*18,76-(9.5-1.6*5.6*f)*5.4,C.fld,1)}
+  if(a.step>=2){a.circ(84,76-9.5*5.4,2.4,C.pos);a.text('ε',80,76-9.5*5.4,C.pos,6,'right',true)}
+  if(a.step>=3)a.tag('slope = − r',125,30,C.fld,6.6);
+}});
+/* T12 cells in series */
+R(I(12),{fig:'Figure 2.21 – Section 2.12',dur:22,caps:[
+[0,'One cell (ε) lights the bulb a little.','ஒரு மின்கலம் (ε) விளக்கைச் சிறிது ஒளிரச் செய்யும்.'],
+[6,'Join cells + to −: the emfs add up.','மின்கலங்களை + ஐ − உடன் இணைக்க: மின்னியக்கு விசைகள் கூடும்.'],
+[13,'ε = ε₁ + ε₂ , r = r₁ + r₂. Brighter bulb.','ε = ε₁ + ε₂ , r = r₁ + r₂. விளக்கு பிரகாசம்.']],
+draw:function(a){
+  var two=a.step>=1?a.s(1):0;
+  a.wire([[20,66],[20,26],[128,26],[128,66],[84,66]]);K.bulb(a,74,26,8,0.35+0.6*two,'');
+  a.wire([[20,66],[34,66]]);K.cell(a,38,66,'ε₁');a.text('−',33,60,C.neg,5.5,'center',true);a.text('+',44,60,C.pos,5.5,'center',true);
+  a.wire([[41,66],[55,66]]);
+  if(two>0.02){a.al(two);K.cell(a,59,66,'ε₂');a.text('+',65,60,C.pos,5.5,'center',true);a.wire([[62,66],[84,66]]);a.al(1)}
+  a.wire([[41,66],[84,66]],two>0.98?'rgba(0,0,0,0)':C.wire);
+  a.flow([[20,66],[20,26],[128,26],[128,66],[20,66]],10,0.03*(1+two*0.8),C.pos,1);
+  if(a.step>=2)a.tag('ε = ε₁ + ε₂',74,84,C.fld,7);
+}});
+/* T13 cells in parallel */
+R(I(13),{fig:'Figure 2.22 – Section 2.13',dur:22,caps:[
+[0,'Two identical cells joined + to + and − to −.','ஒரே மாதிரியான இரு மின்கலங்கள்: + ஐ + உடன், − ஐ − உடன்.'],
+[6,'The emf stays ε, but each cell gives only half the current.','மின்னியக்கு விசை ε தான்; ஒவ்வொன்றும் பாதி மின்னோட்டம் தரும்.'],
+[13,'Internal resistance halves: r = r₁ r₂ /(r₁ + r₂). Lasts longer.','அகத்தடை பாதி. மின்கலம் நீண்ட நேரம் தாங்கும்.']],
+draw:function(a){
+  a.wire([[20,22],[128,22]]);a.wire([[20,70],[128,70]]);a.wire([[20,22],[20,34]]);a.wire([[20,58],[20,70]]);a.wire([[128,22],[128,34]]);a.wire([[128,58],[128,70]]);
+  K.cell(a,20,46,'');a.rect(14,40,12,12,C.bg,null);K.cell(a,20,46,'ε,r');
+  a.wire([[56,22],[56,40]]);a.wire([[56,48],[56,70]]);a.rect(50,38,12,12,C.bg,null);K.cell(a,56,44,'ε,r');
+  K.bulb(a,128,46,8,0.6,'');
+  a.flow([[20,22],[128,22]],8,0.04,C.pos,1);
+  if(a.step>=1){a.arrow(30,16,46,16,C.org,1,3);a.text('I/2',38,11,C.org,5,'center',true);a.arrow(66,64,82,64,C.org,0.01,0.1)}
+  if(a.step>=2)a.tag('r = r₁r₂ / (r₁ + r₂)',74,84,C.fld,6.4);
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(2,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+/* T14 Kirchhoff first rule */
+R(I(14),{fig:'Figure 2.27 – Section 2.14',dur:24,caps:[
+[0,'Four wires meet at a junction.','நான்கு கம்பிகள் ஒரு சந்தியில் சேர்கின்றன.'],
+[6,'Currents I₁ = 5 A and I₂ = 3 A flow into the junction.','I₁ = 5 A , I₂ = 3 A சந்தியை நோக்கி வருகின்றன.'],
+[12,'Currents I₃ = 6 A and I₄ = 2 A flow out.','I₃ = 6 A , I₄ = 2 A சந்தியிலிருந்து வெளியேறுகின்றன.'],
+[18,'Charge does not pile up: current in = current out.','மின்னூட்டம் தங்காது: உள்வரும் = வெளிச்செல்லும்.']],
+draw:function(a){
+  var J=[80,45];a.wire([[14,45],[80,45]]);a.wire([[80,8],[80,45]]);a.wire([[80,45],[146,45]]);a.wire([[80,45],[80,84]]);a.circ(80,45,2.6,C.ink);
+  var sp=0.06;
+  if(a.step>=1){a.flow([[14,45],[80,45]],5,sp,C.pos,1.1);a.flow([[80,8],[80,45]],3,sp,C.pos,1.1);a.text('I₁ = 5 A',36,38,C.grn,5.8,'center',true);a.text('I₂ = 3 A',100,14,C.grn,5.8,'center',true);a.arrow(40,50,58,50,C.grn,0.01,0.1)}
+  if(a.step>=2){a.flow([[80,45],[146,45]],6,sp,C.pos,1.1);a.flow([[80,45],[80,84]],2,sp,C.pos,1.1);a.text('I₃ = 6 A',122,38,C.org,5.8,'center',true);a.text('I₄ = 2 A',108,70,C.org,5.8,'center',true)}
+  if(a.step>=3)a.tag('I₁ + I₂ = I₃ + I₄    (8 = 8)',80,86,C.fld,6.2);
+}});
+/* T15 Kirchhoff second rule */
+R(I(15),{fig:'Figure 2.28 – Section 2.15',dur:30,caps:[
+[0,'A loop with a 12 V cell and two resistors (4 Ω, 8 Ω). I = 1 A.','12 V மின்கலமும் இரு மின்தடைகளும் (4 Ω, 8 Ω) உள்ள சுற்று. I = 1 A.'],
+[6,'Walk round the loop: across the cell, potential rises by 12 V.','சுற்றில் நடக்க: மின்கலத்தில் மின்னழுத்தம் 12 V உயரும்.'],
+[13,'Across R₁: drops 4 V. Across R₂: drops 8 V.','R₁ ல்: 4 V குறையும். R₂ ல்: 8 V குறையும்.'],
+[21,'Back at the start: total rise = total fall. ΣV = 0','தொடக்கத்திற்கு வர: மொத்த ஏற்றம் = மொத்த இறக்கம். ΣV = 0']],
+draw:function(a){
+  K.box(a,14,22,84,66);K.cell(a,14,44,'12 V');a.rect(10,38,10,12,C.bg,null);K.cell(a,14,44,'12 V');a.rect(28,17,18,10,C.bg,null);K.res(a,28,22,18,'4 Ω');a.rect(54,17,22,10,C.bg,null);K.res(a,54,22,22,'8 Ω');
+  a.flow([[14,22],[84,22],[84,66],[14,66],[14,22]],8,0.04,C.pos,0.9);
+  K.axes(a,100,76,52,54,'','V');
+  var f=a.step===0?0:a.step===1?a.s(1):a.step===2?1+a.s(2):a.step===3?2+a.s(3)*0+1:3;
+  var pts=[[100,76]],lvl=[[0,0],[0.3,12],[0.55,8],[1,0]];
+  var seg=[[100,76],[106,76],[106,22],[124,22],[124,76-26*0.55*0+ (8/12)*54-54+54-54+0],[124,76]];
+  var P=[[100,76],[106,76],[106,22],[118,22],[118,40],[134,40],[134,76],[152,76]];
+  var k=a.step===0?0:a.step===1?a.p(6,13):a.step===2?a.p(13,21):1;var tot=a.step===0?0:a.step===1?0.3*k:a.step===2?0.3+0.7*k:1;
+  var n=Math.max(2,Math.floor(P.length*tot+1));if(a.step>=1)a.poly(P.slice(0,Math.min(P.length,n)),null,C.fld,1.2,false);
+  if(a.step>=1){var q=a.at(P,Math.min(0.999,tot));a.circ(q[0],q[1],2,C.org)}
+  if(a.step>=1)a.text('+12',103,48,C.pos,5.4,'left',true);if(a.step>=2){a.text('−4',121,31,C.neg,5.2,'center',true);a.text('−8',140,58,C.neg,5.2,'center',true)}
+  if(a.step>=3)a.tag('+12 − 4 − 8 = 0',80,84,C.fld,6.6);
+}});
+/* T16 Wheatstone bridge */
+R(I(16),{fig:'Figure 2.29 – Section 2.16',dur:30,caps:[
+[0,'Four resistors P, Q, R, S in a diamond, with a galvanometer G across the middle.','P, Q, R, S நான்கு மின்தடைகள் வைர வடிவில்; நடுவில் கால்வனோமீட்டர் G.'],
+[6,'Not balanced: current flows through G, the needle moves.','சமநிலையில்லை: G வழியே மின்னோட்டம்; முள் நகரும்.'],
+[14,'Change S until the needle stays at zero: bridge balanced.','முள் பூச்சியத்தில் நிற்கும்வரை S ஐ மாற்றுக: சமநிலை.'],
+[21,'At balance: P / Q = R / S','சமநிலையில்: P / Q = R / S']],
+draw:function(a){
+  var A=[28,45],B=[80,14],D=[80,76],Cc=[132,45];
+  function rr(p,q,l){var dx=q[0]-p[0],dy=q[1]-p[1],L=H(dx,dy);a.wire([p,q],'#c2701b',1.2);var mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2;a.rect(mx-5,my-5,10,10,'#fbe8d2','#c2701b',0.8,2);a.text(l,mx+(dx*dy<0?-9:9),my+(l==='P'||l==='Q'?-6:7),'#c2701b',6,'center',true)}
+  rr(A,B,'P');rr(B,Cc,'Q');rr(A,D,'R');rr(D,Cc,'S');
+  a.wire([B,[80,30]]);a.wire([[80,58],D]);K.gal(a,80,44,0,10);
+  var S=a.step<=1?0.5:a.step===2?a.lerp(0.5,1,a.s(2)):1;var ang=(1-S)*1.4;if(a.step>=2&&a.s(2)>0.97)ang=0;
+  a.c.save();a.c.restore();
+  K.gal(a,80,44,0,0);
+  a.rect(70,33,20,24,C.bg,null);K.gal(a,80,45,a.step===0?0:ang,10);
+  a.wire([A,[28,84],[64,84]]);K.cell(a,68,84,'');a.wire([[71,84],[132,84],Cc]);
+  a.text(a.step>=2?'S ↑':'',60,66,C.org,5.5,'center',true);
+  if(a.step===3)a.tag('P/Q = R/S',80,6,C.fld,7);
+}});
+/* T17 meter bridge */
+R(I(17),{fig:'Figure 2.30 – Section 2.17',dur:30,caps:[
+[0,'A 1 m wire. Unknown R and standard S in the two gaps above it.','1 மீ கம்பி. மேலே இடைவெளிகளில் தெரியாத R , திட S .'],
+[6,'Slide the jockey along the wire: the galvanometer needle moves.','ஜாக்கியை கம்பி வழியே நகர்த்துக: கால்வனோமீட்டர் முள் நகரும்.'],
+[16,'At the balance point (no deflection) the length is l.','சமநிலைப் புள்ளியில் (விலகல் இல்லை) நீளம் l .'],
+[23,'R / S = l / (100 − l)','R / S = l / (100 − l)']],
+draw:function(a){
+  var x0=16,x1=144,bal=x0+0.42*(x1-x0);a.rect(x0-2,60,x1-x0+4,4,'#d9c48c','#a98a4a',0.5);
+  for(var i=0;i<=10;i++){a.line(x0+i*(x1-x0)/10,64,x0+i*(x1-x0)/10,67,C.ink,0.4);if(i%5===0)a.text(String(i*10),x0+i*(x1-x0)/10,71,C.ink,4,'center')}
+  a.wire([[x0,62],[x0,30],[58,30]]);a.wire([[102,30],[x1,30],[x1,62]]);a.rect(58,26,44,8,'#fbe8d2','#c2701b',0.7);
+  a.wire([[58,30],[58,30]]);K.res(a,24,30,0,'');a.rect(22,26,30,8,'#fbe8d2','#c2701b',0.7,2);a.text('R',37,30,'#c2701b',6,'center',true);a.rect(62,26,30,8,'#fbe8d2','#c2701b',0.7,2);a.text('S',77,30,'#c2701b',6,'center',true);
+  var j=a.step===0?x0+4:a.step===1?a.lerp(x0+4,x1-10,a.p(6,11))*(a.t<11?1:1):bal;
+  if(a.step===1&&a.t>=11)j=a.lerp(x1-10,bal,a.p(11,16));if(a.step>=2)j=bal;
+  a.line(58,34,58,44,C.ink,0.8);a.wire([[58,44],[58,44]]);a.line(58,40,j,50,C.grey,0.5);a.poly([[j-2,50],[j+2,50],[j,60]],C.ink,null,0.3);a.text('jockey',j,45,C.ink,4.2,'center',true);
+  var ang=Math.max(-1.3,Math.min(1.3,(j-bal)*0.04));K.gal(a,80,14,ang,8);
+  if(a.step>=2){a.line(x0,76,bal,76,C.org,0.8);a.arrow(x0+4,76,bal,76,C.org,0.8,2.2);a.text('l',(x0+bal)/2,82,C.org,6,'center',true);a.line(bal,76,x1,76,C.grn,0.8);a.text('100 − l',(bal+x1)/2,82,C.grn,5.6,'center',true)}
+  if(a.step===3)a.tag('R/S = l/(100−l)',80,83,C.fld,6.6);
+}});
+/* T18 potentiometer */
+R(I(18),{fig:'Figure 2.32 – Section 2.18',dur:26,caps:[
+[0,'A long uniform wire AB with a driver cell sends steady current.','நீண்ட சீரான கம்பி AB; இயக்கு மின்கலம் சீரான மின்னோட்டம் தரும்.'],
+[6,'Potential falls evenly along the wire.','கம்பி வழியே மின்னழுத்தம் சீராகக் குறையும்.'],
+[13,'Voltage between A and the jockey is proportional to length l.','A க்கும் ஜாக்கிக்கும் இடையிலான மின்னழுத்தம் நீளம் l க்கு நேர்தகவு.'],
+[20,'V = k l  (k = potential gradient, V per metre)','V = k l  (k = மின்னழுத்தச் சரிவு, V/மீ)']],
+draw:function(a){
+  var x0=16,x1=130;a.rect(x0,50,x1-x0,4,'#d9c48c','#a98a4a',0.5);a.wire([[x0,52],[x0,72],[60,72]]);K.cell(a,64,72,'driver');a.wire([[67,72],[x1,72],[x1,52]]);a.text('A',x0-5,50,C.ink,6,'center',true);a.text('B',x1+5,50,C.ink,6,'center',true);
+  var j=a.step<2?x0+10:a.step===2?a.lerp(x0+10,x1-12,a.s(2)):x1-12-(0)+0;if(a.step===3)j=a.lerp(x1-12,70,a.s(3));
+  a.poly([[j-2,40],[j+2,40],[j,50]],C.ink,null,0.3);a.line(j,40,j,30,C.ink,0.8);K.meter(a,j,24,'V',C.neg,6);
+  var l=(j-x0)/(x1-x0);K.axes(a,16,24,40,16,'','');
+  if(a.step>=1){var k=a.step===1?a.s(1):1;a.al(k);a.line(x0,50,x1,50-0,C.org,0.01);for(var i=0;i<=8;i++){var xx=x0+(x1-x0)*i/8;a.text(String(Math.round(10-i*1.25)),xx,44,C.neg,4.2,'center',true)}a.al(1)}
+  a.text(a.step>=2?'V = '+(l*10).toFixed(1)+' V':'',70,10,C.neg,6.4,'center',true);
+  if(a.step>=3)a.tag('V = k l',60,83,C.fld,7.4);
+}});
+/* T19 compare emf */
+R(I(19),{fig:'Figure 2.34 – Section 2.19',dur:30,caps:[
+[0,'Potentiometer with cell ε₁ joined to the wire. Slide the jockey.','கம்பியுடன் மின்கலம் ε₁ இணைப்பு. ஜாக்கியை நகர்த்துக.'],
+[7,'Needle shows zero at length l₁.','l₁ நீளத்தில் முள் பூச்சியம்.'],
+[13,'Change to cell ε₂: needle zero at l₂.','மின்கலம் ε₂ ஆக மாற்ற: l₂ ல் முள் பூச்சியம்.'],
+[21,'ε₁ / ε₂ = l₁ / l₂','ε₁ / ε₂ = l₁ / l₂']],
+draw:function(a){
+  var x0=16,x1=140,l1=x0+0.62*(x1-x0),l2=x0+0.38*(x1-x0);a.rect(x0,56,x1-x0,4,'#d9c48c','#a98a4a',0.5);a.wire([[x0,58],[x0,78],[60,78]]);K.cell(a,64,78,'');a.wire([[67,78],[x1,78],[x1,58]]);
+  var sel=a.step<2?1:2;var target=sel===1?l1:l2;var j;
+  if(a.step===0)j=a.lerp(x0+6,x1-6,a.p(0,7));else if(a.step===1)j=a.lerp(x1-6,l1,a.p(7,12));else if(a.step===2)j=a.lerp(l1,l2,a.p(13,19));else j=l2;
+  a.poly([[j-2,46],[j+2,46],[j,56]],C.ink,null,0.3);a.line(j,46,j,36,C.ink,0.8);
+  K.cell(a,54,18,sel===1?'ε₁':'ε₂');a.wire([[57,18],[j,18],[j,36]]);a.wire([[18,18],[50,18]]);
+  var ang=Math.max(-1.3,Math.min(1.3,(j-target)*0.05));K.gal(a,100,26,ang,8);
+  if(a.step>=1&&a.step<=1&&a.t>11.5||a.step>=2&&a.step<3&&a.t>18.5||a.step===3){var l=a.step===1?l1:l2,c=a.step===1?C.grn:C.org;a.line(x0,66,l,66,c,0.9);a.text(a.step===1?'l₁':'l₂',(x0+l)/2,72,c,6,'center',true)}
+  if(a.step===3)a.tag('ε₁/ε₂ = l₁/l₂',80,83,C.fld,6.6);
+}});
+/* T20 internal resistance by potentiometer */
+R(I(20),{fig:'Figure 2.35 – Section 2.20',dur:30,caps:[
+[0,'Key open: no current from the cell. Balance length l₁ gives ε.','சாவி திறப்பு: மின்கலம் மின்னோட்டம் தரவில்லை. சமநிலை நீளம் l₁ ↔ ε.'],
+[8,'Close the key: a resistor R draws current from the cell.','சாவியை மூட: R வழியே மின்கலம் மின்னோட்டம் தரும்.'],
+[15,'Now the balance length is shorter, l₂ (terminal voltage V).','இப்போது சமநிலை நீளம் l₂ குறைவு (முனை மின்னழுத்தம் V).'],
+[22,'r = R ( l₁ − l₂ ) / l₂','r = R ( l₁ − l₂ ) / l₂']],
+draw:function(a){
+  var x0=16,x1=140,l1=x0+0.7*(x1-x0),l2=x0+0.58*(x1-x0);a.rect(x0,56,x1-x0,4,'#d9c48c','#a98a4a',0.5);a.wire([[x0,58],[x0,78],[60,78]]);K.cell(a,64,78,'');a.wire([[67,78],[x1,78],[x1,58]]);
+  var closed=a.step>=1;var tgt=a.step<2?l1:l2;var j=a.step===0?a.lerp(x0+6,l1,a.p(0,7)):a.step===1?l1:a.step===2?a.lerp(l1,l2,a.p(15,20)):l2;
+  a.poly([[j-2,46],[j+2,46],[j,56]],C.ink,null,0.3);a.line(j,46,j,36,C.ink,0.8);
+  a.rect(14,10,30,14,'#fff6dd','#d9941a',0.8,3);K.cell(a,22,17,'');K.res(a,26,17,14,'r','#8a97a3');a.text('ε , r',29,8,C.ink,4.8,'center',true);
+  a.wire([[44,17],[60,17]]);a.rect(54,10,22,14,'#fbe8d2','#c2701b',0.8,2);a.text('R',65,17,'#c2701b',6,'center',true);a.wire([[76,17],[90,17],[90,17]]);
+  if(closed)a.flow([[44,17],[60,17]],3,0.1,C.pos,0.9);else a.text('key open',100,17,C.grey,5,'left',true);
+  K.gal(a,112,26,Math.max(-1.3,Math.min(1.3,(j-tgt)*0.05)),8);a.wire([[j,36],[j,30],[104,30]]);
+  if(a.step>=0&&(a.step===0&&a.t>7.5||a.step===1)){a.line(x0,66,l1,66,C.grn,0.9);a.text('l₁',(x0+l1)/2,72,C.grn,6,'center',true)}
+  if(a.step>=2&&a.t>20){a.line(x0,66,l2,66,C.org,0.9);a.text('l₂',(x0+l2)/2,72,C.org,6,'center',true)}
+  if(a.step===3)a.tag('r = R(l₁ − l₂) / l₂',80,83,C.fld,6.4);
+}});
+/* T21 Joule heating */
+R(I(21),{fig:'Section 2.21',dur:26,caps:[
+[0,'Current through a resistor heats it (collisions give energy to the ions).','மின்தடை வழியே மின்னோட்டம் அதை வெப்பப்படுத்தும் (மோதல்கள் ஆற்றல் தரும்).'],
+[7,'Heat produced H = I² R t','உண்டாகும் வெப்பம் H = I² R t'],
+[14,'Double the current I: four times the heat each second.','மின்னோட்டம் இரு மடங்கு: ஒரு நொடிக்கு 4 மடங்கு வெப்பம்.'],
+[20,'Used in heaters, irons, bulbs and fuses.','ஹீட்டர், இஸ்திரிப்பெட்டி, பல்பு, உருகி ஆகியவற்றில் பயன்.']],
+draw:function(a){
+  var I2=a.step<2?1:2;var rate=I2*I2;var T=Math.min(0.95,0.1+(a.t*0.03*rate));if(a.step>=2)T=Math.min(0.95,0.3+(a.t-14)*0.09);if(a.step===2&&a.t<14.5)T=0.3;
+  a.rect(40,34,50,34,'#cfe8f5','#5aa0c4',1,4);K.res(a,48,56,34,'',T>0.6?C.pos:C.org);a.wire([[20,56],[48,56]]);a.wire([[82,56],[110,56]]);a.text('R',65,50,C.org,5.5,'center',true);
+  var i;for(i=0;i<4;i++){var f=(a.t*0.6+i/4)%1;a.al(1-f);a.text('~',50+i*10,56-4-f*14*Math.min(1.8,rate*0.5+0.6),C.pos,6,'center',true);a.al(1)}
+  K.thermo(a,115,18,52,T,'T');a.text('water',65,74,'#5aa0c4',5,'center',true);
+  a.text('I = '+(a.step<2?'1':'2')+' A',24,46,C.ink,6,'center',true);
+  if(a.step===1)a.tag('H = I²Rt',65,10,C.fld,7);if(a.step===2)a.tag('I ×2 → H ×4',65,10,C.org,7);
+  if(a.step===3){a.lbl('Heater · Iron · Fuse','ஹீட்டர் · இஸ்திரி · உருகி',65,86,C.fld,6.2,'center',true)}
+}});
+/* T22 Seebeck */
+R(I(22),{fig:'Figure 2.38 – Section 2.22',dur:26,caps:[
+[0,'Two different metals (Cu and Fe) joined at two junctions.','இரு வெவ்வேறு உலோகங்கள் (Cu, Fe) இரு சந்திகளில் இணைப்பு.'],
+[6,'Heat one junction, keep the other cold.','ஒரு சந்தியை சூடாக்கி, மற்றொன்றைக் குளிராக வைக்கவும்.'],
+[13,'A current flows: the galvanometer needle deflects.','மின்னோட்டம் பாயும்: கால்வனோமீட்டர் முள் விலகும்.'],
+[20,'Seebeck effect: emf depends on the temperature difference.','சீபெக் விளைவு: மின்னியக்கு விசை வெப்பநிலை வேறுபாட்டைப் பொறுத்தது.']],
+draw:function(a){
+  var hot=a.step>=1?a.s(1):0;
+  a.wire([[40,56],[80,24]],'#c2701b',1.6);a.wire([[80,24],[120,56]],'#c2701b',1.6);a.wire([[40,56],[80,70]],'#6b7a88',1.6);a.wire([[80,70],[120,56]],'#6b7a88',1.6);
+  a.circ(40,56,3,C.neg);a.circ(120,56,3,hot>0.3?C.pos:C.neg);
+  K.gal(a,80,40,a.step>=2?Math.min(1.1,hot*1.1)*(a.step===2?a.s(2):1):0,9);
+  a.text('Cu',60,34,'#c2701b',5.4,'center',true);a.text('Fe',60,68,C.grey,5.4,'center',true);
+  /* flame and ice */
+  if(hot>0.01){a.al(hot);a.poly([[120,76],[116,86],[124,86]],'#ff9d00',null,0.3);a.poly([[120,80],[118,86],[122,86]],'#ffe066',null,0.3);a.al(1)}
+  a.rect(33,72,14,12,'#dff1fb','#5aa0c4',0.7);a.text('ice',40,78,'#5aa0c4',4.4,'center');
+  if(a.step>=2)a.flow([[40,56],[80,24],[120,56]],5,0.05,C.pos,0.9);
+  if(a.step===3)a.tag('emf ∝ (T₁ − T₂)',80,83,C.fld,6.4);
+}});
+/* T23 Peltier and Thomson */
+R(I(23),{fig:'Sections 2.22 and 2.23',dur:34,caps:[
+[0,'Peltier: pass a current through a Cu–Bi loop.','பெல்டியர்: Cu–Bi சுற்றில் மின்னோட்டம் செலுத்துக.'],
+[7,'One junction heats up, the other cools down.','ஒரு சந்தி சூடாகும்; மற்றொன்று குளிரும்.'],
+[14,'Reverse the current: heating and cooling swap places.','மின்னோட்டத்தைத் திருப்ப: சூடாதல், குளிர்தல் இடம் மாறும்.'],
+[21,'Thomson: current in one wire with a hot end and a cold end.','தாம்சன்: ஒரு கம்பியின் ஒரு முனை சூடு, மற்றொன்று குளிர்; மின்னோட்டம் செலுத்துக.'],
+[27,'Heat is absorbed or given out along the wire.','கம்பி வழியே வெப்பம் உறிஞ்சப்படும் அல்லது வெளிவிடப்படும்.']],
+draw:function(a){
+  if(a.step<=2){var dir=a.step===2?-1:1;a.wire([[35,34],[85,34]],'#c2701b',1.6);a.wire([[85,34],[125,34]],'#6b7a88',1.6);a.wire([[35,64],[85,64]],'#c2701b',1.6);a.wire([[85,64],[125,64]],'#6b7a88',1.6);a.wire([[35,34],[35,64]],'#c2701b',1.6);a.wire([[125,34],[125,64]],'#6b7a88',1.6);
+    a.text('Cu',60,28,'#c2701b',5.4,'center',true);a.text('Bi',105,28,C.grey,5.4,'center',true);
+    var k=a.step===0?0.5:a.step===1?0.5+a.s(1)*0.5:a.lerp(1,-1,a.s(2))*1;var lv1=0.5+0.4*k*0.9,lv2=0.5-0.4*k*0.9;K.thermo(a,85,6,20,Math.max(0.05,lv1)*0+0.5+0.4*k,'J1');K.thermo(a,85,70,16,0.5-0.4*k,'J2');
+    a.circ(85,34,2.8,k>0?C.pos:C.neg);a.circ(85,64,2.8,k>0?C.neg:C.pos);
+    a.flow(dir>0?[[35,34],[125,34],[125,64],[35,64],[35,34]]:[[35,34],[35,64],[125,64],[125,34],[35,34]],8,0.05,C.pos,1);
+    a.text(dir>0?'I →':'← I',80,48,C.org,6,'center',true)}
+  else{a.rect(30,38,100,16,'#cfd8df','#7b8895',1,4);a.rect(30,38,16,16,'#f4a6a0',null,0.3,4);a.rect(114,38,16,16,'#a8cdf0',null,0.3,4);a.text('hot',38,34,C.pos,5.2,'center',true);a.text('cold',122,34,C.neg,5.2,'center',true);
+    a.flow([[30,46],[130,46]],6,0.06,C.pos,1);a.text('I →',80,66,C.org,6,'center',true);
+    if(a.step===4){for(var i=0;i<5;i++){var f=(a.t*0.5+i/5)%1;a.al(1-f);a.text('~',40+i*20,38-f*10,C.pos,6,'center',true);a.al(1)}}}
 }});
 })();
 
