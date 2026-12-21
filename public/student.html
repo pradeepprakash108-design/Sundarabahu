@@ -18538,4 +18538,489 @@ draw:function(a){
 }});
 })();
 
+(function(){
+var R=TA.reg,I=function(n){return TA.id(3,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+var RN=K.shuf(120,5);
+function dip(a,x,y,ang,L,col){var dx=cos(ang)*L/2,dy=-sin(ang)*L/2;a.line(x-dx,y-dy,x+dx,y+dy,'#6b7a88',1.4);a.circ(x+dx,y+dy,L*0.16,C.pos);a.circ(x-dx,y-dy,L*0.16,C.neg)}
+function bar(a,x,y,w,h,flip){K.magnet(a,x,y,w,h,flip)}
+function mlines(a,cx,cy,f,w){/* bar magnet field lines approximated by dipole tracing from N pole */
+  var ch=[{x:cx-w/2+3,y:cy,q:-1},{x:cx+w/2-3,y:cy,q:1}];var st=[];var i;for(i=0;i<7;i++){var th=-PI/2+PI*i/6;st.push([cx+w/2-3+4*cos(th),cy+4*sin(th),1])}
+  a.lines(ch,st,f,C.fld,0.6)}
+/* T01 introduction */
+R(I(1),{fig:'Section 3.1',dur:24,caps:[
+[0,'Iron filings lie scattered on a table.','இரும்புத் துகள்கள் மேசையில் சிதறிக் கிடக்கின்றன.'],
+[6,'Bring a bar magnet near: the filings move towards it.','காந்தத்தை அருகில் கொண்டுவர: துகள்கள் அதை நோக்கி நகரும்.'],
+[13,'Most filings stick to the two ends: the poles.','பெரும்பாலான துகள்கள் இரு முனைகளில் ஒட்டும்: முனைகள்.'],
+[19,'A magnet has a North pole (N) and a South pole (S).','காந்தத்திற்கு வடமுனை (N) , தென்முனை (S) உண்டு.']],
+draw:function(a){
+  var k=a.step===0?0:a.step===1?a.s(1):1,my=a.step===0?-20:a.lerp(-20,40,a.s(Math.min(a.step,1)));var i;
+  var mx=50;bar(a,mx,my,60,10);
+  for(i=0;i<40;i++){var x=14+RN[i]*132,y=52+RN[i+40]*30;var tx=i%2?mx+2+RN[i+80]*5:mx+58-RN[i+80]*5,ty=my+11+RN[i+80]*5;var f=a.step<2?a.p(6.5+RN[i]*3,11):a.step===2?1:1;if(a.step===0)f=0;var q=(i%3===0)?f:f*0.0+ (a.step>=2?f:f*0.55);a.circ(a.lerp(x,tx,Math.min(1,f*(i%3===0?1:(a.step>=2?1:0.6)))),a.lerp(y,ty,Math.min(1,f*(i%3===0?1:(a.step>=2?1:0.6)))),1,'#444')}
+  if(a.step>=3){a.lbl('N','வ',mx+3,my-4,C.pos,6,'center',true);a.lbl('S','தெ',mx+57,my-4,C.neg,6,'center',true)}
+}});
+/* T02 earth's field */
+R(I(2),{fig:'Figure 3.2 – Section 3.2',dur:30,caps:[
+[0,'The Earth acts like a giant bar magnet.','புவி ஒரு பெரிய காந்தத்தைப் போல் செயல்படும்.'],
+[6,'Its magnetic South pole is near the geographic North.','அதன் காந்தத் தென்முனை புவியின் வடக்கு அருகில்.'],
+[12,'Declination D: angle between geographic north and magnetic north.','விலக்கக் கோணம் D: புவி வடக்கிற்கும் காந்த வடக்கிற்கும் இடைக்கோணம்.'],
+[19,'Dip I: angle the needle makes with the horizontal.','சரிவுக் கோணம் I: ஊசி கிடைமட்டத்துடன் ஏற்படுத்தும் கோணம்.'],
+[25,'B_H = B cos I ,  B_V = B sin I','B_H = B cos I ,  B_V = B sin I']],
+draw:function(a){
+  if(a.step<=1){var cx=80,cy=45;a.circ(cx,cy,24,'#cfe8f5','#5aa0c4',1);a.rect(cx-4,cy-16,8,16,C.neg,null);a.rect(cx-4,cy,8,16,C.pos,null);a.text('S',cx,cy-8,'#fff',6,'center',true);a.text('N',cx,cy+8,'#fff',6,'center',true);
+    var ch=[{x:cx,y:cy+8,q:-1},{x:cx,y:cy-8,q:1}];a.lines([{x:cx,y:cy-8,q:1}].length?ch:ch,[[cx-3,cy-26,1],[cx+3,cy-26,1],[cx-10,cy-24,1],[cx+10,cy-24,1]],a.p(0.3,5),C.fld,0.6);
+    if(a.step===1){a.text('Geographic N',cx,6,C.ink,5.4,'center',true);a.text('Magnetic S pole',cx+34,18,C.neg,5.2,'center',true)}}
+  else{var ox=60,oy=50;a.rect(0,oy,160,40,'#ddeedd',null);a.line(10,oy,150,oy,C.ink,0.5);
+    if(a.step===2){a.arrow(ox,oy,ox,oy-34,C.ink,1.2,3.5);a.text('geographic N',ox,oy-39,C.ink,5.2,'center',true);var d=0.35*a.s(2);a.arrow(ox,oy,ox+34*sin(d),oy-34*cos(d),C.org,1.2,3.5);a.text('magnetic N',ox+30,oy-37,C.org,5.2,'center',true);a.tag('D',ox+14,oy-14,C.fld,6)}
+    if(a.step>=3){var I=0.7*(a.step===3?a.s(3):1);var L=34;a.arrow(ox,oy,ox+L,oy,C.grn,1.1,3);a.text('B_H',ox+L+8,oy,C.grn,5.4,'left',true);var ex=ox+L*cos(I)*1.0,ey=oy+L*sin(I)*1.0;a.arrow(ox,oy,ox+L*1.28*cos(I),oy+L*1.28*sin(I),C.pos,1.4,3.5);a.text('B',ox+L*1.28*cos(I)+6,oy+L*1.28*sin(I)+4,C.pos,5.6,'left',true);if(a.step===3)a.tag('I',ox+16,oy+8,C.fld,6);if(a.step===4){a.arrow(ox+L*1.28*cos(I),oy,ox+L*1.28*cos(I),oy+L*1.28*sin(I),C.org,1,3);a.text('B_V',ox+L*1.28*cos(I)+8,oy+10,C.org,5.4,'left',true);a.tag('B_H = B cos I',115,18,C.fld,6.2);a.tag('B_V = B sin I',115,30,C.fld,6.2)}}}
+}});
+/* T03 basic properties */
+R(I(3),{fig:'Section 3.3',dur:32,caps:[
+[0,'A freely hanging magnet turns to point North–South.','தொங்கவிடப்பட்ட காந்தம் வடக்கு–தெற்காகத் திரும்பும்.'],
+[7,'Like poles repel.','ஒத்த முனைகள் விலக்கும்.'],
+[13,'Unlike poles attract.','மாறுபட்ட முனைகள் ஈர்க்கும்.'],
+[19,'Cut a magnet: you get two smaller magnets, never a single pole.','காந்தத்தை வெட்டினால்: இரு சிறு காந்தங்கள்; தனி முனை இல்லை.']],
+draw:function(a){
+  if(a.step===0){a.line(80,4,80,22,'#555',0.5);var ang=PI/2*(1-a.p(0,5))*0.0+ (1.0*cos(a.t*2.2)*Math.exp(-a.t*0.6));var dx=cos(ang)*30,dy=-sin(ang)*0;a.c.save();a.c.translate(80,32);a.c.rotate(ang);bar(a,-30,-5,60,10);a.c.restore();a.lbl('N','வ',146,32,C.pos,7,'center',true);a.lbl('S','தெ',14,32,C.neg,7,'center',true)}
+  else if(a.step===1){var d=a.lerp(30,14,0.0)+8*Math.abs(sin(a.r(1)*PI)) ;var g=a.step===1?a.lerp(30,10,a.s(1)):0;var off=a.lerp(18,34,a.p(7.3,12));bar(a,80-off-50,40,50,10);bar(a,80+off,40,50,10,true);a.arrow(80-off+2,45,80-off-14,45,C.org,1.2,3);a.arrow(80+off-2,45,80+off+14,45,C.org,1.2,3);a.text('repel',80,28,C.org,6.2,'center',true)}
+  else if(a.step===2){var off=a.lerp(36,2,a.p(13.3,18));bar(a,80-off-50,40,50,10);bar(a,80+off,40,50,10);a.arrow(80-off-12,45,80-off+2,45,C.grn,1.2,3);a.arrow(80+off+12,45,80+off-2,45,C.grn,1.2,3);a.text('attract',80,28,C.grn,6.2,'center',true)}
+  else{var k=a.s(3);a.al(1);var g=k*16;K.magnet(a,80-35-g,30,35,10,false);K.magnet(a,80+g,30,35,10,false);a.line(80,22,80,48,C.org,0.8,[2,2]);if(k<0.05)a.rect(45,30,70,10,null,null);a.lbl('two magnets','இரு காந்தங்கள்',80,60,C.fld,6.2,'center',true)}
+}});
+/* T04 inverse square law */
+R(I(4),{fig:'Section 3.4',dur:24,caps:[
+[0,'Two magnetic poles m₁ and m₂ at distance r.','r தொலைவில் இரு காந்த முனைகள் m₁, m₂.'],
+[5,'Bring them closer: the force grows.','அருகில் கொண்டுவர: விசை அதிகரிக்கும்.'],
+[12,'Double r: the force becomes one quarter.','r ஐ இருமடங்காக்க: விசை ¼.'],
+[18,'F = (μ₀ / 4π)  m₁ m₂ / r²','F = (μ₀ / 4π)  m₁ m₂ / r²']],
+draw:function(a){
+  var r=60;if(a.step===1)r=a.lerp(60,32,a.s(1));if(a.step===2)r=a.lerp(32,64,a.s(2));if(a.step>=3)r=60;
+  var x1=80-r/2,x2=80+r/2,F=Math.min(30,Math.max(3,26000/(r*r)));
+  a.circ(x1,45,5,C.pos);a.circ(x2,45,5,C.neg);a.text('m₁',x1,36,C.pos,5.6,'center',true);a.text('m₂',x2,36,C.neg,5.6,'center',true);a.text('N',x1,45,'#fff',5,'center',true);a.text('S',x2,45,'#fff',5,'center',true);
+  a.arrow(x1+6,45,x1+6+F,45,C.org,1.5,3.4);a.arrow(x2-6,45,x2-6-F,45,C.org,1.5,3.4);a.line(x1,60,x2,60,C.grey,0.5);a.text('r',80,66,C.ink,6,'center',true);
+  if(a.step>=3)a.tag('F = (μ₀/4π) m₁m₂ / r²',80,84,C.fld,6.4);
+}});
+/* T05 axial field */
+R(I(5),{fig:'Figure 3.5 – Section 3.5',dur:26,caps:[
+[0,'A bar magnet with dipole moment M. Point P is on its axis.','M திருப்புத்திறன் கொண்ட காந்தம். P அதன் அச்சில் உள்ளது.'],
+[6,'B points along the axis, in the direction of M (S to N).','B அச்சு வழியே M திசையில் (S இலிருந்து N).'],
+[13,'Move P away: B falls fast, as 1/r³.','P ஐ விலக்க: B வேகமாகக் குறையும் (1/r³).'],
+[20,'B = (μ₀ / 4π) 2M / r³','B = (μ₀ / 4π) 2M / r³']],
+draw:function(a){
+  bar(a,40,40,40,10,true);a.arrow(46,58,74,58,C.fld,1,3);a.text('M',60,64,C.fld,5.6,'center',true);
+  var r=a.step<2?50:a.lerp(50,95,a.s(2));if(a.step>=3)r=50;var px=60+r;if(px>150)px=150;var B=Math.min(36,3200000/(Math.pow(px-60,3)*1.0)*1);B=Math.min(36,2.4e5/Math.pow(px-60,3)*12);
+  a.circ(px,45,1.8,C.ink);a.text('P',px,38,C.ink,5.6,'center',true);
+  if(a.step>=1)a.arrow(px,45,px+B,45,C.grn,1.6,3.6);if(a.step>=1)a.text('B',px+B/2,52,C.grn,5.8,'center',true);
+  if(a.step>=2)a.text('r = '+Math.round(px-60),px,28,C.ink,5.2,'center',true);
+  if(a.step>=3)a.tag('B = (μ₀/4π) 2M / r³',100,80,C.fld,6.2);
+}});
+/* T06 equatorial field */
+R(I(6),{fig:'Figure 3.6 – Section 3.6',dur:24,caps:[
+[0,'Now P is on the equatorial line (the perpendicular bisector).','இப்போது P நடுவரையில் (செங்குத்து இருசமவெட்டி).'],
+[6,'B points opposite to M (N to S direction).','B ஆனது M க்கு எதிர்த்திசையில்.'],
+[13,'Half as strong as on the axis at the same distance.','அதே தொலைவில் அச்சைவிடப் பாதி வலிமை.'],
+[19,'B = (μ₀ / 4π) M / r³','B = (μ₀ / 4π) M / r³']],
+draw:function(a){
+  bar(a,60,18,40,10,true);a.arrow(66,12,94,12,C.fld,1,3);a.text('M',80,7,C.fld,5.6,'center',true);
+  var r=a.step===1?a.lerp(40,52,a.s(1)*0):40;var py=23+r;a.line(80,28,80,88,C.grey,0.4,[2,2]);a.circ(80,py,1.8,C.ink);a.text('P',86,py,C.ink,5.6,'center',true);
+  if(a.step>=1){var B=a.step>=2?12:24;a.arrow(80,py,80-B*(a.step===1?a.s(1):1),py,C.grn,1.6,3.6);a.text('B',80-B/2,py+6,C.grn,5.8,'center',true)}
+  if(a.step>=2){a.arrow(140,py,140-24,py,C.grn,1.1,3);a.text('axis value',128,py-6,C.grey,4.6,'center');a.arrow(150,py+12,150-12,py+12,C.grn,1.1,3);a.text('equator',138,py+19,C.ink,4.6,'center')}
+  if(a.step>=3)a.tag('B = (μ₀/4π) M / r³',60,84,C.fld,6.2);
+}});
+/* T07 torque on bar magnet */
+R(I(7),{fig:'Figure 3.7 – Section 3.7',dur:26,caps:[
+[0,'A bar magnet in a uniform field B.','சீரான புலம் B இல் ஒரு காந்தம்.'],
+[5,'Equal and opposite forces on N and S form a couple.','N , S மீது சம, எதிர் விசைகள்: இரட்டை விசை.'],
+[12,'Torque τ = M B sinθ turns the magnet towards B.','திருப்புவிசை τ = M B sinθ காந்தத்தை B நோக்கித் திருப்பும்.'],
+[19,'It settles along B, where τ = 0.','B வழியே நிற்கும்; அப்போது τ = 0.']],
+draw:function(a){
+  var y;for(y=14;y<=76;y+=12){a.arrow(8,y,38,y,'#b9a3d4',0.5,2.4);a.arrow(122,y,152,y,'#b9a3d4',0.5,2.4)}a.text('B',22,8,C.fld,6,'center',true);
+  var th0=1.2,th=th0;if(a.step===2)th=th0;if(a.step===3)th=th0*(1-a.p(12.2,19));if(a.step===3&&a.t>=19)th=th0*(1-a.p(12.2,19));if(a.step===4)th=0;
+  if(a.step===2)th=th0*(1-a.p(12.3,18.8)*0)-0;if(a.step===3)th=th0*(1-a.p(12.3,18.9))*(1+0.0);
+  var th2=a.step===2?th0*(1-a.p(12,19)):a.step===3?0:th0;
+  var cx=80,cy=45;a.c.save();a.c.translate(cx,cy);a.c.rotate(-th2);bar(a,-24,-5,48,10,true);a.c.restore();
+  var dx=cos(th2)*24,dy=-sin(th2)*24;
+  if(a.step>=1){var f=a.step===1?a.s(1):1;a.arrow(cx+dx+4,cy+dy,cx+dx+4+18*f,cy+dy,C.org,1.4,3.4);a.arrow(cx-dx-4,cy-dy,cx-dx-4-18*f,cy-dy,C.org,1.4,3.4)}
+  if(a.step>=2)a.tag('τ = M B sinθ',80,10,C.fld,7);
+  if(a.step===3)a.tag('τ = 0',80,84,C.grn,7);
+}});
+/* T08 magnetisation */
+R(I(8),{fig:'Section 3.8',dur:26,caps:[
+[0,'A material has many tiny atomic magnets, all pointing randomly.','பொருளில் பல நுண் காந்தங்கள்; எல்லாம் குழம்பிய திசையில்.'],
+[6,'Apply a field H: the tiny magnets turn along it.','புலம் H செலுத்த: நுண் காந்தங்கள் அதன் திசையில் திரும்பும்.'],
+[14,'Magnetisation M = total magnetic moment / volume.','காந்தமாக்கல் M = மொத்தத் திருப்புத்திறன் / கொள்ளளவு.'],
+[20,'B = μ₀ ( H + M )','B = μ₀ ( H + M )']],
+draw:function(a){
+  var al=a.step===0?0:a.step===1?a.s(1)*0.85:0.85;var i,j;a.rect(40,18,80,54,'#eef3f7','#9ab',0.8,3);
+  for(i=0;i<5;i++)for(j=0;j<4;j++){var ang0=(RN[i*4+j]*6.28),ang=ang0*(1-al);var cx=54+i*13,cy=28+j*13;var dx=cos(ang)*4.5,dy=-sin(ang)*4.5;a.line(cx-dx,cy-dy,cx+dx,cy+dy,'#6b7a88',0.7);a.circ(cx+dx,cy+dy,1.5,C.pos);a.circ(cx-dx,cy-dy,1.5,C.neg)}
+  if(a.step>=1){[28,41,54,67].forEach(function(y){a.arrow(6,y,34,y,C.fld,0.8,2.6)});a.text('H',20,14,C.fld,6,'center',true)}
+  if(a.step>=2){a.arrow(126,60,126,60,C.org,0.01,0.1);a.arrow(130,56,152,56,C.org,1.3,3.4);a.text('M',141,50,C.org,6,'center',true)}
+  if(a.step>=3)a.tag('B = μ₀ (H + M)',80,84,C.fld,7);
+}});
+/* T09 classification */
+R(I(9),{fig:'Figure 3.12 – Section 3.9',dur:34,caps:[
+[0,'Diamagnetic: field lines are pushed out of the sample. Weakly repelled.','டயா காந்தப் பொருள்: புலக்கோடுகள் வெளியே தள்ளப்படும்; சிறிதளவு விலக்கும்.'],
+[9,'Paramagnetic: field lines are slightly drawn in. Weakly attracted.','பாரா காந்தப் பொருள்: கோடுகள் சிறிது உள்ளே இழுக்கப்படும்; சிறிதளவு ஈர்க்கும்.'],
+[18,'Ferromagnetic: field lines crowd into the sample. Strongly attracted.','ஃபெர்ரோ காந்தப் பொருள்: கோடுகள் மிகுதியாக உள்ளே; வலுவான ஈர்ப்பு.'],
+[27,'χ < 0 , small χ > 0 , large χ > 0','χ < 0 , சிறு χ > 0 , பெரிய χ > 0']],
+draw:function(a){
+  var mode=a.step===0?-1:a.step===1?1:a.step===2?3:0;var i;
+  [[-1,28,'Dia'],[1,80,'Para'],[3,132,'Ferro']].forEach(function(m,k){var on=(a.step===k)||a.step>=3;a.al(on?1:0.3);var cx=m[1];a.rect(cx-9,32,18,26,m[0]<0?'#f4d6d6':m[0]===1?'#f2e8c4':'#c8d6ee','#6b7a88',0.8,2);
+    var y;for(y=0;y<7;y++){var yy=14+y*10.5;var dy=yy-45,bend=m[0]<0?-1:1;var amp=(m[0]<0?-9:m[0]===1?8:16)*Math.exp(-dy*dy/500);var pts=[],x;for(x=-24;x<=24;x+=2){var w=1;var shape=Math.exp(-x*x/280);pts.push([cx+x,yy-(dy*amp/40)*shape*1.0*(-1)*0+(-dy)*0.0-(dy>0?1:-1)*Math.abs(amp)*0.0+(-dy)*(amp/30)*shape*(m[0]<0?-0.0:0)])}
+      var p2=[];for(x=-26;x<=26;x+=2){var sh=Math.exp(-x*x/220);var shift=(m[0]<0?1:-1)*dy*(Math.abs(amp)/22)*sh*(m[0]<0?0.9:1);p2.push([cx+x,yy+shift])}a.poly(p2,null,C.fld,0.5,false)}
+    a.al(1);a.text(m[2],cx,86,on?C.ink:C.grey,5.4,'center',true)});
+  if(a.step===3){a.al(1);a.tag('χ<0',28,10,C.neg,5.4);a.tag('χ small +',80,10,C.org,5.4);a.tag('χ large +',132,10,C.grn,5.4)}
+}});
+/* T10 hysteresis */
+R(I(10),{fig:'Figure 3.14 – Section 3.10',dur:34,caps:[
+[0,'Increase H from zero: B rises until saturation.','H ஐ பூச்சியத்திலிருந்து உயர்த்த: B நிறைவுநிலை வரை உயரும்.'],
+[8,'Reduce H to zero: B does not fall to zero. This is retentivity.','H ஐ 0 ஆக்க: B பூச்சியமாகாது. இது காந்தத் தங்கல்.'],
+[16,'Reverse H until B = 0: that H is the coercivity.','H ஐ எதிர்த்திசையில் செலுத்தி B = 0 ஆக்க: அந்த H கட்டுப்படுத்து புலம்.'],
+[24,'The loop closes: energy is lost as heat in every cycle.','சுழல் மூடும்: ஒவ்வொரு சுழற்சியிலும் ஆற்றல் வெப்பமாக இழப்பு.']],
+draw:function(a){
+  var ox=80,oy=45;K.axes(a,20,oy,120,0,'','');a.line(20,oy,142,oy,C.ink,0.6);a.line(ox,86,ox,6,C.ink,0.6);a.text('H',146,oy+5,C.ink,6,'right',true);a.text('B',ox+5,6,C.ink,6,'left',true);
+  var P=[[0,0],[0.5,0.55],[1,0.8],[1,0.8],[0,0.45],[-0.4,0],[-1,-0.8],[0,-0.45],[0.4,0],[1,0.8]];
+  var cv=[];var i;
+  var segs=[];var n=40;var up=[],down=[],rev=[],back=[];
+  for(i=0;i<=n;i++){var h=i/n*1.2;up.push([h/1.2,0.85*Math.tanh(2.4*h)])}
+  for(i=0;i<=n;i++){var h=1.2-i/n*2.4;down.push([h/1.2,0.85*Math.tanh(2.4*(h+0.32))])}
+  for(i=0;i<=n;i++){var h=-1.2+i/n*2.4;back.push([h/1.2,0.85*Math.tanh(2.4*(h-0.32))])}
+  var full=up.concat(down).concat(back);
+  var tt=a.t<8?a.p(0,8)*0.34:a.t<16?0.34+a.p(8,16)*0.17:a.t<24?0.51+a.p(16,24)*0.17:0.68+a.p(24,32)*0.32;var cnt=Math.floor(full.length*Math.min(1,tt));
+  var pts=full.slice(0,Math.max(2,cnt)).map(function(p){return [ox+p[0]*48,oy-p[1]*36]});a.poly(pts,null,C.fld,1.2,false);var last=pts[pts.length-1];a.circ(last[0],last[1],2,C.org);
+  if(a.step>=1){a.al(a.step===1?a.s(1):1);a.circ(ox,oy-0.27*36*1.0,0,null);var Br=0.85*Math.tanh(2.4*0.32);a.circ(ox,oy-Br*36,2,C.grn);a.text('retentivity',ox+4,oy-Br*36-3,C.grn,4.8,'left',true);a.al(1)}
+  if(a.step>=2){a.circ(ox-0.32/1.2*48,oy,2,C.pos);a.text('coercivity',ox-0.32/1.2*48,oy+8,C.pos,4.8,'center',true)}
+}});
+/* T11 Oersted */
+R(I(11),{fig:'Figure 3.16 – Section 3.11',dur:26,caps:[
+[0,'A compass needle lies under a wire. No current: it points North.','கம்பியின் கீழ் திசைகாட்டி. மின்னோட்டம் இல்லை: வடக்கை நோக்கும்.'],
+[6,'Switch on the current: the needle turns.','மின்னோட்டம் செலுத்த: ஊசி திரும்பும்.'],
+[13,'Reverse the current: the needle turns the other way.','மின்னோட்டத்தைத் திருப்ப: ஊசி எதிர்ப்பக்கம் திரும்பும்.'],
+[20,'A current makes a magnetic field (Oersted, 1820).','மின்னோட்டம் காந்தப்புலத்தை உண்டாக்கும் (எர்ஸ்டெட், 1820).']],
+draw:function(a){
+  a.wire([[10,28],[150,28]],C.wire,1.4);a.arrow(30,22,60,22,C.org,0,0);
+  var cur=a.step===0?0:a.step===1?1:a.step===2?-1:1;var cp=a.step===2?a.lerp(1,-1,a.p(13.2,16)):a.step===1?a.s(1):a.step===3?1:0;
+  a.circ(80,60,14,'#fff',C.ink,0.8);var ang=-cp*0.9;a.c.save();a.c.translate(80,60);a.c.rotate(ang);a.poly([[0,-12],[3,0],[-3,0]],C.pos,null,0.3);a.poly([[0,12],[3,0],[-3,0]],C.neg,null,0.3);a.c.restore();a.text('N',80,43,C.ink,5,'center');
+  if(a.step>=1){var dir=cp>=0?1:-1;a.arrow(dir>0?40:120,22,dir>0?120:40,22,C.org,1.3,3.5);a.text('I',80,16,C.org,6,'center',true);a.flow(dir>0?[[10,28],[150,28]]:[[150,28],[10,28]],6,0.05,C.pos,1)}
+  a.text('S',80,78,C.grey,5.2,'center');
+}});
+/* T12 straight conductor field */
+R(I(12),{fig:'Figure 3.17 – Section 3.12',dur:26,caps:[
+[0,'A straight wire carries current out of the page (•).','நேரான கம்பியில் மின்னோட்டம் தாளிலிருந்து வெளியே (•).'],
+[6,'Its magnetic field forms circles around the wire.','அதன் காந்தப்புலம் கம்பியைச் சுற்றி வட்டங்கள்.'],
+[13,'Compass needles show the direction: anticlockwise here.','திசைகாட்டி ஊசிகள் திசையைக் காட்டும்: இங்கு இடஞ்சுழி.'],
+[20,'Closer to the wire the field is stronger.','கம்பிக்கு அருகில் புலம் வலிது.']],
+draw:function(a){
+  var cx=80,cy=45;K.dotx(a,cx,cy,true,C.org,4);
+  [12,22,32,42].forEach(function(r,i){var f=a.step===0?0:a.step===1?a.p(6.2+i*0.5,9+i*0.5):1;a.c.save();a.c.strokeStyle=C.fld;a.c.lineWidth=Math.max(0.5,1.5-i*0.28);a.c.beginPath();a.c.arc(cx,cy,r,0,PI*2*f);a.c.stroke();a.c.restore();if(f>0.5){var th=-0.8;var x=cx+r*cos(th),y=cy+r*sin(th);var ta=th-PI/2;a.poly([[x+cos(ta)*2.2,y+sin(ta)*2.2],[x-sin(ta)*1.4*0+cos(th)*1.5,y+sin(th)*1.5],[x-cos(th)*1.5,y-sin(th)*1.5]],C.fld,null,0.2)}});
+  if(a.step>=2){[[22,0],[22,2.2],[22,4.4],[32,1],[32,3.2],[32,5.4]].forEach(function(p){var th=p[1],x=cx+p[0]*cos(th),y=cy-p[0]*sin(th)*(-1);var x2=cx+p[0]*cos(th),y2=cy+p[0]*sin(th);var tx=-sin(th),ty=cos(th);a.arrow(x2-tx*3,y2-ty*3,x2+tx*3,y2+ty*3,C.pos,1,2.4)})}
+  if(a.step>=3){a.tag('B = μ₀ I / 2π r',128,80,C.fld,6.2)}
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(3,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+function wireDot(a,x,y,out,r){K.dotx(a,x,y,out,C.org,r||3.5)}
+function circArrows(a,cx,cy,rs,f,col,ccw){rs.forEach(function(r,i){a.c.save();a.c.strokeStyle=col||C.fld;a.c.lineWidth=Math.max(0.5,1.3-i*0.2);a.c.beginPath();a.c.arc(cx,cy,r,0,PI*2*f);a.c.stroke();a.c.restore()})}
+/* T13 circular loop */
+R(I(13),{fig:'Figure 3.19 – Section 3.13',dur:26,caps:[
+[0,'A circular loop carries current. We see a slice through it.','வட்டச் சுருளில் மின்னோட்டம். குறுக்குவெட்டுத் தோற்றம்.'],
+[6,'Near each wire the field lines are small circles.','ஒவ்வொரு கம்பியின் அருகிலும் புலக்கோடுகள் சிறு வட்டங்கள்.'],
+[13,'Near the centre the lines are almost straight and all point the same way.','மையம் அருகில் கோடுகள் ஏறத்தாழ நேர்; ஒரே திசையில்.'],
+[20,'B at the centre = μ₀ I / 2R','மையத்தில் B = μ₀ I / 2R']],
+draw:function(a){
+  var cx=80,cy=45,Rr=26;wireDot(a,cx-Rr,cy,true,3);wireDot(a,cx+Rr,cy,false,3);a.text('•',0,0,'#0000');
+  if(a.step>=1){var f=a.step===1?a.p(6.2,12):1;circArrows(a,cx-Rr,cy,[9,16],f);circArrows(a,cx+Rr,cy,[9,16],f)}
+  if(a.step>=2){[-12,-6,0,6,12].forEach(function(y){a.arrow(cx-10,cy+y,cx+10,cy+y,C.fld,0.8,2.6)});a.text('B',cx,cy-17,C.fld,6,'center',true)}
+  if(a.step>=3)a.tag('B = μ₀ I / 2R',80,82,C.fld,7);
+  a.lbl('out','வெளியே',cx-Rr,cy+11,C.org,4.4,'center');a.lbl('in','உள்ளே',cx+Rr,cy+11,C.org,4.4,'center');
+}});
+/* T14 thumb rule and cork screw */
+R(I(14),{fig:'Figure 3.20 – Section 3.14',dur:28,caps:[
+[0,'Right-hand thumb rule: thumb along the current.','வலக்கை பெருவிரல் விதி: பெருவிரல் மின்னோட்டத் திசையில்.'],
+[7,'The curled fingers show the direction of the magnetic field.','மடங்கிய விரல்கள் காந்தப்புலத்தின் திசையைக் காட்டும்.'],
+[14,'Cork-screw rule: turn the screw so it moves along the current…','திருகு விதி: மின்னோட்டத் திசையில் திருகு முன்னேறும்படி திருகுக…'],
+[21,'…the direction of turning is the direction of B.','…திருகின் சுழற்சித் திசையே B இன் திசை.']],
+draw:function(a){
+  a.line(80,8,80,82,C.wire,1.6);a.arrow(80,40,80,16,C.org,1.5,4);a.text('I',86,20,C.org,6.5,'center',true);
+  if(a.step<=1){a.poly([[74,50],[80,40],[86,50],[86,60],[74,60]],'#f3c9a5','#c08a5a',0.6);a.text('thumb',96,46,C.ink,5,'left',true);
+    if(a.step>=1){var f=a.s(1);circArrows(a,80,66,[22],f*0.95,C.fld);var th=PI*2*f*0.95;a.ctxA=null;var x=80+22*cos(th),y=66+22*sin(th)*0.3;a.text('B',x+8,y,C.fld,6,'center',true)}
+    else{}}
+  else{var r=a.step===2?a.s(2):1;var ang=a.t*2.4;a.c.save();a.c.translate(80,56-(a.step===2?(a.t-14)*1.5:0));for(var k=0;k<4;k++){a.c.beginPath()}a.c.restore();
+    var yy=70-(((a.t-14)*3)%24);a.circ(80,yy,6,'#d9c48c','#a98a4a',0.8);a.line(74,yy,86,yy,'#a98a4a',0.8);
+    circArrows(a,80,45,[14],1,C.fld);if(a.step===3)a.tag('turn → B direction',80,86,C.fld,6.4)}
+}});
+/* T15 Biot-Savart */
+R(I(15),{fig:'Figure 3.21 – Section 3.15',dur:28,caps:[
+[0,'A tiny piece of wire dl carries current I.','சிறு கம்பித் துண்டு dl இல் மின்னோட்டம் I.'],
+[6,'Find the field at P, a distance r away, at angle θ.','r தொலைவிலுள்ள P இல் புலம் காண்: கோணம் θ.'],
+[13,'dB is perpendicular to both dl and r (here: out of the page).','dB ஆனது dl , r இரண்டுக்கும் செங்குத்து (இங்கு: தாளுக்கு வெளியே).'],
+[20,'dB = (μ₀ / 4π) I dl sinθ / r²','dB = (μ₀ / 4π) I dl sinθ / r²']],
+draw:function(a){
+  var O=[50,60];a.arrow(O[0],O[1],O[0]+28,O[1],C.org,2,4);a.text('I dl',O[0]+14,O[1]+8,C.org,6,'center',true);a.wire([[14,60],[50,60]],C.wire,1.2);a.wire([[78,60],[146,60]],C.wire,1.2);
+  var th=a.step>=1?0.8+0.5*sin(a.t*0.8):0.8;var r=40;var P=[O[0]+14+r*cos(th),O[1]-r*sin(th)];
+  if(a.step>=1){a.line(O[0]+14,O[1],P[0],P[1],C.grey,0.6);a.circ(P[0],P[1],1.8,C.ink);a.text('P',P[0]+5,P[1]-3,C.ink,5.6,'center',true);a.text('r',(O[0]+14+P[0])/2-4,(O[1]+P[1])/2,C.ink,5.6,'center',true);a.c.save();a.c.strokeStyle=C.grn;a.c.lineWidth=0.6;a.c.beginPath();a.c.arc(O[0]+14,O[1],10,-th,0);a.c.stroke();a.c.restore();a.text('θ',O[0]+27,O[1]-6,C.grn,5.4,'center',true)}
+  if(a.step>=2){K.dotx(a,P[0]+14,P[1]+2,true,C.fld,3.4);a.text('dB',P[0]+24,P[1]+2,C.fld,5.6,'left',true)}
+  if(a.step>=3)a.tag('dB = (μ₀/4π) I dl sinθ / r²',80,84,C.fld,5.8);
+}});
+/* T16 long straight conductor */
+R(I(16),{fig:'Figure 3.22 – Section 3.16',dur:26,caps:[
+[0,'Add up the dB from all the small pieces of a long wire.','நீண்ட கம்பியின் எல்லாச் சிறு துண்டுகளிலிருந்தும் dB ஐக் கூட்டுக.'],
+[7,'At distance a: B = μ₀ I / 2π a','a தொலைவில்: B = μ₀ I / 2π a'],
+[14,'Double the distance: the field halves.','தொலைவு இருமடங்கு: புலம் பாதி.'],
+[20,'Double the current: the field doubles.','மின்னோட்டம் இருமடங்கு: புலம் இருமடங்கு.']],
+draw:function(a){
+  a.rect(78,6,4,78,'#cfd8df','#7b8895',0.6);a.arrow(80,60,80,16,C.org,1.3,3.6);a.text('I',86,22,C.org,6,'center',true);
+  var d=a.step<2?24:a.step===2?a.lerp(24,48,a.s(2)):48;if(a.step===3)d=24;var I=a.step===3?a.lerp(1,2,a.s(3)):1;
+  var B=Math.min(26,(I/d)*340*0.07*7);a.line(80,45,80+d,45,C.grey,0.5,[2,2]);a.circ(80+d,45,1.8,C.ink);a.text('P',80+d+4,40,C.ink,5.4,'center',true);a.text('a',80+d/2,51,C.ink,5.4,'center',true);
+  K.dotx(a,80+d+10+B,45,false,C.fld,3);a.arrow(80+d,45,80+d+B*0.9,45+0,C.fld,0,0);
+  a.circ(80+d,45,0.01);K.dotx(a,80+d,45,false,C.fld,3.2);
+  a.rect(116,12,18,66,'#eef3f7','#9ab',0.5);a.rect(116,78-Math.min(62,B*2.2),18,Math.min(62,B*2.2),C.fld);a.text('B',125,8,C.ink,6,'center',true);
+  if(a.step>=1)a.tag('B = μ₀I / 2πa',50,84,C.fld,6.4);
+}});
+/* T17 circular coil axis */
+R(I(17),{fig:'Figure 3.24 – Section 3.17',dur:30,caps:[
+[0,'A circular coil of radius R, current I, and a point P on its axis.','R ஆரம், I மின்னோட்டம் உள்ள வட்டச்சுருள்; அச்சில் புள்ளி P.'],
+[6,'Every part of the coil adds to B along the axis.','சுருளின் ஒவ்வொரு பகுதியும் அச்சு வழியே B க்குப் பங்களிக்கும்.'],
+[14,'The field is strongest at the centre and falls away along the axis.','மையத்தில் புலம் அதிகம்; அச்சு வழியே குறையும்.'],
+[22,'B = μ₀ I R² / 2 (R² + x²)^(3/2)','B = μ₀ I R² / 2 (R² + x²)^(3/2)']],
+draw:function(a){
+  var cx=40,cy=45,Rr=26;a.c.save();a.c.strokeStyle='#b87333';a.c.lineWidth=1.6;a.c.beginPath();a.c.ellipse(cx,cy,5,Rr,0,0,PI*2);a.c.stroke();a.c.restore();a.line(cx,45,150,45,C.grey,0.4,[2,2]);K.dotx(a,cx,cy-Rr,true,C.org,2.2);K.dotx(a,cx,cy+Rr,false,C.org,2.2);
+  var x=a.step<2?50:a.step===2?a.lerp(0,90,a.s(2)):50;var px=cx+x;if(a.step<2)px=cx+34;
+  if(a.step>=1){a.circ(px,45,1.8,C.ink);a.text('P',px,38,C.ink,5.4,'center',true);var B=26/(1+Math.pow((px-cx)/Rr,2))**1.5;a.arrow(px,45,px+B,45,C.fld,1.5,3.6);a.text('B',px+B/2,52,C.fld,5.6,'center',true)}
+  if(a.step>=2){var pts=[],i;K.axes(a,92,86,58,0,'','');for(i=0;i<=40;i++){var xx=-30+i*1.5;pts.push([115+xx*0.9+0,86-30/(1+Math.pow(xx/26,2))**1.5*1.2])}a.poly(pts,null,C.fld,1,false);var q=Math.max(0,(px-cx));a.circ(115+(q-0)*0.9,86-30/(1+Math.pow(q/26,2))**1.5*1.2,2.2,C.org)}
+  if(a.step>=3)a.tag('B = μ₀IR² / 2(R²+x²)^(3/2)',90,10,C.fld,5.4);
+}});
+/* T18 tangent galvanometer */
+R(I(18),{fig:'Figure 3.26 – Section 3.18',dur:28,caps:[
+[0,'A coil stands in the magnetic meridian. The needle points along B_H (earth).','சுருள் காந்த நெடுங்கோட்டில். ஊசி B_H (புவி) திசையில்.'],
+[6,'Pass a current: coil field B is at right angles to B_H.','மின்னோட்டம் செலுத்த: சுருள் புலம் B ஆனது B_H க்கு செங்குத்து.'],
+[13,'The needle turns to θ along the resultant of B and B_H.','ஊசி B , B_H இன் தொகுபயன் வழியே θ கோணம் திரும்பும்.'],
+[20,'tanθ = B / B_H  so  I = K tanθ','tanθ = B / B_H  எனவே  I = K tanθ']],
+draw:function(a){
+  var cx=80,cy=48;a.circ(cx,cy,26,null,'#b87333',1.5);a.circ(cx,cy,22,null,'#b87333',1);a.circ(cx,cy,12,'#fff',C.ink,0.8);
+  var I=a.step<1?0:a.step===1?a.s(1):1;var BH=18;var Bc=I*18;var th=Math.atan2(Bc,BH);if(a.step===2)th=Math.atan2(18*a.s(2)*0+18*(0.5+0.5*sin(0)),BH);
+  var ang=Math.atan2(Bc,BH);
+  a.arrow(cx,cy,cx,cy-BH,C.grn,1.2,3);a.text('B_H',cx+7,cy-BH,C.grn,5.2,'left',true);
+  a.c.save();a.c.translate(cx,cy);a.c.rotate(ang);a.poly([[0,-10],[2.4,0],[-2.4,0]],C.pos,null,0.3);a.poly([[0,10],[2.4,0],[-2.4,0]],C.neg,null,0.3);a.c.restore();
+  if(a.step>=1){a.arrow(cx,cy,cx+Bc,cy,C.fld,1.2,3);a.text('B',cx+Bc/2,cy+7,C.fld,5.4,'center',true)}
+  if(a.step>=2){a.arrow(cx,cy,cx+Bc,cy-BH,C.org,1.2,3);a.line(cx+Bc,cy,cx+Bc,cy-BH,C.grey,0.4,[1.5,1.5]);a.text('θ',cx+4,cy-14,C.org,5.4,'left',true)}
+  if(a.step>=3)a.tag('tanθ = B / B_H',130,82,C.fld,6);
+  a.text('N',cx,6,C.ink,5.4,'center',true);
+}});
+/* T19 current loop dipole */
+R(I(19),{fig:'Figure 3.28 – Section 3.19',dur:24,caps:[
+[0,'A loop carrying current I and area A.','மின்னோட்டம் I , பரப்பு A உள்ள சுருள்.'],
+[6,'Its field looks exactly like that of a small bar magnet.','அதன் புலம் சிறு காந்தத்தின் புலம் போலவே.'],
+[13,'One face acts as a North pole, the other as a South pole.','ஒரு முகம் வடமுனை; மற்றது தென்முனை.'],
+[19,'Magnetic moment m = I A','காந்தத் திருப்புத்திறன் m = I A']],
+draw:function(a){
+  var cx=50,cy=45;a.c.save();a.c.strokeStyle='#b87333';a.c.lineWidth=1.6;a.c.beginPath();a.c.ellipse(cx,cy,6,24,0,0,PI*2);a.c.stroke();a.c.restore();K.dotx(a,cx,cy-24,true,C.org,2.2);K.dotx(a,cx,cy+24,false,C.org,2.2);
+  var ch=[{x:cx-3,y:cy,q:-1},{x:cx+3,y:cy,q:1}];if(a.step>=1)a.lines(ch,[[cx+8,cy,1],[cx+7,cy-6,1],[cx+7,cy+6,1],[cx+5,cy-12,1],[cx+5,cy+12,1]],a.step===1?a.p(6.2,11):1,C.fld,0.6);
+  if(a.step>=1){var pts=[];}
+  if(a.step>=1){K.magnet(a,106,40,34,10,true);a.text('≡',96,45,C.ink,9,'center',true)}
+  if(a.step>=2){a.text('N',cx+14,cy-2,C.pos,6.5,'center',true);a.text('S',cx-14,cy-2,C.neg,6.5,'center',true)}
+  if(a.step>=3)a.tag('m = I A',80,84,C.fld,7.5);
+}});
+/* T20 revolving electron */
+R(I(20),{fig:'Figure 3.29 – Section 3.20',dur:26,caps:[
+[0,'An electron circles the nucleus: a tiny current loop.','எலக்ட்ரான் உட்கருவைச் சுற்றுகிறது: சிறு மின்னோட்டச் சுருள்.'],
+[6,'Electron goes anticlockwise, so the conventional current is clockwise.','எலக்ட்ரான் இடஞ்சுழி; வழக்க மின்னோட்டம் வலஞ்சுழி.'],
+[13,'Angular momentum L points up; magnetic moment μ points down.','கோண உந்தம் L மேல்நோக்கி; காந்தத் திருப்புத்திறன் μ கீழ்நோக்கி.'],
+[20,'μ = − (e / 2m) L','μ = − (e / 2m) L']],
+draw:function(a){
+  var cx=62,cy=50,r=26;a.c.save();a.c.strokeStyle='#9ab';a.c.lineWidth=0.7;a.c.beginPath();a.c.ellipse(cx,cy,r,r*0.4,0,0,PI*2);a.c.stroke();a.c.restore();a.circ(cx,cy,3.6,C.pos);a.text('+',cx,cy,'#fff',5,'center',true);
+  var th=a.t*2.2;var x=cx+r*cos(th),y=cy-r*0.4*sin(th);a.e(x,y,2.4);
+  if(a.step>=1){var f=0.2*PI;var tx=-sin(th),ty=-0.4*cos(th);a.arrow(x,y,x+tx*10,y-ty*10*-1,C.neg,0,0)}
+  if(a.step>=1)a.lbl('e⁻ goes anticlockwise','e⁻ இடஞ்சுழி',cx,cy+30,C.neg,5,'center',true);
+  if(a.step>=2){a.arrow(cx,cy-6,cx,cy-38,C.grn,1.4,3.6);a.text('L',cx+6,cy-34,C.grn,6.5,'left',true);a.arrow(cx+0,cy+6,cx+0,cy+38,C.fld,1.4,3.6);a.text('μ',cx+6,cy+36,C.fld,6.5,'left',true)}
+  if(a.step>=3)a.tag('μ = −(e/2m) L',120,40,C.fld,6.4);
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(3,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+function ring(a,cx,cy,r,f,col,lw){a.c.save();a.c.strokeStyle=col||C.fld;a.c.lineWidth=lw||0.9;a.c.beginPath();a.c.arc(cx,cy,r,-PI/2,-PI/2+PI*2*f);a.c.stroke();a.c.restore()}
+/* T21 Ampere's law */
+R(I(21),{fig:'Figure 3.30 – Section 3.21',dur:26,caps:[
+[0,'A wire carries current I out of the page. Draw a closed loop round it.','கம்பியில் மின்னோட்டம் I தாளிலிருந்து வெளியே. அதைச் சுற்றி மூடிய பாதை வரைக.'],
+[6,'Along the loop B is along the path. Add B × dl for every small piece.','பாதை வழியே B . ஒவ்வொரு சிறு dl க்கும் B × dl ஐக் கூட்டுக.'],
+[14,'The total is the same for any shape of loop.','எந்த வடிவப் பாதைக்கும் மொத்தம் ஒன்றே.'],
+[20,'∮ B · dl = μ₀ I  (I = current enclosed)','∮ B · dl = μ₀ I  (I = உள்ளடங்கிய மின்னோட்டம்)']],
+draw:function(a){
+  var cx=80,cy=45;K.dotx(a,cx,cy,true,C.org,3.6);
+  [14,22,30].forEach(function(r){a.c.save();a.c.setLineDash([1.5,2]);a.circ(cx,cy,r,null,'#c9b9e0',0.5);a.c.restore()});
+  var f=a.step===0?0:a.step===1?a.p(6.2,13):1;ring(a,cx,cy,30,f,C.org,1.3);
+  if(a.step>=1){var n=Math.floor(f*12),i;for(i=0;i<n;i++){var th=-PI/2+PI*2*(i+0.5)/12;var x=cx+30*cos(th),y=cy+30*sin(th);a.arrow(x+sin(th)*0,y,x-sin(th)*5,y+cos(th)*5,C.fld,0.8,2.4)}}
+  if(a.step>=2){var pts=[],k;for(k=0;k<=40;k++){var t=PI*2*k/40,r=34+7*cos(3*t);pts.push([cx+r*cos(t),cy+r*sin(t)*0.9])}a.poly(pts,null,C.grn,0.9)}
+  if(a.step>=3)a.tag('∮ B·dl = μ₀ I',80,84,C.fld,7);
+}});
+/* T22 solenoid */
+R(I(22),{fig:'Figure 3.32 – Section 3.22',dur:28,caps:[
+[0,'A long solenoid: many turns of wire wound on a tube.','நீண்ட சுருள் (சோலனாய்டு): குழாயில் பல சுற்றுகள்.'],
+[6,'Current flows through the turns.','சுற்றுகள் வழியே மின்னோட்டம்.'],
+[12,'Inside: strong, uniform field along the axis.','உள்ளே: அச்சு வழியே வலிய, சீரான புலம்.'],
+[19,'Outside: almost no field. B = μ₀ n I','வெளியே: புலம் கிட்டத்தட்ட இல்லை. B = μ₀ n I']],
+draw:function(a){
+  K.coil(a,30,32,100,26,12);a.wire([[30,45],[18,45],[18,76],[142,76],[142,45],[130,45]],C.wire,0.9);K.cell(a,80,76,'');a.rect(76,72,8,8,C.bg,null);K.cell(a,80,76,'');
+  if(a.step>=1)a.flow([[18,76],[142,76],[142,45]],6,0.05,C.pos,0.9);
+  if(a.step>=2){var f=a.step===2?a.p(12.2,17):1;[38,45,52].forEach(function(y){a.arrow(34,y,34+92*f,y,C.fld,1,3)});a.text('B',80,28,C.fld,6.5,'center',true)}
+  if(a.step>=3){a.text('B ≈ 0',80,8,C.grey,6,'center',true);a.tag('B = μ₀ n I',80,86,C.fld,7)}
+}});
+/* T23 toroid */
+R(I(23),{fig:'Figure 3.33 – Section 3.23',dur:24,caps:[
+[0,'A toroid: a solenoid bent into a ring.','டோராய்டு: வளையமாக வளைக்கப்பட்ட சுருள்.'],
+[6,'The field inside is a circle along the ring.','உள்ளே புலம் வளையம் வழியே வட்டமாக.'],
+[13,'Inside the ring and outside: B = 0 (no field).','வளையத்தின் உள்ளே மையத்திலும் வெளியேயும் B = 0.'],
+[19,'B = μ₀ N I / 2π r  (inside the winding)','B = μ₀ N I / 2π r  (சுருளுக்குள்)']],
+draw:function(a){
+  var cx=80,cy=45,i;a.circ(cx,cy,34,null,'#b87333',9);a.circ(cx,cy,34,'rgba(246,250,253,1)',null);a.circ(cx,cy,34,null,'#e0c9a8',9);
+  for(i=0;i<36;i++){var th=PI*2*i/36;a.line(cx+28*cos(th),cy+28*sin(th),cx+40*cos(th),cy+40*sin(th),'#b87333',0.9)}
+  if(a.step>=1){var f=a.step===1?a.p(6.2,12):1;ring(a,cx,cy,34,f,C.fld,1.6);if(f>0.3){var th=-PI/2+PI*2*f*0.5;a.arrow(cx+34*cos(th)-3*sin(th),cy+34*sin(th)+3*cos(th),cx+34*cos(th)+3*sin(th)*0.0,cy+34*sin(th),C.fld,0.01,0.1)}}
+  if(a.step>=2){a.text('B = 0',cx,cy,C.grey,6.4,'center',true);a.text('B = 0',140,12,C.grey,5.6,'center',true)}
+  if(a.step>=3)a.tag('B = μ₀ N I / 2π r',80,86,C.fld,6.4);
+}});
+/* T24 force on moving charge */
+R(I(24),{fig:'Figure 3.35 – Section 3.24',dur:28,caps:[
+[0,'A field B points into the page (×). A + charge moves right with velocity v.','B தாளுக்குள் (×). + மின்னூட்டம் v வேகத்தில் வலப்புறம்.'],
+[7,'Force F = q v × B is at right angles to both: it pushes upward.','விசை F = q v × B இரண்டுக்கும் செங்குத்து: மேல்நோக்கி.'],
+[14,'A negative charge: the force is reversed.','எதிர் மின்னூட்டம்: விசை எதிர்த்திசை.'],
+[20,'Moving along B: no force. F = q v B sinθ','B வழியே இயக்கம்: விசை இல்லை. F = q v B sinθ']],
+draw:function(a){
+  var i,j;for(i=0;i<6;i++)for(j=0;j<4;j++)K.dotx(a,20+i*24,14+j*20,false,'#c9b9e0',2);
+  var q=a.step===2?-1:1;var x=a.lerp(30,120,(a.t*0.12)%1);if(a.step===3)x=a.lerp(30,120,(a.t*0.12)%1);
+  var y=45;if(a.step===1)y=45-((a.t-7)*5)%0;
+  var f=a.step>=1&&a.step<=2?1:0;
+  a.charge(x,y,q,4,'');a.arrow(x+5,y,x+22,y,C.grn,1.3,3.4);a.text('v',x+16,y+7,C.grn,5.6,'center',true);
+  if(a.step>=1&&a.step<=2){a.arrow(x,y-(q>0?6:-6),x,y-(q>0?22:-22),C.org,1.4,3.6);a.text('F',x+6,y-(q>0?18:-18),C.org,6,'center',true)}
+  if(a.step===3){a.text('F = 0',80,86,C.grn,7,'center',true);K.dotx(a,150,10,false,C.fld,0)}
+  if(a.step<=2)a.tag('F = q v B sinθ',80,86,C.fld,6.4);
+}});
+/* T25 circular motion */
+R(I(25),{fig:'Figure 3.37 – Section 3.25',dur:30,caps:[
+[0,'A charge enters a uniform B (into the page), moving right.','மின்னூட்டம் சீரான புலத்தில் (தாளுக்குள்) வலப்புறம் நுழையும்.'],
+[6,'The force is always ⟂ to v: it only changes direction. The path is a circle.','விசை எப்போதும் v க்குச் செங்குத்து: திசை மட்டும் மாறும். பாதை வட்டம்.'],
+[14,'Faster particle: bigger circle (r = mv / qB). Time for one round stays the same.','வேகமான துகள்: பெரிய வட்டம் (r = mv / qB). ஒரு சுற்று நேரம் மாறாது.'],
+[22,'If v has a part along B: spiral (helix).','v க்கு B வழியே கூறு இருந்தால்: சுருள் வடிவம் (ஹெலிக்ஸ்).']],
+draw:function(a){
+  var i,j;for(i=0;i<7;i++)for(j=0;j<4;j++)K.dotx(a,14+i*22,12+j*22,false,'#d4c8ea',1.8);
+  if(a.step<=2){var r=20;if(a.step===2)r=a.lerp(20,30,a.p(14,18));var th=(a.t*1.6)%(PI*2);var cx=60,cy=62-r;a.circ(cx,cy,r,null,C.fld,0.6);if(a.step===2){a.circ(cx,62-20,20,null,'#c9b9e0',0.5)}
+    var x=cx+r*sin(th),y=cy+r*cos(th)*1;th=th+0;x=cx+r*sin(th);y=cy+r*cos(th);if(a.step===0){x=a.lerp(10,60,a.p(0,3));y=62;th=PI/2*0;if(a.t>3){th=(a.t-3)*1.4;x=cx+r*sin(th);y=cy+r*cos(th)}}
+    a.charge(x,y,1,3.4,'');if(a.step>=1){a.arrow(x,y,x+cos(th)*14,y+sin(th)*14,C.grn,1.1,3);a.arrow(x,y,x-sin(th)*12*0-sin(th)*0+(-sin(th))*0+ -(-sin(th))*0 + sin(th)*0 + (-sin(th))*0 + 0 ,y,C.org,0,0);var fx=-sin(th)*-0;a.arrow(x,y,x-(sin(th)===0?0:0)+(-Math.sin(th))*0 +(cx-x)/r*12,y+(cy-y)/r*12,C.org,1.1,3)}
+    a.tag(a.step>=2?'r = mv / qB':'r',130,10,C.fld,6)}
+  else{var pts=[],k;for(k=0;k<=80;k++){var t=k/80*PI*6;pts.push([20+t*5.4/PI*3+0,45-14*sin(t)+ (t*0)])}var n=Math.floor(80*a.p(22,27));a.poly(pts.slice(0,Math.max(2,n)),null,C.fld,1,false);var p=pts[Math.max(1,n-1)];a.charge(p[0],p[1],1,3,'');a.tag('helix',130,10,C.fld,6)}
+}});
+/* T26 crossed fields */
+R(I(26),{fig:'Figure 3.38 – Section 3.26',dur:30,caps:[
+[0,'Electric field E (down) and magnetic field B (into page) act together.','மின்புலம் E (கீழ்), காந்தப்புலம் B (தாளுக்குள்) இணைந்து செயல்படும்.'],
+[7,'The forces qE and qvB are opposite.','விசைகள் qE , qvB எதிர்த்திசையில்.'],
+[14,'If qE = qvB the particle goes straight. v = E / B','qE = qvB ஆயின் துகள் நேராகச் செல்லும். v = E / B'],
+[21,'Too fast or too slow: it bends away and is blocked.','மிக வேகம்/மெதுவாக: வளைந்து தடுக்கப்படும்.']],
+draw:function(a){
+  var i,j;a.rect(40,22,80,46,'#eef3f7','#9ab',0.5);for(i=0;i<5;i++)for(j=0;j<3;j++)K.dotx(a,56+i*16,34+j*14,false,'#c9b9e0',1.6);
+  a.rect(40,22,80,2.5,C.neg);a.rect(40,65.5,80,2.5,C.pos);a.arrow(50,28,50,40,C.fld,0.9,2.8);a.text('E',46,34,C.fld,5.5,'center',true);a.text('B ⊗',112,34,'#9f86c8',5.5,'center',true);
+  var s=a.step<3?(a.t*0.13)%1:(a.t*0.13)%1;var x=20+s*120,y=45;
+  if(a.step>=3){var vv=(Math.floor(a.t/3.5)%2)?1:-1;var d=Math.max(0,x-40)/80;y=45+vv*d*d*20;if(x>40&&x<120)y=45+vv*(x-40)*(x-40)/320}
+  a.charge(x,y,1,3,'');
+  if(a.step>=1&&a.step<=2){a.arrow(x,y-4,x,y-20,C.org,1.1,3);a.arrow(x,y+4,x,y+20,C.pos,1.1,3);a.text('qvB',x+9,y-14,C.org,4.8,'left',true);a.text('qE',x+8,y+16,C.pos,4.8,'left',true)}
+  if(a.step===2)a.tag('v = E / B',80,84,C.fld,7);
+}});
+/* T27 cyclotron */
+R(I(27),{fig:'Figure 3.40 – Section 3.27',dur:34,caps:[
+[0,'Two hollow D-shaped boxes (dees) in a magnetic field, with a gap.','காந்தப்புலத்தில் இடைவெளியுடன் இரு D வடிவ பெட்டிகள் (டீ).'],
+[7,'The particle crosses the gap: the electric field speeds it up.','துகள் இடைவெளியைக் கடக்கும்: மின்புலம் வேகப்படுத்தும்.'],
+[15,'Inside a dee: only B acts. It moves in a half circle.','டீக்குள்: B மட்டுமே; அரை வட்டப் பாதை.'],
+[23,'The field reverses each half-turn, so it speeds up again. The path spirals out.','ஒவ்வொரு அரைச்சுற்றிலும் புலம் திரும்பும்: மீண்டும் வேகம் கூடும்; பாதை வெளிநோக்கிச் சுருளும்.']],
+draw:function(a){
+  var cx=80,cy=45;a.c.save();a.c.beginPath();a.c.arc(cx-2.5,cy,38,PI/2,PI*1.5);a.c.closePath();a.c.fillStyle='rgba(120,160,200,0.25)';a.c.fill();a.c.strokeStyle='#5a7fa8';a.c.lineWidth=1.2;a.c.stroke();a.c.beginPath();a.c.arc(cx+2.5,cy,38,-PI/2,PI/2);a.c.closePath();a.c.fillStyle='rgba(120,160,200,0.25)';a.c.fill();a.c.stroke();a.c.restore();
+  var th=(a.t*0.5);var pts=[],k;for(k=0;k<=240;k++){var t=k/240*PI*7;var r=4+t*1.35;var sgn=Math.floor(t/PI)%2;pts.push([cx+r*cos(t),cy-r*sin(t)])}
+  var n=Math.min(240,Math.floor(240*Math.min(1,a.t/32)));if(a.step===0)n=4;
+  var pp=[],t2;for(k=0;k<=n;k++){var t=k/240*PI*7,r=4+t*1.0*1.1;pp.push([cx+(Math.floor(t/PI)%2===0?2.5:-2.5)+ (r)*cos(t) *1,cy-r*sin(t)])}
+  var sp=[];for(k=0;k<=n;k++){var t=k/240*PI*7;var half=Math.floor(t/PI);var rr=4+half*3.2+ (t-half*PI)/PI*3.2;var ang=t;var sx=(half%2===0)?2.5:-2.5;sp.push([cx+sx+rr*cos(ang)*(1)*(1),cy-rr*sin(ang)])}
+  a.poly(sp,null,C.fld,0.9,false);var p=sp[sp.length-1];a.charge(p[0],p[1],1,2.6,'');
+  a.text('D₁',cx-22,cy-30,C.ink,5.5,'center',true);a.text('D₂',cx+22,cy-30,C.ink,5.5,'center',true);a.rect(cx-2.5,cy-38,5,76,'#f2f6fa',null);
+  var fl=Math.floor(a.t*1.4)%2;a.arrow(cx-1.5,cy+30,cx+1.5,cy+30,fl?C.org:C.grn,0.01,0.1);a.text('~ oscillator',cx,86,C.org,5,'center',true);
+  if(a.step>=1&&a.step!==2)a.arrow(cx-8,cy-8,cx+8,cy-8,C.org,0,0);
+  if(a.step>=1)a.text('E',cx,cy-41,C.org,6,'center',true);
+}});
+/* T28 force on conductor */
+R(I(28),{fig:'Figure 3.41 – Section 3.28',dur:28,caps:[
+[0,'A wire lies between the poles of a magnet. B points from N to S.','கம்பி காந்த முனைகளுக்கிடையே. B ஆனது N இலிருந்து S க்கு.'],
+[6,'Pass a current: the wire gets a push, F = B I L.','மின்னோட்டம் செலுத்த: கம்பி தள்ளப்படும் F = B I L.'],
+[13,'Reverse the current: the push is reversed.','மின்னோட்டத்தைத் திருப்ப: தள்ளும் திசையும் திரும்பும்.'],
+[20,'F = B I L sinθ  (Fleming\'s left-hand rule gives the direction)','F = B I L sinθ  (திசைக்கு பிளமிங் இடக்கை விதி)']],
+draw:function(a){
+  K.magnet(a,10,24,20,36,false);a.c.save();a.c.restore();a.rect(10,24,20,18,C.pos,null);a.rect(10,42,20,18,C.neg,null);a.rect(130,24,20,18,C.neg,null);a.rect(130,42,20,18,C.pos,null);
+  a.text('N',20,33,'#fff',7,'center',true);a.text('S',140,33,'#fff',7,'center',true);a.text('N',20,51,'#fff',0.1,'center');a.rect(10,42,20,18,C.pos,null);
+  a.rect(10,24,20,36,C.pos,null);a.rect(130,24,20,36,C.neg,null);a.text('N',20,42,'#fff',8,'center',true);a.text('S',140,42,'#fff',8,'center',true);
+  [30,42,54].forEach(function(y){a.arrow(34,y,124,y,'#c9b9e0',0.5,2.4)});
+  var cur=a.step===0?0:a.step===1?1:a.step===2?-1:1;var oy=a.step===1?a.s(1)*-10:a.step===2?a.lerp(-10,10,a.s(2)):a.step===3?-10:0;
+  var y=42+oy;a.line(40,y,120,y,'#b87333',2.4);
+  if(cur!==0&&a.step>=1){var f=a.step===1?a.s(1):1;a.arrow(60,y,100,y,C.org,0,0);a.text(a.step===2&&a.t>14.5?'I ⊙':'I ⊗',80,y+8,C.org,5.6,'center',true);a.arrow(140-60,y+(oy<0?6:-6)*0,140-60,y,C.org,0,0);var up=oy<=0;a.arrow(80,y+(up?-3:3),80,y+(up?-18:18),C.fld,1.4,3.6);a.text('F',87,y+(up?-14:14),C.fld,6,'center',true)}
+  if(a.step===3)a.tag('F = B I L sinθ',80,84,C.fld,7);
+}});
+/* T29 parallel conductors */
+R(I(29),{fig:'Figure 3.42 – Section 3.29',dur:30,caps:[
+[0,'Two long parallel wires carry currents.','இரு நீண்ட இணைக் கம்பிகளில் மின்னோட்டம்.'],
+[6,'Currents in the same direction: the wires attract.','ஒரே திசை மின்னோட்டம்: கம்பிகள் ஈர்க்கும்.'],
+[14,'Currents in opposite directions: the wires repel.','எதிர்த்திசை மின்னோட்டம்: கம்பிகள் விலக்கும்.'],
+[22,'Force per metre: F/L = μ₀ I₁ I₂ / 2π d','ஒரு மீட்டருக்கு விசை: F/L = μ₀ I₁ I₂ / 2π d']],
+draw:function(a){
+  var d=a.step===0?40:a.step===1?a.lerp(40,22,a.p(6,11)):a.step===2?a.lerp(40,64,a.p(14,20)):40;if(a.step===1&&a.t>11)d=22;if(a.step===2&&a.t<14.5)d=40;
+  var x1=80-d/2,x2=80+d/2;var same=a.step!==2;
+  a.rect(x1-2,8,4,74,'#cfd8df','#7b8895',0.6);a.rect(x2-2,8,4,74,'#cfd8df','#7b8895',0.6);
+  a.arrow(x1,60,x1,24,C.org,1.3,3.6);if(same)a.arrow(x2,60,x2,24,C.org,1.3,3.6);else a.arrow(x2,24,x2,60,C.org,1.3,3.6);
+  a.text('I₁',x1-7,16,C.org,6,'center',true);a.text('I₂',x2+7,16,C.org,6,'center',true);
+  if(a.step>=1&&a.step<=2){var s=a.step===1?1:-1;var k=a.step===1?a.s(1):a.s(2);a.arrow(x1+5,45,x1+5+10*s,45,C.fld,1.3,3.4);a.arrow(x2-5,45,x2-5-10*s,45,C.fld,1.3,3.4);a.text(s>0?'attract':'repel',80,76,C.fld,6.4,'center',true)}
+  a.line(x1,34,x2,34,C.grey,0.4);a.text('d',80,31,C.ink,5.2,'center',true);
+  if(a.step===3)a.tag('F/L = μ₀ I₁ I₂ / 2πd',80,84,C.fld,6.2);
+}});
+/* T30 torque on current loop */
+R(I(30),{fig:'Figure 3.43 – Section 3.30',dur:30,caps:[
+[0,'A rectangular loop with current, in a uniform field B.','சீரான புலம் B இல் மின்னோட்டம் உள்ள செவ்வகச் சுருள்.'],
+[6,'The two long sides feel equal and opposite forces: a couple.','இரு நீண்ட பக்கங்களில் சம, எதிர் விசைகள்: இரட்டை விசை.'],
+[13,'The loop turns: torque τ = N I A B sinθ.','சுருள் திரும்பும்: திருப்புவிசை τ = N I A B sinθ.'],
+[21,'It stops when its plane is ⟂ to B, where τ = 0.','தளம் B க்குச் செங்குத்தாகும்போது நிற்கும்; τ = 0.']],
+draw:function(a){
+  var y;for(y=14;y<=80;y+=11){a.arrow(6,y,26,y,'#b9a3d4',0.5,2.4);a.arrow(134,y,154,y,'#b9a3d4',0.5,2.4)}a.text('B',16,8,C.fld,6,'center',true);
+  var th=a.step<2?0:a.step===2?a.lerp(0,PI/2,a.p(13,20))*0+PI/2*(1-a.p(13,21))*0+0:0;var ang=a.step<=1?0:a.step===2?(PI/2)*(a.p(13,21)):PI/2;
+  var cx=80,cy=45,w=26,h=30;/* plane viewed from top: rectangle seen as line of length w rotated */
+  var dx=cos(ang)*0+ -sin(ang)*0;var ex=w*cos(ang+PI/2)*0;
+  var a1=ang;var x1=cx-w*cos(a1)*0.0,y1=cy;
+  var px=cx+ w*sin(a1)*0 ,py=cy;
+  /* side view: loop plane contains vertical axis; angle between plane and B */
+  var phi=a.step<=1?0:(PI/2)*(a.p(13,21));var L=24;var ux=-sin(phi)*0+cos(phi+PI/2)*0;
+  var dxp=L*sin(phi),dyp=L*cos(phi);
+  a.circ(cx,cy,1.4,C.ink);a.line(cx-dxp,cy-dyp,cx+dxp,cy+dyp,'#b87333',2);a.circ(cx+dxp,cy+dyp,2.4,C.org);a.circ(cx-dxp,cy-dyp,2.4,C.org);K.dotx(a,cx+dxp,cy+dyp,true,'#fff',2);K.dotx(a,cx-dxp,cy-dyp,false,'#fff',2);
+  if(a.step>=1){var f=a.step===1?a.s(1):1;var fx=a.step>=3?0.3:1;a.arrow(cx+dxp+4,cy+dyp,cx+dxp+4,cy+dyp-(a.step>=2?0:0)+0,C.org,0,0);a.arrow(cx+dxp,cy+dyp,cx+dxp+(-cos(phi)*0)+0,cy+dyp+14*f*(a.step>=3?Math.cos(phi):1)*(1),C.pos,1.3,3.4);a.arrow(cx-dxp,cy-dyp,cx-dxp,cy-dyp-14*f*(a.step>=3?Math.cos(phi):1),C.pos,1.3,3.4);a.text('F',cx+dxp+7,cy+dyp+12,C.pos,5.6,'center',true);a.text('F',cx-dxp+7,cy-dyp-12,C.pos,5.6,'center',true)}
+  if(a.step>=2)a.tag('τ = N I A B sinθ',112,84,C.fld,6);
+  if(a.step===3&&a.t>=21.5)a.tag('τ = 0',50,84,C.grn,7);
+}});
+/* T31 moving coil galvanometer */
+R(I(31),{fig:'Figure 3.45 – Section 3.31',dur:30,caps:[
+[0,'A coil can turn between curved magnet poles. A spring holds it.','வளைந்த காந்த முனைகளுக்கிடையே சுருள் திரும்பும்; ஸ்பிரிங் பிடித்துள்ளது.'],
+[7,'Current I flows: the field gives a torque and the coil turns.','I பாயும்: புலம் திருப்புவிசை தர, சுருள் திரும்பும்.'],
+[14,'The spring pushes back. They balance at angle θ.','ஸ்பிரிங் எதிர்க்கும். θ கோணத்தில் சமநிலை.'],
+[21,'θ ∝ I : double the current, double the deflection. Scale is even.','θ ∝ I : மின்னோட்டம் இருமடங்கு, விலகல் இருமடங்கு. சீரான அளவுகோல்.']],
+draw:function(a){
+  a.c.save();a.c.beginPath();a.c.arc(80,50,34,PI*0.58,PI*1.42);a.c.arc(80,50,22,PI*1.42,PI*0.58,true);a.c.closePath();a.c.fillStyle=C.pos;a.c.fill();a.c.restore();a.c.save();a.c.beginPath();a.c.arc(80,50,34,-PI*0.42,PI*0.42);a.c.arc(80,50,22,PI*0.42,-PI*0.42,true);a.c.closePath();a.c.fillStyle=C.neg;a.c.fill();a.c.restore();
+  a.text('N',50,50,'#fff',7,'center',true);a.text('S',110,50,'#fff',7,'center',true);a.rect(74,38,12,24,'#fbe8d2','#b87333',1,2);a.line(80,38,80,62,'#b87333',0.6);
+  var I=a.step<1?0:a.step===1?a.s(1)*0.5:a.step===2?0.5:a.lerp(0.5,1,(Math.sin(a.t*0.8)+1)/2);var ang=I*0.9;
+  a.c.save();a.c.translate(80,62);a.c.rotate(ang);a.line(0,0,0,-26,C.pos,1,[0]);a.c.restore();
+  a.c.save();a.c.beginPath();a.c.arc(80,62,26,-PI/2-1.0,-PI/2+1.0);a.c.strokeStyle='#9ab';a.c.lineWidth=0.6;a.c.stroke();a.c.restore();
+  if(a.step>=2){a.c.save();a.c.translate(80,62);a.c.rotate(ang);a.circ(0,-26,1.5,C.org);a.c.restore();a.tag('θ ∝ I',130,40,C.fld,7)}
+  a.rect(70,76,20,5,'#d9c48c',null);K.cell(a,80,86,'');
+}});
+/* T32 galvanometer to ammeter / voltmeter */
+R(I(32),{fig:'Figures 3.47 and 3.48 – Section 3.32',dur:34,caps:[
+[0,'A galvanometer G alone can take only a very small current.','கால்வனோமீட்டர் G மிகச் சிறு மின்னோட்டத்தையே தாங்கும்.'],
+[7,'Ammeter: join a small shunt resistance S in parallel. Most current goes through S.','அம்மீட்டர்: சிறிய ஷண்ட் மின்தடை S ஐ பக்க இணைப்பில். பெரும்பாலான மின்னோட்டம் S வழியே.'],
+[16,'Voltmeter: join a large resistance R in series. It limits the current.','வோல்ட்மீட்டர்: பெரிய மின்தடை R ஐ தொடரில். மின்னோட்டத்தைக் குறைக்கும்.'],
+[26,'Ammeter: low resistance, in series.  Voltmeter: high resistance, in parallel.','அம்மீட்டர்: குறைந்த மின்தடை; தொடரில்.  வோல்ட்மீட்டர்: அதிக மின்தடை; பக்க இணைப்பில்.']],
+draw:function(a){
+  if(a.step===0){K.gal(a,80,45,0.3,14);a.wire([[20,45],[66,45]]);a.wire([[94,45],[140,45]]);a.flow([[20,45],[140,45]],4,0.02,C.pos,0.9);a.lbl('Ig (small)','Ig (சிறியது)',80,72,C.org,6,'center',true)}
+  if(a.step===1){a.wire([[14,45],[40,45],[40,28],[120,28],[120,45],[146,45]]);a.wire([[40,45],[40,62],[120,62],[120,45]]);a.rect(66,24,28,8,'#fbe8d2','#c2701b',0.8,2);a.text('S',80,28,'#c2701b',6,'center',true);K.gal(a,80,62,0.3,9);a.flow([[14,45],[40,45],[40,28],[120,28],[120,45],[146,45]],8,0.07,C.pos,1.1);a.flow([[40,45],[40,62],[120,62],[120,45]],2,0.03,C.pos,0.8);a.lbl('big I → mostly via S','பெரும்பகுதி S வழியே',80,82,C.org,5.6,'center',true)}
+  if(a.step>=2){a.wire([[14,45],[34,45]]);a.rect(34,41,26,8,'#fbe8d2','#c2701b',0.8,2);a.text('R',47,45,'#c2701b',6,'center',true);a.wire([[60,45],[70,45]]);K.gal(a,80,45,0.3,9);a.wire([[90,45],[146,45]]);a.flow([[14,45],[146,45]],3,0.03,C.pos,0.8);a.lbl('across two points','இரு புள்ளிகளுக்கிடையே',80,72,C.neg,5.6,'center',true)}
+  if(a.step===3)a.tag('Ammeter: S small  ·  Voltmeter: R large',80,84,C.fld,5.6);
+}});
+})();
+
 </script>
