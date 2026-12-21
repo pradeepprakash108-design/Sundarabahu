@@ -20188,4 +20188,467 @@ draw:function(a){
 }});
 })();
 
+(function(){
+var R=TA.reg,I=function(n){return TA.id(7,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs,sqrt=Math.sqrt;
+var RAY='#e0892b',GL='rgba(120,180,220,0.3)',GE='#6a9cc0';
+function N(a,x,y0,y1){a.line(x,y0,x,y1,C.ink,0.5,[2,2])}
+function fringes(a,x,y,w,h,n,ph,col){var i;for(i=0;i<w;i+=0.8){var I=cos(PI*(i/w*n*2-n)+ph);I=I*I;a.rect(x+i,y,0.9,h,'rgba('+(col||'255,170,30')+','+I.toFixed(2)+')',null)}}
+function circW(a,cx,cy,r,col,a0,a1,lw){a.c.save();a.c.strokeStyle=col||GE;a.c.lineWidth=lw||0.8;a.c.beginPath();a.c.arc(cx,cy,r,a0,a1);a.c.stroke();a.c.restore()}
+/* T01 theories of light */
+R(I(1),{fig:'Section 7.1',dur:32,caps:[
+[0,'Newton: light is a stream of tiny particles (corpuscles).','நியூட்டன்: ஒளி சிறு துகள்களின் ஓட்டம்.'],
+[8,'Huygens: light is a wave.','ஹைகன்ஸ்: ஒளி ஒரு அலை.'],
+[16,'Maxwell: light is an electromagnetic wave.','மாக்ஸ்வெல்: ஒளி மின்காந்த அலை.'],
+[24,'Einstein: light is photons (packets of energy). Light shows both natures.','ஐன்ஸ்டீன்: ஒளி ஃபோட்டான்கள் (ஆற்றல் பொட்டலங்கள்). ஒளிக்கு இரு தன்மையும் உண்டு.']],
+draw:function(a){
+  var s=a.step,i;if(s===0){for(i=0;i<8;i++){var x=14+((a.t*20+i*17)%140);a.circ(x,45+sin(i*3)*10,2,C.org)}a.text('particles',80,80,C.ink,6,'center',true)}
+  if(s===1){for(i=0;i<5;i++){var r=((a.t*12+i*12)%60)+3;a.c.save();a.c.globalAlpha=1-r/66;circW(a,24,45,r,C.fld,-1,1,1);a.c.restore()}a.text('waves',80,80,C.ink,6,'center',true)}
+  if(s===2){var E=[],B=[];for(i=0;i<=60;i++){var x=14+i*2.3;E.push([x,45-18*sin(i*0.3-a.t*2.4)])}a.poly(E,null,C.pos,1.3,false);for(i=0;i<60;i+=3){var x=14+i*2.3,v=sin(i*0.3-a.t*2.4);a.line(x,45,x+v*8,45+v*6,C.fld,0.9)}a.text('E · B',80,80,C.ink,6,'center',true)}
+  if(s===3){for(i=0;i<4;i++){var x=14+((a.t*20+i*34)%140);var pts=[];var j;for(j=0;j<=10;j++)pts.push([x-12+j*2.4,45-6*sin(j*1.2)]);a.poly(pts,null,C.fld,1,false);a.circ(x+12,45,2.4,C.org)}a.text('photons: wave + particle',80,80,C.ink,5.8,'center',true)}
+}});
+/* T02 Huygens principle */
+R(I(2),{fig:'Figure 7.2 – Section 7.2',dur:30,caps:[
+[0,'A wavefront is a line joining points vibrating in the same phase.','அலைமுகப்பு = ஒரே கட்டத்தில் அதிரும் புள்ளிகளை இணைக்கும் கோடு.'],
+[8,'Every point on a wavefront is a source of tiny secondary wavelets.','அலைமுகப்பின் ஒவ்வொரு புள்ளியும் சிறு இரண்டாம் நிலை அலைகளின் மூலம்.'],
+[16,'After time t the wavelets have radius vt.','t நேரத்தில் அலைகளின் ஆரம் vt.'],
+[23,'A line touching all wavelets is the new wavefront.','அனைத்துக்கும் தொடுகோடு = புதிய அலைமுகப்பு.']],
+draw:function(a){
+  var x0=50,i;a.line(x0,10,x0,80,C.fld,1.3);var k=a.step===0?0:a.step===1?a.p(8,14):1;var r=24*k;
+  if(a.step>=1)for(i=0;i<=7;i++){var y=14+i*9.5;a.circ(x0,y,1.2,C.pos);circW(a,x0,y,Math.max(0.1,r),'#9aa7d8',-PI/2,PI/2,0.7)}
+  if(a.step>=3){a.line(x0+24,10,x0+24,80,C.grn,1.6)}if(a.step>=2){a.line(x0,86,x0+24,86,C.org,0.8);a.text('v t',x0+12,82,C.org,5.6,'center',true)}
+  a.arrow(100,45,140,45,C.ink,0.6,3);a.text('direction',120,40,C.ink,5.2,'center',true);
+}});
+/* T03 reflection proof */
+R(I(3),{fig:'Figure 7.4 – Section 7.3',dur:34,caps:[
+[0,'A plane wavefront AB slants towards a mirror.','சாய்ந்த தள அலைமுகப்பு AB ஆடியை நோக்கி.'],
+[9,'Point A touches the mirror first and sends out a wavelet.','A புள்ளி முதலில் ஆடியைத் தொடும்; அலை உருவாகும்.'],
+[18,'While B travels to the mirror (B→B′), the wavelet from A grows by the same distance.','B ஆடிக்குச் செல்லும்போது A இன் அலை அதே தூரம் வளரும்.'],
+[26,'Triangles are equal: angle i = angle r.','முக்கோணங்கள் சமம்: i = r.']],
+draw:function(a){
+  a.line(20,70,140,70,'#4a5a6b',1.8);var th=0.6,A=[70,70];var p=a.step===0?a.p(0,6)*0:a.step===1?a.p(9,16)*0.4:a.step===2?0.4+a.p(18,24)*0.6:1;
+  var d=a.step===0?-1:0;var B0=[34,24];var Ax=70;var Lb=48;var u=Math.min(1,Math.max(0,p));
+  if(a.step===0){a.line(32,28,62,62,C.fld,1.4);a.line(62,62,62,62,C.fld,0);a.arrow(24,16,40,32,C.fld,0.8,2.6)}
+  if(a.step>=1){a.line(40,34,70,70,'#9aa7d8',0.8,[2,2]);a.text('A',72,76,C.ink,5.6,'center',true);a.text('B',36,30,C.ink,5.6,'center',true);var r=Math.min(1,p)*34;circW(a,70,70,r,C.pos,PI,PI*2,1);var bx=a.lerp(40,40+34*Math.tan(th)*0+34*0.82,Math.min(1,u)),by=a.lerp(34,70,Math.min(1,u));a.line(70,70,bx,by,C.fld,1.4)}
+  if(a.step===3){a.tag('i = r',112,14,C.fld,7)}
+}});
+/* T04 refraction proof */
+R(I(4),{fig:'Figure 7.6 – Section 7.4',dur:34,caps:[
+[0,'A plane wavefront meets glass. Speed in air c, in glass v.','தள அலைமுகப்பு கண்ணாடியைச் சந்திக்கும்; காற்றில் c, கண்ணாடியில் v.'],
+[9,'The side that enters glass first slows down.','முதலில் கண்ணாடியில் நுழையும் பக்கம் மெதுவாகும்.'],
+[18,'So the wavefront turns: the ray bends towards the normal.','எனவே அலைமுகப்பு திரும்பும்; கதிர் செங்கோட்டை நோக்கி வளையும்.'],
+[26,'sin i / sin r = c / v = n','sin i / sin r = c / v = n']],
+draw:function(a){
+  a.rect(10,48,140,40,GL,null);a.line(10,48,150,48,GE,1);var k=a.step===0?0:a.step===1?a.p(9,16):1;
+  var xa=a.lerp(60,66,0);var fx0=40,fy0=22;var t=a.step===0?a.p(0,8)*0.3:a.step===1?0.3+a.p(9,16)*0.3:0.6;
+  var sx=a.lerp(30,64,t*1.6>1?1:t*1.6);a.line(30,20,60,48,C.fld,1.4);
+  if(a.step>=1){var r1=26*Math.min(1,k);circW(a,60,48,r1*0.66,C.pos,0,PI,1);a.line(60,48,60+r1*0.66*0.72,48+r1*0.66*0.7,C.grn,0.8);a.line(26+ (a.step>=2?20:0),16+ (a.step>=2?16:0),60,48,C.fld,1.2)}
+  if(a.step>=2){a.line(78,40,92,66,C.grn,1.6);a.text('turned',100,60,C.grn,5.4,'center',true)}
+  if(a.step===3)a.tag('sin i / sin r = c / v = n',90,14,C.fld,5.8);
+}});
+/* T05 interference */
+R(I(5),{fig:'Figure 7.8 – Section 7.5',dur:34,caps:[
+[0,'Two waves meet at a point.','இரு அலைகள் ஒரு புள்ளியில் சந்திக்கும்.'],
+[8,'Crest meets crest: they add up. Bright. Constructive interference.','முகடு + முகடு: கூடும். பிரகாசம். ஆக்கமுறு குறுக்கீட்டு.'],
+[17,'Crest meets trough: they cancel. Dark. Destructive interference.','முகடு + அகடு: கழியும். இருள். அழிவுறு குறுக்கீட்டு.'],
+[26,'Waves just add (superposition): y = y₁ + y₂','அலைகள் கூடும் (மேல்இணைதல்): y = y₁ + y₂']],
+draw:function(a){
+  var ph=a.step===1?0:a.step===2?PI:(a.t*0.4);var i,w1=[],w2=[],w3=[];a.line(10,24,150,24,'#cfd8df',0.3);a.line(10,48,150,48,'#cfd8df',0.3);a.line(10,74,150,74,'#cfd8df',0.3);
+  for(i=0;i<=80;i++){var x=10+i*1.75;var y1=sin(i*0.4-a.t*2),y2=sin(i*0.4-a.t*2+ph);w1.push([x,24-9*y1]);w2.push([x,48-9*y2]);w3.push([x,74-9*(y1+y2)*0.5*1])}
+  a.poly(w1,null,C.pos,1.2,false);a.poly(w2,null,C.fld,1.2,false);a.poly(w3,null,C.org,1.5,false);a.text('1',6,24,C.pos,5,'center',true);a.text('2',6,48,C.fld,5,'center',true);a.text('sum',8,74,C.org,5,'center',true);
+  if(a.step===1)a.tag('constructive',112,86,C.grn,6.4);if(a.step===2)a.tag('destructive',112,86,C.pos,6.4);if(a.step===3)a.tag('y = y₁ + y₂',112,86,C.fld,6.4);
+}});
+/* T06 phase and path difference */
+R(I(6),{fig:'Section 7.6',dur:30,caps:[
+[0,'Two waves start in phase but travel different paths to point P.','இரு அலைகள் ஒரே கட்டத்தில் தொடங்கி P க்கு வெவ்வேறு பாதைகளில் செல்லும்.'],
+[8,'Path difference δ = S₂P − S₁P.','பாதை வேறுபாடு δ = S₂P − S₁P.'],
+[16,'Phase difference φ = (2π/λ) δ.','கட்ட வேறுபாடு φ = (2π/λ) δ.'],
+[22,'δ = nλ → bright.   δ = (n + ½)λ → dark.','δ = nλ → பிரகாசம்.   δ = (n + ½)λ → இருள்.']],
+draw:function(a){
+  a.circ(24,32,2.4,C.pos);a.circ(24,58,2.4,C.fld);a.text('S₁',16,32,C.ink,5.4,'center',true);a.text('S₂',16,58,C.ink,5.4,'center',true);a.circ(128,45,2.6,C.org);a.text('P',134,45,C.ink,5.6,'left',true);
+  a.line(24,32,128,45,C.pos,1);a.line(24,58,128,45,C.fld,1);
+  if(a.step>=1){a.line(24,58,24,58,C.ink,0);var d=26;a.c.save();a.c.setLineDash([2,2]);a.c.strokeStyle=C.org;a.c.lineWidth=0.8;a.c.beginPath();a.c.arc(128,45,H(128-24,45-32),PI*0.93,PI*1.07);a.c.stroke();a.c.restore();a.text('δ',90,66,C.org,7,'center',true)}
+  if(a.step>=2)a.text('φ = 2π δ / λ',50,12,C.fld,6.4,'center',true);if(a.step===3)a.tag('δ = nλ bright · (n+½)λ dark',80,87,C.fld,5.4);
+  function H(x,y){return Math.sqrt(x*x+y*y)}
+}});
+/* T07 coherent sources */
+R(I(7),{fig:'Section 7.7',dur:28,caps:[
+[0,'Coherent sources: same frequency and a constant phase difference.','related மூலங்கள்: ஒரே அதிர்வெண்; நிலையான கட்ட வேறுபாடு.'],
+[8,'Two ordinary bulbs are NOT coherent: their phase changes randomly.','இரு சாதாரண பல்புகள் ஒருமைத்தொடர்பு அல்ல: கட்டம் சீரற்று மாறும்.'],
+[16,'So no steady fringes appear.','எனவே நிலையான பட்டைகள் இல்லை.'],
+[21,'Get coherent light by splitting one source (e.g. double slit).','ஒரு மூலத்தைப் பிரித்து ஒருமைத்தொடர்பு ஒளி பெறலாம் (இரட்டைப் பிளவு).']],
+draw:function(a){
+  var i,w1=[],w2=[];if(a.step===0||a.step===3){for(i=0;i<=80;i++){var x=10+i*1.75;w1.push([x,30-9*sin(i*0.4-a.t*2)]);w2.push([x,62-9*sin(i*0.4-a.t*2)])}a.poly(w1,null,C.pos,1.2,false);a.poly(w2,null,C.fld,1.2,false);a.text('constant phase difference',80,86,C.fld,5.8,'center',true)}
+  else{for(i=0;i<=80;i++){var x=10+i*1.75;w1.push([x,30-9*sin(i*0.4-a.t*2)]);var jump=Math.floor(a.t*1.5+i/20);w2.push([x,62-9*sin(i*0.4-a.t*2+jump*2.1)])}a.poly(w1,null,C.pos,1.2,false);a.poly(w2,null,C.fld,1.2,false);a.text('random phase jumps',80,86,C.pos,5.8,'center',true);a.text('bulb 1',134,30,C.ink,5,'center',true);a.text('bulb 2',134,62,C.ink,5,'center',true);if(a.step===2){fringes(a,60,76,0,0,0,0)}}
+}});
+/* T08 double slit as coherent */
+R(I(8),{fig:'Figure 7.11 – Section 7.8',dur:28,caps:[
+[0,'One narrow slit S lights up two slits S₁ and S₂.','ஒரு குறுகிய பிளவு S இரு பிளவுகள் S₁, S₂ ஐ ஒளிரச் செய்யும்.'],
+[8,'The same wavefront reaches both slits: they vibrate in step.','ஒரே அலைமுகப்பு இரண்டையும் அடையும்: ஒன்றாக அதிரும்.'],
+[16,'S₁ and S₂ become two coherent sources.','S₁, S₂ இரு ஒருமைத்தொடர்பு மூலங்கள்.']],
+draw:function(a){
+  a.rect(34,10,3,28,'#444',null);a.rect(34,52,3,28,'#444',null);a.rect(34,40,3,10,'#444',null);a.circ(12,45,3,'#ffc247');a.rect(60,10,3,24,'#444',null);a.rect(60,40,3,6,'#444',null);a.rect(60,52,3,28,'#444',null);a.rect(60,34,3,6,'#444',null);
+  a.text('S',35,6,C.ink,5.6,'center',true);a.text('S₁',68,34,C.ink,5.4,'left',true);a.text('S₂',68,52,C.ink,5.4,'left',true);var i;
+  var s=a.t*14;for(i=0;i<4;i++){var r=((s+i*14)%60);if(a.step>=0)circW(a,36,45,r,'#9aa7d8',-0.8,0.8,0.7)}
+  if(a.step>=1){for(i=0;i<4;i++){var r=((s+i*14)%50);circW(a,62,37,r,C.pos,-1.4,1.4,0.7);circW(a,62,49,r,C.fld,-1.4,1.4,0.7)}}
+}});
+/* T09 YDSE */
+R(I(9),{fig:'Figure 7.12 – Section 7.9',dur:38,caps:[
+[0,'Young\'s double slit: two slits S₁, S₂ a distance d apart; screen at D.','யங் இரட்டைப் பிளவு: S₁, S₂ இடைவெளி d; திரை தொலைவு D.'],
+[9,'Light from both slits overlaps on the screen.','இரு பிளவுகளின் ஒளி திரையில் ஒன்றுசேரும்.'],
+[18,'Where path difference = nλ: bright fringe. Where (n+½)λ: dark fringe.','பாதை வேறுபாடு nλ: பிரகாசப் பட்டை. (n+½)λ: இருள் பட்டை.'],
+[28,'Alternate bright and dark fringes, equally spaced.','மாறி மாறி பிரகாச, இருள் பட்டைகள்; சம இடைவெளி.']],
+draw:function(a){
+  a.rect(34,10,3,24,'#444',null);a.rect(34,40,3,6,'#444',null);a.rect(34,52,3,28,'#444',null);a.text('S₁',28,37,C.ink,5.2,'center',true);a.text('S₂',28,49,C.ink,5.2,'center',true);a.line(34,43,34,43,C.ink,0);
+  a.line(36,37,36,37,C.ink,0);a.rect(120,8,4,74,'#eee','#999',0.5);var i;var wl=7;
+  if(a.step>=1){var k=a.step===1?a.s(1):1;for(i=-3;i<=3;i++){var y=45+i*9;a.line(37,37,120,y,'rgba(224,70,70,'+0.5*k+')',0.5);a.line(37,49,120,y,'rgba(70,70,224,'+0.5*k+')',0.5)}}
+  if(a.step>=2){fringes(a,0,0,0,0,0,0);var j;for(j=0;j<74;j+=0.8){var yy=8+j;var I=cos(PI*(yy-45)/9);I*=I;a.rect(124,yy,12,0.9,'rgba(255,190,40,'+I.toFixed(2)+')',null)}a.text('bright',146,45,C.org,5,'center',true);a.text('dark',146,54,C.ink,5,'center',true)}
+  a.text('d',20,43,C.ink,5.4,'center',true);a.line(80,86,120,86,C.ink,0.5);a.line(37,86,80,86,C.ink,0.5);a.text('D',80,82,C.ink,5.4,'center',true);if(a.step===3)a.tag('β = λ D / d',60,12,C.fld,6.6);
+}});
+/* T10 fringe width and intensity */
+R(I(10),{fig:'Figure 7.14 – Section 7.10',dur:34,caps:[
+[0,'Fringe width β = distance between two neighbouring bright fringes.','பட்டை அகலம் β = அடுத்தடுத்த இரு பிரகாசப் பட்டைகளுக்கிடையே தூரம்.'],
+[9,'β = λ D / d','β = λ D / d'],
+[16,'Bigger λ or D: wider fringes. Bigger d: narrower fringes.','λ அல்லது D அதிகம்: பட்டை அகலம் அதிகம். d அதிகம்: அகலம் குறைவு.'],
+[26,'Intensity: I = 4 I₀ cos²(φ/2). Bright = 4I₀, dark = 0.','செறிவு: I = 4I₀ cos²(φ/2). பிரகாசம் = 4I₀, இருள் = 0.']],
+draw:function(a){
+  var w=a.step<2?1:a.step===2?(1+0.6*sin(a.t*0.8)):1;var bw=18*w;var i;for(i=0;i<76;i+=0.8){var I=cos(PI*(i-38)/bw);I*=I;a.rect(14,8+i,40,0.9,'rgba(255,190,40,'+I.toFixed(2)+')',null)}
+  a.line(14,8,14,84,C.ink,0.3);
+  if(a.step>=0){var y1=46,y2=46+bw;a.line(60,y1,60,y2,C.org,1);a.line(58,y1,62,y1,C.org,1);a.line(58,y2,62,y2,C.org,1);a.text('β',68,46+bw/2,C.org,6.4,'left',true)}
+  if(a.step===3){var pts=[];for(i=0;i<=80;i++){var yy=8+i*0.95;var I=cos(PI*(yy-46)/18);pts.push([80+I*I*50,yy])}a.poly(pts,null,C.fld,1.3,false);a.text('I',130,10,C.fld,5.6,'center',true);a.tag('I = 4I₀cos²(φ/2)',112,87,C.fld,5.6)}
+  if(a.step===1)a.tag('β = λD/d',90,50,C.fld,7);
+}});
+/* T11 white light */
+R(I(11),{fig:'Section 7.11',dur:28,caps:[
+[0,'With white light each colour makes its own fringes. Wider for red, narrower for violet.','வெண்ணொளியில் ஒவ்வொரு நிறமும் தன் பட்டையை உருவாக்கும்: சிவப்புக்கு அகலம், ஊதாவுக்கு குறைவு.'],
+[9,'At the centre all colours are bright: a white central fringe.','மையத்தில் எல்லா நிறமும் பிரகாசம்: வெண் மையப் பட்டை.'],
+[17,'Away from the centre the fringes are coloured and then blur to white.','மையத்திலிருந்து விலக: நிறப்பட்டைகள்; பின் மங்கி வெண்மை.']],
+draw:function(a){
+  var cols=[[148,0,211,0.45],[0,0,255,0.5],[0,160,0,0.65],[240,210,0,0.75],[255,0,0,0.9]];var y;for(y=0;y<76;y++){var yy=y-38;var r=0,g=0,b=0;cols.forEach(function(c){var I=cos(PI*yy/(14*c[3]));I*=I;r+=c[0]*I;g+=c[1]*I;b+=c[2]*I});var sc=1/1.5;r=Math.min(255,r*sc*1.1);g=Math.min(255,g*sc*1.1);b=Math.min(255,b*sc*1.1);a.rect(40,8+y,50,1.05,'rgb('+(r|0)+','+(g|0)+','+(b|0)+')',null)}
+  if(a.step>=1)a.text('white centre',115,46,C.ink,5.6,'center',true);if(a.step>=2){a.text('coloured',115,24,C.ink,5.4,'center',true);a.text('coloured',115,68,C.ink,5.4,'center',true)}
+}});
+/* T12 thin film */
+R(I(12),{fig:'Figure 7.17 – Section 7.12',dur:36,caps:[
+[0,'A thin film (soap bubble or oil on water) in light.','மெல்லிய படலம் (சோப்புக் குமிழி, நீரில் எண்ணெய்) ஒளியில்.'],
+[9,'Light reflects from the top surface and the bottom surface.','ஒளி மேல், கீழ் பரப்புகளிலிருந்து எதிரொளிக்கும்.'],
+[18,'The two reflected rays interfere. The extra path is 2 n t.','இரு எதிரொளிப்புக் கதிர்கள் குறுக்கிடும். கூடுதல் பாதை 2nt.'],
+[27,'Different thickness → different colours (rainbow colours on bubbles).','வேறு தடிமன் → வேறு நிறங்கள் (குமிழியில் வானவில் நிறங்கள்).']],
+draw:function(a){
+  a.rect(30,40,100,14,'rgba(190,230,250,0.6)',GE,0.8);a.text('film  n',140,47,C.ink,5.2,'left',true);a.line(30,40,130,40,GE,1);var x=64;
+  a.arrow(40,6,x,40,RAY,1,3);if(a.step>=1){a.arrow(x,40,x+24,6,C.grn,1,3);a.line(x,40,x+14,54,RAY,1);a.arrow(x+14,54,x+30,40,'#d43b8a',1,0);a.line(x+30,40,x+42,10,'#d43b8a',1);a.arrow(x+42,10,x+44,6,'#d43b8a',0.5,2.6);a.text('1',x+27,16,C.grn,5.2,'center',true);a.text('2',x+46,18,'#d43b8a',5.2,'center',true)}
+  if(a.step>=2){a.line(x+14,54,x+14,40,C.org,0.8);a.text('t',x+10,50,C.org,5.4,'center',true);a.tag('path diff = 2 n t',80,87,C.fld,6)}
+  if(a.step>=3){var i;for(i=0;i<100;i++){var th=0.6+i/100*1.4;var hue=(i*3.6)%360;a.rect(30+i,66,1.1,8,'hsl('+hue+',80%,55%)',null)}a.text('colours',80,80,C.ink,5.4,'center',true)}
+}});
+/* T13 Fresnel & Fraunhofer */
+R(I(13),{fig:'Figure 7.18 – Section 7.13',dur:30,caps:[
+[0,'Diffraction: light bends around the edges of an obstacle or slit.','விளிம்பு விளைவு: தடை அல்லது பிளவின் ஓரங்களில் ஒளி வளையும்.'],
+[8,'Fresnel: source and screen are near the slit. Wavefronts are curved.','ஃபிரெனல்: மூலம், திரை பிளவுக்கு அருகில்; வளைந்த அலைமுகப்பு.'],
+[16,'Fraunhofer: both are far away (or use lenses). Wavefronts are plane.','ஃபிரானோஃபர்: இரண்டும் தொலைவில் (அல்லது லென்சு); தள அலைமுகப்பு.']],
+draw:function(a){
+  var s=a.step;a.rect(70,8,3,32,'#444',null);a.rect(70,50,3,32,'#444',null);var i;
+  if(s<=1){a.circ(20,45,3,'#ffc247');for(i=0;i<3;i++){var r=40+i*8+((a.t*8)%8);circW(a,20,45,r-0,C.fld,-0.4,0.4,0.7)}for(i=0;i<3;i++){circW(a,72,45,((a.t*8+i*8)%30)+2,C.pos,-1.3,1.3,0.7)}a.rect(130,8,3,74,'#ddd',null);a.text('near',20,70,C.ink,5.4,'center',true)}
+  else{for(i=0;i<5;i++){var x=20+((a.t*8+i*8)%48);a.line(x,10,x,80,C.fld,0.7)}for(i=0;i<3;i++)circW(a,72,45,((a.t*8+i*8)%40)+2,C.pos,-1.3,1.3,0.7);a.rect(145,8,3,74,'#ddd',null);a.text('far / lenses',20,86,C.ink,5.4,'left',true)}
+}});
+/* T14 single slit */
+R(I(14),{fig:'Figure 7.19 – Section 7.14',dur:36,caps:[
+[0,'Parallel light falls on a single slit of width a.','இணை ஒளி அகலம் a உள்ள ஒரு பிளவில் விழும்.'],
+[9,'Each point in the slit is a source of wavelets.','பிளவின் ஒவ்வொரு புள்ளியும் அலைமூலம்.'],
+[18,'On the screen: a wide bright centre with weaker bright fringes on both sides.','திரையில்: அகன்ற பிரகாச மையம்; இருபுறமும் மங்கிய பிரகாசப் பட்டைகள்.'],
+[27,'Dark fringes where a sin θ = nλ.','a sinθ = nλ இடங்களில் இருள் பட்டைகள்.']],
+draw:function(a){
+  a.rect(50,8,3,32,'#444',null);a.rect(50,50,3,32,'#444',null);var i;for(i=0;i<5;i++){var x=14+((a.t*6+i*8)%34);a.line(x,10,x,80,C.fld,0.6)}
+  a.line(46,40,46,50,C.org,0.8);a.text('a',44,45,C.org,5.4,'right',true);
+  if(a.step>=1){for(i=0;i<3;i++){circW(a,53,45,((a.t*8+i*8)%40)+2,C.pos,-1.3,1.3,0.7)}}
+  a.rect(116,8,3,74,'#eee','#999',0.4);
+  if(a.step>=2){var j,pts=[];for(j=0;j<74;j+=0.8){var yy=j-37;var z=yy/9*PI*0.0+ yy*0.09;var I=z===0?1:Math.pow(sin(z)/z,2);a.rect(120,8+j,14,0.9,'rgba(255,190,40,'+Math.min(1,I*1.1).toFixed(2)+')',null);pts.push([138+I*20,8+j])}a.poly(pts,null,C.fld,1.1,false)}
+  if(a.step===3)a.tag('a sinθ = nλ (dark)',80,87,C.fld,6);
+}});
+/* T15 first minimum */
+R(I(15),{fig:'Figure 7.20 – Section 7.15',dur:34,caps:[
+[0,'Split the slit into two halves. Take a ray from the top of each half.','பிளவை இரு பாதியாகப் பிரிக்க; ஒவ்வொரு பாதியிலும் மேல் கதிர்.'],
+[9,'At angle θ the path difference between them is (a/2) sinθ.','θ கோணத்தில் அவற்றின் பாதை வேறுபாடு (a/2) sinθ.'],
+[18,'If (a/2) sinθ = λ/2 the two cancel. And so does every such pair.','(a/2) sinθ = λ/2 ஆயின் அவை கழியும்; அனைத்து ஜோடிகளும் கழியும்.'],
+[26,'First minimum: a sinθ = λ','முதல் இருள்: a sinθ = λ']],
+draw:function(a){
+  a.rect(40,8,3,30,'#444',null);a.rect(40,56,3,26,'#444',null);var th=0.35;[[38,'#e0892b'],[47,'#2a7be3'],[56,'#e0892b']].forEach(function(r,i){});
+  a.line(30,38,40,38,C.org,0.6);a.line(30,56,40,56,C.org,0.6);a.line(30,38,30,56,C.org,0.8);a.text('a',24,47,C.org,5.6,'center',true);
+  var ys=[38,47];ys.forEach(function(y,i){a.arrow(10,y,40,y,RAY,0.9,2.6);a.line(40,y,120,y+80*Math.tan(th),i?'#2a7be3':'#e0892b',0.9)});
+  if(a.step>=1){a.line(40,47,46,47,C.ink,0);var dd=9*sin(th);a.line(40,38,40,47,C.pos,1.4);a.text('a/2',36,42,C.pos,5,'right',true);a.line(40,47,60,47+20*Math.tan(th),'#aaa',0)}
+  if(a.step>=2)a.text('λ/2',80,30,C.org,6,'center',true);if(a.step===3)a.tag('a sinθ = λ',80,87,C.fld,7);
+}});
+/* T16 Fresnel distance */
+R(I(16),{fig:'Section 7.16',dur:26,caps:[
+[0,'Light spreads out after a slit of width a by angle θ ≈ λ/a.','பிளவுக்குப் பின் ஒளி θ ≈ λ/a கோணத்தில் பரவும்.'],
+[9,'Spread after distance z: about z λ / a.','z தூரத்தில் பரவல்: ≈ zλ/a.'],
+[17,'Fresnel distance: where spread = slit width: z_F = a² / λ. Beyond this, diffraction dominates.','ஃபிரெனல் தூரம்: பரவல் = பிளவு அகலம்: z_F = a²/λ. அதற்கு அப்பால் விளிம்புவிளைவு மேலோங்கும்.']],
+draw:function(a){
+  a.rect(40,8,3,32,'#444',null);a.rect(40,50,3,32,'#444',null);var i;a.line(10,40,40,40,C.fld,0.8);a.line(10,50,40,50,C.fld,0.8);
+  a.line(43,40,43+80,40-80*0.0,C.fld,0.8);a.line(43,50,43+80,50,C.fld,0.8);
+  if(a.step>=0){var k=a.step===0?a.s(0):1;a.line(43,40,43+95*k,40-26*k,C.pos,1);a.line(43,50,43+95*k,50+26*k,C.pos,1)}
+  if(a.step>=2){a.line(100,8,100,82,C.org,0.8,[2,2]);a.text('z_F',100,86,C.org,6,'center',true);a.tag('z_F = a² / λ',112,12,C.fld,6.4)}
+}});
+/* T17 grating */
+R(I(17),{fig:'Figure 7.23 – Section 7.17',dur:36,caps:[
+[0,'A diffraction grating has thousands of narrow slits per cm.','விளிம்புவிளைவுக் கீற்றணியில் ஒரு செ.மீ.க்கு ஆயிரக்கணக்கான பிளவுகள்.'],
+[9,'Light from neighbouring slits has a path difference d sinθ.','அடுத்தடுத்த பிளவுகளின் பாதை வேறுபாடு d sinθ.'],
+[18,'Bright (maximum) when d sinθ = nλ: n = 0, 1, 2 …  sharp, bright lines.','d sinθ = nλ ஆகும்போது பிரகாசம்: n = 0, 1, 2 …; கூர்மையான கோடுகள்.'],
+[27,'White light: each order is a spectrum; violet nearest the centre.','வெண்ணொளி: ஒவ்வொரு வரிசையும் நிறமாலை; ஊதா மையத்துக்கு அருகில்.']],
+draw:function(a){
+  var i;for(i=0;i<9;i++)a.rect(44,12+i*8.5,2,5,'#444',null);for(i=0;i<5;i++)a.arrow(8,26+i*8,44,26+i*8,RAY,0.7,2.2);a.text('d',50,43,C.org,5.4,'left',true);
+  a.rect(130,8,3,74,'#eee','#999',0.4);var th=[0,0.42,-0.42,0.8,-0.8];
+  if(a.step>=1){[0,1,2].forEach(function(n){var t=n===0?0:n===1?0.42:-0.42;a.line(46,46,130,46+84*Math.tan(t)*0.5,'rgba(224,137,43,0.7)',0.8)});a.line(40,42,48,42,C.pos,0.5)}
+  if(a.step>=2){[0,1,-1].forEach(function(n){var y=46+n*30;a.circ(131,y,3,'rgba(255,170,30,0.9)');a.text('n='+n,146,y,C.ink,5,'center',true)})}
+  if(a.step===3){[1,-1].forEach(function(n){var j;for(j=0;j<8;j++){a.rect(130,46+n*(22+j*2.2)-1,3,2.2,'hsl('+(280-j*40)+',85%,52%)',null)}})}
+  if(a.step===2)a.tag('d sinθ = nλ',70,87,C.fld,6.6);
+}});
+/* T18 interference vs diffraction */
+R(I(18),{fig:'Section 7.18',dur:30,caps:[
+[0,'Interference: two (or few) coherent sources add.','குறுக்கீட்டு: இரு (சில) ஒருமைத்தொடர்பு மூலங்கள் கூடுகின்றன.'],
+[8,'Fringes equally spaced. All bright fringes have equal intensity.','பட்டைகள் சம இடைவெளி; அனைத்து பிரகாசப் பட்டைகளும் சம செறிவு.'],
+[16,'Diffraction: many points of one wavefront add.','விளிம்புவிளைவு: ஒரே அலைமுகப்பின் பல புள்ளிகள் கூடுகின்றன.'],
+[22,'Centre is widest and brightest; other fringes get weaker.','மையம் அகலமும் பிரகாசமும்; மற்ற பட்டைகள் மங்கும்.']],
+draw:function(a){
+  var s=a.step;var i,pts=[];a.line(14,70,146,70,C.ink,0.4);
+  if(s<=1){for(i=0;i<=120;i++){var x=14+i*1.1;var I=Math.pow(cos(PI*(i-60)/16),2);pts.push([x,70-I*40])}a.poly(pts,null,C.fld,1.5,false);a.text('interference',80,12,C.fld,6.4,'center',true)}
+  else{for(i=0;i<=120;i++){var x=14+i*1.1;var z=(i-60)*0.17;var I=z===0?1:Math.pow(sin(z)/z,2);pts.push([x,70-I*40])}a.poly(pts,null,C.pos,1.5,false);a.text('diffraction',80,12,C.pos,6.4,'center',true)}
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(7,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs;
+var RAY='#e0892b',GL='rgba(120,180,220,0.3)',GE='#6a9cc0';
+function circW(a,cx,cy,r,col,a0,a1,lw){a.c.save();a.c.strokeStyle=col||GE;a.c.lineWidth=lw||0.8;a.c.beginPath();a.c.arc(cx,cy,r,a0,a1);a.c.stroke();a.c.restore()}
+function lens(a,x,h){h=h||26;a.c.save();a.c.strokeStyle=GE;a.c.fillStyle=GL;a.c.lineWidth=1.2;a.c.beginPath();a.c.moveTo(x,45-h);a.c.quadraticCurveTo(x+7,45,x,45+h);a.c.quadraticCurveTo(x-7,45,x,45-h);a.c.fill();a.c.stroke();a.c.restore()}
+function eye(a,x,y){a.c.save();a.c.beginPath();a.c.ellipse(x,y,8,5,0,0,PI*2);a.c.fillStyle='#fff';a.c.fill();a.c.strokeStyle=C.ink;a.c.lineWidth=0.7;a.c.stroke();a.c.restore();a.circ(x,y,2.4,'#3a7bd5')}
+/* T19 grating wavelength experiment */
+R(I(19),{fig:'Figure 7.25 – Section 7.19',dur:32,caps:[
+[0,'Set a spectrometer with a grating (N lines per metre) in the path of monochromatic light.','ஒரே நிற ஒளியின் பாதையில் கீற்றணியை (மீட்டருக்கு N கோடுகள்) வைக்க.'],
+[9,'Rotate the telescope to the first order on the left and the right.','தொலைநோக்கியை இடப்பக்க, வலப்பக்க முதல் வரிசைக்குத் திருப்புக.'],
+[18,'Read the angle θ between the two positions; half of it gives θ for one side.','இரு நிலைகளுக்கிடையே கோணம் அளக்க; அதன் பாதி θ.'],
+[25,'λ = sin θ / (n N)','λ = sin θ / (n N)']],
+draw:function(a){
+  var cx=80,cy=48;a.circ(cx,cy,3,'#bbb','#777',0.8);a.line(cx-3,cy-8,cx+3,cy-8,C.ink,1.4);a.rect(6,44,22,8,'#ddd','#888',0.6);a.text('collimator',17,58,C.ink,4.6,'center',true);a.arrow(28,48,cx-6,48,RAY,1,3);
+  a.rect(cx-1,cy-10,2,20,GL,GE,0.5);a.text('grating',cx,cy-13,C.ink,4.6,'center',true);
+  var th=a.step===0?0:a.step===1?a.lerp(0.0,0.5,a.p(9,13)):0.5;var th2=a.step===1&&a.t>13?a.lerp(0.5,-0.5,a.p(13,17)):a.step>=2?-0.5:th;
+  var ang=a.step===1?(a.t<13?a.lerp(0,0.5,a.p(9,13)):a.lerp(0.5,-0.5,a.p(13,17))):a.step===0?0:(a.step===2?-0.5:0.5);
+  if(a.step>=0){a.c.save();a.c.translate(cx,cy);a.c.rotate(ang);a.rect(36,-3,26,6,'#ddd','#888',0.6);a.c.restore();a.text('telescope',cx+28*cos(ang),cy+28*sin(ang)+10,C.ink,4.6,'center',true)}
+  if(a.step>=2){a.c.save();a.c.strokeStyle=C.org;a.c.lineWidth=0.7;a.c.beginPath();a.c.arc(cx,cy,24,-0.5,0.5);a.c.stroke();a.c.restore();a.text('θ',cx+32,cy-3,C.org,6,'center',true);a.line(cx,cy,cx+50*cos(0.5),cy+50*sin(0.5),'#8f96a3',0.5,[2,2]);a.line(cx,cy,cx+50*cos(-0.5),cy+50*sin(-0.5),'#8f96a3',0.5,[2,2])}
+  if(a.step===3)a.tag('λ = sinθ / (nN)',100,87,C.fld,6.4);
+}});
+/* T20 wavelengths of colours */
+R(I(20),{fig:'Section 7.20',dur:30,caps:[
+[0,'Use white light and a grating: each colour appears at its own angle.','வெண்ணொளி, கீற்றணி: ஒவ்வொரு நிறமும் தன் கோணத்தில்.'],
+[9,'Longer wavelength → larger angle. Red is deviated most, violet least.','நீண்ட அலைநீளம் → பெரிய கோணம். சிவப்பு அதிகம், ஊதா குறைவாக விலகும்.'],
+[18,'Measure θ for each colour and use λ = d sinθ.','ஒவ்வொரு நிறத்துக்கும் θ அளந்து λ = d sinθ பயன்படுத்துக.'],
+[24,'Violet ≈ 400 nm … Red ≈ 700 nm','ஊதா ≈ 400 nm … சிவப்பு ≈ 700 nm']],
+draw:function(a){
+  var cx=30,cy=45;a.rect(28,30,2,30,GL,GE,0.5);a.arrow(6,45,28,45,'#eee',2,0);a.line(6,45,28,45,'#e8e8e8',2);a.line(6,45,28,45,'#999',0.4);
+  var cols=[['#8b00ff',0.28,'400'],['#0000ff',0.34,'450'],['#00a000',0.42,'550'],['#e8d000',0.48,'580'],['#ff8000',0.52,'620'],['#ff0000',0.6,'700']];
+  var k=a.step===0?a.s(0):1;cols.forEach(function(c,i){var t=c[1]*k;a.line(30,45,30+100*cos(t),45-100*sin(t),c[0],1.2);if(a.step>=1)a.line(30,45,30+100*cos(t),45+100*sin(t)*1,c[0],0.6)});
+  if(a.step>=2){cols.forEach(function(c,i){var t=c[1];a.text(c[2]+'',30+104*cos(t)*0.99-4,45-100*sin(t)*0.99-2,c[0],4.8,'center',true)});a.tag('λ = d sinθ',100,87,C.fld,6.4)}
+}});
+/* T21 resolution */
+R(I(21),{fig:'Section 7.21',dur:34,caps:[
+[0,'Two close stars make two diffraction patterns.','நெருக்கமான இரு விண்மீன்கள் இரு விளிம்புவிளைவு வடிவங்களை உருவாக்கும்.'],
+[9,'When the patterns overlap too much, we see one blur: not resolved.','வடிவங்கள் அதிகம் ஒன்றினால் ஒரே மங்கல்: பிரித்தறிய இயலாது.'],
+[18,'Rayleigh: just resolved when the centre of one falls on the first dark ring of the other.','ரேலே: ஒன்றின் மையம் மற்றதன் முதல் இருள் வளையத்தில் விழும்போது பிரித்தறியலாம்.'],
+[26,'Smallest angle: θ = 1.22 λ / D. Bigger lens (D) → better resolution.','சிறு கோணம்: θ = 1.22 λ / D. பெரிய லென்சு (D) → நல்ல பிரித்தறிவு.']],
+draw:function(a){
+  var sep=a.step===0?24:a.step===1?a.lerp(24,5,a.p(9,16)):a.step===2?13:13;if(a.step===3)sep=13;var i;var p1=[],p2=[],ps=[];
+  for(i=0;i<=120;i++){var x=20+i*1.0;var z1=(x-80+sep/2)*0.35,z2=(x-80-sep/2)*0.35;var I1=z1===0?1:Math.pow(sin(z1)/z1,2),I2=z2===0?1:Math.pow(sin(z2)/z2,2);p1.push([x,76-I1*40]);p2.push([x,76-I2*40]);ps.push([x,76-(I1+I2)*38])}
+  a.line(20,76,140,76,C.ink,0.4);a.poly(p1,null,'rgba(224,58,58,0.45)',0.8,false);a.poly(p2,null,'rgba(42,123,227,0.45)',0.8,false);a.poly(ps,null,C.fld,1.6,false);
+  a.text(sep>=12?'resolved':'one blur',80,10,sep>=12?C.grn:C.pos,6.6,'center',true);if(a.step===3)a.tag('θ = 1.22 λ / D',80,87,C.fld,6.6);
+}});
+/* T22 plane polarised light */
+R(I(22),{fig:'Figure 7.30 – Section 7.22',dur:30,caps:[
+[0,'Light is a transverse wave: the electric field vibrates in all directions ⟂ to travel (unpolarised).','ஒளி குறுக்கலை: E எல்லா திசையிலும் (செங்குத்தாக) அதிரும் (முனைவுறாத).'],
+[9,'A polariser lets only one direction through.','முனைவாக்கி ஒரு திசையை மட்டுமே அனுமதிக்கும்.'],
+[18,'Now the light vibrates in a single plane: plane polarised.','இப்போது ஒளி ஒரே தளத்தில் அதிரும்: தள முனைவுற்ற ஒளி.'],
+[24,'Only transverse waves can be polarised. Sound cannot.','குறுக்கலைகளையே முனைவாக்கலாம்; ஒலியை முடியாது.']],
+draw:function(a){
+  var i;function vib(x,ang,col){a.line(x,45-12*sin(ang),x,45+12*sin(ang),col,0.9);a.line(x,45-12*cos(ang)*0,x,45,col,0)}
+  a.line(8,45,152,45,C.ink,0.4);var ang=[0,0.5,1.0,1.5,2.0,2.6];
+  for(i=0;i<5;i++){var x=14+i*12;var on=a.step===0||x<62;ang.forEach(function(g){a.al(0.7);a.c.save();a.c.translate(x,45);a.c.rotate(g);a.line(0,-10,0,10,C.pos,0.6);a.c.restore();a.al(1)})}
+  if(a.step>=1){a.rect(74,16,3,58,GL,GE,0.8);for(i=0;i<8;i++)a.line(75.5,20+i*7,75.5,22+i*7,C.ink,0.6);a.text('polariser',76,82,C.ink,5,'center',true)}
+  for(i=0;i<5;i++){var x=88+i*12;if(a.step>=2){a.line(x,45-12,x,45+12,C.fld,1.2)}}
+}});
+/* T23 polarisation techniques */
+R(I(23),{fig:'Section 7.23',dur:26,caps:[
+[0,'Four ways to get polarised light:','முனைவுற்ற ஒளியைப் பெற நான்கு வழிகள்:'],
+[6,'1. Selective absorption (Polaroid)','1. தேர்ந்தெடுத்து உட்கவர்தல் (போலராய்டு)'],
+[12,'2. Reflection (at the Brewster angle)','2. எதிரொளிப்பு (ப்ரூஸ்டர் கோணத்தில்)'],
+[17,'3. Double refraction (calcite)','3. இரட்டை ஒளிவிலகல் (கால்சைட்)'],
+[22,'4. Scattering (blue sky)','4. சிதறல் (நீல வானம்)']],
+draw:function(a){
+  var n=a.step;var items=['Polaroid','Reflection','Calcite','Scattering'];var i;for(i=0;i<4;i++){var x=10+i*38;a.rect(x,28,34,34,n>=i+1?'rgba(106,156,192,0.3)':'#f0f3f6',n===i+1?C.fld:'#c9d2da',n===i+1?1.6:0.6,3);a.text(items[i],x+17,76,n===i+1?C.fld:C.grey,5,'center',true);a.text(String(i+1),x+17,48,n===i+1?C.fld:C.grey,12,'center',true)}
+}});
+/* T24 selective absorption */
+R(I(24),{fig:'Figure 7.31 – Section 7.24',dur:34,caps:[
+[0,'A Polaroid has long molecules in one direction. It passes E along its axis.','போலராய்டில் நீண்ட மூலக்கூறுகள் ஒரே திசையில்; அச்சு வழி E ஐ அனுமதிக்கும்.'],
+[9,'Two Polaroids: polariser and analyser. When axes are parallel, light passes.','இரு போலராய்டுகள்: முனைவாக்கி, பகுப்பாய்வி. அச்சுகள் இணை: ஒளி செல்லும்.'],
+[18,'Turn the analyser: light dims. At 90° (crossed): darkness.','பகுப்பாய்வியைத் திருப்ப: ஒளி மங்கும். 90° (குறுக்கு): இருள்.'],
+[26,'Malus\' law: I = I₀ cos²θ','மாலஸ் விதி: I = I₀ cos²θ']],
+draw:function(a){
+  var th=a.step<=1?0:a.step===2?a.lerp(0,PI/2,a.p(18,25)):PI/2*(0.5+0.5*sin(a.t*0.8))*0+ PI/4;if(a.step===3)th=(a.t*0.5)%(PI/2);
+  var P=function(x,ang,lab){a.c.save();a.c.translate(x,45);a.rect(-2,-22,4,44,GL,GE,0.8);a.c.rotate(ang);a.line(0,-16,0,16,C.ink,1.2);a.c.restore();a.text(lab,x,82,C.ink,5,'center',true)};
+  var I0=a.step===0?1:1;var I=a.step===0?0.5:0.5*cos(th)*cos(th);
+  a.arrow(6,45,30,45,RAY,1,3);P(40,0,'polariser');if(a.step>=1){P(90,th,'analyser')}
+  a.al(0.5+0.5*(a.step===0?1:1));a.rect(48,40,a.step>=1?36:0,10,'rgba(224,137,43,0.35)',null);a.al(1);
+  a.rect(98,40,40,10,'rgba(224,137,43,'+(I*1.2).toFixed(2)+')',null);if(a.step===0){a.rect(46,40,90,10,'rgba(224,137,43,0.5)',null)}
+  if(a.step>=2)a.text('θ = '+Math.round(th*180/PI)+'°',130,16,C.org,6,'center',true);if(a.step===3)a.tag('I = I₀ cos²θ',80,87,C.fld,6.6);
+}});
+/* T25 polarisation by reflection */
+R(I(25),{fig:'Figure 7.33 – Section 7.25',dur:34,caps:[
+[0,'Unpolarised light hits glass. Part reflects, part refracts.','முனைவுறாத ஒளி கண்ணாடியில்; ஒரு பகுதி எதிரொளிப்பு, ஒரு பகுதி ஒளிவிலகல்.'],
+[9,'At one special angle i_B (Brewster angle) the reflected ray is completely polarised.','ஒரு சிறப்புக் கோணம் i_B (ப்ரூஸ்டர்) இல் எதிரொளிக் கதிர் முழுமையாக முனைவுறும்.'],
+[18,'At that angle the reflected and refracted rays are at 90° to each other.','அப்போது எதிரொளிப்பு, ஒளிவிலகல் கதிர்கள் 90° இல்.'],
+[26,'tan i_B = n  (Brewster\'s law)','tan i_B = n  (ப்ரூஸ்டர் விதி)']],
+draw:function(a){
+  var O=[80,45],iB=Math.atan(1.5),rr=PI/2-iB,L=38;a.rect(20,45,120,40,GL,null);a.line(20,45,140,45,GE,1);a.line(80,6,80,84,C.ink,0.4,[2,2]);
+  var th=a.step===0?0.6:iB;a.arrow(O[0]-L*sin(th),O[1]-L*cos(th),O[0],O[1],RAY,1.3,3.4);var rr2=Math.asin(sin(th)/1.5);
+  a.arrow(O[0],O[1],O[0]+L*sin(th),O[1]-L*cos(th),a.step>=1?C.fld:C.grn,1.3,3.4);a.arrow(O[0],O[1],O[0]+L*sin(rr2),O[1]+L*cos(rr2),C.grn,1.1,3);
+  if(a.step>=1){var k;for(k=0;k<3;k++){var d=14+k*9;var x=O[0]+d*sin(th),y=O[1]-d*cos(th);a.circ(x,y,1.2,C.fld)}a.text('polarised',112,12,C.fld,5.6,'center',true)}
+  if(a.step>=2){a.c.save();a.c.strokeStyle=C.org;a.c.lineWidth=0.8;a.c.beginPath();a.c.arc(O[0],O[1],12,PI/2-0.0-(PI/2-th)*0+(-th+PI/2)*0 -PI/2+th+PI/2*0 +PI*0,0);a.c.stroke();a.c.restore();a.text('90°',O[0]+18,O[1]+4,C.org,5.6,'center',true)}
+  if(a.step===3)a.tag('tan i_B = n',80,87,C.fld,7);
+}});
+/* T26 double refraction */
+R(I(26),{fig:'Figure 7.34 – Section 7.26',dur:32,caps:[
+[0,'A calcite crystal: one ray in, two rays out.','கால்சைட் படிகம்: ஒரு கதிர் உள்ளே, இரு கதிர்கள் வெளியே.'],
+[9,'Ordinary ray (O): obeys Snell\'s law.','சாதாரணக் கதிர் (O): ஸ்நெல் விதிப்படி.'],
+[17,'Extraordinary ray (E): bends differently and does not obey it.','அசாதாரணக் கதிர் (E): வேறுவிதமாக வளையும்; விதிக்கு உட்படாது.'],
+[24,'Both are plane polarised, at right angles to each other.','இரண்டும் தள முனைவுற்றவை; ஒன்றுக்கொன்று செங்குத்து.']],
+draw:function(a){
+  a.poly([[52,16],[102,16],[112,72],[62,72]],'rgba(180,220,240,0.35)',GE,1);a.arrow(10,44,56,44,RAY,1.3,3.2);
+  var s=a.step;if(s>=0){a.line(56,44,74,44+0,RAY,0)}
+  if(s>=1){a.line(56,44,82,44+20*0+26*0.0,C.fld,0);a.line(56,44,84,44,C.pos,1.2);a.line(84,44,126,44,C.pos,1.2);a.arrow(120,44,142,44,C.pos,1.2,3.2);a.text('O',140,38,C.pos,6,'center',true)}
+  if(s>=2){a.line(56,44,86,58,C.fld,1.2);a.arrow(106,62,142,62,C.fld,1.2,3.2);a.line(86,58,106,62,C.fld,1.2);a.text('E',140,70,C.fld,6,'center',true)}
+  if(s===3){var x;for(x=0;x<3;x++){a.circ(130+x*5,44,0,C.pos);}a.line(146,34,146,40,C.pos,0.8);a.circ(146,62,1.4,C.fld);a.text('•  ⟂  |',110,84,C.ink,6,'center',true)}
+}});
+/* T27 types of crystals */
+R(I(27),{fig:'Section 7.27',dur:26,caps:[
+[0,'Optic axis: along it both rays travel at the same speed; no double refraction.','ஒளி அச்சு: அதன் வழி இரு கதிர்களும் ஒரே வேகம்; இரட்டை ஒளிவிலகல் இல்லை.'],
+[9,'Uniaxial crystals have one optic axis (calcite, quartz).','ஓரச்சுப் படிகம்: ஒரு ஒளி அச்சு (கால்சைட், குவார்ட்ஸ்).'],
+[17,'Biaxial crystals have two (mica, topaz).','ஈரச்சுப் படிகம்: இரு அச்சுகள் (மைக்கா, டோபாஸ்).']],
+draw:function(a){
+  a.poly([[40,20],[120,20],[130,70],[50,70]],'rgba(180,220,240,0.35)',GE,1);
+  if(a.step===0||a.step===1){a.arrow(44,76,124,14,C.org,1.1,3.4);a.text('optic axis',92,54,C.org,5.6,'center',true)}
+  if(a.step===2){a.arrow(48,70,110,16,C.org,1.1,3.2);a.arrow(60,16,100,74,C.org,1.1,3.2);a.text('two axes',80,86,C.org,5.6,'center',true)}
+  if(a.step===1)a.tag('uniaxial: 1 axis',80,87,C.fld,6.4);
+}});
+/* T28 Nicol prism */
+R(I(28),{fig:'Figure 7.36 – Section 7.28',dur:34,caps:[
+[0,'A calcite crystal is cut and joined with Canada balsam.','கால்சைட் படிகம் வெட்டப்பட்டு கனடா பால்சமால் ஒட்டப்படும்.'],
+[9,'Unpolarised light splits into O and E rays.','முனைவுறாத ஒளி O, E கதிர்களாகப் பிரியும்.'],
+[18,'The O ray hits the balsam beyond the critical angle: total internal reflection. It is absorbed at the side.','O கதிர் அளவுக்கோணத்தை மீறி பால்சமில் படும்: முழு அகஎதிரொளிப்பு; பக்கத்தில் உட்கவரப்படும்.'],
+[26,'Only the E ray comes out: plane polarised.','E கதிர் மட்டும் வெளிவரும்: தள முனைவுற்றது.']],
+draw:function(a){
+  a.poly([[30,28],[116,28],[116,62],[30,62]],'rgba(180,220,240,0.35)',GE,1);a.line(52,62,96,28,C.org,1.6);a.text('balsam',92,50,C.org,5,'center',true);a.arrow(8,40,30,40,RAY,1.2,3);
+  if(a.step>=1){a.line(30,40,64,42,C.pos,1.1);a.line(30,40,64,46,C.fld,1.1)}
+  if(a.step>=2){a.line(64,42,76,36,C.pos,1.1);a.line(76,36,56,28,C.pos,1);a.arrow(56,28,48,22,C.pos,1,0);a.text('O absorbed',44,18,C.pos,5,'center',true)}
+  if(a.step>=3||a.step>=1){a.line(64,46,116,50,C.fld,1.1);if(a.step>=3)a.arrow(116,50,148,52,C.fld,1.3,3.4);if(a.step>=3)a.text('E',142,46,C.fld,6,'center',true)}
+}});
+/* T29 scattering polarisation */
+R(I(29),{fig:'Section 7.29',dur:30,caps:[
+[0,'Sunlight hits air molecules and scatters in all directions.','சூரிய ஒளி காற்று மூலக்கூறுகளில் பட்டு எல்லா திசையிலும் சிதறும்.'],
+[9,'The molecule vibrates ⟂ to the sunlight. It radiates sideways.','மூலக்கூறு சூரிய ஒளிக்குச் செங்குத்தாக அதிரும்; பக்கவாட்டில் கதிர்வீசும்.'],
+[18,'Light scattered at 90° is plane polarised.','90° இல் சிதறிய ஒளி தள முனைவுற்றது.'],
+[24,'Look at the sky through a Polaroid and turn it: the brightness changes.','போலராய்டு வழியே வானத்தைப் பார்த்துத் திருப்ப: பிரகாசம் மாறும்.']],
+draw:function(a){
+  a.circ(80,45,3,'#6a7b8c');a.arrow(8,45,76,45,RAY,1.3,3.2);var i;for(i=0;i<8;i++){var t=i*PI/4;if(a.step>=0)a.line(84*1+0,45,80+40*cos(t),45+40*sin(t),'rgba(42,123,227,0.35)',0.8)}
+  if(a.step>=1){var v=sin(a.t*8);a.line(80,45-8*v,80,45+8*v,C.pos,1.6)}
+  if(a.step>=2){a.arrow(84,45,84,10,C.fld,1.3,3.2);a.line(79,6,87,6,C.fld,0);a.circ(80,10,0,C.fld);a.text('•',80,10,C.fld,6,'center',true);a.text('polarised',110,14,C.fld,5.6,'center',true)}
+  if(a.step===3)a.tag('turn Polaroid: bright ↔ dim',80,87,C.fld,5.6);
+}});
+/* T30 simple microscope */
+R(I(30),{fig:'Figure 7.38 – Section 7.30',dur:34,caps:[
+[0,'A simple microscope is one convex lens (a magnifying glass).','எளிய நுண்ணோக்கி = ஒரு குவி லென்சு (உருப்பெருக்கி).'],
+[9,'Put the object just inside the focus F.','பொருளை குவியம் F க்குள் வைக்க.'],
+[18,'You see a virtual, upright, bigger image.','மாயமான, நேரான, பெரிய பிம்பம் தெரியும்.'],
+[26,'Magnification m = 1 + D/f  (D = 25 cm, near point)','உருப்பெருக்கம் m = 1 + D/f  (D = 25 செ.மீ.)']],
+draw:function(a){
+  var x=76,f=22;lens(a,x,26);a.line(6,45,154,45,'#9aa7b3',0.4,[2,2]);a.circ(x-f,45,1.2,C.ink);a.text('F',x-f,52,C.ink,5.2,'center',true);var xo=x-14,ho=8;a.arrow(xo,45,xo,45-ho,C.grn,1.4,3);
+  var v=1/(1/f-1/14*-1*-1*0)*0;var U=14;var vv=1/(1/f-1/U);var xi=x+vv*-1*-1*0+ (x - (-vv)*-1*0);var m=vv/U;var xI=x-Math.abs(vv);var hi=Math.abs(m)*ho;
+  if(a.step>=1){a.line(xo,45-ho,x,45-ho,RAY,0.9);a.line(x,45-ho,x+40,45-ho+ (ho/f)*40,RAY,0.9);a.line(xo,45-ho,x,45,'#d43b8a',0.9);a.line(x,45,x+40,45+ (45-(45-ho))/(x-xo)*40*0+ (ho/(x-xo))*0 + ((45-(45-ho))/(x-xo))*40,'#d43b8a',0.9)}
+  if(a.step>=2){a.line(xo,45-ho,xI,45-hi,'#8f96a3',0.7,[2,2]);a.line(x,45-ho,xI,45-hi,'#8f96a3',0.7,[2,2]);a.arrow(xI,45,xI,45-hi,C.pos,1.4,3);eye(a,142,45)}
+  if(a.step===3)a.tag('m = 1 + D/f',100,87,C.fld,6.6);
+}});
+/* T31 compound microscope */
+R(I(31),{fig:'Figure 7.40 – Section 7.31',dur:38,caps:[
+[0,'Two lenses: objective (short f, near the object) and eyepiece.','இரு லென்சு: பொருளருகே குறுகிய f உடைய பொருள் லென்சு, கண்ணருகே கண்ணுறுப்பு.'],
+[10,'The objective makes a real, magnified, inverted image inside the tube.','பொருள் லென்சு குழாய்க்குள் மெய், பெரிய, தலைகீழ் பிம்பம் தரும்.'],
+[20,'The eyepiece acts as a magnifier on that image: final image virtual and large.','கண்ணுறுப்பு அந்தப் பிம்பத்தை உருப்பெருக்கும்: இறுதிப் பிம்பம் மாய, பெரிது.'],
+[29,'Total magnification m = m_o × m_e','மொத்த உருப்பெருக்கம் m = m_o × m_e']],
+draw:function(a){
+  var xo=40,xe=118;a.line(6,45,154,45,'#9aa7b3',0.4,[2,2]);lens(a,xo,16);lens(a,xe,18);a.text('objective',xo,70,C.ink,5,'center',true);a.text('eyepiece',xe,74,C.ink,5,'center',true);a.rect(xo+6,36,xe-xo-12,18,'rgba(0,0,0,0.04)','#bbb',0.5);
+  a.arrow(18,45,18,40,C.grn,1.4,2.6);var yO=40;
+  if(a.step>=1){a.line(18,40,xo,40,RAY,0.8);a.line(xo,40,92,52,RAY,0.8);a.line(18,40,xo,45,'#d43b8a',0.8);a.line(xo,45,92,52,'#d43b8a',0.8);a.arrow(92,45,92,52,C.pos,1.4,3)}
+  if(a.step>=2){a.line(92,52,xe,52,RAY,0.8);a.line(xe,52,150,66,RAY,0.8);a.line(92,52,xe,45,'#d43b8a',0.8);a.line(xe,45,150,52,'#d43b8a',0.8);a.line(xe,52,70,28,'#8f96a3',0.6,[2,2]);a.arrow(66,45,66,22,C.pos,1.4,3);a.text('final',66,16,C.pos,5.2,'center',true)}
+  if(a.step===3)a.tag('m = m_o × m_e',90,87,C.fld,6.6);
+}});
+/* T32 astronomical telescope */
+R(I(32),{fig:'Figure 7.42 – Section 7.32',dur:36,caps:[
+[0,'Objective: large lens of long focal length f_o. Eyepiece: short f_e.','பொருள் லென்சு: பெரியது, நீண்ட f_o. கண்ணுறுப்பு: குறுகிய f_e.'],
+[10,'Parallel light from a far star makes a real image at the objective\'s focus.','தொலைவு விண்மீனின் இணை ஒளி பொருள் லென்சின் குவியத்தில் மெய் பிம்பம் தரும்.'],
+[20,'The eyepiece magnifies it: the final image is at infinity (normal adjustment).','கண்ணுறுப்பு பெரிதாக்கும்: இறுதிப் பிம்பம் முடிவிலியில் (இயல்பு அமைப்பு).'],
+[28,'m = f_o / f_e   Tube length = f_o + f_e','m = f_o / f_e   குழாய் நீளம் = f_o + f_e']],
+draw:function(a){
+  var xo=34,xe=126;a.line(4,45,156,45,'#9aa7b3',0.4,[2,2]);lens(a,xo,26);lens(a,xe,14);var fo=xe-xo-14;var xf=xo+fo;
+  a.text('f_o',(xo+xf)/2,70,C.org,5.6,'center',true);a.line(xo,66,xf,66,C.org,0.7);a.text('f_e',(xf+xe)/2,70,C.org,5.6,'center',true);a.line(xf,66,xe,66,C.org,0.7);
+  a.arrow(4,30,xo,30,RAY,0.9,2.6);a.arrow(4,36,xo,34+0,RAY,0.9,0);
+  if(a.step>=1){a.line(xo,30,xf,40,RAY,0.9);a.line(xo,30,xf,45+0,'rgba(0,0,0,0)',0);a.arrow(xf,45,xf,40,C.pos,1.4,2.8);a.line(4,34,xo,32,'#d43b8a',0.8);a.line(xo,32,xf,40,'#d43b8a',0.8)}
+  if(a.step>=2){a.arrow(xe,38,150,26,RAY,0.9,2.8);a.line(xf,40,xe,38,RAY,0.9);a.arrow(xe,38,150,32,'#d43b8a',0.9,0);a.text('to infinity',142,18,C.fld,5,'center',true)}
+  if(a.step===3)a.tag('m = f_o / f_e',90,87,C.fld,6.6);
+}});
+/* T33 terrestrial */
+R(I(33),{fig:'Figure 7.44 – Section 7.33',dur:30,caps:[
+[0,'The astronomical telescope shows an upside-down image.','வானியல் தொலைநோக்கி தலைகீழ்ப் பிம்பம் தரும்.'],
+[9,'For land objects we need an upright image.','நிலத்துப் பொருளுக்கு நேர் பிம்பம் வேண்டும்.'],
+[17,'Add a third lens (erecting lens) between them: it inverts again.','இடையே மூன்றாவது லென்சு (நிமிர்த்தி): மீண்டும் தலைகீழாக்கும்.'],
+[23,'Final image: upright. Tube is longer. m = f_o / f_e','இறுதிப் பிம்பம் நேர். குழாய் நீளம் அதிகம். m = f_o / f_e']],
+draw:function(a){
+  a.line(6,45,154,45,'#9aa7b3',0.4,[2,2]);lens(a,30,24);lens(a,128,12);arrowsimple();function arrowsimple(){};
+  if(a.step>=2){lens(a,82,12);a.text('erecting',82,70,C.org,5,'center',true)}
+  a.text('objective',30,74,C.ink,5,'center',true);a.text('eyepiece',128,74,C.ink,5,'center',true);
+  var up=a.step>=2;a.arrow(6,45,6,34,C.grn,1.4,2.8);if(a.step<2){a.arrow(56,45,56,56,C.pos,1.4,2.8);a.text('inverted',56,66,C.pos,5,'center',true);a.arrow(148,45,148,30,C.pos,1.4,2.8)}else{a.arrow(56,45,56,56,C.pos,1.4,2.8);a.arrow(104,45,104,34,C.pos,1.4,2.8);a.arrow(148,45,148,26,C.grn,1.4,2.8);a.text('upright',148,16,C.grn,5.4,'center',true)}
+}});
+/* T34 reflecting telescope */
+R(I(34),{fig:'Figure 7.46 – Section 7.34',dur:32,caps:[
+[0,'Big lenses are heavy and sag. So large telescopes use a big concave mirror as objective.','பெரிய லென்சு கனமானவை. எனவே பெரிய தொலைநோக்கிகள் குழி ஆடியைப் பயன்படுத்தும்.'],
+[9,'Parallel starlight is reflected to the focus.','இணை விண்மீன் ஒளி குவியத்துக்கு எதிரொளிக்கப்படும்.'],
+[18,'A small secondary mirror (Cassegrain) sends it through a hole to the eyepiece.','சிறு இரண்டாம் ஆடி (காஸ்ஸெகிரெய்ன்) ஒளியை துளை வழி கண்ணுறுப்புக்கு அனுப்பும்.'],
+[25,'No colour fault; bigger mirrors collect more light.','நிறப்பிழை இல்லை; பெரிய ஆடி அதிக ஒளியைச் சேகரிக்கும்.']],
+draw:function(a){
+  var xv=130;a.c.save();a.c.strokeStyle='#4a5a6b';a.c.lineWidth=2.4;a.c.beginPath();a.c.arc(xv-70,45,70,-0.5,0.5);a.c.stroke();a.c.restore();a.line(6,45,150,45,'#9aa7b3',0.4,[2,2]);
+  var hs=[-18,-9,9,18];hs.forEach(function(h){a.arrow(10,45+h,xv-70+Math.sqrt(70*70-h*h)-2,45+h,RAY,0.9,2.6);if(a.step>=1){var xx=xv-70+Math.sqrt(70*70-h*h);var fx=xv-35;if(a.step<2)a.line(xx,45+h,fx,45,C.grn,0.9);else{var mx=100;a.line(xx,45+h,mx,45+ (h)*(1-(mx-xx)/(fx-xx))*-1*-1*0 + (45-(45+h))*((mx-xx)/(fx-xx))+h*0,C.grn,0.9)}}});
+  if(a.step>=1){a.circ(xv-35,45,1.4,C.pos);a.text('F',xv-35,52,C.pos,5,'center',true)}
+  if(a.step>=2){a.c.save();a.c.strokeStyle='#4a5a6b';a.c.lineWidth=2;a.c.beginPath();a.c.arc(100+14,45,14,PI-0.9,PI+0.9);a.c.stroke();a.c.restore();a.text('secondary',90,26,C.ink,5,'center',true);a.line(100,45,142,45,C.grn,1);eye(a,150,45)}
+}});
+/* T35 spectrometer */
+R(I(35),{fig:'Figure 7.47 – Section 7.35',dur:34,caps:[
+[0,'Spectrometer parts: collimator, prism table, telescope.','நிறமாலைமானி பாகங்கள்: இணைகுழல், பட்டக மேசை, தொலைநோக்கி.'],
+[9,'Collimator makes the light parallel.','இணைகுழல் ஒளியை இணையாக்கும்.'],
+[18,'The prism splits it into colours.','பட்டகம் அதைப் பல நிறமாகப் பிரிக்கும்.'],
+[26,'The telescope views each colour; its angle is read on the circular scale.','தொலைநோக்கி ஒவ்வொரு நிறத்தையும் பார்க்கும்; கோணம் வட்ட அளவுகோலில்.']],
+draw:function(a){
+  var cx=80,cy=46;a.circ(cx,cy,3,'#ccc','#888',0.8);a.poly([[cx-8,cy+8],[cx+8,cy+8],[cx,cy-8]],GL,GE,1);a.rect(6,42,26,8,'#ddd','#888',0.6);a.text('collimator',18,56,C.ink,4.6,'center',true);a.circ(18,46,0,C.ink);
+  if(a.step>=1)a.arrow(32,46,cx-6,46,'#eee',1.6,2.4);if(a.step>=1)a.line(32,46,cx-6,46,'#bbb',1.4);
+  var cols=['#8b00ff','#0000ff','#00a000','#e8d000','#ff0000'];if(a.step>=2){cols.forEach(function(c,i){a.line(cx+4,cy+2,cx+44,cy+2+ (2-i)*-6*0 + (i)*6 -4,c,0.9)})}
+  var ang=a.step<3?0.2:0.2+0.2*sin(a.t*0.8);a.c.save();a.c.translate(cx,cy);a.c.rotate(ang+0.25);a.rect(34,-4,32,8,'#ddd','#888',0.6);a.c.restore();a.text('telescope',cx+50*cos(ang+0.25)-4,cy+50*sin(ang+0.25)+10,C.ink,4.6,'center',true);
+  a.c.save();a.c.strokeStyle='#aaa';a.c.lineWidth=0.5;a.c.beginPath();a.c.arc(cx,cy,24,0,PI*2);a.c.stroke();a.c.restore();if(a.step===3)a.text('scale',cx-30,cy+30,C.org,5,'center',true);
+}});
+/* T36 the eye */
+R(I(36),{fig:'Figure 7.50 – Section 7.36',dur:38,caps:[
+[0,'The eye: cornea, iris (pupil), lens, retina, optic nerve.','கண்: விழிவெண்படலம், கருவிழி (பாவை), லென்சு, விழித்திரை, பார்வை நரம்பு.'],
+[9,'Light enters, the lens focuses a real, inverted image on the retina. The brain turns it upright.','ஒளி நுழையும்; லென்சு விழித்திரையில் மெய், தலைகீழ் பிம்பம்; மூளை நேராக்கும்.'],
+[19,'Near-sighted (myopia): image in front of the retina. Corrected by a concave lens.','கிட்டப்பார்வை: பிம்பம் திரைக்கு முன். குழி லென்சால் சரி.'],
+[28,'Far-sighted (hypermetropia): image behind the retina. Corrected by a convex lens.','தூரப்பார்வை: பிம்பம் திரைக்குப் பின். குவி லென்சால் சரி.']],
+draw:function(a){
+  a.c.save();a.c.beginPath();a.c.ellipse(96,45,40,32,0,0,PI*2);a.c.fillStyle='#fdf1ea';a.c.fill();a.c.strokeStyle='#8a6a5a';a.c.lineWidth=1.2;a.c.stroke();a.c.restore();a.c.save();a.c.strokeStyle='#d36a6a';a.c.lineWidth=2;a.c.beginPath();a.c.arc(96,45,40,-1.0,1.0);a.c.stroke();a.c.restore();
+  a.c.save();a.c.beginPath();a.c.ellipse(70,45,4,12,0,0,PI*2);a.c.fillStyle=GL;a.c.fill();a.c.strokeStyle=GE;a.c.lineWidth=1;a.c.stroke();a.c.restore();a.rect(58,28,3,9,'#8a6a5a',null);a.rect(58,53,3,9,'#8a6a5a',null);a.text('cornea',54,20,C.ink,4.6,'center',true);a.text('lens',74,72,C.ink,4.6,'center',true);a.text('retina',128,18,C.pos,4.6,'center',true);a.text('iris',54,70,C.ink,4.6,'center',true);
+  var fx=a.step<=1?134:a.step===2?122:146;a.arrow(8,34,60,34,RAY,0.9,2.6);a.arrow(8,56,60,56,RAY,0.9,2.6);
+  if(a.step>=1){a.line(70,38,fx,45,RAY,0.9);a.line(70,52,fx,45,RAY,0.9);a.arrow(60,34,70,38,RAY,0.8,0)}
+  if(a.step===0){a.line(70,38,134,45,RAY,0.9);a.line(70,52,134,45,RAY,0.9)}
+  if(a.step===2){a.rect(14,30,0,0);a.text('image here',118,60,C.pos,5,'center',true)}if(a.step===3)a.text('image here',146,62,C.pos,5,'center',true);
+}});
+})();
+
 </script>
