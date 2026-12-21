@@ -20468,4 +20468,207 @@ draw:function(a){
 }});
 })();
 
+(function(){
+var R=TA.reg,I=function(n){return TA.id(8,n)},C=TA.COL,K=TA.K,sin=Math.sin,cos=Math.cos,PI=Math.PI,abs=Math.abs;
+var RAY='#e0892b';
+function ax(a,x0,y0,w,h,xl,yl){a.line(x0,y0,x0+w,y0,C.ink,0.5);a.line(x0,y0,x0,y0-h,C.ink,0.5);a.text(xl||'',x0+w,y0+5,C.ink,5,'center',true);a.text(yl||'',x0-2,y0-h-3,C.ink,5,'center',true)}
+function tube(a,x,y,w,h){a.rect(x,y,w,h,'rgba(180,220,240,0.25)','#6a9cc0',0.8,6)}
+function photons(a,x0,y0,x1,y1,n,spd,col){var i;for(i=0;i<n;i++){var p=((a.t*spd+i/n)%1);var x=x0+(x1-x0)*p,y=y0+(y1-y0)*p;var pts=[],j;for(j=0;j<=6;j++)pts.push([x-5+j*1.6,y-2*sin(j*1.6+a.t*6)]);a.poly(pts,null,col||C.fld,0.8,false)}}
+/* T01 electron emission */
+R(I(1),{fig:'Section 8.1',dur:36,caps:[
+[0,'Free electrons are held inside a metal. Work function φ₀ is the minimum energy to pull one out.','உலோகத்துள் தளை எலக்ட்ரான்கள். வெளியேற்றத் தேவையான குறைந்த ஆற்றல் = வேலைச்சார்பு φ₀.'],
+[9,'Thermionic emission: heat the metal.','வெப்ப அயனி உமிழ்வு: உலோகத்தைச் சூடாக்குக.'],
+[18,'Field emission: a very strong electric field pulls electrons out.','புல உமிழ்வு: மிக வலிய மின்புலம் எலக்ட்ரான்களை இழுக்கும்.'],
+[27,'Photoelectric emission: light knocks electrons out.','ஒளி மின் உமிழ்வு: ஒளி எலக்ட்ரான்களைத் தட்டி வெளியேற்றும்.']],
+draw:function(a){
+  a.rect(10,50,140,30,'#aab4be','#7b8895',1);a.line(10,50,150,50,'#4a5a6b',1);var i;for(i=0;i<9;i++){var x=22+i*14,y=64+4*sin(a.t*2+i);a.circ(x,y,2.2,C.neg)}
+  if(a.step===0){a.arrow(70,64,70,42,C.org,1,3);a.text('φ₀',80,40,C.org,7,'center',true)}
+  if(a.step===1){for(i=0;i<4;i++){var f=(a.t*0.3+i/4)%1;a.circ(30+i*30,50-f*34,2.2,C.neg)}a.text('heat',130,70,C.pos,6,'center',true);a.al(0.5);a.rect(10,76,140,4,'rgba(230,80,40,0.7)',null);a.al(1)}
+  if(a.step===2){a.rect(30,8,100,4,C.pos,null);a.text('+++++ strong field',80,20,C.pos,5.6,'center',true);for(i=0;i<4;i++){var f=(a.t*0.3+i/4)%1;a.circ(40+i*26,50-f*36,2.2,C.neg)}}
+  if(a.step===3){photons(a,20,6,70,48,3,0.4,C.fld);for(i=0;i<3;i++){var f=(a.t*0.3+i/3)%1;if(f>0.5)a.circ(70+(f-0.5)*60,48-(f-0.5)*60,2.2,C.neg)}a.text('light',30,14,C.fld,6,'center',true)}
+}});
+/* T02 Hertz, Hallwachs, Lenard */
+R(I(2),{fig:'Section 8.2',dur:34,caps:[
+[0,'Hertz: sparks jump more easily when UV light falls on the spark gap.','ஹெர்ட்ஸ்: தீப்பொறி இடைவெளியில் புற ஊதா விழ தீப்பொறி எளிதாகத் தாவும்.'],
+[9,'Hallwachs: a charged zinc plate loses its negative charge in UV light.','ஹால்வாக்ஸ்: எதிர்மின் ஏற்றிய துத்தநாகத் தகடு UV ஒளியில் மின்னூட்டம் இழக்கும்.'],
+[18,'Lenard: the plate emits electrons. Light causes emission of electrons.','லெனார்டு: தகடு எலக்ட்ரான்களை உமிழ்கிறது. ஒளி எலக்ட்ரான்களை வெளியேற்றுகிறது.'],
+[27,'This is the photoelectric effect.','இதுவே ஒளிமின் விளைவு.']],
+draw:function(a){
+  var s=a.step;if(s===0){a.circ(50,50,5,'#bbb','#777',1);a.circ(110,50,5,'#bbb','#777',1);var on=Math.floor(a.t*3)%2;if(a.t>4&&on){a.line(55,50,105,50,'#ffe060',1.6)}photons(a,70,6,80,44,3,0.4,'#8b00ff');a.text('UV',60,14,'#8b00ff',6,'center',true);a.text('spark gap',80,74,C.ink,5.6,'center',true)}
+  else{a.rect(50,50,60,8,'#aab4be','#7b8895',1);a.line(80,58,80,76,C.wire,1);var q=s===1?Math.max(0,1-a.p(9,17)):0;var i;for(i=0;i<5;i++){a.al(s===1?Math.max(0.1,q+(i%2?0.3:0)):1);a.text('−',56+i*12,54,C.neg,7,'center',true);a.al(1)}photons(a,60,6,80,48,3,0.4,'#8b00ff');a.text('UV',50,14,'#8b00ff',6,'center',true);if(s>=2){var j;for(j=0;j<4;j++){var f=(a.t*0.3+j/4)%1;a.circ(60+j*14,48-f*30,2.2,C.neg)}}
+    if(s===1)a.text('zinc plate loses charge',80,82,C.ink,5.6,'center',true)}
+}});
+/* T03 effect of intensity */
+R(I(3),{fig:'Figure 8.3 – Section 8.3',dur:32,caps:[
+[0,'A photo cell: a metal plate (cathode) and a collector (anode) in a vacuum tube.','ஒளிக்கலம்: வெற்றிடக் குழாயில் உலோகத் தகடு (எதிர்மின்வாய்), சேகரிப்பான் (நேர்மின்வாய்).'],
+[9,'Light falls on the cathode: electrons are emitted. A current flows.','ஒளி எதிர்மின்வாயில்: எலக்ட்ரான்கள் வெளியேறும்; மின்னோட்டம்.'],
+[18,'Brighter light (more photons) → more electrons → more current.','அதிக ஒளி (அதிக ஃபோட்டான்) → அதிக எலக்ட்ரான் → அதிக மின்னோட்டம்.'],
+[25,'Current ∝ intensity.','மின்னோட்டம் ∝ செறிவு.']],
+draw:function(a){
+  tube(a,10,14,70,50);a.rect(20,24,3,30,'#aab4be',null);a.rect(66,24,3,30,'#7b8895',null);a.text('C',21,20,C.ink,5,'center',true);a.text('A',68,20,C.ink,5,'center',true);
+  var n=a.step<=1?2:a.step===2?(a.t<22?2:5):5;var cur=a.step===0?0:n/5;var i;
+  if(a.step>=0){photons(a,6,6,20,34,Math.min(n,5),0.35,C.fld)}
+  if(a.step>=1){for(i=0;i<n*1;i++){var f=(a.t*0.3+i/n)%1;a.circ(24+f*40,32+(i%3)*6,1.8,C.neg)}}
+  K.meter(a,100,50,'μA',cur*0.9);a.wire([[21,54],[21,70],[100,70],[100,58]]);a.wire([[68,54],[68,70]]);a.text('I',130,30,C.ink,6,'center',true);
+  ax(a,110,86,40,34,'intensity','I');if(a.step>=2){var pp=a.step===2?a.p(18,24):1;a.line(110,86,110+40*pp,86-30*pp,C.fld,1.4)}
+}});
+/* T04 effect of potential */
+R(I(4),{fig:'Figure 8.4 – Section 8.4',dur:40,caps:[
+[0,'Apply a positive voltage to the anode: current rises.','நேர்மின்வாய்க்கு நேர் மின்னழுத்தம்: மின்னோட்டம் உயரும்.'],
+[9,'At high voltage all emitted electrons are collected: saturation current.','அதிக மின்னழுத்தத்தில் அனைத்தும் சேகரிப்பு: நிறை மின்னோட்டம்.'],
+[18,'Reverse the voltage: electrons are repelled; current falls.','மின்னழுத்தத்தைத் திருப்ப: எலக்ட்ரான்கள் விலக்கப்படும்; மின்னோட்டம் குறையும்.'],
+[27,'At −V₀ the current is zero: stopping potential. eV₀ = K_max','−V₀ இல் மின்னோட்டம் 0: நிறுத்து மின்னழுத்தம். eV₀ = K_max']],
+draw:function(a){
+  ax(a,70,60,84,44,'V','I');a.line(110,60,110,20,'#cfd8df',0.4);var pts=[],i;for(i=0;i<=60;i++){var V=-1+i/60*3;var I=V<-0.55?0:V<0?(V+0.55)/0.55*0.35:V<1?0.35+0.65*(1-Math.exp(-V*3)):1;pts.push([70+ (V+1)*28,60-I*38])}
+  var f=a.step===0?a.p(0,8)*0.5:a.step===1?0.5+a.p(9,16)*0.5:1;var k=Math.floor(pts.length*(a.step===0?0.5+f*0.0:1));
+  var shown=a.step===0?pts.slice(24,40):a.step===1?pts.slice(24,61):a.step===2?pts.slice(0,61):pts;if(a.step===0)shown=pts.slice(30,45);if(a.step===2)shown=pts.slice(8,61);
+  a.poly(shown,null,C.fld,1.6,false);var P=shown[shown.length-1];a.circ(P[0],P[1],2,C.org);
+  a.line(98,62,98,58,C.ink,0.5);a.text('0',98,66,C.ink,4.6,'center');tube(a,6,26,50,36);a.rect(12,32,2,24,'#aab4be',null);a.rect(46,32,2,24,'#7b8895',null);
+  var V=a.step===2?-0.3:a.step===3?-0.55:0.8;a.text(a.step>=2?'−':'+',46,70,a.step>=2?C.pos:C.grn,8,'center',true);
+  if(a.step===1)a.text('saturation',130,26,C.org,5.4,'center',true);if(a.step===3){a.text('−V₀',70+0.45*28,66,C.pos,5.6,'center',true);a.tag('eV₀ = K_max',50,87,C.fld,6.4)}
+  var n=a.step===3?0:a.step===2?1:3;for(i=0;i<n;i++){var f2=(a.t*0.3+i/n)%1;a.circ(16+f2*28,36+(i%3)*8,1.6,C.neg)}
+}});
+/* T05 frequency stopping potential */
+R(I(5),{fig:'Figure 8.5 – Section 8.5',dur:36,caps:[
+[0,'Keep intensity the same but change the colour (frequency).','செறிவை மாற்றாமல் நிறத்தை (அதிர்வெண்) மாற்றுக.'],
+[9,'Higher frequency → larger stopping potential V₀.','அதிக அதிர்வெண் → அதிக நிறுத்து மின்னழுத்தம் V₀.'],
+[18,'Below the threshold frequency ν₀: no emission at all.','ν₀ (நுழைவு அதிர்வெண்) க்குக் கீழ்: உமிழ்வே இல்லை.'],
+[26,'V₀ vs ν is a straight line.','V₀–ν வரைபடம் நேர்கோடு.']],
+draw:function(a){
+  ax(a,20,70,120,56,'ν','V₀');var nu0=0.3;if(a.step<=1){var vs=[[0.35,'red'],[0.55,'green'],[0.8,'violet']];var cs=['#e03a3a','#2a9d4a','#8b00ff'];var i;vs.forEach(function(v,i){var shown=a.step===0?(a.t>3*i?1:0):1;if(shown){var x=20+v[0]*110,y=70-(v[0]-nu0)*80;a.circ(x,y,2.4,cs[i]);a.text(v[1],x,y-6,cs[i],4.8,'center',true)}})}
+  if(a.step>=2){a.line(20+nu0*110,70,20+0.95*110,70-(0.95-nu0)*80,C.fld,1.5);a.circ(20+nu0*110,70,2.4,C.org);a.text('ν₀',20+nu0*110,77,C.org,6,'center',true);a.text('no emission',34,60,C.pos,5.4,'center',true)}
+  if(a.step===3){a.tag('slope = h/e',100,26,C.fld,6.4)}
+}});
+/* T06 laws */
+R(I(6),{fig:'Section 8.6',dur:30,caps:[
+[0,'1. Emission is instant (no delay).','1. உமிழ்வு உடனே நடக்கும் (தாமதம் இல்லை).'],
+[7,'2. Number of electrons ∝ intensity.','2. எலக்ட்ரான் எண்ணிக்கை ∝ செறிவு.'],
+[14,'3. Maximum energy depends on frequency, not on intensity.','3. அதிகபட்ச ஆற்றல் அதிர்வெண்ணைப் பொறுத்தது; செறிவைப் பொறுத்ததல்ல.'],
+[21,'4. Below threshold frequency ν₀ there is no emission, however bright.','4. ν₀ க்குக் கீழ் எவ்வளவு பிரகாசமாக இருப்பினும் உமிழ்வு இல்லை.']],
+draw:function(a){
+  a.rect(60,56,70,24,'#aab4be','#7b8895',1);var s=a.step,i;
+  if(s===0){photons(a,20,6,80,54,2,0.4,C.fld);a.text('t ≈ 0',120,20,C.org,7,'center',true);var f=(a.t*0.4)%1;if(f>0.6)a.circ(80+ (f-0.6)*60,54-(f-0.6)*60,2.2,C.neg)}
+  if(s===1){var n=a.t<10?2:5;photons(a,20,6,80,54,n,0.4,C.fld);for(i=0;i<n;i++)a.circ(70+i*10,54-((a.t*0.3+i/n)%1)*30,2.2,C.neg)}
+  if(s===2){var hi=a.t<17;photons(a,20,6,80,54,3,0.4,hi?'#e03a3a':'#8b00ff');for(i=0;i<3;i++){var sp=hi?20:46;a.arrow(80+i*10,54,80+i*10+sp*0.0,54-sp,C.neg,1,2.6)}a.text(hi?'low ν: slow e⁻':'high ν: fast e⁻',110,20,C.org,5.8,'center',true)}
+  if(s===3){photons(a,20,6,80,54,6,0.4,'#e03a3a');a.text('ν < ν₀: none',110,30,C.pos,6.4,'center',true)}
+}});
+/* T07 quantization */
+R(I(7),{fig:'Section 8.7',dur:28,caps:[
+[0,'Classical idea: energy is continuous, like water flowing smoothly.','பழைய கருத்து: ஆற்றல் தொடர்ச்சியானது; நீர் ஓட்டம் போல.'],
+[8,'Planck: energy comes in small packets (quanta): E = h ν.','பிளாங்க்: ஆற்றல் சிறு பொட்டலங்களில் (குவாண்டா): E = hν.'],
+[16,'Like coins: you can pay 1, 2, 3 coins but not 1.5.','நாணயங்கள் போல: 1, 2, 3 மட்டும்; 1.5 இல்லை.'],
+[22,'h = 6.63 × 10⁻³⁴ J s','h = 6.63 × 10⁻³⁴ J s']],
+draw:function(a){
+  var i;if(a.step===0){for(i=0;i<20;i++)a.rect(20+i*6,60-i*2.5,6,i*2.5+2,'rgba(42,123,227,0.4)',null);a.text('continuous',80,84,C.ink,6,'center',true)}
+  else{for(i=0;i<5;i++)a.rect(24+i*26,60-(i+1)*9,22,(i+1)*9,'rgba(224,137,43,0.6)','#b86b1b',0.8);for(i=0;i<5;i++)a.text((i+1)+'hν',35+i*26,56-(i+1)*9,C.ink,5.4,'center',true);a.text('discrete steps',80,84,C.ink,6,'center',true)}
+  if(a.step===3)a.tag('h = 6.63×10⁻³⁴ J s',80,12,C.fld,6.4);if(a.step===1)a.tag('E = hν',130,16,C.fld,7);
+}});
+/* T08 Einstein */
+R(I(8),{fig:'Section 8.8',dur:40,caps:[
+[0,'Light is made of photons, each with energy hν.','ஒளி ஃபோட்டான்களால் ஆனது; ஒவ்வொன்றின் ஆற்றல் hν.'],
+[9,'One photon hits one electron and gives it all its energy.','ஒரு ஃபோட்டான் ஒரு எலக்ட்ரானைத் தாக்கி முழு ஆற்றலையும் தரும்.'],
+[18,'Part of the energy (φ₀) frees the electron. The rest becomes kinetic energy.','ஆற்றலின் ஒரு பகுதி (φ₀) எலக்ட்ரானை விடுவிக்கும்; மீதம் இயக்க ஆற்றல்.'],
+[28,'hν = φ₀ + K_max   (Einstein\'s photoelectric equation)','hν = φ₀ + K_max   (ஐன்ஸ்டீன் ஒளிமின் சமன்பாடு)']],
+draw:function(a){
+  a.rect(40,58,80,22,'#aab4be','#7b8895',1);var p=a.step===0?0.3:a.step===1?a.p(9,15):1;a.circ(80,58,2.4,C.neg);
+  var ph=Math.min(1,p);if(a.step<=1){var x=a.lerp(30,78,ph),y=a.lerp(10,56,ph);var pts=[],j;for(j=0;j<=8;j++)pts.push([x-8+j*1.6,y-8+j*1.6-2*sin(j*1.5+a.t*6)]);a.poly(pts,null,C.fld,1.2,false);a.text('hν',24,12,C.fld,7,'center',true)}
+  if(a.step>=2){var q=a.step===2?a.p(18,26):1;a.circ(80+q*20,58-q*30,2.6,C.neg);a.arrow(80,58,80+q*20,58-q*30,C.grn,1,0);a.text('K_max',112,26,C.grn,6,'center',true);a.text('φ₀',80,70,C.org,6,'center',true)}
+  if(a.step===3)a.tag('hν = φ₀ + K_max',80,87,C.fld,7);
+}});
+/* T09 photocell */
+R(I(9),{fig:'Section 8.9',dur:32,caps:[
+[0,'Photocell: light makes current flow in a circuit.','ஒளிக்கலம்: ஒளி சுற்றில் மின்னோட்டத்தை உண்டாக்கும்.'],
+[9,'Light on → current on. Light off → current off.','ஒளி இருந்தால் மின்னோட்டம். இல்லையெனில் இல்லை.'],
+[17,'Uses: automatic street lamps and door openers, burglar alarms, light meters.','பயன்: தானியங்கி தெருவிளக்கு, கதவு திறப்பான், திருடர் எச்சரிக்கை, ஒளிமானி.'],
+[25,'Also: sound track of films, solar panels.','மேலும்: திரைப்பட ஒலித்தடம், சூரியத் தகடுகள்.']],
+draw:function(a){
+  tube(a,14,22,40,34);a.rect(20,30,2,18,'#aab4be',null);a.rect(46,30,2,18,'#7b8895',null);var on=a.step===0?1:a.step===1?(Math.floor(a.t/2.5)%2===0?1:0):1;
+  if(on)photons(a,6,10,22,36,2,0.4,C.fld);a.wire([[21,48],[21,70],[90,70],[90,44]]);a.wire([[47,48],[47,60],[60,60],[60,44]]);K.bulb(a,90,36,7,on?1:0,'');
+  if(a.step>=2){a.circ(130,20,5,on?'#ffc247':'#444');a.rect(128,26,4,34,'#666',null);a.text('street lamp',130,70,C.ink,5,'center',true)}
+  if(a.step===3){a.text('solar panel',130,40,C.org,5.6,'center',true)}
+}});
+/* T10 matter waves */
+R(I(10),{fig:'Section 8.10',dur:28,caps:[
+[0,'Light shows both wave and particle nature.','ஒளி அலை, துகள் இரு தன்மையும் காட்டும்.'],
+[8,'De Broglie: moving particles like electrons also behave as waves.','டி பிராய்: எலக்ட்ரான் போன்ற இயங்கும் துகள்களும் அலை போல நடக்கும்.'],
+[16,'These are matter waves.','இவை பருப்பொருள் அலைகள்.'],
+[22,'Every moving object has a wavelength, but for big objects it is far too small to notice.','நகரும் எல்லாப் பொருளுக்கும் அலைநீளம் உண்டு; பெரியவற்றுக்கு மிகச் சிறியது.']],
+draw:function(a){
+  var i;if(a.step<=1){a.circ(30,45,4,C.neg);a.arrow(36,45,56,45,C.grn,1,3)}
+  var amp=a.step===3?1.2:9;var f=a.step===3?3:0.35;var pts=[];for(i=0;i<=90;i++){var x=60+i;pts.push([x,45-amp*sin(i*f-a.t*3)])}if(a.step>=1)a.poly(pts,null,C.fld,1.3,false);
+  if(a.step===0){a.text('particle',30,60,C.ink,5.4,'center',true)}if(a.step>=3){a.circ(30,45,8,'#777');a.text('cricket ball',30,66,C.ink,5.2,'center',true);a.text('λ ≈ 10⁻³⁴ m',110,60,C.org,6,'center',true)}
+}});
+/* T11 de Broglie wavelength */
+R(I(11),{fig:'Section 8.11',dur:30,caps:[
+[0,'Photon: p = h/λ, so λ = h/p.','ஃபோட்டான்: p = h/λ; எனவே λ = h/p.'],
+[8,'De Broglie: the same for any particle, λ = h / mv.','டி பிராய்: எந்தத் துகளுக்கும் λ = h / mv.'],
+[16,'Faster or heavier → smaller λ.','வேகமாக அல்லது கனமாக → λ சிறியது.'],
+[22,'λ = h / (m v) = h / p','λ = h / (m v) = h / p']],
+draw:function(a){
+  var v=a.step<=1?1:a.step===2?(a.t<19?1:2.2):1;var lam=26/v;var pts=[],i,sp=2*PI/lam;a.circ(24,45,4+(a.step>=2?(a.t>=19?0:0):0),C.neg);a.arrow(30,45,50+ (v-1)*10,45,C.grn,1,3);for(i=0;i<=90;i++)pts.push([56+i,45-9*sin(i*sp-a.t*3)]);a.poly(pts,null,C.fld,1.3,false);
+  a.line(56,70,56+lam,70,C.org,1);a.text('λ',56+lam/2,76,C.org,6,'center',true);if(a.step===3||a.step===1)a.tag('λ = h / mv',100,12,C.fld,7);
+}});
+/* T12 electron wavelength */
+R(I(12),{fig:'Section 8.12',dur:28,caps:[
+[0,'An electron is accelerated through a potential V.','எலக்ட்ரான் மின்னழுத்தம் V இல் முடுக்கப்படுகிறது.'],
+[8,'It gains kinetic energy: ½ m v² = e V.','இயக்க ஆற்றல்: ½ m v² = e V.'],
+[16,'Higher V → faster electron → shorter wavelength.','அதிக V → வேகமான எலக்ட்ரான் → குறுகிய அலைநீளம்.'],
+[22,'λ = 12.27 / √V  Å','λ = 12.27 / √V  Å']],
+draw:function(a){
+  a.rect(22,24,3,42,C.neg,null);a.rect(70,24,3,42,C.pos,null);a.text('−',23,20,C.neg,8,'center',true);a.text('+',71,20,C.pos,8,'center',true);var V=a.step<=1?1:(a.t<19?1:2.5);
+  var x=24+((a.t*0.3)%1)*46;a.circ(x,45,2.6,C.neg);a.arrow(x+3,45,x+3+8*V*(x-24)/46*3,45,C.grn,1,2.8);K.cell(a,40,80,'');
+  var lam=24/Math.sqrt(V);var pts=[],i,sp=2*PI/lam;for(i=0;i<=70;i++)pts.push([82+i,45-9*sin(i*sp-a.t*3)]);a.poly(pts,null,C.fld,1.3,false);a.text('V = '+(V*50).toFixed(0)+' V',50,12,C.org,6,'center',true);if(a.step===3)a.tag('λ = 12.27/√V Å',110,87,C.fld,6.2);
+}});
+/* T13 Davisson-Germer */
+R(I(13),{fig:'Figure 8.12 – Section 8.13',dur:38,caps:[
+[0,'Electrons from a gun hit a nickel crystal.','எலக்ட்ரான் துப்பாக்கியிலிருந்து எலக்ட்ரான்கள் நிக்கல் படிகத்தில் மோதும்.'],
+[9,'A detector measures electrons scattered at different angles.','கண்டறிவி வெவ்வேறு கோணங்களில் சிதறிய எலக்ட்ரான்களை அளக்கும்.'],
+[18,'At 54 V and 50° there is a sharp peak: electron diffraction, like X-rays.','54 V, 50° இல் கூர்மையான உச்சம்: எலக்ட்ரான் விளிம்புவிளைவு (X-கதிர் போல).'],
+[28,'This proves electrons are waves: λ matches h/mv.','எலக்ட்ரான்கள் அலைகள் எனக் காட்டுகிறது: λ = h/mv உடன் பொருந்தும்.']],
+draw:function(a){
+  a.rect(8,30,26,10,'#ddd','#888',0.7);a.text('gun',21,45,C.ink,5,'center',true);a.arrow(34,35,72,50,C.neg,1,3);a.rect(66,52,14,10,'#b0b8c2','#7b8895',1);a.text('Ni crystal',73,70,C.ink,5,'center',true);
+  var th=a.step===1?a.lerp(0.2,1.2,a.p(9,17)):a.step>=2?0.87:0.0;if(a.step>=1){a.c.save();a.c.translate(73,52);a.c.rotate(-th);a.rect(30,-4,20,8,'#ddd','#888',0.7);a.c.restore()}
+  ax(a,100,80,52,38,'θ','I');var pts=[],i;for(i=0;i<=40;i++){var t=0.2+i/40*1.0;pts.push([100+i*1.3,80-(8+(a.step>=2?26*Math.exp(-Math.pow((t-0.87)*7,2)):4*sin(t*3)*0+3))])}
+  var n=a.step===0?0:a.step===1?Math.floor(a.p(9,17)*41):41;if(n>1)a.poly(pts.slice(0,n),null,C.fld,1.4,false);if(a.step>=2){a.text('54 V · 50°',134,34,C.org,5.6,'center',true)}
+}});
+/* T14 electron microscope */
+R(I(14),{fig:'Section 8.14',dur:32,caps:[
+[0,'Light microscope: limited by the wavelength of light (~500 nm).','ஒளி நுண்ணோக்கி: ஒளியின் அலைநீளத்தால் (~500 nm) வரம்பு.'],
+[9,'Fast electrons have a far shorter wavelength.','வேக எலக்ட்ரான்களின் அலைநீளம் மிகக் குறைவு.'],
+[17,'Magnetic coils act as lenses to focus the electron beam.','காந்தச் சுருள்கள் லென்சாகச் செயல்பட்டு எலக்ட்ரான் கற்றையைக் குவிக்கும்.'],
+[24,'So electron microscopes show very tiny details, even atoms.','எனவே மிகச் சிறு அமைப்புகளை, அணுக்களையும் காணலாம்.']],
+draw:function(a){
+  a.rect(12,8,6,12,'#ddd','#888',0.7);a.text('e⁻ gun',15,26,C.ink,4.6,'center',true);var x=a.step===0?0:1;var i;
+  if(a.step===0){a.text('light λ ≈ 500 nm',80,50,C.ink,6.4,'center',true);var pts=[];for(i=0;i<=60;i++)pts.push([30+i*2,60-9*sin(i*0.5-a.t*3)]);a.poly(pts,null,C.org,1.2,false)}
+  else{var pts=[];for(i=0;i<=60;i++)pts.push([30+i*2,60-3*sin(i*2.4-a.t*5)]);a.poly(pts,null,C.fld,1.1,false);a.text('electron λ ≈ 0.005 nm',80,76,C.fld,5.6,'center',true);var y;for(y=0;y<3;y++){a.line(15,20,15,26,C.neg,0)}a.line(15,20,15,80,C.neg,0.9,[2,2]);
+    if(a.step>=2){[36,60].forEach(function(yy){a.c.save();a.c.strokeStyle=C.org;a.c.lineWidth=1.6;a.c.beginPath();a.c.ellipse(15,yy,6,3,0,0,PI*2);a.c.stroke();a.c.restore()});a.text('coil',26,36,C.org,4.8,'left',true);a.text('coil',26,60,C.org,4.8,'left',true)}}
+  if(a.step===3)a.tag('electron microscope: atoms visible',100,12,C.fld,5.6);
+}});
+/* T15 X-rays */
+R(I(15),{fig:'Figure 8.15 – Section 8.15',dur:34,caps:[
+[0,'A Coolidge tube: a hot filament emits electrons.','கூலிட்ஜ் குழாய்: சூடான இழை எலக்ட்ரான்களை உமிழும்.'],
+[9,'A high voltage (tens of kV) speeds them towards a metal target.','உயர் மின்னழுத்தம் (பல kV) அவற்றை உலோக இலக்கை நோக்கிப் பாய்ச்சும்.'],
+[18,'The electrons stop suddenly: X-rays are produced.','எலக்ட்ரான்கள் திடீரென நிற்க: X-கதிர்கள் தோன்றும்.'],
+[26,'X-rays pass through soft tissue but not bone: used for X-ray photos.','X-கதிர் மென்திசுவை ஊடுருவும்; எலும்பை அல்ல: X-கதிர் படம்.']],
+draw:function(a){
+  tube(a,10,20,96,40);a.circ(24,40,4,null,C.org,1.2);a.rect(88,30,4,20,'#6a7b8c',null);a.text('target',90,66,C.ink,5,'center',true);a.text('filament',24,66,C.ink,5,'center',true);
+  var i;if(a.step>=1){for(i=0;i<4;i++){var f=(a.t*0.35+i/4)%1;a.circ(28+f*58,40+(i%3-1)*4,1.8,C.neg)}a.text('+ high voltage',90,14,C.pos,5.6,'center',true)}
+  if(a.step>=2){a.arrow(92,40,140,70,C.grn,1.4,3.4);a.arrow(92,40,148,52,C.grn,1,0);a.text('X-ray',134,48,C.grn,6,'center',true)}
+  if(a.step===3){a.rect(128,60,10,24,'#f0e0d0','#a88',0.5);a.rect(132,62,3,20,'#eee',null);a.text('bone',144,76,C.ink,4.8,'left',true)}
+}});
+/* T16 X-ray spectra */
+R(I(16),{fig:'Figure 8.17 – Section 8.16',dur:36,caps:[
+[0,'X-ray intensity vs wavelength: a smooth continuous curve plus sharp peaks.','X-கதிர் செறிவு – அலைநீளம்: மென்மையான தொடர் வளைவு + கூர்மையான உச்சங்கள்.'],
+[9,'Continuous X-rays: electrons slow down in the target. There is a minimum wavelength λ_min.','தொடர் X-கதிர்: எலக்ட்ரான்கள் இலக்கில் வேகம் குறைவு; குறைந்தபட்ச அலைநீளம் λ_min.'],
+[18,'λ_min = 12400 / V  Å (V in volts): higher V → smaller λ_min.','λ_min = 12400 / V Å: அதிக V → சிறிய λ_min.'],
+[27,'Characteristic X-rays: sharp lines unique to the target element (Kα, Kβ).','சிறப்புக் X-கதிர்: இலக்கு தனிமத்துக்கே உரிய கூர்மைக் கோடுகள் (Kα, Kβ).']],
+draw:function(a){
+  ax(a,20,76,126,60,'λ','I');var lmin=a.step===2?(a.t<22?34:22):34;var pts=[],i;for(i=0;i<=80;i++){var l=20+i*1.4;var x=l;var I=l<lmin+20?0:Math.pow((l-lmin-20)/80,0.6)*Math.exp(-(l-lmin-20)/60)*48;pts.push([x,76-I])}
+  if(a.step>=0)a.poly(pts.filter(function(p){return p[1]<76}),null,C.fld,1.5,false);
+  if(a.step>=1){a.line(lmin+20,76,lmin+20,36,C.org,0.7,[2,2]);a.text('λ_min',lmin+20,84,C.org,5.4,'center',true)}
+  if(a.step===3){[[74,'Kβ',56],[84,'Kα',66]].forEach(function(p){a.line(p[0]+20,76,p[0]+20,76-p[2]*0.7-12,C.pos,2);a.text(p[1],p[0]+20,76-p[2]*0.7-16,C.pos,5.6,'center',true)})}
+  if(a.step===2)a.tag('λ_min = 12400 / V',108,20,C.fld,6.4);
+}});
+})();
+
 </script>
