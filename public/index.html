@@ -508,7 +508,28 @@ header.top .wrap{position:relative;overflow:hidden}
 header.top .wrap:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 62 C100 28 200 96 300 62 S500 28 600 62 S760 92 800 54' fill='none' stroke='white' stroke-opacity='.28' stroke-width='2'/%3E%3Cpath d='M0 80 C120 50 220 104 330 78 S520 52 640 80 S760 96 800 74' fill='none' stroke='white' stroke-opacity='.16' stroke-width='2'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 header.top .brandrow{position:relative;z-index:1}
 .hm-toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#2B1A17;color:#fff;border-radius:12px;padding:10px 16px;z-index:9999;max-width:90vw;font-size:.92rem}
-.bsub{margin-top:6px}.qasteps{margin:8px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:q}.qasteps li{counter-increment:q;background:var(--tint);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px 10px 42px;position:relative;transition:opacity .5s,transform .5s}.qasteps li:before{content:counter(q);position:absolute;left:10px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem system-ui;display:flex;align-items:center;justify-content:center}.qasteps li.off{display:none}.qasteps li.on{animation:qaIn .6s both}@keyframes qaIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}@keyframes qazoom{from{transform:scale(1)}to{transform:scale(1.07)}}.lptg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:10px}.lptier{border-radius:14px;padding:12px 14px;border-top:6px solid #2a9d8f;background:#eef8f6}.lptier.t2{border-top-color:#e9a23b;background:#fdf4e3}.lptier.t3{border-top-color:#c0392b;background:#fbeceb}.lptier h4{margin:0 0 2px;font-size:1.02rem}.lptier ol{margin:8px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:8px}.lptier ul{margin:6px 0 0;padding-left:1rem;display:flex;flex-direction:column;gap:6px}</style>
+.bsub{margin-top:6px}.qasteps{margin:8px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:q}.qasteps li{counter-increment:q;background:var(--tint);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px 10px 42px;position:relative;transition:opacity .5s,transform .5s}.qasteps li:before{content:counter(q);position:absolute;left:10px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem system-ui;display:flex;align-items:center;justify-content:center}.qasteps li.off{display:none}.qasteps li.on{animation:qaIn .6s both}@keyframes qaIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}@keyframes qazoom{from{transform:scale(1)}to{transform:scale(1.07)}}.lptg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:10px}.lptier{border-radius:14px;padding:12px 14px;border-top:6px solid #2a9d8f;background:#eef8f6}.lptier.t2{border-top-color:#e9a23b;background:#fdf4e3}.lptier.t3{border-top-color:#c0392b;background:#fbeceb}.lptier h4{margin:0 0 2px;font-size:1.02rem}.lptier ol{margin:8px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:8px}.lptier ul{margin:6px 0 0;padding-left:1rem;display:flex;flex-direction:column;gap:6px}
+.vlpage .optbox{background:#E4F2FB;border:3px solid #7DB9E0;border-radius:22px;box-shadow:0 8px 22px rgba(30,100,160,.20)}
+.vlpage .optfab button{background:#fff;color:#1b4f72;border:2px solid #7DB9E0;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.vlpage .panel{border-radius:20px;border:2px solid #CFE4F2;box-shadow:0 4px 12px rgba(30,100,160,.08)}
+.vlpage .panel h3{font-size:1.1rem}
+.vlpage .optrow{font-size:1.02rem;font-weight:700;color:var(--ink);align-items:center}
+.vlpage .optout{background:#FFF1BF;color:#6a4a00;border-radius:999px;padding:3px 12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vlpage .optsl{margin:12px 0;gap:8px}
+.vlpage .optsl input[type=range]{-webkit-appearance:none;appearance:none;height:12px;border-radius:8px;background:linear-gradient(90deg,#4aa3df,#7ed957);outline:none;margin:6px 0;width:100%}
+.vlpage .optsl input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:5px solid #1f78c1;box-shadow:0 3px 8px rgba(0,0,0,.3);cursor:grab}
+.vlpage .optsl input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:5px solid #1f78c1;box-shadow:0 3px 8px rgba(0,0,0,.3);cursor:grab}
+.vlpage .optbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.vlpage .optbar .btn{border-radius:999px;font-weight:800;min-height:48px;padding:0 22px;font-size:1rem}
+.vlpage .optbar select{min-height:48px;border-radius:999px;padding:0 14px;font-weight:700}
+.vlpage .vlcap{font-size:1.05rem!important;border-left-width:5px!important;border-radius:12px!important}
+.vlpage details.panel>summary{cursor:pointer;font-weight:800;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.vlpage details.panel>summary::-webkit-details-marker{display:none}
+.vlpage details.panel>summary:after{content:"\25BE";color:var(--accent);font-size:1.1rem;transition:transform .2s}
+.vlpage details.panel[open]>summary:after{transform:rotate(180deg)}
+.vlpage details.panel[open]>summary{margin-bottom:10px}
+.vlpage .optbar select{width:auto!important;min-width:84px}
+</style>
 
 <header class="top"><div class="wrap">
   <div class="brandrow">
@@ -7197,7 +7218,7 @@ function status(t){var x=MAP[t.id];if(!x)return 'planned';if(x.eng!=='optics'&&!
 var MARK={built:'●',partial:'◐',planned:'○'};
 /* ---------- UI helpers shared by engines ---------- */
 var G={
-  txt:function(c,s,x,y,col,size,al,bold){c.fillStyle=col||'#EAF2F8';c.font=(bold?'600 ':'')+(size||12)+'px system-ui,-apple-system,Segoe UI,Noto Sans Tamil,sans-serif';c.textAlign=al||'center';c.textBaseline='middle';c.fillText(s,x,y)},
+  txt:function(c,s,x,y,col,size,al,bold){c.fillStyle=col||'#EAF2F8';c.font=(bold?'700 ':'')+Math.max(11.5,(size||12)*1.12)+'px system-ui,-apple-system,Segoe UI,Noto Sans Tamil,sans-serif';c.textAlign=al||'center';c.textBaseline='middle';c.fillText(s,x,y)},
   arrow:function(c,x1,y1,x2,y2,col,w,dash){
     var dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy);if(l<1.5)return;
     c.save();c.strokeStyle=col;c.fillStyle=col;c.lineWidth=w||2.4;c.lineCap='round';if(dash)c.setLineDash(dash);
@@ -7223,7 +7244,7 @@ var G={
     for(k=0;k<=4;k++){
       var fx=x+w*k/4,fy=y+h*k/4;c.strokeStyle='rgba(140,190,220,.12)';c.beginPath();c.moveTo(fx,y);c.lineTo(fx,y+h);c.moveTo(x,fy);c.lineTo(x+w,fy);c.stroke();
       var xv=o.logx?Math.pow(10,x0+(x1-x0)*k/4):o.xmin+(o.xmax-o.xmin)*k/4,yv=o.logy?Math.pow(10,y1-(y1-y0)*k/4):o.ymax-(o.ymax-o.ymin)*k/4;
-      G.txt(c,xf(xv),fx,y+h+9,'#9fb0bd',9.5);G.txt(c,yf(yv),x-3,fy,'#9fb0bd',9.5,'right');
+      G.txt(c,xf(xv),fx,y+h+9,'#9fb0bd',9.5);var ys=String(yf(yv));if(ys.length>8)ys=G.num(yv,2);G.txt(c,ys,x-3,fy,'#9fb0bd',9.5,'right');
     }
     if(o.zeroY&&o.ymin<0&&o.ymax>0){c.strokeStyle='rgba(255,255,255,.4)';c.beginPath();c.moveTo(x,py(0));c.lineTo(x+w,py(0));c.stroke()}
     (o.series||[]).forEach(function(s){
@@ -7313,10 +7334,43 @@ function plannedPage(t){
   w.append(p,specBox(t));return w;
 }
 /* ---------- topic page ---------- */
+
+var VLN={white:'#fff',black:'#000',red:'#f00',yellow:'#ff0',orange:'#ffa500',cyan:'#0ff',lime:'#0f0',gray:'#808080',grey:'#808080',blue:'#00f',green:'#008000',magenta:'#f0f',pink:'#ffc0cb'},VLC={};
+function vlMap(v){
+  if(typeof v!=='string')return v;
+  var k=VLC[v];if(k!==undefined)return k;
+  var s=v.trim().toLowerCase(),r,g,b,a=1,m;
+  if(VLN.hasOwnProperty(s))s=VLN[s];
+  if((m=/^#([0-9a-f]{3,8})$/.exec(s))){var h=m[1];if(h.length<5)h=h.split('').map(function(x){return x+x}).join('');r=parseInt(h.substr(0,2),16);g=parseInt(h.substr(2,2),16);b=parseInt(h.substr(4,2),16);if(h.length===8)a=parseInt(h.substr(6,2),16)/255}
+  else if((m=/^rgba?\(([^)]+)\)$/.exec(s))){var p=m[1].split(/[ ,\/]+/);r=+p[0];g=+p[1];b=+p[2];if(p.length>3)a=+p[3]}
+  else return VLC[v]=v;
+  if(isNaN(r+g+b+a))return VLC[v]=v;
+  r/=255;g/=255;b/=255;
+  var mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn,hh=0,sat=0;
+  if(d>0){sat=d/(1-Math.abs(2*l-1));if(mx===r)hh=((g-b)/d)%6;else if(mx===g)hh=(b-r)/d+2;else hh=(r-g)/d+4;hh*=60;if(hh<0)hh+=360}
+  var l2;
+  if(sat>0.45&&l>0.25&&l<0.8){l2=Math.min(0.52,Math.max(0.36,l-0.08));if(hh>35&&hh<75)l2=Math.min(l2,0.37)}
+  else l2=1-l;
+  return VLC[v]='hsla('+Math.round(hh)+','+Math.round(Math.min(1,sat*1.05)*100)+'%,'+Math.round(l2*100)+'%,'+a+')';
+}
+function vlTheme(c){
+  if(c._vlt)return;c._vlt=1;
+  var P=CanvasRenderingContext2D.prototype,raw={};
+  ['fillStyle','strokeStyle','shadowColor'].forEach(function(k){
+    var d=Object.getOwnPropertyDescriptor(P,k);raw[k]=d;
+    Object.defineProperty(c,k,{configurable:true,get:function(){return d.get.call(c)},set:function(v){d.set.call(c,c._noMap?v:vlMap(v))}});
+  });
+  var lg=P.createLinearGradient,rg=P.createRadialGradient,ac=CanvasGradient.prototype.addColorStop;
+  function wrap(g){g.addColorStop=function(p,col){return ac.call(g,p,c._noMap?col:vlMap(col))};return g}
+  c.createLinearGradient=function(){return wrap(lg.apply(c,arguments))};
+  c.createRadialGradient=function(){return wrap(rg.apply(c,arguments))};
+  c._rawFill=function(v){raw.fillStyle.set.call(c,v)};
+}
+function vlShort(s){s=String(s||'');var out='',parts=s.split(/(?<=[.!?\u0964])\s+/),i;for(i=0;i!==parts.length;i++){if((out+' '+parts[i]).length>190&&out)break;out=(out?out+' ':'')+parts[i];if(out.length>=70)break}return out.length>200?out.slice(0,197)+'\u2026':out}
 function buildPage(t,mp,keepS){
   var def=ENG[mp.eng](mp.p,{L:L,G:G});
   var S=keepS||def.init();S._run=false;
-  var root=el('div','vlpage'),cv,c,box,W=300,Hh=300,dpr=Math.min(2,window.devicePixelRatio||1),raf=0,last=0,ctls=[],readEl,expEl,pracEl,teachEl,stepI=0,qi=0,qs=[];
+  var root=el('div','vlpage'),cv,c,box,W=300,Hh=300,K=1,dpr=Math.min(2,window.devicePixelRatio||1),raf=0,last=0,ctls=[],readEl,expEl,pracEl,teachEl,stepI=0,qi=0,qs=[];
   var head=el('div','panel');head.append(el('h3','',t.n+'. '+t.t),el('p','optnote',L('Unit '+t.u+' – '+UN[t.u-1][1]+'  ·  '+t.src.split(';')[0],'அலகு '+t.u+' – '+UN[t.u-1][2]+'  ·  '+t.src.split(';')[0])));
   var goal=def.goal?el('p','',L(def.goal[0],def.goal[1])):null;if(goal)head.append(goal);
   box=el('div','optbox');cv=el('canvas','optcv');cv.tabIndex=0;cv.setAttribute('role','img');cv.setAttribute('aria-label',t.t);c=cv.getContext('2d');box.append(cv);
@@ -7352,8 +7406,8 @@ function buildPage(t,mp,keepS){
   var cp=el('div','panel');cp.append(el('h3','',L('Controls','கட்டுப்பாடுகள்')));
   (def.controls||[]).forEach(function(k){cp.append(mkControl(k))});
   /* readouts */
-  var rp=el('div','panel');rp.append(el('h3','',L('Live measurements and equations','நேரடி அளவீடுகளும் சமன்பாடுகளும்')));readEl=el('table','optt');rp.append(readEl);
-  var ep=el('div','panel');ep.append(el('h3','',L('What is happening','என்ன நடக்கிறது')));expEl=el('p','');ep.append(expEl);
+  var rp=el('details','panel');rp.append(el('summary','',L('Live measurements and equations','நேரடி அளவீடுகளும் சமன்பாடுகளும்')));readEl=el('table','optt');rp.append(readEl);
+  var ep=el('details','panel');ep.append(el('summary','',L('What is happening (full explanation)','என்ன நடக்கிறது (முழு விளக்கம்)')));expEl=el('p','');ep.append(expEl);
   /* practice */
   pracEl=el('div','panel');qs=(def.practice?def.practice(S):[]);
   /* guided teaching */
@@ -7385,19 +7439,19 @@ function buildPage(t,mp,keepS){
     readEl.replaceChildren();
     (def.read(S,L)||[]).forEach(function(r){var tr=el('tr');tr.append(el('th',null,L(r[0],r[1])),el('td',null,r[2]));readEl.append(tr)});
     expEl.textContent=def.explain(S,L);
-    capEl.textContent=(S._run&&!def.anim&&sw.ks.length?L('Now varying: ','இப்போது மாற்றப்படுவது: ')+L(sw.ks[sw.i].en,sw.ks[sw.i].ta)+'. ':'')+expEl.textContent;
+    capEl.textContent=(S._run&&!def.anim&&sw.ks.length?L('Now varying: ','இப்போது மாற்றப்படுவது: ')+L(sw.ks[sw.i].en,sw.ks[sw.i].ta)+'. ':'')+vlShort(expEl.textContent);
     cv.setAttribute('aria-label',t.t+'. '+expEl.textContent.slice(0,120));
   }
   function resize(){
     W=Math.max(260,Math.floor(box.getBoundingClientRect().width||300));
-    var full=root.classList.contains('opt-full');
+    var full=root.classList.contains('opt-full');K=full?(W>=1000?1.5:(W>=800?1.25:1)):1;
     Hh=full?Math.max(300,Math.floor(window.innerHeight*0.62)):Math.max(270,Math.min(480,Math.round(W*(W<520?0.9:0.56))));
     if(def.aspect)Hh=Math.round(Math.max(270,Math.min(520,W*def.aspect)));
     cv.width=Math.round(W*dpr);cv.height=Math.round(Hh*dpr);cv.style.height=Hh+'px';
   }
   function paint(){
-    c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle='#0c1b26';c.fillRect(0,0,W,Hh);
-    try{def.draw(c,W,Hh,S,G,L)}catch(e){G.txt(c,L('Drawing error: ','வரைதல் பிழை: ')+e.message,W/2,Hh/2,'#ff9b9b',12)}
+    c.setTransform(dpr,0,0,dpr,0,0);vlTheme(c);var bg0=CanvasRenderingContext2D.prototype.createLinearGradient.call(c,0,0,0,Hh);CanvasGradient.prototype.addColorStop.call(bg0,0,'#EEF8FE');CanvasGradient.prototype.addColorStop.call(bg0,1,'#D6ECF9');c._rawFill(bg0);c.fillRect(0,0,W,Hh);
+    c.save();c.scale(K,K);try{def.draw(c,W/K,Hh/K,S,G,L)}catch(e){G.txt(c,L('Drawing error: ','வரைதல் பிழை: ')+e.message,W/K/2,Hh/K/2,'#ff9b9b',12)}c.restore();
   }
   function kick(){if(!raf)raf=requestAnimationFrame(tick)}
   function tick(ts){
@@ -7413,10 +7467,10 @@ function buildPage(t,mp,keepS){
   /* pointer interaction */
   var drag=false;
   if(def.drag){
-    function pos(e){var r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
-    cv.addEventListener('pointerdown',function(e){var p=pos(e);if(def.drag(S,p[0],p[1],'down',W,Hh)){stopRun();drag=true;try{cv.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault();sync();paint()}});
-    cv.addEventListener('pointermove',function(e){if(!drag)return;var p=pos(e);def.drag(S,p[0],p[1],'move',W,Hh);sync();paint()});
-    function up(e){if(drag){drag=false;def.drag(S,0,0,'up',W,Hh);try{cv.releasePointerCapture(e.pointerId)}catch(x){}}}
+    function pos(e){var r=cv.getBoundingClientRect();return [(e.clientX-r.left)/K,(e.clientY-r.top)/K]}
+    cv.addEventListener('pointerdown',function(e){var p=pos(e);if(def.drag(S,p[0],p[1],'down',W/K,Hh/K)){stopRun();drag=true;try{cv.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault();sync();paint()}});
+    cv.addEventListener('pointermove',function(e){if(!drag)return;var p=pos(e);def.drag(S,p[0],p[1],'move',W/K,Hh/K);sync();paint()});
+    function up(e){if(drag){drag=false;def.drag(S,0,0,'up',W/K,Hh/K);try{cv.releasePointerCapture(e.pointerId)}catch(x){}}}
     cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
     cv.style.cursor='grab';
   }
@@ -9488,12 +9542,24 @@ M.law=function(){return H.mk({goal:['Faraday’s law: the induced emf equals the
   qs:[Q('The flux through a 100-turn coil changes by 0.02 Wb in 0.1 s. The emf is…','100 சுற்றுச் சுருளில் பாயம் 0.1 வி-ல் 0.02 Wb மாறுகிறது. emf…',['20 V','2 V','0.2 V'],0,'N ΔΦ/Δt = 100 × 0.2.','100 × 0.2.')]})};
 /* ---- T05 Lenz ---- */
 M.lenz=function(){return H.mk({goal:['The induced current always opposes the change that causes it: it repels an approaching pole and attracts a receding one.','தூண்டு மின்னோட்டம் தன்னைத் தூண்டிய மாற்றத்தை எப்போதும் எதிர்க்கும்: நெருங்கும் முனையை விலக்கும், விலகும் முனையைக் கவரும்.'],
-  init:function(){return {pole:'N',mv:'in',x:-0.15,ph:0}},ctl:[H.sel('pole','Pole nearest the ring','வளையத்திற்கு அருகிலுள்ள முனை',[['N','North','வடக்கு'],['S','South','தெற்கு']]),H.sel('mv','Motion','இயக்கம்',[['in','Towards the ring','வளையத்தை நோக்கி'],['out','Away from the ring','வளையத்தை விட்டு விலகி']]),s('x','Distance from the ring (m)','வளையத்திலிருந்து தொலைவு (மீ)',0.03,0.3,0.005,'m')],
+  init:function(){return {pole:'N',mv:'in',x:0.12,ph:0}},ctl:[H.sel('pole','Pole nearest the ring','வளையத்திற்கு அருகிலுள்ள முனை',[['N','North','வடக்கு'],['S','South','தெற்கு']]),H.sel('mv','Motion','இயக்கம்',[['in','Towards the ring','வளையத்தை நோக்கி'],['out','Away from the ring','வளையத்தை விட்டு விலகி']]),s('x','Distance from the ring (m)','வளையத்திலிருந்து தொலைவு (மீ)',0.03,0.3,0.005,'m')],
   anim:function(S,dt){S.ph+=dt*2;return true},reset:function(S){S.ph=0},
   calc:function(S){var inc=S.mv==='in',nP=S.pole==='N',dPhi=(inc?1:-1),/* flux in direction of magnet axis towards ring */ccw=(nP===inc);/* induced current sense viewed from the magnet side */return {inc:inc,nP:nP,cw:!ccw,face:inc?(nP?'N':'S'):(nP?'S':'N'),mag:Math.abs(dphi(20,0.05,S.x))}},
-  draw:function(c,w,h,S,m){var cx=w*0.55,cy=h*0.28;c.strokeStyle='#ffa94d';c.lineWidth=5;c.beginPath();c.ellipse(cx,cy,12,50,0,0,7);c.stroke();var mx=cx-S.x*w*1.2-40,dir=S.mv==='in'?1:-1;var pole=S.pole;c.save();c.translate(mx,cy);c.fillStyle=pole==='N'?'#4a86e8':'#e45b5b';c.fillRect(-40,-13,40,26);c.fillStyle=pole==='N'?'#e45b5b':'#4a86e8';c.fillRect(-80,-13,40,26);c.restore();G.txt(c,pole==='N'?'S':'N',mx-60,cy,'#fff',12,'center',true);G.txt(c,pole,mx-20,cy,'#fff',12,'center',true);
-    G.arrow(c,mx-90,cy-30,mx-90+dir*40,cy-30,'#63e6be',3);G.txt(c,'motion',mx-90,cy-42,'#63e6be',10.5,'left');var ccwFromMagnet=!m.cw;var a=S.ph*(ccwFromMagnet?-1:1);var yy=cy+50*Math.sin(a),xx=cx+12*Math.cos(a);c.fillStyle='#FFD43B';c.beginPath();c.arc(xx,yy,5,0,7);c.fill();G.txt(c,'induced current',cx+20,cy-62,'#FFD43B',10.5,'left',true);
-    var faceN=m.face==='N';G.txt(c,'ring face towards the magnet becomes a '+(faceN?'NORTH':'SOUTH')+' pole',w/2,h*0.58,'#FFD43B',12.5,'center',true);G.txt(c,faceN===(pole==='N')?'like poles face: REPULSION (opposes approach)':'unlike poles face: ATTRACTION (opposes withdrawal)',w/2,h*0.66,'#63e6be',12.5,'center',true);G.txt(c,'Viewed from the magnet the induced current is '+(m.cw?'clockwise':'anticlockwise'),w/2,h*0.74,'#cbd5df',11.5)},
+  draw:function(c,w,h,S,m){
+    var cx=w*0.62,cy=h*0.42,ry=Math.max(30,Math.min(h*0.2,60)),rx=ry*0.3,th=ry*0.62,len=Math.min(w*0.36,150),right=cx-rx-14-S.x*w*0.9,mid=right-len/2,dir=S.mv==='in'?1:-1,pole=S.pole,faceN=m.face==='N',k;
+    c.lineCap='round';c.strokeStyle='#ffb347';c.lineWidth=11;c.globalAlpha=0.35;c.beginPath();c.ellipse(cx,cy,rx,ry,0,0,7);c.stroke();c.globalAlpha=1;
+    c.strokeStyle='#ff9f2e';c.lineWidth=6;c.beginPath();c.ellipse(cx,cy,rx,ry,0,0,7);c.stroke();
+    var ccw=!m.cw,a0=S.ph*(ccw?-1:1);
+    for(k=0;k!==10;k++){var a=a0+k*Math.PI/5;c.fillStyle='#FFD43B';c.beginPath();c.arc(cx+rx*Math.cos(a),cy+ry*Math.sin(a),k===0?6.5:4.2,0,7);c.fill()}
+    H.magnet(c,mid,cy,len,th,pole==='N'?0:Math.PI);
+    G.arrow(c,mid-dir*len*0.32,cy-th/2-20,mid+dir*len*0.32,cy-th/2-20,'#63e6be',4.5);
+    G.txt(c,S.mv==='in'?'magnet moves towards the ring':'magnet moves away from the ring',mid,cy-th/2-40,'#63e6be',12.5,'center',true);
+    H.dot(c,cx,cy-ry-26,faceN?1:-1,12);G.txt(c,'ring face towards magnet',cx,cy-ry-50,'#cbd5df',11.5,'center');
+    var ty=Math.max(cy+ry+40,h*0.64);
+    G.txt(c,'The ring face becomes a '+(faceN?'NORTH':'SOUTH')+' pole',w/2,ty,'#FFD43B',15,'center',true);
+    G.txt(c,faceN===(pole==='N')?'Like poles face: REPULSION (opposes approach)':'Unlike poles face: ATTRACTION (opposes withdrawal)',w/2,ty+27,'#63e6be',13.5,'center',true);
+    G.txt(c,'Seen from the magnet, the current is '+(m.cw?'clockwise':'anticlockwise'),w/2,ty+52,'#cbd5df',12.5);
+  },
   rows:function(S,m,L){return [['Flux through the ring','வளையத்தின் பாயம்',m.inc?L('increasing','அதிகரிக்கிறது'):L('decreasing','குறைகிறது')],['Induced field','தூண்டு புலம்',m.inc?L('opposes the magnet’s field','காந்தப் புலத்தை எதிர்க்கும்'):L('adds to the magnet’s field','காந்தப் புலத்துடன் சேரும்')],['Near face of the ring acts as','வளையத்தின் அருகு முகம்',m.face==='N'?L('North','வடக்கு'):L('South','தெற்கு')],['Current seen from the magnet','காந்தத்திலிருந்து பார்க்க மின்னோட்டம்',m.cw?L('clockwise','கடிகாரம்'):L('anticlockwise','எதிர் கடிகாரம்')],['Energy','ஆற்றல்',L('work done against this force becomes electrical energy: Lenz’s law is energy conservation','இவ்விசைக்கு எதிரான வேலை மின் ஆற்றலாகும்: லென்ஸ் விதி ஆற்றல் காப்பு')],['Strength of the effect (relative)','விளைவு வலிமை',num(m.mag*1e6,3)]]},
   exp:['Lenz’s law gives the direction of the induced emf: it opposes the change in flux that produces it. An approaching north pole increases the flux, so the ring develops a north face towards it and repels it; a receding north pole decreases the flux, so the ring develops a south face and attracts it. If the effect aided the change, energy would be created from nothing.','லென்ஸ் விதி தூண்டு emf-இன் திசையைத் தரும்: அதைத் தூண்டும் பாய மாற்றத்தை அது எதிர்க்கும். நெருங்கும் வடமுனை பாயத்தை அதிகரிப்பதால் வளையம் அதை நோக்கி வட முகம் பெற்று விலக்கும்; விலகும் வடமுனை பாயத்தைக் குறைப்பதால் வளையம் தென் முகம் பெற்று கவரும். விளைவு மாற்றத்திற்குத் துணைநின்றால் ஆற்றல் வெறுமையிலிருந்து உருவாகும்.'],
   qs:[Q('A north pole is moved towards a ring. The near face of the ring becomes…','வடமுனை வளையத்தை நோக்கி நகர்கிறது. வளையத்தின் அருகு முகம்…',['a north pole','a south pole','neutral'],0,'It must repel the approaching pole.','நெருங்கும் முனையை விலக்க வேண்டும்.')]})};
@@ -16990,5 +17056,63 @@ ready.then(renderSaved);
   function later(){clearTimeout(timer);timer=setTimeout(run,120)}
   function start(){run();new MutationObserver(later).observe(document.body||document.documentElement,{childList:true,subtree:true,characterData:true})}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+<script>
+/* PhET-style drawing helpers for Visual Learning (override the plain ones) */
+(function(){
+  if(!window.VL||!VL.H||!VL.G)return;
+  var H=VL.H,G=VL.G;
+  function nm(c,f){var o=c._noMap;c._noMap=1;try{f()}finally{c._noMap=o}}
+  H.dot=function(c,x,y,q,r,lab){
+    r=(r||11)*1.15;
+    nm(c,function(){
+      var g=c.createRadialGradient(x-r*0.35,y-r*0.4,r*0.15,x,y,r);
+      var k=q>0?['#ffb3b3','#ff3b3b','#c40000']:q<0?['#b3d4ff','#2e7bff','#0044c4']:['#f1f4f6','#b9c2c9','#8a959d'];
+      g.addColorStop(0,k[0]);g.addColorStop(0.55,k[1]);g.addColorStop(1,k[2]);
+      c.fillStyle=g;c.beginPath();c.arc(x,y,r,0,7);c.fill();
+      c.lineWidth=Math.max(1.5,r*0.1);c.strokeStyle='#243447';c.stroke();
+      if(q!==0){c.strokeStyle='#fff';c.lineWidth=Math.max(2.4,r*0.22);c.lineCap='round';var a=r*0.5;c.beginPath();c.moveTo(x-a,y);c.lineTo(x+a,y);if(q>0){c.moveTo(x,y-a);c.lineTo(x,y+a)}c.stroke()}
+    });
+    if(lab)G.txt(c,lab,x,y-r-9,'#dfe8ee',11.5);
+  };
+  H.magnet=function(c,x,y,len,th,a){
+    c.save();c.translate(x,y);c.rotate(a||0);
+    nm(c,function(){
+      function half(x0,w,c1,c2){var g=c.createLinearGradient(0,-th/2,0,th/2);g.addColorStop(0,c1);g.addColorStop(0.5,c2);g.addColorStop(1,c1);c.fillStyle=g;c.fillRect(x0,-th/2,w,th)}
+      half(0,len/2,'#ff8a8a','#e03131');half(-len/2,len/2,'#8ab9ff','#1c6ee8');
+      c.strokeStyle='#243447';c.lineWidth=2;c.strokeRect(-len/2,-th/2,len,th);
+      c.fillStyle='#fff';c.font='800 '+Math.round(Math.max(13,th*0.62))+'px system-ui,sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('N',len/4,1);c.fillText('S',-len/4,1);
+    });
+    c.restore();
+  };
+  H.res=function(c,x,y,w,lab,col){
+    col=col||'#ffa94d';c.save();c.strokeStyle=col;c.lineWidth=3.2;c.lineJoin='round';c.lineCap='round';c.beginPath();c.moveTo(x,y);
+    var n=6,i,s=w/(n+1);c.lineTo(x+s*0.5,y);for(i=0;i!==n;i++)c.lineTo(x+s*(i+1),y+(i%2?9:-9));c.lineTo(x+w-s*0.5,y);c.lineTo(x+w,y);c.stroke();c.restore();
+    if(lab)G.txt(c,lab,x+w/2,y-19,col,12.5,'center',true);
+  };
+  H.bat=function(c,x,y,lab,vert){
+    c.save();c.strokeStyle='#FFD43B';c.lineWidth=3.6;c.lineCap='round';c.beginPath();
+    if(vert){c.moveTo(x-16,y-6);c.lineTo(x+16,y-6);c.moveTo(x-9,y+6);c.lineTo(x+9,y+6)}else{c.moveTo(x-6,y-16);c.lineTo(x-6,y+16);c.moveTo(x+6,y-9);c.lineTo(x+6,y+9)}
+    c.stroke();c.restore();if(lab)G.txt(c,lab,x,y+(vert?-24:34),'#FFD43B',12.5,'center',true);
+  };
+  H.lamp=function(c,x,y,r,on,lab){
+    on=Math.max(0,Math.min(1,on));r=r*1.15;
+    nm(c,function(){
+      if(on>0.02){var g=c.createRadialGradient(x,y,r*0.3,x,y,r*2.4);g.addColorStop(0,'rgba(255,214,64,'+(0.8*on)+')');g.addColorStop(1,'rgba(255,214,64,0)');c.fillStyle=g;c.beginPath();c.arc(x,y,r*2.4,0,7);c.fill()}
+      var f=Math.round(236+19*on)+','+Math.round(238-12*on)+','+Math.round(242-140*on);
+      c.fillStyle='rgb('+f+')';c.beginPath();c.arc(x,y,r,0,7);c.fill();c.strokeStyle='#243447';c.lineWidth=2.6;c.stroke();
+      c.strokeStyle=on>0.3?'#d97706':'#6b7680';c.lineWidth=2.4;c.lineCap='round';c.beginPath();c.moveTo(x-r*0.55,y+r*0.55);c.lineTo(x-r*0.25,y-r*0.1);c.lineTo(x,y+r*0.2);c.lineTo(x+r*0.25,y-r*0.1);c.lineTo(x+r*0.55,y+r*0.55);c.stroke();
+    });
+    if(lab)G.txt(c,lab,x,y+r+15,'#FFD43B',12.5,'center',true);
+  };
+  H.meter=function(c,x,y,lab,col){
+    col=col||'#63e6be';
+    nm(c,function(){c.fillStyle='#fff';c.beginPath();c.arc(x,y,17,0,7);c.fill()});
+    c.save();c.strokeStyle=col;c.lineWidth=3.4;c.beginPath();c.arc(x,y,17,0,7);c.stroke();c.restore();
+    G.txt(c,lab,x,y+1,col,14,'center',true);
+  };
+  var ar0=G.arrow;
+  G.arrow=function(c,x1,y1,x2,y2,col,w,dash){return ar0(c,x1,y1,x2,y2,col,w||3.2,dash)};
 })();
 </script>
