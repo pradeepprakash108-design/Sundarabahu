@@ -17565,3 +17565,757 @@ window.MX={frag:frag,wrap:wrapRuns,process:process,cls:cls};
 if(document.body)start();else document.addEventListener('DOMContentLoaded',start);
 })();
 </script>
+<script id="taj">(function(){
+if(window.TA)return;
+var TA=window.TA={S:{},reg:function(id,o){TA.S[id]=o},id:function(u,n){return 'V'+(u<=5?1:2)+'-U'+(u<10?'0':'')+u+'-T'+(n<10?'0':'')+n}};
+var COL={pos:'#e5484d',neg:'#2f7fd8',ink:'#24323f',acc:'#d9941a',grn:'#2e9d5b',grey:'#8a97a3',pale:'#e9f1f7',wire:'#4a5a68',fld:'#8e44ad',org:'#ef7d22',bg:'#f6fafd',soft:'#cfe3f2',gold:'#f2b705'};
+TA.COL=COL;
+function clamp(x){return x<0?0:x>1?1:x}
+function ease(x){x=clamp(x);return x*x*(3-2*x)}
+function lang(){return (window.VL&&VL.lang)||'en'}
+var FONT='"Noto Sans Tamil","Nirmala UI","Latha",system-ui,-apple-system,"Segoe UI",sans-serif';
+function mkA(c){
+  var a={c:c,COL:COL,t:0,step:0,starts:[0],dur:1,cache:{}};
+  a.ease=ease;a.clamp=clamp;
+  a.T=function(en,ta){return lang()==='ta'&&ta?ta:en};
+  a.p=function(t0,t1){return ease((a.t-t0)/(t1-t0))};
+  a.lin=function(t0,t1){return clamp((a.t-t0)/(t1-t0))};
+  a.s=function(i){var s=a.starts[i],e=i+1<a.starts.length?a.starts[i+1]:a.dur;return ease((a.t-s)/(e-s))};
+  a.r=function(i){var s=a.starts[i],e=i+1<a.starts.length?a.starts[i+1]:a.dur;return clamp((a.t-s)/(e-s))};
+  a.lerp=function(x,y,k){return x+(y-x)*k};
+  a.al=function(v){c.globalAlpha=clamp(v)};
+  a.line=function(x1,y1,x2,y2,col,lw,dash){c.save();c.strokeStyle=col||COL.ink;c.lineWidth=lw||0.7;c.lineCap='round';if(dash)c.setLineDash(dash);c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();c.restore()};
+  a.circ=function(x,y,r,fill,stroke,lw){c.beginPath();c.arc(x,y,Math.max(0.01,r),0,6.2832);if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=lw||0.7;c.stroke()}};
+  a.rect=function(x,y,w,h,fill,stroke,lw,r){c.beginPath();if(r&&c.roundRect)c.roundRect(x,y,w,h,r);else c.rect(x,y,w,h);if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=lw||0.7;c.stroke()}};
+  a.poly=function(pts,fill,stroke,lw,close){c.beginPath();pts.forEach(function(p,i){i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});if(close!==false)c.closePath();if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=lw||0.7;c.lineJoin='round';c.stroke()}};
+  a.text=function(s,x,y,col,size,al,bold){c.save();c.fillStyle=col||COL.ink;c.font=(bold?'700 ':'600 ')+(size||5)+'px '+FONT;c.textAlign=al||'center';c.textBaseline='middle';c.fillText(s,x,y);c.restore()};
+  a.tag=function(s,x,y,col,size,bg){size=size||6.5;c.save();c.font='700 '+size+'px '+FONT;var w=c.measureText(s).width+4;c.restore();a.rect(x-w/2,y-size*0.8,w,size*1.6,bg||'rgba(255,255,255,0.92)',col||COL.ink,0.4,2);a.text(s,x,y,col,size,'center',true)};
+  a.lbl=function(en,ta,x,y,col,size,al,bold){a.text(a.T(en,ta),x,y,col,size,al,bold)};
+  a.arrow=function(x1,y1,x2,y2,col,lw,hd){var dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy);if(L<0.3)return;lw=lw||1;hd=hd||Math.min(3.4,L*0.45);var ux=dx/L,uy=dy/L;c.save();c.strokeStyle=col||COL.ink;c.fillStyle=col||COL.ink;c.lineWidth=lw;c.lineCap='round';c.beginPath();c.moveTo(x1,y1);c.lineTo(x2-ux*hd*0.7,y2-uy*hd*0.7);c.stroke();c.beginPath();c.moveTo(x2,y2);c.lineTo(x2-ux*hd-uy*hd*0.5,y2-uy*hd+ux*hd*0.5);c.lineTo(x2-ux*hd+uy*hd*0.5,y2-uy*hd-ux*hd*0.5);c.closePath();c.fill();c.restore()};
+  a.charge=function(x,y,q,r,lab){r=r||4;var col=q>0?COL.pos:q<0?COL.neg:COL.grey;a.circ(x,y,r,col,'#fff',0.5);if(q!==0){c.save();c.strokeStyle='#fff';c.lineWidth=r*0.22;c.lineCap='round';c.beginPath();c.moveTo(x-r*0.5,y);c.lineTo(x+r*0.5,y);if(q>0){c.moveTo(x,y-r*0.5);c.lineTo(x,y+r*0.5)}c.stroke();c.restore()}if(lab)a.text(lab,x,y-r-3.2,col,4.6,'center',true)};
+  a.e=function(x,y,r){r=r||1.5;a.circ(x,y,r,COL.neg,'#fff',0.3);a.line(x-r*0.55,y,x+r*0.55,y,'#fff',r*0.3)};
+  a.p1=function(x,y,r){r=r||1.5;a.circ(x,y,r,COL.pos,'#fff',0.3);a.line(x-r*0.55,y,x+r*0.55,y,'#fff',r*0.3);a.line(x,y-r*0.55,x,y+r*0.55,'#fff',r*0.3)};
+  a.at=function(pts,f){var n=pts.length-1,L=[],tot=0,i;for(i=0;i<n;i++){var d=Math.hypot(pts[i+1][0]-pts[i][0],pts[i+1][1]-pts[i][1]);L.push(d);tot+=d}var s=((f%1)+1)%1*tot;for(i=0;i<n;i++){if(s<=L[i]||i===n-1){var k=L[i]?Math.min(1,s/L[i]):0;return [pts[i][0]+(pts[i+1][0]-pts[i][0])*k,pts[i][1]+(pts[i+1][1]-pts[i][1])*k,pts[i+1][0]-pts[i][0],pts[i+1][1]-pts[i][1]]}s-=L[i]}return pts[n]};
+  a.flow=function(pts,n,spd,col,r,neg){for(var i=0;i<n;i++){var f=i/n+a.t*spd,p=a.at(pts,f);a.circ(p[0],p[1],r||1.1,col||COL.neg)}};
+  a.wire=function(pts,col,lw){c.save();c.strokeStyle=col||COL.wire;c.lineWidth=lw||0.9;c.lineJoin='round';c.beginPath();pts.forEach(function(p,i){i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.stroke();c.restore()};
+  a.field=function(ch,x,y){var ex=0,ey=0;ch.forEach(function(q){var dx=x-q.x,dy=y-q.y,r2=dx*dx+dy*dy+0.01,r=Math.sqrt(r2),k=q.q/(r2*r);ex+=k*dx;ey+=k*dy});return [ex,ey]};
+  a.trace=function(ch,x,y,dir,ds){var key=ch.map(function(q){return q.x+','+q.y+','+q.q}).join(';')+'|'+x+','+y+','+dir;if(a.cache[key])return a.cache[key];
+    var pts=[[x,y]],i;ds=ds||0.9;for(i=0;i<420;i++){var f=a.field(ch,x,y),m=Math.hypot(f[0],f[1]);if(m<1e-9)break;var ux=dir*f[0]/m,uy=dir*f[1]/m;var mx=x+ux*ds/2,my=y+uy*ds/2,g=a.field(ch,mx,my),mm=Math.hypot(g[0],g[1]);if(mm<1e-9)break;x+=dir*g[0]/mm*ds;y+=dir*g[1]/mm*ds;pts.push([x,y]);if(x<-2||x>162||y<-2||y>92)break;if(ch.some(function(q){return Math.hypot(x-q.x,y-q.y)<3.2}))break}
+    return a.cache[key]=pts};
+  a.lines=function(ch,starts,f,col,lw){starts.forEach(function(s){var pts=a.trace(ch,s[0],s[1],s[2]);var n=Math.max(1,Math.floor((pts.length-1)*clamp(f)));c.save();c.strokeStyle=col||COL.fld;c.lineWidth=lw||0.6;c.beginPath();c.moveTo(pts[0][0],pts[0][1]);for(var i=1;i<=n;i++)c.lineTo(pts[i][0],pts[i][1]);c.stroke();var m=Math.floor(n/2);if(m>2&&f>0.4){var p=pts[m],q=pts[m+1]||p,d=Math.atan2(q[1]-p[1],q[0]-p[0])+(s[2]<0?3.1416:0);c.translate(p[0],p[1]);c.rotate(d);c.fillStyle=col||COL.fld;c.beginPath();c.moveTo(1.3,0);c.lineTo(-1.1,0.9);c.lineTo(-1.1,-0.9);c.fill()}c.restore()})};
+  a.ring=function(x,y,r,n,dir,r0){var o=[];for(var i=0;i<n;i++){var th=6.2832*i/n+(r0||0);o.push([x+r*Math.cos(th),y+r*Math.sin(th),dir])}return o};
+  a.bat=function(x,y,h){a.line(x,y-h*0.5,x,y+h*0.5,COL.gold,1.1);a.line(x+2.2,y-h*0.28,x+2.2,y+h*0.28,COL.gold,1.1)};
+  a.plates=function(x,y,w,gap,col1,col2){a.rect(x,y,w,1.4,col1||COL.pos,null);a.rect(x,y+gap,w,1.4,col2||COL.neg,null)};
+  a.vec=function(x1,y1,x2,y2,col,lab,lx,ly,lw){a.arrow(x1,y1,x2,y2,col,lw||1);if(lab)a.text(lab,x2+(lx||0),y2+(ly||-3.5),col,4.8,'center',true)};
+  a.cap=function(i){return a.step===i};
+  return a;
+}
+/* ---------- player ---------- */
+var css=document.createElement('style');css.id='tacss';
+css.textContent='#taPanel{margin:10px 0 14px;padding:12px 12px 10px;border-radius:20px;border:2px solid #CFE4F2;background:#fff;box-shadow:0 4px 14px rgba(30,100,160,.10)}#taPanel h3{margin:0 0 2px;font-size:1.08rem}#taPanel .tafig{font-size:.8rem;opacity:.75;margin:0 0 8px}#taWrap{position:relative;border-radius:16px;overflow:hidden;border:3px solid #7DB9E0;background:#f6fafd}#taWrap canvas{display:block;width:100%;height:auto}#taCap{margin:10px 0 6px;padding:10px 14px;border-left:5px solid #d9941a;background:#fff6dd;border-radius:6px;color:#3b2a00}#taCap .c1{font-size:1.12rem;font-weight:800;line-height:1.4}#taCap .c2{font-size:.92rem;opacity:.8;margin-top:3px;line-height:1.4}#taBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}#taBar button{min-height:42px;padding:0 14px;border-radius:999px;border:2px solid #7DB9E0;background:#fff;color:#1b4f72;font-weight:800;font-size:1rem;cursor:pointer}#taBar button.main{background:#1f78c1;color:#fff;border-color:#1f78c1}#taBar input[type=range]{flex:1;min-width:120px;accent-color:#1f78c1;height:28px}#taDots{display:flex;gap:6px;margin:6px 0 0;flex-wrap:wrap}#taDots i{width:11px;height:11px;border-radius:50%;background:#cfe3f2;display:block;cursor:pointer}#taDots i.on{background:#d9941a;transform:scale(1.3)}#taTry{font-weight:800;margin:6px 4px 0;font-size:.95rem;opacity:.8}';
+document.head.appendChild(css);
+var P=null;
+function build(){
+  var d=document.createElement('div');d.id='taPanel';
+  d.innerHTML='<h3 id="taH"></h3><p class="tafig" id="taFig"></p><div id="taWrap"><canvas id="taCv" width="800" height="450"></canvas></div><div id="taCap"><div class="c1"></div><div class="c2"></div></div><div id="taBar"><button type="button" id="taPrev" aria-label="Previous step">◀</button><button type="button" class="main" id="taPlay"></button><button type="button" id="taNext" aria-label="Next step">▶</button><button type="button" id="taRe">↺</button><input type="range" id="taSl" min="0" max="1000" value="0" aria-label="Animation time"></div><div id="taDots"></div>';
+  return d;
+}
+function Player(){
+  var el=build(),cv=el.querySelector('#taCv'),c=cv.getContext('2d'),a=mkA(c),sc=null,playing=true,t=0,hold=0,raf=0,last=0,vis=false,W=0,dpr=1;
+  var Hh=el.querySelector('#taH'),Fg=el.querySelector('#taFig'),c1=el.querySelector('#taCap .c1'),c2=el.querySelector('#taCap .c2'),pl=el.querySelector('#taPlay'),sl=el.querySelector('#taSl'),dots=el.querySelector('#taDots');
+  function L(en,ta){return lang()==='ta'&&ta?ta:en}
+  function labels(){pl.textContent=playing?L('⏸ Pause','⏸ நிறுத்து'):L('▶ Play','▶ இயக்கு')}
+  function size(){var w=Math.max(260,Math.min(900,el.clientWidth-30));if(w===W)return;W=w;dpr=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(w*dpr);cv.height=Math.round(w*9/16*dpr)}
+  function stepAt(tt){var i=0;for(var k=0;k<sc.starts.length;k++)if(tt>=sc.starts[k]-1e-6)i=k;return i}
+  function draw(){
+    if(!sc)return;size();
+    var k=cv.width/160;c.setTransform(k,0,0,k,0,0);c.clearRect(0,0,160,90);c.fillStyle=COL.bg;c.fillRect(0,0,160,90);
+    a.t=t;a.step=stepAt(t);a.starts=sc.starts;a.dur=sc.dur;c.save();c.globalAlpha=1;
+    try{sc.draw(a)}catch(e){c.restore();console.error('TA draw',e)}
+    c.restore();c.globalAlpha=1;
+    var cp=sc.caps[a.step]||['','',''];
+    c1.textContent=lang()==='ta'&&cp[2]?cp[2]:cp[1];c2.textContent=lang()==='ta'?cp[1]:(cp[2]||'');
+    [].forEach.call(dots.children,function(d,i){d.className=i===a.step?'on':''});
+    sl.value=Math.round(t/sc.dur*1000);
+  }
+  function loop(now){
+    raf=0;if(!vis||!document.body.contains(el))return;
+    var dt=Math.min(0.1,(now-last)/1000||0);last=now;
+    if(playing){
+      if(t>=sc.dur){hold+=dt;if(hold>1.6){t=0;hold=0}}
+      else{t=Math.min(sc.dur,t+dt)}
+    }
+    draw();raf=requestAnimationFrame(loop);
+  }
+  function kick(){if(!raf&&vis){last=performance.now();raf=requestAnimationFrame(loop)}}
+  function jump(tt){t=Math.max(0,Math.min(sc.dur,tt));hold=0;draw()}
+  el.querySelector('#taPlay').onclick=function(){playing=!playing;if(playing&&t>=sc.dur)t=0;labels();kick()};
+  el.querySelector('#taPrev').onclick=function(){var i=stepAt(t),cur=sc.starts[i];i=(t-cur>0.8)?i:Math.max(0,i-1);jump(sc.starts[i]);playing=true;labels();kick()};
+  el.querySelector('#taNext').onclick=function(){var i=Math.min(sc.starts.length-1,stepAt(t)+1);jump(sc.starts[i]);playing=true;labels();kick()};
+  el.querySelector('#taRe').onclick=function(){jump(0);playing=true;labels();kick()};
+  sl.oninput=function(){playing=false;labels();jump(sl.value/1000*sc.dur)};
+  var io=null;
+  if('IntersectionObserver' in window){io=new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)kick()},{threshold:0.05});io.observe(el)}else vis=true;
+  return {el:el,load:function(s,id,title,topic){sc=s;a.cache={};t=0;hold=0;playing=true;sc.starts=sc.caps.map(function(x){return x[0]});
+      Hh.textContent=L('Animation','அசைவூட்டம்')+' · '+title;Fg.textContent=L('Follows the textbook: ','பாடநூலைப் பின்பற்றுகிறது: ')+(s.fig||'')+(s.note?' · '+s.note:'');
+      dots.replaceChildren();sc.caps.forEach(function(x,i){var d=document.createElement('i');d.onclick=function(){jump(sc.starts[i]);playing=true;labels();kick()};dots.appendChild(d)});
+      labels();W=0;draw();vis=true;kick()},seek:function(tt){playing=false;labels();jump(tt)},relabel:function(){labels();if(sc){var f=Fg.textContent;draw()}},stop:function(){vis=false}};
+}
+var host=null,cur='',lastId='';
+function refresh(){
+  var cs=document.getElementById('vlConcept');if(!cs)return;
+  var id=cs.value,st=document.getElementById('vlStage'),nav=document.getElementById('vlNav');
+  if(!st||!nav)return;
+  var sc=TA.S[id];
+  if(!sc||!id){if(host){host.el.remove();host=null;cur=''}return}
+  if(!host){host=Player();cur=''}
+  if(host.el.parentNode!==nav.parentNode||host.el.previousSibling!==nav){nav.after(host.el)}
+  if(cur!==id||host._lang!==lang()){
+    var tt=(cs.selectedOptions[0]&&cs.selectedOptions[0].textContent||id).replace(/^\s*[●◐○]?\s*\d+\.\s*/,'');
+    host.load(sc,id,tt);cur=id;host._lang=lang();
+  }
+}
+TA.refresh=refresh;TA.host=function(){return host};
+var mo=null;
+function start(){
+  var st=document.getElementById('vlStage');
+  if(!st){setTimeout(start,800);return}
+  mo=new MutationObserver(function(){refresh()});mo.observe(st,{childList:true});
+  var cs=document.getElementById('vlConcept');if(cs)cs.addEventListener('change',function(){setTimeout(refresh,30)});
+  var ot=document.getElementById('teach-optics');if(ot)mo.observe(ot,{attributes:true,attributeFilter:['hidden']});
+  var pn=document.getElementById('vlNav');if(pn)new MutationObserver(function(){refresh()}).observe(pn,{childList:true,subtree:true,characterData:true});
+  setInterval(refresh,1500);refresh();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else setTimeout(start,300);
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(1,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI;
+/* helpers */
+function rod(a,x,y,w,h,col,ts){a.rect(x,y,w,h,col,'#fff',0.4,h/2)}
+function pm(a,x,y,n,pos,neg,w){var i;for(i=0;i<n;i++){if(i<pos)a.p1(x+i*w,y,1.3);if(i<neg)a.e(x+i*w,y+3.4,1.3)}}
+/* T01 Historical background: rubbing */
+R(I(1),{fig:'Figure 1.1 and Section 1.1.1',dur:22,caps:[
+[0,'A glass rod and a silk cloth are neutral.','கண்ணாடித் தண்டும் பட்டுத் துணியும் மின்னூட்டமற்றவை.'],
+[4,'Rub the rod on the silk.','தண்டை பட்டில் தேய்க்கவும்.'],
+[9,'Electrons move from the glass to the silk.','எலக்ட்ரான்கள் கண்ணாடியிலிருந்து பட்டுக்குச் செல்கின்றன.'],
+[14,'Glass lost electrons: it is positive. Silk is negative.','கண்ணாடி எலக்ட்ரான்களை இழந்தது: நேர்மின். பட்டு: எதிர்மின்.'],
+[18,'The charged rod attracts small paper bits.','மின்னூட்டம் பெற்ற தண்டு காகிதத் துண்டுகளை ஈர்க்கும்.']],
+draw:function(a){
+  var s1=a.s(1),s2=a.s(2),s3=a.s(3),s4=a.s(4),rx,ry;
+  a.rect(0,76,160,14,'#e8dcc8');
+  if(true){a.rect(12,58,66,8,'#f4a6c0','#fff',0.4,2);a.lbl('Silk','பட்டு',45,72,C.ink,5)}
+  if(a.step===0){rx=50;ry=30}else if(a.step===1){rx=a.lerp(50,14,s1)+(a.t>5.5?sin((a.t-5.5)*5)*8:0);ry=a.lerp(30,47,s1)}
+  else if(a.step===2){rx=14+sin(a.t*5)*8;ry=47}else if(a.step===3){rx=a.lerp(14,50,s3);ry=a.lerp(47,30,s3)}else{rx=a.lerp(50,98,s4);ry=a.lerp(30,50,s4)}
+  rod(a,rx,ry,60,9,'#cfe8f5');a.lbl('Glass rod','கண்ணாடித் தண்டு',rx+30,ry-4,C.ink,4.6);
+  var i,out=a.step<2?0:(a.step===2?s2:1);
+  for(i=0;i<6;i++){a.p1(rx+7+i*9.2,ry+3,1.3);if(i>=3||out<0.02)a.e(rx+7+i*9.2,ry+6.2,1.3)}
+  for(i=0;i<3;i++){if(out>0.02){var ex0=rx+7+i*9.2,ey0=ry+6.2,ex1=24+i*12,ey1=64;a.e(a.lerp(ex0,ex1,out),a.lerp(ey0,ey1,out)-sin(out*PI)*6,1.3)}}
+  for(i=0;i<6;i++){a.p1(18+i*10.5,61,1.3)}
+  if(a.step>=3){a.lbl('Glass: +','கண்ணாடி: +',rx+30,ry+17,C.pos,6,'center',true);a.lbl('Silk: −','பட்டு: −',100,62,C.neg,6,'center',true)}
+  if(a.step>=4){for(i=0;i<6;i++){var bx=100+i*9,by=a.lerp(83,66,a.p(18.8+i*0.25,21.5))-Math.abs(sin(a.t*6+i))*(a.t>19?1.5:0);a.rect(bx,by,7,2,'#fff','#8a97a3',0.4)}}
+}});
+/* T02 Basic properties: Figure 1.1 */
+R(I(2),{fig:'Figure 1.1',dur:20,caps:[
+[0,'A charged glass rod hangs from a thread.','நூலில் தொங்கும் மின்னூட்டம் பெற்ற கண்ணாடித் தண்டு.'],
+[4,'Bring another glass rod. Same charges: they repel.','மற்றொரு கண்ணாடித் தண்டு: ஒரே மின்னூட்டம் – விலக்கும்.'],
+[10,'Bring a rubber rod. Opposite charges: they attract.','ரப்பர் தண்டு: எதிர் மின்னூட்டம் – ஈர்க்கும்.'],
+[16,'Like charges repel. Unlike charges attract.','ஒத்த மின்னூட்டம் விலக்கும்; வேறுபட்டவை ஈர்க்கும்.']],
+draw:function(a){
+  a.rect(40,6,80,3,'#9aa7b2');a.line(80,9,80,30,'#555',0.5);
+  var sw=0;if(a.step===1)sw=a.p(5,8)*10;if(a.step===2)sw=-a.p(10.5,13)*10;if(a.step===1&&a.t>8)sw=10-a.p(8.8,9.8)*10;
+  var hx=80+(a.step===1?a.p(5,8)*7:0)-(a.step===2?a.p(10.5,13)*7:0);
+  if(a.step===1&&a.t>8.5)hx=87;
+  /* hanging rod */
+  a.rect(hx-14,30,28,5,'#cfe8f5','#fff',0.4,2.5);a.p1(hx-8,32.5,1.3);a.p1(hx,32.5,1.3);a.p1(hx+8,32.5,1.3);
+  a.lbl('Glass +','கண்ணாடி +',hx,25,C.pos,4.6);
+  var d=a.step===1?a.p(4,6):a.step===2?a.p(10,12):a.step===3?0:0;
+  if(a.step===1){var ax=a.lerp(150,hx+20,d);a.rect(ax-14,30,28,5,'#cfe8f5','#fff',0.4,2.5);a.p1(ax-8,32.5,1.3);a.p1(ax,32.5,1.3);a.p1(ax+8,32.5,1.3);a.arrow(hx+16,50,hx+30,50,C.pos,1.2);a.arrow(ax-16,50,ax-2,50,C.pos,1.2);a.text('F',hx+23,55,C.pos,5)}
+  if(a.step===2){var bx=a.lerp(10,hx-20,d);a.rect(bx-14,30,28,5,'#9ac79a','#fff',0.4,2.5);a.e(bx-8,32.5,1.3);a.e(bx,32.5,1.3);a.e(bx+8,32.5,1.3);a.arrow(hx-16,50,hx-28,50,C.org,1.2);a.arrow(bx+16,50,bx+28,50,C.org,1.2);a.lbl('Rubber −','ரப்பர் −',bx,25,C.neg,4.6)}
+  if(a.step===3){a.lbl('+ +  repel','+ +  விலக்கும்',45,70,C.pos,6,'center',true);a.lbl('+ −  attract','+ −  ஈர்க்கும்',115,70,C.org,6,'center',true)}
+}});
+/* T03 Conservation & quantisation */
+R(I(3),{fig:'Section 1.1.2 (ii), (iii)',dur:20,caps:[
+[0,'Before rubbing: rod and cloth are neutral. Total charge = 0.','தேய்க்கும் முன்: தண்டும் துணியும் நடுநிலை. மொத்த மின்னூட்டம் = 0.'],
+[5,'Rubbing moves 3 electrons from rod to cloth.','தேய்க்கும்போது 3 எலக்ட்ரான்கள் தண்டிலிருந்து துணிக்குச் செல்கின்றன.'],
+[11,'Rod: +3e. Cloth: −3e. Total is still 0. Charge is conserved.','தண்டு +3e, துணி −3e. மொத்தம் இன்னும் 0. மின்னூட்டம் மாறாது.'],
+[16,'Charge comes in whole electrons only: q = n e.','மின்னூட்டம் முழு எலக்ட்ரான்களாக மட்டுமே: q = ne']],
+draw:function(a){
+  var k=a.step<1?0:a.step===1?a.s(1):1,i;
+  a.rect(10,22,64,28,'#eaf4fb','#9ac3dd',0.6,4);a.rect(86,22,64,28,'#fde8ef','#e7a2bb',0.6,4);
+  a.lbl('Rod','தண்டு',42,17,C.ink,5);a.lbl('Cloth','துணி',118,17,C.ink,5);
+  for(i=0;i<6;i++){a.p1(20+i*9,32,1.4);if(i>=3||k<0.02)a.e(20+i*9,40,1.4);a.p1(96+i*9,32,1.4);a.e(96+i*9,40,1.4)}
+  for(i=0;i<3;i++){var x0=20+i*9,y0=40,x1=100+i*17,y1=46;if(k>0.02)a.e(a.lerp(x0,x1,k),a.lerp(y0,y1,k)-sin(k*PI)*10,1.4)}
+  var q1=k>0.99?'+3e':'0',q2=k>0.99?'−3e':'0';
+  a.text(q1,42,60,C.pos,6.5,'center',true);a.text(q2,118,60,C.neg,6.5,'center',true);
+  a.lbl('Total = ','மொத்தம் = ',68,74,C.ink,6,'right',true);a.text('0',72,74,C.grn,7,'left',true);
+  if(a.step>=3){var n=1+Math.floor((a.t-16)/1.2);n=Math.min(n,3);a.text('q = '+n+' × e',80,84,C.org,6,'center',true)}
+}});
+/* T04 Coulomb's law : Figure 1.2 */
+R(I(4),{fig:'Figure 1.2',dur:26,caps:[
+[0,'Two charges q₁ and q₂ at distance r.','r தொலைவில் இரு மின்னூட்டங்கள் q₁, q₂.'],
+[5,'Each pulls the other with an equal and opposite force.','ஒவ்வொன்றும் மற்றதை சம, எதிர்த் திசை விசையால் இழுக்கும்.'],
+[10,'Bring them closer: the force grows.','அருகில் கொண்டுவந்தால் விசை அதிகரிக்கும்.'],
+[16,'Double the distance: the force becomes one quarter.','தொலைவை இரு மடங்காக்கினால் விசை ¼ ஆகும்.'],
+[21,'F = k q₁q₂ / r²','F = k q₁q₂ / r²']],
+draw:function(a){
+  var r=60;if(a.step===2)r=a.lerp(60,30,a.s(2));if(a.step===3)r=a.lerp(30,60,a.s(3));if(a.step>=4)r=60;
+  var x1=80-r/2,x2=80+r/2,y=40,F=a.step<1?0:Math.min(26,380/(r*r)*60*1.0)*(a.step===1?a.s(1):1);
+  F=a.step<1?0:(28800/(r*r))*(a.step===1?a.s(1):1);F=Math.min(F,Math.max(2,r-17));
+  a.line(x1,y+12,x2,y+12,C.grey,0.5);a.arrow(x1+4,y+12,x1,y+12,C.grey,0.5,1.5);a.arrow(x2-4,y+12,x2,y+12,C.grey,0.5,1.5);
+  a.text('r',80,y+17,C.ink,5.4,'center',true);
+  a.charge(x1,y,1,5.6,'q₁');a.charge(x2,y,-1,5.6,'q₂');
+  if(F>0.5){a.arrow(x1+6,y,x1+6+F,y,C.org,1.6,3.4);a.arrow(x2-6,y,x2-6-F,y,C.org,1.6,3.4);a.text('F',x1+9+F/2,y-8,C.org,6,'center',true);a.text('F',x2-9-F/2,y-8,C.org,6,'center',true)}
+  if(a.step>=2&&a.step<4){a.text('r = '+(r/30).toFixed(1)+' d',80,y-22,C.ink,5.6,'center',true);a.text('F = '+(900/(r*r)*1).toFixed(1)+' × F₀',80,y-14,C.org,5.6,'center',true)}
+  if(a.step===3){a.text(a.s(3)>0.9?'F/4':'',80,y+30,C.org,7,'center',true)}
+  if(a.step===4){a.text('F = k q₁ q₂ / r²',80,76,C.fld,8,'center',true)}
+}});
+/* T05 Superposition */
+R(I(5),{fig:'Figure 1.3 – Section 1.2.1',dur:24,caps:[
+[0,'Three charges. We want the force on q₁.','மூன்று மின்னூட்டங்கள். q₁ மீதான விசை காண வேண்டும்.'],
+[5,'Force on q₁ due to q₂ alone: F₁₂.','q₂ மட்டும் செலுத்தும் விசை F₁₂.'],
+[10,'Force on q₁ due to q₃ alone: F₁₃.','q₃ மட்டும் செலுத்தும் விசை F₁₃.'],
+[15,'Add the two forces as vectors.','இரு விசைகளையும் வெக்டராகக் கூட்டவும்.'],
+[20,'Net force F₁ = F₁₂ + F₁₃','தொகுபயன் விசை F₁ = F₁₂ + F₁₃']],
+draw:function(a){
+  var P1=[60,62],P2=[115,62],P3=[60,18];
+  a.charge(P1[0],P1[1],1,4.4,'q₁');a.charge(P2[0],P2[1],-1,4.4,'q₂');a.charge(P3[0],P3[1],1,4.4,'q₃');
+  if(a.step>=1)a.arrow(P1[0]+5,P1[1],P1[0]+5+a.s(1)*26,P1[1],C.org,1.3);
+  if(a.step>=1&&a.s(1)>0.6)a.text('F₁₂',P1[0]+22,P1[1]+8,C.org,5,'center',true);
+  if(a.step>=2){var k=a.step===2?a.s(2):1;a.arrow(P1[0],P1[1]-5,P1[0],P1[1]-5-k*30,C.grn,1.3)}
+  if(a.step>=2&&a.s(2)>0.6)a.text('F₁₃',P1[0]-8,P1[1]-24,C.grn,5,'center',true);
+  if(a.step>=3){var k3=a.step===3?a.s(3):1;a.line(P1[0]+31,P1[1],P1[0]+31,P1[1]-35,C.grn,0.5,[2,2]);a.line(P1[0],P1[1]-35,P1[0]+31,P1[1]-35,C.org,0.5,[2,2]);a.al(k3);a.al(1)}
+  if(a.step>=4){a.arrow(P1[0]+1,P1[1]-1,P1[0]+1+30*Math.min(1,a.s(4)),P1[1]-1-34*Math.min(1,a.s(4)),C.fld,1.7);a.text('F₁',P1[0]+34,P1[1]-34,C.fld,6.5,'center',true)}
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(1,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+/* T06 electric field */
+R(I(6),{fig:'Figure 1.7 – Section 1.3.1',dur:26,caps:[
+[0,'A source charge Q makes an electric field around it.','மூலமின்னூட்டம் Q தன்னைச் சுற்றி மின்புலத்தை உருவாக்கும்.'],
+[5,'A small test charge q₀ feels a force F.','சிறு சோதனை மின்னூட்டம் q₀ மீது விசை F செயல்படும்.'],
+[10,'E = F / q₀ : force on unit charge. It points away from +Q.','E = F / q₀ : ஓரலகு மின்னூட்டம் மீதான விசை. +Q யிலிருந்து வெளிநோக்கி.'],
+[16,'Near Q the field is strong, far away it is weak.','Q அருகில் புலம் வலிது; தொலைவில் வலிமை குறைவு.'],
+[21,'Double q₀: force doubles, but E stays the same.','q₀ இரு மடங்கு: விசை இரு மடங்கு; E மாறாது.']],
+draw:function(a){
+  var Q=[40,45];a.charge(Q[0],Q[1],1,8,'Q');
+  var P=[110,45];
+  if(a.step===3){var k=a.s(3);P=[a.lerp(110,66,k),a.lerp(45,45,k)]}
+  if(a.step>=4)P=[110,45];
+  if(a.step>=1){var q0=a.step>=4?1.7:1,sz=3.2*q0;a.al(a.step===1?a.s(1):1);a.circ(P[0],P[1],sz,'#f7c6c8',C.pos,0.5);a.text('q₀',P[0],P[1]-sz-3,C.pos,5.2,'center',true);a.al(1);
+    var r=P[0]-Q[0],Fl=Math.min(36,26000/(r*r))*(a.step>=4?(a.step===4?1+a.s(4):2):1)*(a.step===1?a.s(1):1);
+    a.arrow(P[0]+sz+1,P[1],P[0]+sz+1+Fl,P[1],C.org,1.5,3.5);a.text('F',P[0]+sz+2+Fl/2,P[1]+7,C.org,5.6,'center',true);
+    if(a.step>=2){var El=Math.min(36,26000/(r*r))*a.s(Math.min(a.step,2)===2?2:2);a.arrow(P[0],P[1]-12,P[0]+El,P[1]-12,C.grn,1.5,3.5);a.text('E',P[0]+El/2,P[1]-17,C.grn,5.6,'center',true)}}
+  if(a.step>=3){var xs=[60,75,90,105,120,135];xs.forEach(function(x){var rr=x-Q[0],L=Math.min(30,26000/(rr*rr))*0.9;a.arrow(x,72,x+L,72,C.grn,0.9,2.5)})}
+  if(a.step>=2)a.lbl('E = F / q₀','E = F / q₀',130,18,C.ink,6.5,'center',true);
+}});
+/* T07 system of point charges */
+R(I(7),{fig:'Figure 1.9',dur:22,caps:[
+[0,'Charges q₁ (+) and q₂ (−). Find the field at point P.','q₁ (+), q₂ (−) மின்னூட்டங்கள். P புள்ளியில் மின்புலம் காண்க.'],
+[5,'E₁ from q₁: points away from +q₁.','q₁ தரும் E₁: +q₁ ஐ விட்டு வெளிநோக்கி.'],
+[10,'E₂ from q₂: points toward −q₂.','q₂ தரும் E₂: −q₂ ஐ நோக்கி.'],
+[15,'Add the vectors: E = E₁ + E₂.','வெக்டர்களைக் கூட்டுக: E = E₁ + E₂.']],
+draw:function(a){
+  var A=[35,76],B=[125,76],Pp=[80,40];
+  a.line(A[0],A[1],Pp[0],Pp[1],C.grey,0.4,[2,2]);a.line(B[0],B[1],Pp[0],Pp[1],C.grey,0.4,[2,2]);
+  a.charge(A[0],A[1],1,5.5,'q₁');a.charge(B[0],B[1],-1,5.5,'q₂');a.circ(Pp[0],Pp[1],1.6,C.ink);a.text('P',Pp[0]+5,Pp[1]-3,C.ink,6,'center',true);
+  var u1=[(Pp[0]-A[0])/H(Pp[0]-A[0],Pp[1]-A[1]),(Pp[1]-A[1])/H(Pp[0]-A[0],Pp[1]-A[1])],u2=[(B[0]-Pp[0])/H(B[0]-Pp[0],B[1]-Pp[1]),(B[1]-Pp[1])/H(B[0]-Pp[0],B[1]-Pp[1])];
+  var L=22;
+  if(a.step>=1){var k=a.step===1?a.s(1):1;a.arrow(Pp[0],Pp[1],Pp[0]+u1[0]*L*k,Pp[1]+u1[1]*L*k,C.org,1.4,3.4);if(k>0.7)a.text('E₁',Pp[0]+u1[0]*L+5,Pp[1]+u1[1]*L-2,C.org,6,'center',true)}
+  if(a.step>=2){var k2=a.step===2?a.s(2):1;a.arrow(Pp[0],Pp[1],Pp[0]+u2[0]*L*k2,Pp[1]+u2[1]*L*k2,C.grn,1.4,3.4);if(k2>0.7)a.text('E₂',Pp[0]+u2[0]*L+4,Pp[1]+u2[1]*L-5,C.grn,6,'center',true)}
+  if(a.step>=3){var k3=a.s(3);var ex=(u1[0]+u2[0])*L,ey=(u1[1]+u2[1])*L;a.line(Pp[0]+u1[0]*L,Pp[1]+u1[1]*L,Pp[0]+ex,Pp[1]+ey,C.grn,0.5,[2,2]);a.line(Pp[0]+u2[0]*L,Pp[1]+u2[1]*L,Pp[0]+ex,Pp[1]+ey,C.org,0.5,[2,2]);a.arrow(Pp[0],Pp[1],Pp[0]+ex*k3,Pp[1]+ey*k3,C.fld,1.9,4);if(k3>0.8)a.text('E',Pp[0]+ex+5,Pp[1]+ey+2,C.fld,7,'center',true)}
+}});
+/* T08 continuous distribution */
+R(I(8),{fig:'Section 1.3.3',dur:24,caps:[
+[0,'A charged rod: charge is spread continuously.','மின்னூட்டம் பெற்ற தண்டு: மின்னூட்டம் தொடர்ச்சியாகப் பரவியுள்ளது.'],
+[5,'Cut it into tiny pieces. Each piece dq is like a point charge.','சிறு துண்டுகளாக வெட்டவும். ஒவ்வொரு dq யும் ஒரு புள்ளி மின்னூட்டம்.'],
+[10,'Each dq gives a small field dE at P.','ஒவ்வொரு dq வும் P இல் சிறு புலம் dE தரும்.'],
+[16,'Side parts cancel. Upward parts add up.','பக்கவாட்டுப் பகுதிகள் சமன்; மேல்நோக்கிய பகுதிகள் கூடும்.'],
+[20,'E = ∫ dE (add all small fields)','E = ∫ dE (எல்லாச் சிறு புலங்களையும் கூட்டுக)']],
+draw:function(a){
+  var Pp=[80,40],y=78,x0=25,x1=135,n=11,i;a.circ(Pp[0],Pp[1],1.8,C.ink);a.text('P',Pp[0]+5,Pp[1]-2,C.ink,6,'center',true);
+  a.rect(x0,y-2,x1-x0,4,'#fbd6d7',C.pos,0.4,2);
+  for(i=0;i<=n*2;i++){a.text('+',x0+(x1-x0)*i/(n*2),y,C.pos,4.2,'center',true)}
+  if(a.step>=1){var k=a.step===1?a.s(1):1;for(i=0;i<=n;i++){var x=x0+(x1-x0)*i/n;a.al(k);a.line(x,y-4,x,y+4,C.ink,0.4);a.al(1)}}
+  /* dE arrows drawn at the element end for clarity: from P pointing away from element, i.e. upward-ish */
+  if(a.step>=2){var m2=a.step===2?a.s(2):1;for(i=0;i<=n;i++){var xi=x0+(x1-x0)*i/n,ddx=Pp[0]-xi,ddy=Pp[1]-y,dd=H(ddx,ddy),Ln=Math.min(18,52000/(dd*dd)*0.5)*m2;a.arrow(Pp[0]-0.001,Pp[1],Pp[0]+ddx/dd*Ln*0.999,Pp[1]+ddy/dd*Ln*0.999-0.01,C.org,0.8,2.4)}}
+  if(a.step>=3){var k3=a.step===3?a.s(3):1;a.al(1-k3*0.7);a.al(1);a.arrow(Pp[0],Pp[1],Pp[0]+0,Pp[1]-26*k3,C.fld,2,4.4);if(k3>0.8)a.text('E',Pp[0]+6,Pp[1]-16,C.fld,7,'center',true)}
+  if(a.step>=4)a.text('E = ∫ dE',130,38,C.fld,7.5,'center',true);
+}});
+/* T09 field lines */
+R(I(9),{fig:'Figure 1.15 – Section 1.3.4',dur:28,caps:[
+[0,'Field lines of a +charge go out of it.','+ மின்னூட்டத்தின் புலக்கோடுகள் வெளிநோக்கிச் செல்லும்.'],
+[6,'Field lines of a −charge come into it.','− மின்னூட்டத்தின் புலக்கோடுகள் உள்நோக்கி வரும்.'],
+[12,'A + and a − charge: lines go from + to −.','+ மற்றும் − : கோடுகள் + இலிருந்து − க்கு.'],
+[19,'Two + charges: lines push apart. Lines never cross.','இரு + மின்னூட்டங்கள்: கோடுகள் விலகும்; ஒருபோதும் வெட்டாது.']],
+draw:function(a){
+  var k;
+  if(a.step===0){var ch=[{x:80,y:45,q:1}];k=a.p(0.3,5);a.lines(ch,a.ring(80,45,6,10,1),k,C.fld,0.7);a.charge(80,45,1,5.5)}
+  if(a.step===1){var ch2=[{x:80,y:45,q:-1}];k=a.p(6.3,11);a.lines(ch2,a.ring(80,45,6,10,-1),k,C.fld,0.7);a.charge(80,45,-1,5.5)}
+  if(a.step===2){var ch3=[{x:50,y:45,q:1},{x:110,y:45,q:-1}];k=a.p(12.3,18);a.lines(ch3,a.ring(50,45,6,12,1),k,C.fld,0.7);a.charge(50,45,1,5.5);a.charge(110,45,-1,5.5)}
+  if(a.step===3){var ch4=[{x:50,y:45,q:1},{x:110,y:45,q:1}];k=a.p(19.3,26);a.lines(ch4,a.ring(50,45,6,12,1).concat(a.ring(110,45,6,12,1)),k,C.fld,0.7);a.charge(50,45,1,5.5);a.charge(110,45,1,5.5)}
+}});
+/* T10 dipole */
+R(I(10),{fig:'Figure 1.18 – Section 1.4.1',dur:20,caps:[
+[0,'An electric dipole: +q and −q, a small distance 2a apart.','மின் இருமுனை: +q , −q , 2a தொலைவில்.'],
+[5,'Dipole moment p = q × 2a','இருமுனைத் திருப்புத்திறன் p = q × 2a'],
+[10,'p points from the − charge to the + charge.','p திசை: − இலிருந்து + நோக்கி.'],
+[15,'Bigger charge or bigger gap: bigger p.','மின்னூட்டம் அல்லது இடைவெளி அதிகம்: p அதிகம்.']],
+draw:function(a){
+  var g=a.step>=3?a.lerp(26,40,sin(a.r(3)*PI)):26;
+  var x1=80-g,x2=80+g,y=50;
+  a.charge(x1,y,-1,6,'−q');a.charge(x2,y,1,6,'+q');
+  a.line(x1,y+14,x2,y+14,C.grey,0.5);a.arrow(x1+3,y+14,x1,y+14,C.grey,0.5,2);a.arrow(x2-3,y+14,x2,y+14,C.grey,0.5,2);a.text('2a',80,y+20,C.ink,6,'center',true);
+  if(a.step>=1){var k=a.step===1?a.s(1):1;a.text('p = q × 2a',80,14,C.fld,7.5,'center',true)}
+  if(a.step>=2){var k2=a.step===2?a.s(2):1;a.arrow(x1,y-14,x1+(x2-x1)*k2,y-14,C.fld,1.8,4.5);a.text('p',80,y-21,C.fld,7,'center',true)}
+}});
+/* T11 field of dipole */
+R(I(11),{fig:'Figures 1.19 and 1.20',dur:26,caps:[
+[0,'A dipole: +q and −q. We find E at two special places.','இருமுனை +q , −q . இரு சிறப்பு இடங்களில் E காண்போம்.'],
+[5,'On the axis: E points along p and is strong.','அச்சில்: E ஆனது p வழியே; வலிமை அதிகம்.'],
+[13,'On the equator: E points opposite to p, and is half as strong.','நடுவரையில்: E ஆனது p க்கு எதிர்த்திசை; பாதி வலிமை.'],
+[21,'Axis: E = 2kp/r³   Equator: E = kp/r³','அச்சு: E = 2kp/r³   நடுவரை: E = kp/r³']],
+draw:function(a){
+  var ch=[{x:68,y:45,q:-1},{x:92,y:45,q:1}];a.charge(68,45,-1,5,'');a.charge(92,45,1,5,'');
+  a.arrow(70,57,90,57,C.fld,1,3);a.text('p',80,62,C.fld,5.5,'center',true);
+  var K=27600;
+  if(a.step===1){var px=a.lerp(112,138,sin(a.r(1)*PI*1)),f=a.field(ch,px,45),m=H(f[0],f[1]),L=Math.min(30,m*K);a.circ(px,45,1.6,C.ink);a.text('P',px,38,C.ink,5.5,'center',true);a.arrow(px,45,px+f[0]/m*L,45+f[1]/m*L,C.grn,1.6,3.6);a.text('E',px+L/2,39.5,C.grn,6,'center',true)}
+  if(a.step===2){var py=a.lerp(65,85,sin(a.r(2)*PI)),f2=a.field(ch,80,py),m2=H(f2[0],f2[1]),L2=Math.min(30,m2*K);a.line(80,45,80,90,C.grey,0.4,[2,2]);a.circ(80,py,1.6,C.ink);a.text('P',86,py,C.ink,5.5,'center',true);a.arrow(80,py,80+f2[0]/m2*L2,py+f2[1]/m2*L2,C.grn,1.6,3.6);a.text('E',80+f2[0]/m2*L2/2,py-5,C.grn,6,'center',true)}
+  if(a.step===3){var f3=a.field(ch,138,45),m3=H(f3[0],f3[1]);a.circ(138,45,1.6,C.ink);a.arrow(138,45,138+Math.min(30,m3*K),45,C.grn,1.6,3.6);var f4=a.field(ch,80,80),m4=H(f4[0],f4[1]);a.circ(80,80,1.6,C.ink);a.arrow(80,80,80-Math.min(30,m4*K),80,C.grn,1.6,3.6);a.text('2kp/r³',130,34,C.grn,6,'center',true);a.text('kp/r³',50,80,C.grn,6,'center',true)}
+}});
+/* T12 torque */
+R(I(12),{fig:'Figure 1.21 – Section 1.4.3',dur:26,caps:[
+[0,'A dipole in a uniform field E.','ஒரு சீரான மின்புலம் E இல் இருமுனை.'],
+[5,'Force on +q is qE (along E); on −q it is qE (opposite). They form a couple.','+q மீது qE (E திசை); −q மீது qE (எதிர்த்திசை). இவை இரட்டை விசை.'],
+[12,'The couple turns the dipole: torque τ = pE sinθ.','இரட்டை விசை இருமுனையைத் திருப்பும்: τ = pE sinθ.'],
+[19,'It turns until p lines up with E, where the torque is zero.','p ஆனது E உடன் ஒரே திசையில் வரும்வரை திரும்பும்; அப்போது திருப்புவிசை 0.']],
+draw:function(a){
+  var y;for(y=10;y<=80;y+=10){a.arrow(8,y,38,y,'#b9a3d4',0.5,2.6);a.arrow(122,y,152,y,'#b9a3d4',0.5,2.6)}
+  a.text('E',20,4,C.fld,6,'center',true);
+  var th=PI/2.4;if(a.step===2)th=a.lerp(PI/2.4,PI/2,a.s(2)*0)+0;
+  if(a.step===2)th=PI/2.4+(PI/2-PI/2.4)*a.s(2)*0;
+  if(a.step===3)th=a.lerp(PI/2.4,0,a.p(12.1,24))
+  if(a.step===3&&a.t>=19)th=a.lerp(PI/2.4,0,1);
+  if(a.step===3){var kk=a.p(19.3,24.5);th=PI/2.4*(1-kk)*(1+0.0)}
+  var cx=80,cy=45,L=22,dx=cos(th)*L,dy=-sin(th)*L;
+  /* line of action */
+  a.circ(cx,cy,1,C.ink);
+  a.line(cx-dx,cy-dy,cx+dx,cy+dy,'#6b7a88',1.6);
+  a.charge(cx+dx,cy+dy,1,4.6,'+q');a.charge(cx-dx,cy-dy,-1,4.6,'−q');
+  if(a.step>=1){var f=a.step===1?a.s(1):1;a.arrow(cx+dx+5,cy+dy,cx+dx+5+20*f,cy+dy,C.org,1.5,3.5);a.arrow(cx-dx-5,cy-dy,cx-dx-5-20*f,cy-dy,C.org,1.5,3.5);if(f>0.7){a.text('qE',cx+dx+25,cy+dy-5,C.org,5.6,'center',true);a.text('qE',cx-dx-25,cy-dy+6,C.org,5.6,'center',true)}}
+  if(a.step>=1&&a.step<=2){a.line(cx+dx,cy+dy,cx+dx,cy-dy,C.grn,0.5,[2,2]);a.line(cx-dx,cy-dy,cx-dx,cy+dy,C.grn,0.5,[2,2])}
+  if(a.step>=2){a.text('τ = pE sinθ',80,10,C.fld,7.5,'center',true)}
+  if(a.step===3){a.arrow(cx+10,cy-14,cx+2,cy-20,C.fld,0.01,0.1)}
+  if(a.step===3&&a.t>23)a.text('τ = 0',80,82,C.grn,7.5,'center',true);
+}});
+/* T13 potential energy and potential */
+R(I(13),{fig:'Section 1.5.1',dur:24,caps:[
+[0,'A fixed +Q and a +test charge q₀ far away.','நிலையான +Q ; தொலைவில் +சோதனை மின்னூட்டம் q₀.'],
+[5,'Push q₀ closer against the repulsion: we do work.','விலக்கு விசைக்கு எதிராக q₀ வை அருகில் தள்ள: வேலை செய்கிறோம்.'],
+[13,'The work is stored as potential energy U.','செய்த வேலை நிலை ஆற்றல் U ஆகச் சேமிக்கப்படும்.'],
+[18,'Potential V = U / q₀ : energy per unit charge.','மின்னழுத்தம் V = U / q₀ : ஓரலகு மின்னூட்டத்திற்கான ஆற்றல்.']],
+draw:function(a){
+  var Q=30,x;if(a.step===0)x=135;else if(a.step===1)x=a.lerp(135,62,a.s(1));else x=62;
+  a.charge(Q,45,1,7,'Q');a.charge(x,45,1,3.6,'q₀');
+  if(a.step===1){a.arrow(x+14,45,x+4,45,C.org,1.6,3.5);a.text('push',x+14,38,C.org,5.4,'center',true)}
+  if(a.step===1&&1){a.arrow(x-5,45,x-5+0.01,45,C.grey,0.01,0.1)}
+  var U=Math.min(1,23/(x-Q));
+  a.rect(125,10,22,70,'#eef3f7','#9ab',0.5);var hh=62*Math.min(1,U*1.0),col=a.step>=3?C.grn:C.org;a.rect(125,80-hh,22,hh,col,null);
+  a.text(a.step>=3?'V':'U',136,6,C.ink,6.5,'center',true);
+  if(a.step>=2)a.lbl('U = work done','U = செய்த வேலை',136,86,C.ink,4.4,'center',true);
+  if(a.step>=3)a.text('V = U / q₀',80,18,C.grn,8,'center',true);
+}});
+/* T14 potential due to point charge */
+R(I(14),{fig:'Figure 1.24 – Section 1.5.2',dur:24,caps:[
+[0,'Potential at distance r from a charge Q.','Q இலிருந்து r தொலைவில் மின்னழுத்தம்.'],
+[5,'Move P closer: V grows.','P அருகில் வர: V அதிகரிக்கும்.'],
+[12,'Move P far away: V gets small (goes to 0 at infinity).','P தொலைவில் செல்ல: V குறையும் (முடிவிலியில் 0).'],
+[18,'V = kQ / r. Same r, same V: a circle.','V = kQ / r. ஒரே r ஆயின் ஒரே V: வட்டம்.']],
+draw:function(a){
+  var r=28;if(a.step===1)r=a.lerp(28,14,a.s(1));if(a.step===2)r=a.lerp(14,38,a.s(2));if(a.step>=3)r=28;
+  var cx=42,cy=45;a.circ(cx,cy,r,null,C.fld,0.5);
+  a.charge(cx,cy,1,5.5,'Q');a.line(cx,cy,cx+r,cy,C.grey,0.5);a.circ(cx+r,cy,1.6,C.ink);a.text('P',cx+r+5,cy-3,C.ink,5.6,'center',true);a.text('r',cx+r/2,cy+6,C.ink,5.6,'center',true);
+  a.line(100,75,100,12,C.ink,0.6);a.line(100,75,152,75,C.ink,0.6);a.text('r',152,80,C.ink,5.6,'center',true);a.text('V',96,12,C.ink,5.6,'center',true);
+  var i,pts=[];for(i=0;i<=40;i++){var rr=10+i*1.1;pts.push([100+rr*1.1,75-Math.min(62,380/rr*1.0)*0.85])}
+  a.poly(pts,null,C.fld,0.9,false);
+  var rr=Math.max(10,Math.min(52,r)),px=100+rr*1.1,py=75-Math.min(62,380/rr)*0.85;a.circ(px,py,2,C.org);a.line(px,py,px,75,C.org,0.4,[1.5,1.5]);a.line(100,py,px,py,C.org,0.4,[1.5,1.5]);
+  if(a.step>=3)a.text('V = kQ / r',110,20,C.fld,7.5,'left',true);
+}});
+/* T15 dipole potential */
+R(I(15),{fig:'Figure 1.25 – Section 1.5.3',dur:24,caps:[
+[0,'A dipole. Check the potential V around it.','ஒரு இருமுனை. அதைச் சுற்றி மின்னழுத்தம் V ஐப் பார்ப்போம்.'],
+[5,'Near the + end V is positive (red). Near the − end V is negative (blue).','+ முனை அருகில் V நேர் (சிவப்பு); − முனை அருகில் V எதிர் (நீலம்).'],
+[12,'On the equator line V = 0.','நடுவரையில் V = 0.'],
+[18,'V = k p cosθ / r²','V = k p cosθ / r²']],
+draw:function(a){
+  var cx=55,cy=45,R0=30,ch=[{x:cx-6,y:cy,q:-1},{x:cx+6,y:cy,q:1}],i;
+  if(a.step>=2)a.line(cx,5,cx,85,C.grn,0.6,[2.5,2]);
+  a.charge(cx-6,cy,-1,3.6);a.charge(cx+6,cy,1,3.6);
+  var n=24;for(i=0;i<n;i++){var th=PI*2*i/n,x=cx+R0*cos(th),y=cy-R0*sin(th),v=cos(th);var col=Math.abs(v)<0.12?C.grey:v>0?C.pos:C.neg;a.al(a.step===0?0.25:1);a.circ(x,y,1.2+1.6*Math.abs(v),col);a.al(1)}
+  var th2=(a.t*0.5)%(PI*2);if(a.step>=3||1){var tx=cx+R0*cos(th2),ty=cy-R0*sin(th2);a.circ(tx,ty,2.6,null,C.ink,0.7);a.line(cx,cy,tx,ty,C.ink,0.4,[1.5,1.5]);
+    a.rect(118,12,16,66,'#eef3f7','#9ab',0.5);a.line(118,45,134,45,C.ink,0.5);var v2=cos(th2);if(v2>=0)a.rect(118,45-v2*33,16,v2*33,C.pos);else a.rect(118,45,16,-v2*33,C.neg);a.text('V',126,8,C.ink,5.6,'center',true);
+    a.text('+',140,18,C.pos,6,'center',true);a.text('−',140,72,C.neg,6,'center',true)}
+  if(a.step>=3)a.text('V = k p cosθ / r²',100,86,C.fld,6.2,'center',true);
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(1,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+function fieldArrows(a,x0,x1,y0,y1,dy){var y;for(y=y0;y<=y1;y+=dy)a.arrow(x0,y,x1,y,'#b9a3d4',0.5,2.6)}
+/* T16 equipotential surfaces */
+R(I(16),{fig:'Figure 1.28 – Section 1.5.4',dur:28,caps:[
+[0,'Around a +charge: circles (surfaces) of equal potential.','+ மின்னூட்டத்தைச் சுற்றி: சம மின்னழுத்த வட்டங்கள்.'],
+[6,'Field lines cross these surfaces at right angles.','புலக்கோடுகள் இவற்றை செங்குத்தாக வெட்டும்.'],
+[12,'Move a charge along a surface: no work (motion ⟂ force).','ஒரு பரப்பு வழியே நகர்த்த: வேலை இல்லை (இயக்கம் ⟂ விசை).'],
+[19,'Uniform field: flat equipotential planes, V = 30, 20, 10.','சீரான புலம்: தட்டையான சம மின்னழுத்தப் பரப்புகள் V = 30, 20, 10.']],
+draw:function(a){
+  if(a.step<3){var cx=80,cy=45;[14,24,34,44].forEach(function(r,i){a.circ(cx,cy,r*a.p(0.2+i*0.6,2.6+i*0.6),null,'#2e9d5b',0.7)});
+    if(a.step>=1){a.lines([{x:cx,y:cy,q:1}],a.ring(cx,cy,6,8,1),a.step===1?a.p(6.2,10):1,C.fld,0.5)}
+    a.charge(cx,cy,1,5.5);
+    if(a.step===2){var th=a.t*0.9,x=cx+24*cos(th),y=cy-24*sin(th);a.circ(x,y,2.6,C.org,'#fff',0.5);a.arrow(x,y,x-sin(th)*10,y-cos(th)*10,C.org,1,3);a.lbl('Motion','இயக்கம்',x-sin(th)*10,y-cos(th)*10-4,C.org,4.6,'center',true);a.lbl('W = 0','W = 0',80,87,C.grn,7,'center',true)}}
+  else{var k=a.s(3);[40,70,100,130].forEach(function(x,i){if(i>2)return;a.al(a.p(19.2+i*0.7,22+i*0.7));a.line(x+10,8,x+10,82,C.grn,0.9);a.text(String(30-i*10),x+10,87,C.grn,6,'center',true);a.al(1)});
+    fieldArrows(a,8,40,16,76,10);a.al(1);a.text('E',24,10,C.fld,6,'center',true)}
+}});
+/* T17 E and V */
+R(I(17),{fig:'Section 1.5.5',dur:24,caps:[
+[0,'Two plates give a uniform field E between them.','இரு தகடுகள் இடையே சீரான புலம் E.'],
+[5,'Potential falls steadily from + plate to − plate.','+ தகட்டிலிருந்து − தகட்டிற்கு மின்னழுத்தம் சீராகக் குறையும்.'],
+[12,'Over a small distance dx the potential drops by dV.','சிறு தொலைவு dx இல் மின்னழுத்தம் dV குறையும்.'],
+[18,'E = − dV / dx : the field is the slope of V.','E = − dV / dx : புலம் என்பது V இன் சரிவு.']],
+draw:function(a){
+  a.rect(22,12,3,66,C.pos);a.rect(86,12,3,66,C.neg);a.text('+',23.5,8,C.pos,7,'center',true);a.text('−',87.5,8,C.neg,7,'center',true);
+  var y;for(y=20;y<=70;y+=10)a.arrow(28,y,82,y,'#b9a3d4',0.6,2.8);a.text('E',55,10,C.fld,6.5,'center',true);
+  a.line(100,78,100,14,C.ink,0.6);a.line(100,78,152,78,C.ink,0.6);a.text('V',96,12,C.ink,6,'center',true);a.text('x',152,83,C.ink,6,'center',true);
+  var k=a.step===0?0:a.step===1?a.p(5.2,11):1;a.line(104,20,104+k*44,20+k*52,C.fld,1.3);
+  if(a.step>=1){var xp=24+k*62;a.circ(xp,80+0,1.6,C.org);a.circ(104+k*44,20+k*52,2,C.org);a.line(xp,12,xp,78,C.org,0.4,[1.5,1.5])}
+  if(a.step>=2){var m=a.step===2?a.p(12.2,15):1;a.al(m);a.line(120,46,136,46,C.org,0.7);a.line(136,46,136,46+8,C.org,0.7);a.text('dx',128,41,C.org,5,'center',true);a.text('dV',142,51,C.org,5,'left',true);a.al(1)}
+  if(a.step>=3)a.text('E = − dV/dx',126,70,C.fld,6.8,'center',true);
+}});
+/* T18 PE of a collection of charges */
+R(I(18),{fig:'Section 1.5.6',dur:26,caps:[
+[0,'Bring q₁ to its place first: no work, as there is no field.','முதலில் q₁ ஐ வைக்க: புலம் இல்லாததால் வேலை 0.'],
+[6,'Bring q₂ near q₁: work W₁₂ = k q₁ q₂ / r₁₂','q₂ ஐ q₁ அருகில் கொண்டுவர: W₁₂ = k q₁ q₂ / r₁₂'],
+[13,'Bring q₃: work against both q₁ and q₂.','q₃ ஐ கொண்டுவர: q₁, q₂ இரண்டிற்கும் எதிராக வேலை.'],
+[20,'U = k ( q₁q₂/r₁₂ + q₁q₃/r₁₃ + q₂q₃/r₂₃ )','U = k ( q₁q₂/r₁₂ + q₁q₃/r₁₃ + q₂q₃/r₂₃ )']],
+draw:function(a){
+  var A=[35,66],B=[105,66],Cc=[70,20];
+  a.charge(A[0],A[1],1,5.5,'q₁');
+  var bx=a.step<1?150:a.step===1?a.lerp(150,B[0],a.s(1)):B[0];if(a.step>=1)a.charge(bx,B[1],1,5.5,'q₂');
+  var cy=a.step<2?-10:a.step===2?a.lerp(-10,Cc[1],a.s(2)):Cc[1];if(a.step>=2)a.charge(Cc[0],cy,1,5.5,'q₃');
+  if(a.step>=1&&a.s(1)>0.95){a.line(A[0],A[1],B[0],B[1],C.grey,0.4,[2,2])}
+  if(a.step>=2&&a.s(2)>0.95){a.line(A[0],A[1],Cc[0],Cc[1],C.grey,0.4,[2,2]);a.line(B[0],B[1],Cc[0],Cc[1],C.grey,0.4,[2,2])}
+  var txt=a.step===0?'W = 0':a.step===1?'W = kq₁q₂/r₁₂':a.step===2?'+ kq₁q₃/r₁₃ + kq₂q₃/r₂₃':'';a.text(txt,128,30,C.org,5.8,'center',true);
+  if(a.step>=3)a.text('Total work = stored energy U',110,84,C.fld,6.4,'center',true);
+}});
+/* T19 PE of dipole in field */
+R(I(19),{fig:'Section 1.5.7',dur:26,caps:[
+[0,'Dipole along the field (θ = 0): lowest energy, stable.','புலத்தின் திசையில் (θ = 0): குறைந்த ஆற்றல்; நிலையானது.'],
+[7,'Turn it to θ = 90°: energy is zero.','θ = 90° ஆக்கினால்: ஆற்றல் 0.'],
+[14,'Turn it to θ = 180°: highest energy, unstable.','θ = 180° ஆக்கினால்: அதிக ஆற்றல்; நிலையற்றது.'],
+[21,'U = − p E cosθ','U = − p E cosθ']],
+draw:function(a){
+  var th=0;if(a.step===1)th=a.lerp(0,PI/2,a.s(1));else if(a.step===2)th=a.lerp(PI/2,PI,a.s(2));else if(a.step===3)th=PI;
+  if(a.step===0)th=0;
+  var cx=42,cy=45,L=20,y;for(y=16;y<=76;y+=12)a.arrow(6,y,22,y,'#b9a3d4',0.5,2.4);
+  var dx=cos(th)*L,dy=-sin(th)*L;a.line(cx-dx,cy-dy,cx+dx,cy+dy,'#6b7a88',1.6);a.charge(cx+dx,cy+dy,1,4.6);a.charge(cx-dx,cy-dy,-1,4.6);
+  a.arrow(cx,cy,cx+dx*0.9,cy+dy*0.9,C.fld,1.2,3);a.text('p',cx+dx*0.9,cy+dy*0.9-6,C.fld,5.6,'center',true);
+  a.line(90,14,90,78,C.ink,0.5);a.line(86,46,152,46,C.ink,0.5);a.text('U',86,10,C.ink,6,'center',true);a.text('θ',152,52,C.ink,6,'center',true);
+  var i,pts=[];for(i=0;i<=40;i++){var t=PI*i/40;pts.push([92+t/PI*56,46+cos(t)*24])}a.poly(pts,null,C.fld,1,false);
+  a.circ(92+th/PI*56,46+cos(th)*24,2.4,C.org);
+  a.text('0',92,56,C.ink,5,'center');a.text('180°',148,56,C.ink,4.8,'center');
+  if(a.step>=3)a.text('U = −pE cosθ',120,84,C.fld,6.8,'center',true);
+}});
+/* T20 electric flux */
+R(I(20),{fig:'Figure 1.30 – Section 1.6.1',dur:26,caps:[
+[0,'Field lines passing through a frame of area A (side view).','A பரப்புள்ள சட்டத்தின் வழியே செல்லும் புலக்கோடுகள் (பக்கத்தோற்றம்).'],
+[6,'Face the field head-on (θ = 0): most lines pass: flux is largest.','புலத்தை நேராக எதிர்கொள்ள (θ = 0): அதிகக் கோடுகள்: பாயம் அதிகம்.'],
+[12,'Tilt the frame: fewer lines pass.','சட்டத்தைச் சாய்க்க: குறைவான கோடுகள்.'],
+[19,'Frame parallel to the field (θ = 90°): no lines pass: flux = 0.','சட்டம் புலத்திற்கு இணை (θ = 90°): கோடுகள் இல்லை: பாயம் 0.'],
+[24,'Φ = E A cosθ','Φ = E A cosθ']],
+draw:function(a){
+  var th=0;if(a.step===0)th=0;if(a.step===1)th=0;if(a.step===2)th=a.lerp(0,PI/3,a.s(2));if(a.step===3)th=a.lerp(PI/3,PI/2,a.s(3));if(a.step>=4)th=PI/2*0+0.9;
+  if(a.step===4)th=0.9;
+  var cx=80,cy=45,Lh=24,y,cnt=0;
+  var ytop=cy-Lh*cos(th),ybot=cy+Lh*cos(th);
+  for(y=8;y<=82;y+=5){var inside=y>=ytop-0.01&&y<=ybot+0.01&&cos(th)>0.02;if(inside)cnt++;a.arrow(10,y,150,y,inside?C.org:'#c8b8e0',inside?0.9:0.5,2.6)}
+  var dx=-sin(th)*Lh,dy=cos(th)*Lh;a.line(cx-dx,cy-dy,cx+dx,cy+dy,C.ink,2.2);
+  a.arrow(cx,cy,cx+cos(th)*14,cy+sin(th)*14,C.grn,1,3);a.text('A',cx+cos(th)*17,cy+sin(th)*17+3,C.grn,5.6,'center',true);
+  a.text('lines: '+cnt,126,10,C.org,6.5,'center',true);
+  if(a.step>=4)a.text('Φ = E A cosθ',126,88,C.fld,7,'center',true);
+}});
+/* T21 flux through closed surface */
+R(I(21),{fig:'Figure 1.32 – Section 1.6.2',dur:28,caps:[
+[0,'A closed surface in a uniform field.','சீரான புலத்தில் ஒரு மூடிய பரப்பு.'],
+[6,'Lines enter on one side (−) and leave on the other (+).','கோடுகள் ஒரு பக்கம் நுழையும் (−); மறுபக்கம் வெளியேறும் (+).'],
+[13,'Enter = leave. Net flux = 0.','நுழைவது = வெளியேறுவது. நிகர பாயம் = 0.'],
+[18,'A +charge inside: all lines go out. Net flux is positive.','உள்ளே +மின்னூட்டம்: எல்லாக் கோடுகளும் வெளியே. நிகர பாயம் நேர்.'],
+[24,'A +charge outside: lines go in and come out. Net flux = 0.','வெளியே +மின்னூட்டம்: கோடுகள் உள்ளே சென்று வெளியே வரும். நிகர பாயம் = 0.']],
+draw:function(a){
+  var cx=80,cy=45,R0=22,y;
+  if(a.step<=2){for(y=14;y<=76;y+=7){var inside=Math.abs(y-cy)<R0-1;a.arrow(10,y,150,y,'#c8b8e0',0.5,2.6);if(inside){var d=Math.sqrt(R0*R0-(y-cy)*(y-cy));if(a.step>=1){a.al(a.step===1?a.s(1):1);a.circ(cx-d,y,1.6,C.neg);a.circ(cx+d,y,1.6,C.pos);a.al(1)}}}}
+  a.circ(cx,cy,R0,'rgba(255,236,170,0.35)',C.org,1);
+  if(a.step===2)a.text('−  =  +   →   0',80,86,C.grn,7.5,'center',true);
+  if(a.step===3){a.lines([{x:cx,y:cy,q:1}],a.ring(cx,cy,5,10,1),a.p(18.2,22),C.fld,0.6);a.charge(cx,cy,1,4.5);var i;for(i=0;i<10;i++){var th=PI*2*i/10+0.31;a.circ(cx+R0*cos(th),cy+R0*sin(th),1.6,C.pos)}a.tag('net flux > 0',80,84,C.pos,7)}
+  if(a.step===4){var qx=24,qy=45;a.charge(qx,qy,1,4.5,'');var k=a.p(24.2,27.5);var ang=[-0.5,-0.3,-0.1,0.1,0.3,0.5];ang.forEach(function(ag){var dx=cos(ag),dy=sin(ag);var b=(qx-cx)*dx+(qy-cy)*dy,cc=(qx-cx)*(qx-cx)+(qy-cy)*(qy-cy)-R0*R0,disc=b*b-cc;if(disc<0)return;var t1=-b-Math.sqrt(disc),t2=-b+Math.sqrt(disc);a.line(qx,qy,qx+dx*150*k,qy+dy*150*k,C.fld,0.6);if(k>0.5){a.circ(qx+dx*t1,qy+dy*t1,1.5,C.neg);a.circ(qx+dx*t2,qy+dy*t2,1.5,C.pos)}});a.text('net flux = 0',110,86,C.grn,7,'center',true)}
+}});
+/* T22 Gauss law */
+R(I(22),{fig:'Section 1.6.3',dur:26,caps:[
+[0,'A charge q inside a closed surface.','ஒரு மூடிய பரப்பின் உள்ளே மின்னூட்டம் q.'],
+[6,'Make the surface bigger: the same number of lines pass through.','பரப்பைப் பெரிதாக்க: அதே எண்ணிக்கை கோடுகள் செல்லும்.'],
+[13,'Any shape: same lines, same flux.','எந்த வடிவம் ஆயினும்: அதே கோடுகள், அதே பாயம்.'],
+[20,'Gauss law: Φ = q / ε₀','காஸ் விதி: Φ = q / ε₀']],
+draw:function(a){
+  var cx=80,cy=45;a.lines([{x:cx,y:cy,q:1}],a.ring(cx,cy,5,12,1),1,C.fld,0.6);a.charge(cx,cy,1,4.5);
+  var r=20;if(a.step===1)r=a.lerp(20,38,sin(a.r(1)*PI/2*2)>0?a.s(1):0);if(a.step>=2)r=a.step===2?a.lerp(38,26,0):26;
+  if(a.step===0)a.circ(cx,cy,20,'rgba(255,236,170,0.25)',C.org,1);
+  if(a.step===1){a.circ(cx,cy,20,null,'#e3c27a',0.5);a.circ(cx,cy,r,'rgba(255,236,170,0.18)',C.org,1);a.text('12 lines',140,10,C.org,6,'center',true)}
+  if(a.step>=2){var k=a.r(2);var pts=[],i;for(i=0;i<=60;i++){var th=PI*2*i/60,rr=28+8*sin(3*th)+5*cos(2*th);pts.push([cx+rr*cos(th)*1.2,cy+rr*sin(th)*0.9])}a.poly(pts,'rgba(255,236,170,0.18)',C.org,1);a.text('12 lines',140,10,C.org,6,'center',true)}
+  if(a.step>=3)a.tag('Φ = q / ε₀',80,82,C.fld,8);
+}});
+/* T23 applications of Gauss law */
+R(I(23),{fig:'Section 1.6.4',dur:30,caps:[
+[0,'Charged spherical shell. Inside: E = 0.','மின்னூட்டம் பெற்ற கோளக் கூடு. உள்ளே: E = 0.'],
+[7,'Outside: E = kQ / r², as if all the charge were at the centre.','வெளியே: E = kQ / r², மையத்தில் முழு மின்னூட்டம் இருப்பது போல.'],
+[14,'Infinite plane sheet: E = σ / 2ε₀, same at all distances.','முடிவிலா தளத் தகடு: E = σ / 2ε₀, எல்லாத் தொலைவிலும் ஒன்றே.'],
+[22,'Long charged wire: E = λ / 2πε₀r','நீண்ட மின்னூட்டக் கம்பி: E = λ / 2πε₀r']],
+draw:function(a){
+  var i;
+  if(a.step<=1){var cx=80,cy=45;a.circ(cx,cy,20,'#fde8ef',C.pos,1.2);for(i=0;i<16;i++){var th=PI*2*i/16;a.text('+',cx+20*cos(th),cy+20*sin(th),C.pos,5,'center',true)}
+    a.circ(cx,cy,10,null,C.grn,0.7,0);a.c.setLineDash([2,2]);a.circ(cx,cy,10,null,C.grn,0.7);a.c.setLineDash([]);
+    a.text('E = 0',cx,cy,C.grn,6.5,'center',true);
+    if(a.step===1){var k=a.p(7.2,10);a.c.setLineDash([2,2]);a.circ(cx,cy,34,null,C.org,0.8);a.c.setLineDash([]);for(i=0;i<12;i++){var t=PI*2*i/12;a.arrow(cx+34*cos(t),cy+34*sin(t),cx+(34+12*k)*cos(t),cy+(34+12*k)*sin(t),C.fld,0.9,3)}a.text('Gaussian surface',cx,88,C.org,5.5,'center',true)}}
+  if(a.step===2){a.rect(20,43,120,3,'#fde8ef',C.pos,0.6);for(i=0;i<18;i++)a.text('+',24+i*6.6,44.5,C.pos,4.4,'center',true);var k=a.p(14.2,18);[16,74].forEach(function(y,j){a.arrow(80,y===16?40:50,80,(y===16?40:50)+(y===16?-1:1)*(8+22*k),C.fld,1.1,3.2)});
+    [30,130].forEach(function(x){a.arrow(x,40,x,40-(18*k),C.fld,1,3);a.arrow(x,50,x,50+18*k,C.fld,1,3)});
+    var o=a.p(17.5,20);a.al(o);a.rect(66,32,28,26,'rgba(255,236,170,0.3)',C.org,0.9);a.al(1);if(o>0.5)a.text('pillbox',80,66,C.org,5.5,'center',true)}
+  if(a.step===3){a.rect(78,4,4,82,'#fde8ef',C.pos,0.5);for(i=0;i<12;i++)a.text('+',80,8+i*7,C.pos,4.2,'center',true);var k=a.p(22.2,26);[1,-1].forEach(function(s){[18,40,62].forEach(function(y){a.arrow(80+s*3,y,80+s*(3+30*k),y,C.fld,1,3)})});
+    var o=a.p(25,28);a.al(o);a.rect(52,28,56,34,'rgba(255,236,170,0.3)',C.org,0.9);a.al(1);if(o>0.5)a.text('cylinder',80,72,C.org,5.5,'center',true)}
+}});
+/* T24 conductors in electrostatic equilibrium */
+R(I(24),{fig:'Section 1.7.1',dur:30,caps:[
+[0,'A metal block has many free electrons.','உலோகத் துண்டில் பல தனித்த எலக்ட்ரான்கள் உள்ளன.'],
+[6,'Apply an outside field E₀ (to the right).','வெளிப்புலம் E₀ (வலப்புறம்) செலுத்துக.'],
+[12,'Electrons drift to the left face; the right face is left +.','எலக்ட்ரான்கள் இடப்பக்கம் நகரும்; வலப்பக்கம் +.'],
+[19,'These charges make a field E′ opposite to E₀.','இந்த மின்னூட்டங்கள் E₀ க்கு எதிரான புலம் E′ ஐத் தரும்.'],
+[25,'E₀ and E′ cancel: field inside = 0. Charge sits on the surface.','E₀ , E′ சமன்: உள்ளே புலம் 0. மின்னூட்டம் மேற்பரப்பில்.']],
+draw:function(a){
+  var x0=50,x1=110,y0=20,y1=70;a.rect(x0,y0,x1-x0,y1-y0,'#dde6ee','#6b7a88',1.2,3);
+  var drift=a.step<2?0:a.step===2?a.s(2):1;var i,j;
+  for(i=0;i<5;i++)for(j=0;j<4;j++){var bx=x0+8+i*11,by=y0+8+j*11;a.p1(bx,by,1.1);var ex=bx+3+sin(a.t*3+i*2+j)*1.2-drift*7*(1-i/5),ey=by+3+cos(a.t*3+i+j*2)*1.2;if(drift>0.9&&i===0)ex=bx-3;a.e(ex,ey,1.2)}
+  if(a.step>=1){var k=a.step===1?a.s(1):1;[24,34,44,54,64].forEach(function(y){a.al(a.step>=4?0.35:1);a.arrow(4,y,4+36*k,y,C.fld,0.8,2.8);a.al(1)});a.text('E₀',22,13,C.fld,6.5,'center',true)}
+  if(a.step>=2){var d2=a.step===2?a.s(2):1;a.al(d2);for(j=0;j<5;j++){a.text('−',x0-3.5,y0+6+j*9,C.neg,6,'center',true);a.text('+',x1+3.5,y0+6+j*9,C.pos,6,'center',true)}a.al(1)}
+  if(a.step>=3){var k3=a.step===3?a.s(3):1;a.arrow(x1-6,45+9,x1-6-30*k3,45+9,C.org,1.5,3.5);a.text("E′",80,64,C.org,6.5,'center',true)}
+  if(a.step>=4){a.tag('E inside = 0',80,45,C.grn,7.5)}
+}});
+/* T25 shielding */
+R(I(25),{fig:'Figure 1.38 – Section 1.7.2',dur:24,caps:[
+[0,'An outside electric field.','ஒரு வெளிப்புற மின்புலம்.'],
+[5,'Put a hollow metal box in it.','உள்ளீடற்ற உலோகப் பெட்டியை வைக்கவும்.'],
+[11,'Field lines end on the box. Inside the cavity there are none.','கோடுகள் பெட்டியில் முடிகின்றன; உள்ளே எதுவும் இல்லை.'],
+[18,'The inside is shielded: E = 0. (Safe in a car during lightning.)','உள்ளே பாதுகாப்பு: E = 0. (மின்னலின்போது காருக்குள் பாதுகாப்பு.)']],
+draw:function(a){
+  var bx0=55,bx1=105,by0=25,by1=65,y;
+  var box=a.step>=1?a.s(1):0;
+  for(y=10;y<=82;y+=6){var hit=y>by0&&y<by1&&a.step>=1&&box>0.9;if(!hit)a.arrow(6,y,154,y,'#b9a3d4',0.6,2.6);else{a.arrow(6,y,bx0-1,y,'#b9a3d4',0.6,2.6);a.arrow(bx1+1,y,154,y,'#b9a3d4',0.6,2.6)}}
+  if(a.step>=1){a.al(box);a.rect(bx0,by0,bx1-bx0,by1-by0,'#9aa7b2','#46535f',1.2);a.rect(bx0+4,by0+4,bx1-bx0-8,by1-by0-8,C.bg,null);a.al(1)}
+  if(a.step>=2){var k=a.p(11.2,14);a.al(k);var j;for(j=0;j<6;j++){a.text('−',bx0-3,by0+4+j*6.4,C.neg,5,'center',true);a.text('+',bx1+3,by0+4+j*6.4,C.pos,5,'center',true)}a.al(1)}
+  if(a.step>=3){a.text('E = 0',80,45,C.grn,8,'center',true)}
+}});
+})();
+
+(function(){
+var R=TA.reg,I=function(n){return TA.id(1,n)},C=TA.COL,sin=Math.sin,cos=Math.cos,PI=Math.PI,H=Math.hypot;
+function conn(a,x,y,k){var i;for(i=0;i<k;i++)a.text('+',x+i*0,y,C.pos,4)}
+/* T26 electrostatic induction */
+R(I(26),{fig:'Figure 1.39 – Section 1.7.3',dur:34,caps:[
+[0,'A neutral metal sphere: equal + and − charges.','நடுநிலை உலோகக் கோளம்: சம + , − மின்னூட்டங்கள்.'],
+[6,'Bring a +rod near: electrons move toward it.','+ தண்டை அருகில் கொண்டுவர: எலக்ட்ரான்கள் அதை நோக்கி நகரும்.'],
+[13,'Touch the far side to earth: electrons flow in from the ground.','தொலைப்பக்கத்தை தரையுடன் இணைக்க: தரையிலிருந்து எலக்ட்ரான்கள் வரும்.'],
+[21,'Remove the earth wire first, then the rod.','முதலில் தரைக்கம்பியை, பின் தண்டை நீக்குக.'],
+[28,'The sphere is left with extra electrons: negatively charged.','கோளம் கூடுதல் எலக்ட்ரான்களுடன்: எதிர்மின் பெற்றது.']],
+draw:function(a){
+  var cx=95,cy=40,Rr=18,i;a.circ(cx,cy,Rr,'#e4ebf1','#6b7a88',1.2);
+  var rodx=a.step===0?-30:a.step===1?a.lerp(-30,30,a.s(1)):a.step<=2?30:a.step===3?a.lerp(30,-30,a.p(24,27)):-30;
+  if(rodx>-25){a.rect(rodx-26,cy-4,52,8,'#f7c6c8',C.pos,0.6,4);for(i=0;i<5;i++)a.text('+',rodx-20+i*10,cy,C.pos,5,'center',true);a.lbl('+ rod','+ தண்டு',rodx,cy-9,C.pos,4.8,'center',true)}
+  var sh=a.step===1?a.s(1):(a.step===2||a.step===3&&a.t<25)?1:a.step===3?a.lerp(1,1,0):(a.step>=4?1-a.s(4)*1:0);
+  if(a.step===3&&a.t>=24)sh=1-a.p(24,27)*0;
+  if(a.step>=4)sh=1-a.s(4);
+  var n=8;
+  for(i=0;i<n;i++){var th=PI*2*i/n+0.3,px=cx+10*cos(th),py=cy+10*sin(th);a.p1(px,py,1.3);var ex=cx+6*cos(th+0.4)*1,ey=cy+6*sin(th+0.4);a.e(cx+11.5*cos(th+0.4)-sh*3.5,cy+11.5*sin(th+0.4),1.3)}
+  if(a.step>=2&&a.step<=3){/* extra electrons from earth */
+    var wp=[[cx+Rr,cy],[cx+Rr+12,cy],[cx+Rr+12,82],[cx+Rr+12,82]];a.wire(wp,C.wire,0.7);a.line(cx+Rr+6,82,cx+Rr+18,82,C.ink,0.8);a.line(cx+Rr+8,85,cx+Rr+16,85,C.ink,0.7);a.line(cx+Rr+10,88,cx+Rr+14,88,C.ink,0.7);a.text('Earth',cx+Rr+12,78,C.ink,4.6,'center',true);
+    if(a.step===2){var f=a.s(2);for(i=0;i<3;i++){var q=(f*1.2+i*0.3)%1;var pp=a.at(wp,1-q);a.e(pp[0],pp[1],1.3)}}
+    if(a.step===3&&a.t<24){a.al(1)}}
+  if(a.step>=4||(a.step===3&&a.t>=21)){var ex2=3,m=0;for(i=0;i<ex2;i++){a.e(cx+14*cos(PI*(0.1+i*0.7)),cy+14*sin(PI*(0.1+i*0.7)),1.3)}}
+  if(a.step===4)a.tag('Net charge −',95,12,C.neg,6.5);
+}});
+/* T27 dielectrics */
+R(I(27),{fig:'Figures 1.42 and 1.43 – Sections 1.7.4, 1.7.5',dur:28,caps:[
+[0,'Dielectric (insulator): its molecules are tiny dipoles, pointing everywhere.','மின்காப்பு: மூலக்கூறுகள் சிறு இருமுனைகள்; எல்லாத் திசையிலும்.'],
+[6,'Apply field E₀: the dipoles turn along the field.','புலம் E₀ செலுத்த: இருமுனைகள் புலத்தின் திசையில் திரும்பும்.'],
+[13,'Surface charges appear: − on the left face, + on the right face.','மேற்பரப்பில் மின்னூட்டம்: இடப்பக்கம் −, வலப்பக்கம் +.'],
+[19,'They make an opposite field E′. Net field E = E₀ − E′ is smaller.','இவை எதிர்ப்புலம் E′ தரும். நிகரப்புலம் E = E₀ − E′ குறைவு.']],
+draw:function(a){
+  var x0=45,x1=115,y0=18,y1=72,i,j;a.rect(x0,y0,x1-x0,y1-y0,'#f3ecd9','#b79e63',1.1,3);
+  var al=a.step===0?0:a.step===1?a.s(1):1;
+  for(i=0;i<5;i++)for(j=0;j<4;j++){var cx=x0+9+i*13,cy=y0+9+j*14,ang0=(i*2.3+j*1.7)%6.28-3.14,ang=ang0*(1-al);var dx=cos(ang)*4.2,dy=sin(ang)*4.2;a.line(cx-dx,cy-dy,cx+dx,cy+dy,'#7a6a45',0.6);a.circ(cx+dx,cy+dy,1.5,C.pos);a.circ(cx-dx,cy-dy,1.5,C.neg)}
+  if(a.step>=1){var k=a.step===1?a.s(1):1;[26,40,54,68].forEach(function(y){a.al(a.step>=3?0.9:1);a.arrow(6,y,6+34*k,y,C.fld,0.9,3);a.al(1)});a.text('E₀',24,12,C.fld,6.5,'center',true)}
+  if(a.step>=2){var o=a.step===2?a.s(2):1;a.al(o);for(j=0;j<5;j++){a.text('−',x0-3.5,y0+6+j*11,C.neg,6,'center',true);a.text('+',x1+3.5,y0+6+j*11,C.pos,6,'center',true)}a.al(1)}
+  if(a.step>=3){var m=a.step===3?a.s(3):1;a.arrow(x1-8,45,x1-8-24*m,45,C.org,1.5,3.4);a.text("E′",80,52,C.org,6.2,'center',true);a.tag('E = E₀ − E′',132,20,C.grn,6.2)}
+}});
+/* T28 dielectric strength */
+R(I(28),{fig:'Section 1.7.6',dur:26,caps:[
+[0,'An insulator between two plates.','இரு தகடுகளுக்கிடையே ஒரு மின்காப்பு.'],
+[5,'Raise the voltage: the field inside grows.','மின்னழுத்தத்தை உயர்த்த: உள்ளே புலம் அதிகரிக்கும்.'],
+[12,'Too strong a field (above the dielectric strength): breakdown.','புலம் மிக அதிகம் (மின்காப்பு வலிமையைத் தாண்டினால்): துளைத்தல்.'],
+[19,'The insulator suddenly conducts: a spark.','காப்பு திடீரெனக் கடத்தும்: தீப்பொறி.']],
+draw:function(a){
+  var v=a.step===0?0.1:a.step===1?a.lerp(0.1,0.95,a.s(1)):1;
+  a.rect(40,18,60,4,C.pos);a.rect(40,64,60,4,C.neg);a.rect(40,22,60,42,'#f3ecd9','#b79e63',0.8);a.text('+',36,20,C.pos,7,'right',true);a.text('−',36,66,C.neg,7,'right',true);
+  var i;for(i=0;i<6;i++){var x=48+i*9;a.arrow(x,26,x,26+14*v*2.2,C.fld,0.5+v*0.8,2.6)}
+  a.rect(120,12,16,66,'#eef3f7','#9ab',0.5);a.rect(120,78-62*v,16,62*v,v>0.9?C.pos:C.org);a.line(118,78-62*0.9,138,78-62*0.9,C.pos,0.7,[2,1.5]);a.text('limit',128,10,C.pos,4.8,'center',true);a.text('E',128,84,C.ink,5.5,'center',true);
+  if(a.step>=2&&a.t>12.5){var k=a.p(12.5,16),pts=[[70,22],[66,30],[73,38],[67,46],[72,54],[70,64]];var n=Math.max(2,Math.floor(pts.length*k));var fl=(Math.floor(a.t*8)%2);a.al(a.step>=3?(fl?1:0.5):1);a.poly(pts.slice(0,n),null,'#ffd000',2.4,false);a.poly(pts.slice(0,n),null,'#fff',0.7,false);a.al(1)}
+  if(a.step>=3)a.tag('Breakdown',80,82,C.pos,6.5);
+}});
+/* T29 capacitor charging */
+R(I(29),{fig:'Figure 1.46 – Section 1.8.1',dur:30,caps:[
+[0,'A capacitor: two plates, and a battery.','மின்தேக்கி: இரு தகடுகள், ஒரு மின்கலம்.'],
+[5,'Switch on: electrons leave the top plate and go to the bottom plate.','இணைத்ததும்: மேல் தகட்டிலிருந்து எலக்ட்ரான்கள் கீழ்த் தகட்டிற்குச் செல்லும்.'],
+[13,'Top plate gets +Q, bottom plate gets −Q.','மேல் தகடு +Q, கீழ்த் தகடு −Q பெறும்.'],
+[21,'Plates have the battery voltage: flow stops. C = Q / V','தகடுகள் மின்கல மின்னழுத்தம் பெற, ஓட்டம் நிற்கும். C = Q / V']],
+draw:function(a){
+  var ch=a.step===0?0:a.step===1?a.p(5,13)*0.6:a.step===2?0.6+0.4*a.p(13,21):1;
+  var path=[[85,30],[85,16],[28,16],[28,42],[28,50],[28,72],[85,72],[85,56]];
+  a.wire([[85,30],[85,16],[28,16],[28,36]]);a.wire([[28,50],[28,72],[85,72],[85,56]]);a.bat(28,43,12);a.text('+',23,36,C.pos,5,'center',true);
+  a.rect(60,30,50,2.4,'#c75a5a');a.rect(60,54,50,2.4,'#4a7fc7');
+  var n=Math.round(8*ch),i;for(i=0;i<8;i++){if(i<n){a.p1(64+i*6,27.5,1.2);a.e(64+i*6,59,1.2)}}
+  var speed=a.step===0?0:(1-ch)*(a.step>=3?0:1);if(a.step===3)speed=Math.max(0,1-a.r(3)*3);
+  if(speed>0.02){a.flow(path.slice(0,1).concat(path.slice(1)),6,0.25*speed,C.neg,1.2)}
+  if(ch>0.1){var y;for(y=0;y<6;y++){a.al(ch);a.arrow(64+y*8,33,64+y*8,53,C.fld,0.5,2.2);a.al(1)}}
+  if(a.step>=3)a.tag('C = Q / V',130,45,C.fld,7);
+  a.text('Q',118,29,C.pos,5.4,'left',true);a.text('Q',118,58,C.neg,5.4,'left',true);
+}});
+/* T30 energy stored */
+R(I(30),{fig:'Section 1.8.2',dur:28,caps:[
+[0,'An empty capacitor: charge Q = 0, voltage V = 0.','காலியான மின்தேக்கி: Q = 0, V = 0.'],
+[5,'Move a tiny charge dq across: work = V dq (V is small).','சிறு dq ஐ மாற்ற: வேலை = V dq (V சிறிது).'],
+[11,'As Q grows, V = Q/C grows: more work for each dq.','Q அதிகரிக்க, V = Q/C அதிகரிக்கும்: ஒவ்வொரு dq க்கும் வேலை அதிகம்.'],
+[18,'Total work = area of the triangle = ½ Q V.','மொத்த வேலை = முக்கோணப் பரப்பு = ½ Q V.'],
+[23,'U = ½ Q V = ½ C V² = Q² / 2C','U = ½ Q V = ½ C V² = Q² / 2C']],
+draw:function(a){
+  var q=a.step===0?0:a.step===1?0.08:a.step===2?a.lerp(0.08,1,a.s(2)):1;
+  a.rect(14,24,34,3,C.pos);a.rect(14,52,34,3,C.neg);var n=Math.round(q*6),i;for(i=0;i<n;i++){a.p1(18+i*5.5,21,1.1);a.e(18+i*5.5,58,1.1)}
+  var y;for(y=0;y<4&&q>0.05;y++)a.arrow(20+y*8,30,20+y*8,50,C.fld,0.4,2);
+  a.line(70,80,70,14,C.ink,0.6);a.line(70,80,150,80,C.ink,0.6);a.text('V',66,12,C.ink,6,'center',true);a.text('Q',152,85,C.ink,6,'center',true);
+  a.line(70,80,140,22,'#9a86b8',0.8);
+  var qx=70+q*70,vy=80-q*58;
+  if(a.step>=1&&a.step<=1){a.rect(70+0.08*70-2,80-0.08*58,4,0.08*58,'rgba(217,148,26,0.6)',C.org,0.4);a.text('dq',77,86,C.org,5,'center',true)}
+  if(a.step>=2){a.poly([[70,80],[qx,80],[qx,vy]],'rgba(217,148,26,0.35)',C.org,0.8)}
+  if(a.step>=2){a.circ(qx,vy,2,C.org)}
+  if(a.step>=3){a.text('area = ½ Q V',108,70,C.org,6,'center',true)}
+  if(a.step>=4)a.tag('U = ½ C V²',112,34,C.fld,7);
+}});
+/* T31 dielectric in capacitor */
+R(I(31),{fig:'Figure 1.50 – Section 1.8.4',dur:30,caps:[
+[0,'A charged capacitor (battery removed). Voltmeter reads V₀.','மின்னேற்றிய மின்தேக்கி (மின்கலம் நீக்கப்பட்டது). V₀ காட்டும்.'],
+[6,'Slide a dielectric slab between the plates.','மின்காப்புத் தகட்டை தகடுகளுக்கிடையே நுழைக்கவும்.'],
+[13,'Slab faces get induced charges. They make a field against E₀.','தகட்டின் முகங்களில் தூண்டு மின்னூட்டம்; E₀ க்கு எதிர்ப்புலம்.'],
+[20,'The field and the voltage fall: V = V₀ / K.','புலமும் மின்னழுத்தமும் குறையும்: V = V₀ / K.'],
+[25,'Q is the same, V is smaller, so C = Q / V rises: C = K C₀.','Q அதேதான், V குறைவு, எனவே C = Q / V உயரும்: C = K C₀.']],
+draw:function(a){
+  var s=a.step===0?0:a.step===1?a.s(1):1;var sx=a.lerp(150,52,s);
+  a.rect(40,22,74,3,C.pos);a.rect(40,62,74,3,C.neg);
+  var red=a.step<3?(a.step===2?a.s(2)*0.3:0):0.3+0.4*a.s(3);var i;
+  for(i=0;i<7;i++){var x=46+i*10.4;a.arrow(x,27,x,27+34*(1-red),C.fld,0.7,2.6)}
+  if(a.step>=1){var w=Math.min(110,sx+36);a.al(1);a.rect(Math.max(41,sx),26,Math.min(72,114-sx+0),36,'rgba(243,236,217,0.92)','#b79e63',0.8);a.al(1)}
+  if(a.step>=2){var o=a.step===2?a.s(2):1;a.al(o);for(i=0;i<4;i++){a.text('−',54+0,30+i*8,C.neg,5,'center',true);a.text('+',112,30+i*8,C.pos,5,'center',true)}a.al(1)}
+  var V=a.step<3?90:a.lerp(90,30,a.s(3));if(a.step>=4)V=30;
+  a.circ(134,46,12,'#fff',C.ink,0.8);a.text('V',134,36,C.ink,5,'center',true);a.text(String(Math.round(V)),134,49,C.org,8,'center',true);
+  if(a.step>=4)a.tag('C = K C₀',80,82,C.fld,7);
+}});
+/* T32 series and parallel */
+R(I(32),{fig:'Figure 1.52 and 1.53 – Section 1.8.5',dur:36,caps:[
+[0,'Series: capacitors joined one after another.','தொடர் இணைப்பு: மின்தேக்கிகள் ஒன்றன்பின் ஒன்றாக.'],
+[6,'Same charge Q on each. Voltages add: V = V₁ + V₂ + V₃.','ஒவ்வொன்றிலும் ஒரே Q. மின்னழுத்தம் கூடும்: V = V₁ + V₂ + V₃.'],
+[13,'So 1/C = 1/C₁ + 1/C₂ + 1/C₃','எனவே 1/C = 1/C₁ + 1/C₂ + 1/C₃'],
+[20,'Parallel: all across the same battery.','பக்க இணைப்பு: எல்லாம் ஒரே மின்கலத்தில்.'],
+[26,'Same voltage V. Charges add: Q = Q₁ + Q₂ + Q₃.','ஒரே V. மின்னூட்டம் கூடும்: Q = Q₁ + Q₂ + Q₃.'],
+[31,'So C = C₁ + C₂ + C₃','எனவே C = C₁ + C₂ + C₃']],
+draw:function(a){
+  function capv(x,y,q,col){a.line(x-1.5,y-7,x-1.5,y+7,C.pos,1.6);a.line(x+1.5,y-7,x+1.5,y+7,C.neg,1.6)}
+  if(a.step<=2){a.wire([[20,28],[20,18],[130,18],[130,28]]);a.bat(20,40,12);a.wire([[20,52],[20,62],[130,62],[130,52]]);
+    [45,75,105].forEach(function(x,i){a.wire([[x-20,40],[x-1.5,40]]);capv(x,40);a.al(a.step>=1?1:0);a.text('+Q',x-9,33,C.pos,4.6,'center',true);a.text('−Q',x+9,48,C.neg,4.6,'center',true);a.al(1);a.text('C'+(i+1),x,54,C.ink,5.2,'center',true);if(a.step>=1){a.text('V'+(i+1),x,29,C.org,5.2,'center',true)}});
+    a.wire([[20,40],[43.5,40]]);a.wire([[46.5,40],[73.5,40]]);a.wire([[76.5,40],[103.5,40]]);a.wire([[106.5,40],[130,40]]);a.wire([[130,28],[130,40]]);
+    if(a.step===0||a.step===1)a.flow([[20,40],[130,40]],5,0.05*(a.step===0?1:0.3),C.neg,0.9);
+    if(a.step>=1)a.tag('V = V₁ + V₂ + V₃',80,80,C.org,6);
+    if(a.step===2)a.tag('1/C = 1/C₁ + 1/C₂ + 1/C₃',80,8,C.fld,6.2)}
+  else{a.wire([[20,22],[130,22]]);a.wire([[20,22],[20,34]]);a.bat(20,46,12);a.wire([[20,58],[20,70],[130,70]]);
+    [50,80,110].forEach(function(x,i){a.wire([[x,22],[x,38]]);a.line(x-7,38.5,x+7,38.5,C.pos,1.6);a.line(x-7,42.5,x+7,42.5,C.neg,1.6);a.wire([[x,43],[x,70]]);a.text('C'+(i+1),x+11,40.5,C.ink,5.2,'center',true);if(a.step>=4){a.text('+Q'+(i+1),x,32,C.pos,4.6,'center',true);a.text('V',x,76,C.org,5,'center',true)}});
+    a.wire([[130,22],[130,70]]);
+    if(a.step===3){a.flow([[20,22],[130,22]],5,0.05,C.neg,0.9)}
+    if(a.step===4)a.tag('V is the same',80,10,C.org,6.2);
+    if(a.step>=4&&a.step<5)a.tag('Q = Q₁ + Q₂ + Q₃',80,84,C.org,6);
+    if(a.step===5)a.tag('C = C₁ + C₂ + C₃',80,84,C.fld,7)}
+}});
+/* T33 distribution of charge in a conductor */
+R(I(33),{fig:'Section 1.9.1',dur:26,caps:[
+[0,'Put extra + charge inside a metal sphere.','உலோகக் கோளத்தின் உள்ளே கூடுதல் + மின்னூட்டம் வைக்கவும்.'],
+[6,'Like charges repel: they move as far apart as possible.','ஒத்த மின்னூட்டங்கள் விலக்கும்: முடிந்தவரை விலகிச் செல்லும்.'],
+[11,'All the charge ends on the outer surface. Inside E = 0.','எல்லா மின்னூட்டமும் வெளிப்பரப்பில்; உள்ளே E = 0.'],
+[16,'Uneven shape: more charge on the sharp (pointed) end.','சீரற்ற வடிவம்: கூர்மையான முனையில் அதிக மின்னூட்டம்.']],
+draw:function(a){
+  var i,n=14;
+  if(a.step<3){var cx=80,cy=45,Rr=30;a.circ(cx,cy,Rr,'#e4ebf1','#6b7a88',1.2);var k=a.step===0?0:a.step===1?a.s(1):1;
+    for(i=0;i<n;i++){var th=PI*2*i/n,r0=(i%4)*4+2,x0=cx+r0*cos(th*1.7),y0=cy+r0*sin(th*1.9);var x1=cx+(Rr-2)*cos(th),y1=cy+(Rr-2)*sin(th);a.text('+',a.lerp(x0,x1,k),a.lerp(y0,y1,k),C.pos,6,'center',true)}
+    if(a.step===2)a.tag('E = 0',cx,cy,C.grn,7)}
+  else{var pts=[],m=60;for(i=0;i<m;i++){var th=PI*2*i/m,r=26+(Math.cos(th)>0?18*Math.pow(Math.cos(th),6):0);pts.push([70+r*cos(th)*1.0,45+r*sin(th)*0.8])}a.poly(pts,'#e4ebf1','#6b7a88',1.2);
+    for(i=0;i<40;i++){var th=PI*2*i/40,w=0.55+0.45*Math.pow(Math.max(0,cos(th)),3);if(Math.random()<0)continue;var r=26+(cos(th)>0?18*Math.pow(cos(th),6):0);var px=70+r*cos(th),py=45+r*sin(th)*0.8;var dens=(Math.abs(th-0)<0.5||Math.abs(th-PI*2)<0.5)?1:(Math.abs(th)<1.0||Math.abs(th-PI*2)<1.0)?0.5:0.2;if(i%Math.round(1/Math.max(0.2,Math.min(1,dens)))===0||dens>0.9)a.text('+',px,py,C.pos,5,'center',true)}
+    a.arrow(118,45,112,45,C.pos,0.01,0.1);a.lbl('Sharp end: more +','கூர்முனை: அதிக +',140,45,C.pos,5.2,'center',true);a.lbl('Flat side: less +','தட்டைப்பகுதி: குறைவு',55,84,C.grey,5,'center',true)}
+}});
+/* T34 corona discharge, lightning conductor */
+R(I(34),{fig:'Sections 1.9.2 and 1.9.3',dur:32,caps:[
+[0,'A pointed conductor: charge crowds at the sharp tip.','கூரான கடத்தி: கூர்முனையில் மின்னூட்டம் நெருங்கியிருக்கும்.'],
+[6,'Very strong field at the tip ionises the air: charges stream away (corona).','முனையில் வலுவான புலம் காற்றை அயனியாக்கும்: மின்னூட்டம் வெளியேறும் (கொரோனா).'],
+[13,'Lightning conductor: a pointed metal rod on a building, joined to the earth.','மின்னல் கடத்தி: கட்டிடத்தின் மேல் கூர்முனைக் கம்பி; தரையுடன் இணைப்பு.'],
+[20,'Charged cloud above: the rod leaks charge quietly into the air.','மேலே மின்னூட்ட மேகம்: கம்பி அமைதியாக மின்னூட்டத்தை வெளியேற்றும்.'],
+[27,'A lightning strike goes safely through the rod to the ground.','மின்னல் தாக்கம் கம்பி வழியாக பாதுகாப்பாகத் தரைக்குச் செல்லும்.']],
+draw:function(a){
+  var i;
+  if(a.step<2){var pts=[[40,70],[40,40],[60,25],[100,45],[120,70]];a.poly([[35,75],[35,45],[75,10],[125,50],[125,75]],'#e4ebf1','#6b7a88',1.2);
+    for(i=0;i<6;i++)a.text('+',75-3+((i%3)-1)*3,14+i*0.0+((i/3)|0)*5,C.pos,5.4,'center',true);
+    for(i=0;i<5;i++)a.text('+',50+i*18,58,C.pos,3.6,'center',true);
+    if(a.step===1){for(i=0;i<9;i++){var f=(a.t*0.6+i/9)%1,ang=-PI/2+(i-4)*0.28;a.al(1-f);a.text('+',75+cos(ang)*f*34,10+sin(ang)*f*34,C.pos,5,'center',true);a.al(1)}a.lbl('Corona','கொரோனா',112,22,C.org,6,'center',true)}}
+  else{a.rect(55,52,50,28,'#d8c7a5','#8a7550',1);a.line(80,52,80,34,C.ink,1.4);a.poly([[78.7,36],[80,28],[81.3,36]],C.ink,C.ink,0.3);a.line(80,52,80,52,C.ink,1);
+    a.wire([[80,52],[80,60],[108,60],[108,84]],C.ink,1.2);a.line(103,84,113,84,C.ink,1);a.line(105,86.5,111,86.5,C.ink,0.9);
+    a.circ(62,10,14,'#9aa7b2');a.circ(82,8,16,'#9aa7b2');a.circ(100,12,13,'#9aa7b2');for(i=0;i<7;i++)a.text('−',56+i*8,10,'#fff',6,'center',true);
+    if(a.step===3){for(i=0;i<8;i++){var f=(a.t*0.7+i/8)%1;a.al(1-f*0.5);a.text('+',80+(i%3-1)*6*f,28-f*14,C.pos,5,'center',true);a.al(1)}}
+    if(a.step===4){var fl=Math.floor(a.t*10)%2;if(fl||a.t<28){var bolt=[[82,22],[76,30],[81,36],[78,44],[80,52]];a.poly(bolt,null,'#ffd000',2.4,false);a.poly(bolt,null,'#fff',0.7,false)}}}
+}});
+/* T35 Van de Graaff */
+R(I(35),{fig:'Figure 1.59 – Section 1.9.4',dur:36,caps:[
+[0,'Parts: hollow metal sphere, belt, two combs, motor.','பகுதிகள்: உள்ளீடற்ற கோளம், பட்டை, இரு சீப்புகள், மோட்டார்.'],
+[7,'The lower comb sprays + charge onto the moving belt.','கீழ்ச் சீப்பு நகரும் பட்டையில் + மின்னூட்டத்தைத் தெளிக்கும்.'],
+[14,'The belt carries the charge up inside the sphere.','பட்டை மின்னூட்டத்தை கோளத்தின் உள்ளே கொண்டு செல்லும்.'],
+[21,'The upper comb collects it. It moves to the outside of the sphere.','மேல் சீப்பு அதைச் சேகரிக்கும்; அது கோளத்தின் வெளிப்பரப்பிற்குச் செல்லும்.'],
+[29,'Voltage rises very high until a spark jumps.','மின்னழுத்தம் மிக உயர்ந்து தீப்பொறி பாயும்.']],
+draw:function(a){
+  var i,cx=70,cy=26;
+  a.rect(64,42,12,42,'#c9d3dc','#6b7a88',0.8);a.circ(70,44,3.2,'#6b7a88');a.circ(70,80,3.2,'#6b7a88');
+  var bx1=66.5,bx2=73.5;a.line(bx1,44,bx1,80,'#333',1.4);a.line(bx2,44,bx2,80,'#333',1.4);
+  a.circ(cx,cy,22,'#e4ebf1','#6b7a88',1.4);a.rect(64,42,12,4,'#c9d3dc',null);
+  /* lower comb */
+  a.rect(34,74,22,4,'#9aa7b2');a.line(56,76,64,78,C.ink,0.8);a.text('+ source',40,84,C.ink,4.6,'center',true);
+  a.lbl('Comb','சீப்பு',48,70,C.ink,4.4,'center');
+  /* upper comb */
+  a.line(60,44,66,44,C.ink,0.8);a.lbl('Comb','சீப்பு',54,40,C.ink,4.4,'center');
+  /* charges on belt moving up on right side, down on left */
+  var up=a.step>=1;
+  if(up){var kk=a.step===1?a.s(1):1;for(i=0;i<5;i++){var f=((a.t*0.07)+i/5)%1;var y=80-f*36;a.al(kk);a.text('+',bx2+0.5,y,C.pos,4.4,'center',true);a.al(1)}}
+  /* sphere charge accumulating */
+  var acc=a.step<3?0:a.step===3?a.s(3):1;var n=Math.round(acc*18);for(i=0;i<n;i++){var th=PI*2*i/18+0.2;a.text('+',cx+22*cos(th)*0.92,cy+22*sin(th)*0.92,C.pos,5.4,'center',true)}
+  if(a.step>=3){a.rect(132,16,16,60,'#eef3f7','#9ab',0.5);var vv=a.step===3?a.s(3)*0.8:0.8+0.2*a.p(29,34);a.rect(132,76-60*vv,16,60*vv,C.org);a.text('V',140,10,C.ink,6,'center',true)}
+  if(a.step>=4){a.circ(112,40,6,'#c9d3dc','#6b7a88',1);a.text('earthed',112,52,C.ink,4.4,'center');if(a.t>31){var fl=Math.floor(a.t*9)%2;if(fl){var bolt=[[92,30],[98,36],[102,32],[107,38]];a.poly(bolt,null,'#ffd000',2.2,false);a.poly(bolt,null,'#fff',0.6,false)}}}
+}});
+})();
+
+</script>
