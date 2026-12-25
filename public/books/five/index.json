@@ -28,5 +28,22 @@
 {"id":"u02-q5","u":2,"en":"State and explain Kirchhoff’s rules.","ta":"கிர்க்காஃப் விதிகளைக் கூறி விளக்குக."},
 {"id":"u02-q6","u":2,"en":"Obtain the condition for bridge balance in Wheatstone’s bridge.","ta":"வீட்ஸ்டோன் சமனச்சுற்றில் சமன்செய் நிலைக்கான நிபந்தனையைப் பெறுக."},
 {"id":"u02-q7","u":2,"en":"Explain the determination of unknown resistance using meter bridge.","ta":"மீட்டர் சமனச்சுற்றைப் பயன்படுத்தித் தெரியாத மின்தடையைக் காண்பதை விளக்குக."},
-{"id":"u02-q8","u":2,"en":"How the emf of two cells are compared using potentiometer?","ta":"மின்னழுத்தமானியைப் பயன்படுத்தி இரு மின்கலங்களின் மின்னியக்கு விசைகள் எவ்வாறு ஒப்பிடப்படுகின்றன?"}
+{"id":"u02-q8","u":2,"en":"How the emf of two cells are compared using potentiometer?","ta":"மின்னழுத்தமானியைப் பயன்படுத்தி இரு மின்கலங்களின் மின்னியக்கு விசைகள் எவ்வாறு ஒப்பிடப்படுகின்றன?"},
+{"id":"u03-q1","u":3,"en":"Discuss Earth’s magnetic field in detail.","ta":"புவி காந்தப்புலத்தைப் பற்றி விரிவாக விளக்கவும்."},
+{"id":"u03-q2","u":3,"en":"Deduce the relation for the magnetic field at a point due to an infinitely long straight conductor carrying current using Biot-Savart law.","ta":"பயட்–சாவர்ட் விதி உதவியுடன் மின்னோட்டம் பாயும் முடிவிலா நீளம் கொண்ட நேர்க்கடத்தியால் ஒரு புள்ளியில் ஏற்படும் காந்தப்புலத்துக்கான கோவையைப் பெறுக."},
+{"id":"u03-q3","u":3,"en":"Obtain a relation for the magnetic field at a point along the axis of a circular coil carrying current using Biot-Savart law.","ta":"பயட்–சாவர்ட் விதி உதவியுடன் மின்னோட்டம் பாயும் வட்டவடிவக் கம்பிச்சுருளின் அச்சில் ஒரு புள்ளியில் ஏற்படும் காந்தப்புலத்துக்கான கோவையைப் பெறுக."},
+{"id":"u03-q4","u":3,"en":"Compute the torque experienced by a magnetic needle in a uniform magnetic field.","ta":"சீரான காந்தப்புலத்திலுள்ள காந்த ஊசி ஒன்றின் மீது செயல்படும் திருப்பு விசைக்கான கோவையைப் பெறுக."},
+{"id":"u03-q5","u":3,"en":"Calculate the magnetic field at a point on the axial line of a bar magnet.","ta":"சட்ட காந்தமொன்றின் அச்சுக்கோட்டில் ஏதேனும் ஒரு புள்ளியில் ஏற்படும் காந்தப்புலத்துக்கான கோவையைப் பெறுக."},
+{"id":"u03-q6","u":3,"en":"Obtain the magnetic field at a point on the equatorial line of a bar magnet.","ta":"சட்ட காந்தமொன்றின் நடுவரைக்கோட்டில் ஏதேனும் ஒரு புள்ளியில் ஏற்படும் காந்தப்புலத்துக்கான கோவையைப் பெறுக."},
+{"id":"u03-q7","u":3,"en":"Find the magnetic field due to a long straight conductor using Ampere’s circuital law.","ta":"ஆம்பியரின் சுற்றுவிதியைக் கொண்டு, மின்னோட்டம் பாயும் நீண்ட நேரான கடத்தியினால் ஏற்படும் காந்தப்புலத்தைக் காண்க."},
+{"id":"u03-q8","u":3,"en":"Discuss the working of cyclotron in detail.","ta":"சைக்ளோட்ரான் இயங்கும் முறையை விரிவாக விளக்கவும்."},
+{"id":"u03-q9","u":3,"en":"What is tangent law? Discuss in detail.","ta":"டேஞ்சன்ட் விதியைக் கூறி, அதனை விரிவாக விளக்கவும்."},
+{"id":"u03-q10","u":3,"en":"Derive the expression for the torque on a current-carrying coil in a magnetic field.","ta":"காந்தப்புலத்தில் உள்ள மின்னோட்டச்சுற்றின் மீது செயல்படும் திருப்புவிசைக்கான கோவையை வருவி."},
+{"id":"u03-q11","u":3,"en":"Discuss the conversion of galvanometer into an ammeter and also a voltmeter.","ta":"கால்வனோமீட்டர் ஒன்றை அம்மீட்டர் மற்றும் வோல்ட்மீட்டராக எவ்வாறு மாற்றுவது என்பதை விவரிக்கவும்."},
+{"id":"u03-q12","u":3,"en":"Calculate the magnetic field inside and outside of the long solenoid using Ampere’s circuital law.","ta":"ஆம்பியரின் சுற்று விதியின் உதவியுடன் நீண்ட வரிச்சுருளின் உட்புறம் மற்றும் வெளிப்புறத்தில் ஏற்படும் காந்தப்புலத்தைக் கணக்கிடுக."},
+{"id":"u03-q13","u":3,"en":"Derive the expression for the force between two parallel, current-carrying conductors.","ta":"மின்னோட்டம் பாயும் இரு இணைக் கடத்திகளுக்கு இடையே உருவாகும் விசைக்கான கோவையைத் தருவி."},
+{"id":"u03-q14","u":3,"en":"Give an account of magnetic Lorentz force.","ta":"காந்தவியல் லாரன்ஸ் விசையைப் பற்றிக் குறிப்பு வரைக."},
+{"id":"u03-q15","u":3,"en":"Compare the properties of soft and hard ferromagnetic materials.","ta":"மென் மற்றும் வன் ஃபெர்ரோ காந்தப் பொருள்களின் பண்புகளை ஒப்பிடுக."},
+{"id":"u03-q16","u":3,"en":"Derive the expression for the force on a current-carrying conductor in a magnetic field.","ta":"காந்தப்புலத்தில் வைக்கப்பட்டுள்ள மின்னோட்டம் பாயும் கடத்தியின் மீது செயல்படும் விசைக்கான கோவையை வருவி."},
+{"id":"u03-q17","u":3,"en":"Explain the principle and working of a moving coil galvanometer.","ta":"இயங்கு சுருள் கால்வனோமீட்டர் ஒன்றின் தத்துவம் மற்றும் இயங்கும் முறையை விளக்கவும்."}
 ]
