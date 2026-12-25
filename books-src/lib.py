@@ -226,3 +226,31 @@ def rainbow(x,y,w,h,n=36,a=0.0,b=1.0,border=1):
                 k=(t-t0)/(t1-t0);c='#%02x%02x%02x'%tuple(round(p+(q-p)*k) for p,q in zip(c0,c1));break
         s+=f'<rect x="{x+w*i/n:.2f}" y="{y}" width="{w/n+.12:.2f}" height="{h}" fill="{c}"/>'
     return s+(rc(x,y,w,h,'none',INK,.35) if border else '')
+def ry(p,c=RED,w=.6,k=.55,da='',heads=1):
+    """light ray through points p, an arrow head inside every segment"""
+    s=pt('M'+' L'.join(f'{x:.2f},{y:.2f}' for x,y in p),c,w,'none',da)
+    if heads:
+        for (a,b),(d,e) in zip(p,p[1:]):
+            if math.hypot(d-a,e-b)>7:s+=head(round(a+(d-a)*k,2),round(b+(e-b)*k,2),math.atan2(e-b,d-a),c)
+    return s
+def hat(x1,y1,x2,y2,side=1,n=0,c=INK):
+    """a plane mirror; the shaded back is on the right-hand side of the direction 1->2 when side=1"""
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;n=n or int(L_/3.2);s=ln(x1,y1,x2,y2,c,.7)
+    for i in range(n):
+        t=(i+.7)*L_/n;a,b=x1+ux*t,y1+uy*t;s+=ln(round(a,2),round(b,2),round(a-ux*1.5-uy*2*side,2),round(b-uy*1.5+ux*2*side,2),c,.28)
+    return s
+def cmir(xp,y,h,R,conc=1,c=INK):
+    g=R-math.sqrt(R*R-h*h);x0=xp-g if conc else xp+g
+    a=lambda d:f'M{x0+d:.2f},{y-h} A{R},{R} 0 0 {1 if conc else 0} {x0+d:.2f},{y+h}'
+    return pt(a(1),'#a3a3b8',1.9)+pt(a(0),c,.7)
+def mx(xp,y,R,yy,conc=1):
+    d=yy-y;g=R-math.sqrt(R*R-d*d);return xp-g if conc else xp+g
+def lens(x,y,h,w=3,kind=1,f='rgba(120,180,240,.35)'):
+    if kind:return pt(f'M{x},{y-h} Q{x+2*w},{y} {x},{y+h} Q{x-2*w},{y} {x},{y-h} Z',INK,.55,f)
+    return pt(f'M{x-w},{y-h} L{x+w},{y-h} Q{x-w*.6},{y} {x+w},{y+h} L{x-w},{y+h} Q{x+w*.6},{y} {x-w},{y-h} Z',INK,.55,f)
+def ang(x,y,r,a1,a2,c=INK,w=.35):
+    p=lambda a:(x+r*math.cos(math.radians(a)),y+r*math.sin(math.radians(a)))
+    (x1,y1),(x2,y2)=p(a1),p(a2);return pt(f'M{x1:.2f},{y1:.2f} A{r},{r} 0 {1 if abs(a2-a1)>180 else 0} {1 if a2>a1 else 0} {x2:.2f},{y2:.2f}',c,w)
+def eye(x,y,d=1,s=1):
+    return pt(f'M{x-3.6*s*d},{y} Q{x},{y-3.6*s} {x+3*s*d},{y-.4*s} Q{x},{y+3*s} {x-3.6*s*d},{y} Z',INK,.45,'#fff')+cr(round(x+.6*s*d,2),y,1.25*s,'#7a5a3a',INK,.3)+cr(round(x+.8*s*d,2),y,.5*s,INK)
+def obj(x,y,h,l='',c=GRN,w=.9,lx=-3):return ar(x,y,x,y-h,c,w)+(tx(x+lx,y-h/2+1,l,c,z=3.8) if l else '')
