@@ -24,7 +24,7 @@ def mm(s):
     s=re.sub(r'(?<=[A-Za-z}\d]) (?=(?:C|m|N|V|kg|s)\^)','\u00a0',s)
     s=re.sub(r'(?<=[\d}]) (?=(?:[kMm]?Ω|[kMmμ]?A|[kMm]?W|kWh|kJ|MJ|GW|K|°C|T|H|mH|Hz|kHz|MHz|eV|MeV|keV|nm|Å|D|Wb|rad)(?![A-Za-z]))','\u00a0',s)
     s=re.sub(r'(?<=[NC]) (?=m\b)','\u00a0',s)
-    s=re.sub(r'\(([a-e])\) (?=\S)','(\\1)\u00a0',s)
+    s=re.sub(r'\(([a-eஅஆஇஈஉ])\) (?=\S)','(\\1)\u00a0',s)
     s=re.sub(r' {2,}',lambda m:'\u2003' if len(m[0])<5 else '\u2003\u2003',s)
     s=re.sub(r' × (?=10)','\u00a0×\u00a0',s)
     return _m(s)
@@ -56,7 +56,9 @@ def _m(s):
         else:
             o+=html.escape(c);i+=1
     return o
-B=[];ANS=[];N=[0];note=[None]
+B=[];ANS=[];N=[0];note=[None];LANG=['en']
+TAW={'Given':'தரவு','Formula':'சமன்பாடு','Substitution':'பிரதியிட','Answer':'விடை','Here, ':'இங்கு, '}
+def W(k):return TAW[k] if LANG[0]=='ta' else k
 def add(cls,inner,keep=False,tag=''):
     n='';
     if note[0]:n=f'<div class="mn">{mm(note[0])}</div>';note[0]=None
@@ -72,7 +74,7 @@ def F(t,keep=False):add('f',mm(t),keep)
 def BOX(t,keep=False):
     if B and 'data-keep' not in B[-1]:B[-1]=B[-1].replace('" ','" data-keep=1 ',1)
     add('f box','<span>'+mm(t)+'</span>',keep)
-def S(t):add('p sm',mm('Here, '+t))
+def S(t):add('p sm',mm(W('Here, ')+t))
 def D(title,steps):
     T(title)
     for i,(a,f) in enumerate(steps):
@@ -81,10 +83,10 @@ def E(q,g,f,s,a,title=None):
     if title:T(title)
     add('q',mm(q),True)
     r=''
-    if g:add('ws','<b class="k">Given</b><span>'+mm(g)+'</span>',True)
-    add('ws','<b class="k">Formula</b><span>'+mm(f)+'</span>',True)
-    for i,x in enumerate(s if isinstance(s,list) else [s]):add('ws','<b class="k">'+('Substitution' if i==0 else '')+'</b><span>'+mm(x)+'</span>',True)
-    add('ws an','<b class="k">Answer</b><span>'+mm(a)+'</span>')
+    if g:add('ws','<b class="k">'+W('Given')+'</b><span>'+mm(g)+'</span>',True)
+    add('ws','<b class="k">'+W('Formula')+'</b><span>'+mm(f)+'</span>',True)
+    for i,x in enumerate(s if isinstance(s,list) else [s]):add('ws','<b class="k">'+(W('Substitution') if i==0 else '')+'</b><span>'+mm(x)+'</span>',True)
+    add('ws an','<b class="k">'+W('Answer')+'</b><span>'+mm(a)+'</span>')
 def Q(title,qa):
     T(title)
     for q,a in qa:add('wq','<div class="qq">'+mm(q)+'</div><div class="aa">'+mm(a)+'</div>')
@@ -125,13 +127,13 @@ def MC(q,opts,ans,why,title=None):
     if title:T(title)
     add('q',mm(q),True)
     long=max(len(re.sub(r'[\^_{}⟨⟩¦\\]','',o)) for o in opts)
-    add('op'+(' op1' if long>34 else ''),''.join('<span>('+'abcd'[i]+') '+mm(o)+'</span>' for i,o in enumerate(opts)),True)
-    add('aw','<b class="k">Answer ('+'abcd'[ans]+')</b> '+mm(why))
-_seen=[None];_kp=['The points to remember','In clear words','Now the physics of it','What we can say for sure','Keep these in your notes']
+    add('op'+(' op1' if long>(26 if LANG[0]=='ta' else 34) else ''),''.join('<span>('+'abcd'[i]+') '+mm(o)+'</span>' for i,o in enumerate(opts)),True)
+    add('aw','<b class="k">'+W('Answer')+' ('+'abcd'[ans]+')</b> '+mm(why))
+_seen=[None];_kpE=['The points to remember','In clear words','Now the physics of it','What we can say for sure','Keep these in your notes'];_kpT=['நினைவில் கொள்ள வேண்டியவை','தெளிவாகச் சொன்னால்','இதன் இயற்பியல்','உறுதியாகச் சொல்லக்கூடியவை','குறிப்பேட்டில் எழுதிக்கொள்ளுங்கள்']
 _oldL=L
 def L(items,keep=False):
-    if _seen[0] is not None and _seen[0]==len(B) and _kp:
-        T(_kp[0]);_kp.append(_kp.pop(0))
+    if _seen[0] is not None and _seen[0]==len(B):
+        k=_kpT if LANG[0]=='ta' else _kpE;T(k[0]);k.append(k.pop(0))
     _oldL(items,keep)
 def SEE(title,items):
     T(title);_oldL(items);_seen[0]=len(B)
@@ -146,7 +148,8 @@ def capseg(x1,y1,x2,y2,l='',lx=0,ly=0,c=INK,z=4.3):
         s+=ln(px,py,gx,gy)+ln(gx-3.6*uy,gy+3.6*ux,gx+3.6*uy,gy-3.6*ux,INK,.8)
     return s+(tx(mx+lx,my+ly,l,c,z=z) if l else '')
 def dot(x,y,r=.9,c=INK):return cr(x,y,r,c,c)
-def flines(ch,starts,box,step=.4,arrow=.45,c=RED,w=.4):
+def flines(ch,starts,box,step=.4,arrow=.45,c=RED,w=.4,view=None):
+    # view: draw only the parts inside this box, though the lines are followed to the end of `box`
     """ch: (x,y,q). starts: (index,n,phase,sign)"""
     out='';hits={}
     for idx,n,ph,sg in starts:
@@ -163,6 +166,14 @@ def flines(ch,starts,box,step=.4,arrow=.45,c=RED,w=.4):
                 h=[i for i,(cx,cy,q) in enumerate(ch) if i!=idx and math.hypot(x-cx,y-cy)<2.6]
                 if h:end=h[0];break
             hits[end]=hits.get(end,0)+1
+            if view:
+                runs=[[]]
+                for q in P_:
+                    if view[0]<q[0]<view[2] and view[1]<q[1]<view[3]:runs[-1].append(q)
+                    elif runs[-1]:runs.append([])
+                runs=[u for u in runs if len(u)>6]
+                for u in runs[1:]:out+=pt('M'+' L'.join(f'{a_:.1f},{b_:.1f}' for a_,b_ in u[::4]+[u[-1]]),c,w)+head(*u[len(u)//2],math.atan2(u[len(u)//2+1][1]-u[len(u)//2][1],u[len(u)//2+1][0]-u[len(u)//2][0])+(0 if sg>0 else math.pi),c,2.2)
+                P_=runs[0] if runs else []
             if len(P_)<4:continue
             out+=pt('M'+' L'.join(f'{a_:.1f},{b_:.1f}' for a_,b_ in P_[::4]+[P_[-1]]),c,w)
             m=int(len(P_)*arrow);m=max(2,min(len(P_)-2,m));p,q=P_[m-1],P_[m+1]

@@ -11,7 +11,7 @@ P('A shopkeeper does not add up the price of ten pens again and again. He multip
 TAB([['You change this','Point charge: F or E','Point charge: V','Long wire: E','Big sheet: E'],['distance × 2','⟨1¦4⟩','⟨1¦2⟩','⟨1¦2⟩','same'],['distance × 3','⟨1¦9⟩','⟨1¦3⟩','⟨1¦3⟩','same'],['charge × 2','× 2','× 2','× 2','× 2']])
 s=axes(20,46,58,42,0,'r','E')+''.join('') 
 P1=lambda f,c,w=.7:pt('M'+' L'.join(f'{20+x:.1f},{46-min(38,f(x)):.1f}' for x in range(8,54,1)),c,w)
-s+=P1(lambda x:38*(8/x)**2,RED)+P1(lambda x:38*(8/x),BLU)+P1(lambda x:38,GRN)+tx(80,9,'sheet',GRN,'start')+tx(80,40,'wire',BLU,'start')+tx(80,46,'',RED)+tx(36,44,'point charge',RED,'start',3.6)
+s+=P1(lambda x:38*(8/x)**2,RED)+P1(lambda x:38*(8/x),BLU)+P1(lambda x:38,GRN)+tx(80,9,'sheet',GRN,'start')+tx(80,40,'wire',BLU,'start')+tx(80,46,'',RED)+tx(87,46.6,'point charge',RED,'start')
 FIG(s,158,51,'Three fields that start equal. Who falls fastest?')
 E('Two charges repel with 36 N. The distance is made 3 times and one charge is doubled. What is the new force?','F_1 = 36 N','F ∝ ⟨q_1q_2¦r^2⟩','F_2 = 36 × ⟨2¦3^2⟩ = 36 × ⟨2¦9⟩','8 N. No need to know the charges at all!')
 E('What if nature had made k ten times bigger? Would a comb still lift paper? Would you feel a push from your friend?','F ∝ k','every electric force becomes 10 times','comb and paper: 10 times the pull.   You and your friend: net charge is zero, and 10 × 0 = 0','The comb would become a champion. But two neutral people would still feel nothing')
@@ -33,7 +33,7 @@ R('Your turn to float',[('The floating ball loses three fourths of its charge. W
 
 H('Reading a map of arrows')
 P('A good traveller can look at a map and say where the hill is steep. Can you look at field lines and say where the field is strong?')
-_a,_h=flines([(45,24,2),(105,24,-1)],[(0,16,.1,1)],(-150,-150,320,220));print(_h)
+_a,_h=flines([(45,24,2),(105,24,-1)],[(0,16,.1,1)],(-150,-150,320,220),view=(4,-8,154,56));print(_h)
 FIG('<g transform="translate(0,4)">'+_a+pos(45,24)+neg(105,24)+dot(36,14)+tx(32,13,'A',BLU)+dot(75,24)+tx(75,31,'B',BLU)+dot(118,24)+tx(122,22.5,'C',BLU)+'</g>',158,58,'16 lines leave the plus; some of them never reach the minus')
 Q('Look at the picture and say',[('Which charge is bigger?','The positive one. All 16 lines start on it, but only 8 end on the negative one. So it is twice as big.'),
 ('Where do the other lines go?','Very far away, to infinity. From a great distance the pair looks like a single charge of +2 − 1 = +1 unit.'),

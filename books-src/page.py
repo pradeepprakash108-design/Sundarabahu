@@ -5,9 +5,9 @@ MOD,OUT,TITLE,ANSH=sys.argv[1:5]
 importlib.import_module(MOD)
 FS='/home/claude/nb/node_modules/@fontsource/'
 def ff(n,f,w,u=''):return f"@font-face{{font-family:'{n}';src:url('file://{FS}{f}');font-weight:{w};{u}}}"
-css=ff('Kalam','kalam/files/kalam-latin-400-normal.woff2',400)+ff('Kalam','kalam/files/kalam-latin-700-normal.woff2',700)+''.join("@font-face{font-family:'Kalam';src:url('file:///home/claude/nb/build/clear-%d.woff2');font-weight:%d;unicode-range:U+31,U+49,U+5A,U+6C}"%(w,w) for w in(400,700))+ff('Myn','mynerve/files/mynerve-greek-400-normal.woff2',400)+'''
+css=ff('Kalam','kalam/files/kalam-latin-400-normal.woff2',400)+ff('Kalam','kalam/files/kalam-latin-700-normal.woff2',700)+''.join("@font-face{font-family:'Kalam';src:url('file:///home/claude/nb/build/clear-%d.woff2');font-weight:%d;unicode-range:U+31,U+49,U+5A,U+6C}"%(w,w) for w in(400,700))+ff('Myn','mynerve/files/mynerve-greek-400-normal.woff2',400)+("@font-face{font-family:'Tam';src:url('file:///home/claude/nb/build/ta/font/kavivanar-tamil-400-normal.woff2');unicode-range:U+0B80-0BFF,U+200C,U+200D}" if LANG[0]=='ta' else '')+'''
 @page{size:A4;margin:0}*{box-sizing:border-box}html,body{margin:0}
-body{font-family:Kalam,Myn,'DejaVu Sans';font-size:12.6pt;line-height:7.6mm;color:#1f1f3a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Kalam,Tam,Myn,'DejaVu Sans';font-size:12.6pt;line-height:7.6mm;color:#1f1f3a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pg{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
 .pg>svg.rl{position:absolute;inset:0;width:210mm;height:297mm}
 .in{position:absolute;left:41mm;right:11mm;top:15.2mm;height:266mm}
@@ -27,7 +27,7 @@ body{font-family:Kalam,Myn,'DejaVu Sans';font-size:12.6pt;line-height:7.6mm;colo
 .qq::before{content:'? ';color:var(--hd);font-weight:700}.aa{padding-left:5mm;color:#3d3d5c}
 .op{display:grid;grid-template-columns:1fr 1fr;padding-left:5mm}.op1{grid-template-columns:1fr}.aw{padding-left:5mm;color:#33335a}.aw .k{color:var(--hd)}
 .fig svg text{paint-order:stroke;stroke:var(--bg);stroke-width:.9px;stroke-linejoin:round}
-.fig{text-align:center}.fig svg{display:block;margin:0 auto;font-family:Kalam,Myn,'DejaVu Sans'}.cap{font-size:11pt;color:var(--hd)}
+.fig{text-align:center}.fig svg{display:block;margin:0 auto;font-family:Kalam,Tam,Myn,'DejaVu Sans'}.cap{font-size:11pt;color:var(--hd)}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:5.5mm;margin:.4mm .6mm;font-size:.95em;position:relative;top:-.3mm}
 .fr>span{padding:0 1mm;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.2mm}.fr>span:last-child{padding-top:.5mm}
 .fr .fr{line-height:4.4mm;font-size:.82em}
@@ -45,6 +45,8 @@ table{border-collapse:collapse;width:100%;font-size:11.6pt;line-height:6mm}td,th
 sup{white-space:nowrap}.big .a1{font-size:11.6pt;line-height:5.7mm;margin-bottom:1mm}.big .a1 .fr{line-height:4.4mm}
 sup .fr{line-height:2.9mm;font-size:1.08em;top:-.9mm;margin:0 .2mm}.fr>span:last-child:has(sup .fr){padding-top:1.7mm!important}sup .fr>span{padding:0 .3mm!important}
 '''
+if LANG[0]=='ta':css+='''
+body{font-size:12.2pt;word-spacing:.02em}.h{font-size:16.5pt}.t{font-size:12.9pt}.title{font-size:29pt}.subt{font-size:13pt}.ws .k{width:24mm}.mn{font-size:9.2pt}.cap{font-size:10.6pt}table{font-size:11pt}'''
 ans='<div class="AQ" hidden>'+''.join(f'<div class="a1"><i class="n">{n}</i>{mm(a)}</div>' for n,a in ANS)+'</div>'
 js='''
 const L=7.6*96/25.4,PH=35;const C=[['#ffe6d5','#8a2b12'],['#e2f0cf','#2f5a16'],['#fdf3bd','#6b4e00'],['#f3e2c6','#6a3a12']];
@@ -74,7 +76,7 @@ for(const a of items){box.appendChild(a);if(box.getBoundingClientRect().height>(
 document.querySelectorAll('.pg').forEach((p,pi)=>{const r=p.querySelector('.in').getBoundingClientRect();p.querySelectorAll('.b,.a1').forEach(b=>{[...b.querySelectorAll('.fr,.ff,span')].forEach(e=>{const q=e.getBoundingClientRect();if(q.right>r.right+12)log.push('WIDE p'+(pi+1)+' '+b.textContent.slice(0,50))});if(b.scrollHeight>b.clientHeight+6&&b.classList.contains('b')&&!b.querySelector('.mn'))log.push('TALL p'+(pi+1)+' '+b.textContent.slice(0,50))});
  let last=-1;p.querySelectorAll('.mn').forEach(m=>{const q=m.getBoundingClientRect();if(q.top<last)log.push('MN overlap p'+(pi+1)+' '+m.textContent);last=q.bottom;if(q.bottom>r.bottom+15)log.push('MN low p'+(pi+1))})});
 document.getElementById('src').remove();window.LOG=log;window.DONE=k});'''
-open(OUT+'.html','w').write(f'<!doctype html><html lang="en"><meta charset="utf-8"><title>{TITLE}</title><script>window.ANSH={ANSH!r}</script><style>{css}</style><div id="out"></div><div id="src" style="width:158mm;position:absolute;left:0;top:0;visibility:hidden">{"".join(B)}{ans}</div><script>{js}</script></html>'.replace('#src{',''))
+open(OUT+'.html','w').write(f'<!doctype html><html lang="{LANG[0]}"><meta charset="utf-8"><title>{TITLE}</title><script>window.ANSH={ANSH!r}</script><style>{css}</style><div id="out"></div><div id="src" style="width:158mm;position:absolute;left:0;top:0;visibility:hidden">{"".join(B)}{ans}</div><script>{js}</script></html>'.replace('#src{',''))
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome');g=b.new_page()
