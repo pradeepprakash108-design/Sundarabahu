@@ -5,7 +5,7 @@ MOD,OUT,TITLE,ANSH=sys.argv[1:5]
 importlib.import_module(MOD)
 FS='/home/claude/nb/node_modules/@fontsource/'
 def ff(n,f,w,u=''):return f"@font-face{{font-family:'{n}';src:url('file://{FS}{f}');font-weight:{w};{u}}}"
-css=ff('Kalam','kalam/files/kalam-latin-400-normal.woff2',400)+ff('Kalam','kalam/files/kalam-latin-700-normal.woff2',700)+ff('Myn','mynerve/files/mynerve-greek-400-normal.woff2',400)+'''
+css=ff('Kalam','kalam/files/kalam-latin-400-normal.woff2',400)+ff('Kalam','kalam/files/kalam-latin-700-normal.woff2',700)+''.join("@font-face{font-family:'Kalam';src:url('file:///home/claude/nb/build/clear-%d.woff2');font-weight:%d;unicode-range:U+31,U+49,U+5A,U+6C}"%(w,w) for w in(400,700))+ff('Myn','mynerve/files/mynerve-greek-400-normal.woff2',400)+'''
 @page{size:A4;margin:0}*{box-sizing:border-box}html,body{margin:0}
 body{font-family:Kalam,Myn,'DejaVu Sans';font-size:12.6pt;line-height:7.6mm;color:#1f1f3a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pg{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
@@ -17,7 +17,7 @@ body{font-family:Kalam,Myn,'DejaVu Sans';font-size:12.6pt;line-height:7.6mm;colo
 .mn{position:absolute!important;left:-37.5mm;width:32mm;top:.5mm;font-size:9.6pt;line-height:4.6mm;color:var(--hd);text-align:left;font-weight:400}
 .h{font-weight:700;font-size:18pt;color:var(--hd);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:center;padding-top:7.6mm;line-height:7.6mm}
 .t{font-weight:700;font-size:13.6pt;color:var(--hd);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.li{padding-left:5mm;text-indent:-4.5mm}.li::before{content:'•';display:inline-block;width:4.5mm;text-indent:0}.li *,.st *,.pr *,.a1 *{text-indent:0}.lim{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.66em;line-height:3.6mm;margin:0 .8mm 0 .3mm}.lim>span:first-child{margin-bottom:.8mm}
+.li{padding-left:5mm;text-indent:-4.5mm}.li::before{content:'•';display:inline-block;width:4.5mm;text-indent:0}.li *,.st *,.pr *,.a1 *{text-indent:0}.lim{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.66em;line-height:3.6mm;margin:0 .8mm 0 .3mm}.lim>span:first-child{margin-bottom:.8mm}.nu{margin:0 .15mm 0 .5mm;text-align:right;line-height:3.3mm}.nu>span:first-child{margin-bottom:.2mm}.br{border-top:.28mm solid currentColor;line-height:1;display:inline-block}
 .f{text-align:center}.box>span{border:1.3px solid var(--hd);border-radius:7px;padding:1.2mm 4mm;display:inline-block;background:rgba(255,255,255,.38)}
 .sm{font-size:12pt}
 .st,.pr{padding-left:9mm;text-indent:-9mm}.n{display:inline-block;padding-right:1.6mm;font-style:normal;font-weight:700;color:var(--hd);width:9mm;text-align:right}

@@ -47,6 +47,10 @@ def _m(s):
             a,i=_grab(s,i+2);o+='<span class="vec">'+_m(a)+'</span>'
         elif s.startswith('\\I',i):
             a,i=_grab(s,i+2);b,i=_grab(s,i);o+='<span class="lim"><span>'+_m(b)+'</span><span>'+_m(a)+'</span></span>'
+        elif s.startswith('\\N{',i):
+            a,i=_grab(s,i+2);b,i=_grab(s,i);q=re.match(r'[A-Za-z]+\*?',s[i:]);q=q.group() if q else '';i+=len(q);o+='<span style="white-space:nowrap"><span class="lim nu"><span>'+_m(a)+'</span><span>'+_m(b)+'</span></span>'+q+'</span>'
+        elif s.startswith('\\b{',i):
+            a,i=_grab(s,i+2);o+='<span class="br">'+_m(a)+'</span>'
         elif s.startswith('\\h',i):
             a,i=_grab(s,i+2);o+='<span class="hat">'+_m(a)+'</span>'
         else:
@@ -274,3 +278,11 @@ def dbl(x1,y1,x2,y2,c=RED,w=.4):
     mx_,my_=(x1+x2)/2,(y1+y2)/2;return ar(mx_,my_,x1,y1,c,w)+ar(mx_,my_,x2,y2,c,w)
 def dim(x1,x2,y,l,dy=-1.6,z=3.8):
     return dbl(x1,y,x2,y,INK,.3)+tx((x1+x2)/2,y+dy,l,z=z)
+
+def nuc(x,y,r=4,n=9,seed=1,cs=('#f0a08e','#c9c4bb')):
+    """cluster of protons and neutrons"""
+    import random as _r;q=_r.Random(seed);o='';k=0
+    pts=[(0,0)]+[(math.cos(2*math.pi*i/6)*.62,math.sin(2*math.pi*i/6)*.62) for i in range(6)]+[(math.cos(2*math.pi*i/9+.3)*1.05,math.sin(2*math.pi*i/9+.3)*1.05) for i in range(9)]
+    pts=pts[:n][::-1]
+    for i,(a,b) in enumerate(pts):o+=cr(round(x+a*r*.8,2),round(y+b*r*.8,2),round(r*.36,2),cs[i%2],INK,.25)
+    return o
