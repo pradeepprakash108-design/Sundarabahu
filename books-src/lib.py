@@ -192,3 +192,24 @@ def ds(x0,y0,nx,ny,dx,dy,c='#7d93b8',r=1.4):
     return ''.join(cr(x0+i*dx,y0+j*dy,r,'none',c,.3)+cr(x0+i*dx,y0+j*dy,.45,c,c,.1) for i in range(nx) for j in range(ny))
 def inn(x,y,r=1.8,c=BLU):return cr(x,y,r,'#fff',c,.45)+ln(x-r*.6,y-r*.6,x+r*.6,y+r*.6,c,.45)+ln(x-r*.6,y+r*.6,x+r*.6,y-r*.6,c,.45)
 def outt(x,y,r=1.8,c=RED):return cr(x,y,r,'#fff',c,.45)+cr(x,y,.6,c,c,.1)
+def ind(x1,y1,x2,y2,l='',lx=0,ly=-5,c=INK,z=4.1,n=14,k=5):
+    """inductor (loops) between two points, horizontal or vertical"""
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;mx,my=(x1+x2)/2,(y1+y2)/2;h=min(n,L_)/2;w=2*h/k
+    sx,sy=mx-h*ux,my-h*uy;d=f'M{sx:.2f},{sy:.2f}'
+    for i in range(1,k+1):d+=f' A{w/2:.2f},{w/2*1.25:.2f} {math.degrees(math.atan2(uy,ux)):.0f} 0 1 {sx+i*w*ux:.2f},{sy+i*w*uy:.2f}'
+    return ln(x1,y1,round(sx,2),round(sy,2),c)+pt(d,c,.6)+ln(round(mx+h*ux,2),round(my+h*uy,2),x2,y2,c)+(tx(mx+lx,my+ly,l,c,z=z) if l else '')
+def cpc(x1,y1,x2,y2,l='',lx=0,ly=-6,c=INK,z=4.1):
+    """capacitor between two points"""
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;mx,my=(x1+x2)/2,(y1+y2)/2;s=''
+    for q in(-1,1):
+        a,b=mx+q*1.2*ux,my+q*1.2*uy;s+=ln(round(a-4*uy,2),round(b+4*ux,2),round(a+4*uy,2),round(b-4*ux,2),c,.8)+ln(round(a,2),round(b,2),x1 if q<0 else x2,y1 if q<0 else y2,c)
+    return s+(tx(mx+lx,my+ly,l,c,z=z) if l else '')
+def src(x,y,l='',lx=0,ly=9,r=3.6):
+    return cr(x,y,r,'#dcebff',INK,.5)+pt(f'M{x-2.2},{y} q1.1,-2.6 2.2,0 q1.1,2.6 2.2,0',INK,.5)+(tx(x+lx,y+ly,l) if l else '')
+def sn(x0,y0,w,a,ph=0,cy=1,c=RED,lw=.8,f=None,n=60,da=''):
+    """sine curve: w wide for cy cycles, amplitude a, phase ph (radian)"""
+    f=f or (lambda t:math.sin(t+ph))
+    return pt('M'+' L'.join(f'{x0+w*i/n:.2f},{y0-a*f(2*math.pi*cy*i/n):.2f}' for i in range(n+1)),c,lw,'none',da) if da else pt('M'+' L'.join(f'{x0+w*i/n:.2f},{y0-a*f(2*math.pi*cy*i/n):.2f}' for i in range(n+1)),c,lw)
+def acaxes(x0,y0,w,h,yl='',xl='ωt',tk=1):
+    s=ar(x0,y0,x0+w+7,y0,INK,.35)+ar(x0,y0+h+2,x0,y0-h-5,INK,.35)+tx(x0+w+10.5,y0+1.4,xl,z=3.6)+(tx(x0-4,y0-h-2,yl,z=3.8) if yl else '')
+    return s+(tx(x0+w/2+2.6,y0-1.6,'π',z=3.5)+tx(x0+w+1.5,y0-1.8,'2π',z=3.5) if tk else '')
