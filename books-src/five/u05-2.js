@@ -55,7 +55,7 @@ In a medium: | ஊடகத்தில்:
 The energy of electromagnetic waves comes from the energy of the oscillating charge. | மின்காந்த அலைகளின் ஆற்றல், அலைவுறும் மின்துகளின் ஆற்றலிலிருந்து கிடைக்கிறது.`,
 d:function(d,f){var y=210;
  d.s(1,function(){d.a(1);for(var k=0;k<12;k++){var a=k*30*D;d.v(290+24*C(a),y-24*S(a),290+140*C(a),y-140*S(a),R,3.6)}d.q(290,y,'+',22).m(456,y-20,r`\v{E}`,R,31).t(290,y+190,'at rest|ஓய்வில்','K',22)});
- d.s(2,function(){d.a(2);d.l([40,y,540,y],'cu',12);d.fl([40,y,540,y],60,R);d.a(2,1);[150,290,430].forEach(function(x){ring(d,x,y,24,100,B,3.6,function(){d.l([x-26,y,x+12,y],'cu',12)});d.hd(x-24,y-2,90,B,16).hd(x+24,y+2,270,B,16)});d.m(480,y-90,r`\v{B}`,B,31).v(60,y-40,120,y-40,'K',4).m(84,y-54,'i','K',28).t(290,y+160,'steady magnetic field|மாறாத காந்தப்புலம்',B,21)});
+ d.s(2,function(){d.a(2);d.l([40,y,540,y],'cu',12);d.fl([40,y,540,y],60,R);d.a(2,1);[150,290,430].forEach(function(x){ring(d,x,y,24,100,B,3.6,function(){d.l([x-26,y,x+12,y],'cu',12)});d.hd(x-24,y-2,270,B,16).hd(x+24,y+2,90,B,16)});d.m(480,y-90,r`\v{B}`,B,31).v(60,y-40,120,y-40,'K',4).m(84,y-54,'i','K',28).t(290,y+160,'steady magnetic field|மாறாத காந்தப்புலம்',B,21)});
  d.s(3,5,function(){var a=S(f.c*3);d.a(3).l([84,y-90,84,y+90],'M',2.4,{d:1}).c(84,y,4,'M').q(84,y-72*a,'+',17).t(110,y+134,'oscillating charge|அலைவுறும் மின்துகள்','K',18);d.a(3,1);emw(d,160,500,y,f.i===3?78:66,f.c*3,2,{m:22});d.m(154,y-92,r`\v{E}`,R,30).m(136,y+72,r`\v{B}`,B,30);if(f.i===3){d.a(4,1);d.v(420,400,420,340,R,4).v(420,400,384,430,B,4).v(420,400,490,400,'K',4).m(404,348,'x',R,25).m(368,438,'y',B,25).m(506,408,'z','K',25)}d.a(5,3).t(340,y+150,'energy travels →|ஆற்றல் பரவுகிறது →',G,22)})}});
 
 /* source, prism, screen; fn = brightness of each colour */

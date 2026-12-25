@@ -78,5 +78,15 @@
 {"id":"u05-q6","u":5,"en":"Write down the properties of electromagnetic waves.","ta":"மின்காந்த அலைகளின் பண்புகளைக் கூறுக."},
 {"id":"u05-q7","u":5,"en":"Discuss the source of electromagnetic waves.","ta":"மின்காந்த அலைகளின் மூலங்களைப் பற்றி விளக்கவும்."},
 {"id":"u05-q8","u":5,"en":"Explain the types of emission spectrum.","ta":"வெளியிடு நிறமாலையின் வகைகளை விளக்கவும்."},
-{"id":"u05-q9","u":5,"en":"Explain the types of absorption spectrum.","ta":"உட்கவர் நிறமாலையின் வகைகளை விளக்கவும்."}
+{"id":"u05-q9","u":5,"en":"Explain the types of absorption spectrum.","ta":"உட்கவர் நிறமாலையின் வகைகளை விளக்கவும்."},
+{"id":"u06-q1","u":6,"en":"Derive the mirror equation and the equation for lateral magnification.","ta":"ஆடிச் சமன்பாட்டினை வருவித்து, பக்கவாட்டு உருப்பெருக்கத்திற்கான கோவையைப் பெறுக."},
+{"id":"u06-q2","u":6,"en":"Describe the Fizeau’s method to determine the speed of light.","ta":"ஒளியின் வேகத்தைக் கண்டறியும் ஃபிஸீயு முறையை விவரி."},
+{"id":"u06-q3","u":6,"en":"Obtain the equation for radius of illumination (or) Snell’s window.","ta":"ஒளியூட்ட ஆரம் (அல்லது) ஸ்னெல் சாளரத்திற்கான சமன்பாட்டைப் பெறுக."},
+{"id":"u06-q4","u":6,"en":"Derive the equation for acceptance angle and numerical aperture of optical fibre.","ta":"ஒளி இழை ஒன்றின் ஏற்புக் கோணம் மற்றும் எண்ணியல் துளைக்கான சமன்பாட்டைப் பெறுக."},
+{"id":"u06-q5","u":6,"en":"Obtain the equation for lateral displacement of light passing through a glass slab.","ta":"கண்ணாடிப்பட்டகம் ஒன்றின் வழியாகப் பாயும் ஒளியின் பக்கவாட்டு இடப்பெயர்ச்சிக்கான சமன்பாட்டைப் பெறுக."},
+{"id":"u06-q6","u":6,"en":"Derive the equation for refraction at single spherical surface.","ta":"ஒற்றைக் கோளகப்பரப்பில் ஏற்படும் ஒளிவிலகலுக்கான சமன்பாட்டைப் பெறுக."},
+{"id":"u06-q7","u":6,"en":"Obtain lens maker’s formula and mention its significance.","ta":"லென்ஸ் உருவாக்குபவரின் சமன்பாட்டை வருவித்து, அதன் முக்கியத்துவத்தை எழுதுக."},
+{"id":"u06-q8","u":6,"en":"Derive the equations for thin lens and for magnification.","ta":"மெல்லிய லென்ஸ் ஒன்றிற்கான சமன்பாட்டை வருவித்து, அதிலிருந்து உருப்பெருக்கத்திற்கான கோவையைப் பெறுக."},
+{"id":"u06-q9","u":6,"en":"Derive the equation for angle of deviation produced by a prism and thus obtain the equation for refractive index of material of the prism.","ta":"முப்பட்டகம் ஒன்றின் திசைமாற்றக் கோணத்திற்கான சமன்பாட்டை வருவித்து, அதிலிருந்து முப்பட்டகம் செய்யப்பட்டுள்ள பொருளின் ஒளிவிலகல் எண்ணைக் காண்பதற்கான கோவையை வருவி."},
+{"id":"u06-q10","u":6,"en":"What is dispersion? Obtain the equation for dispersive power of a medium.","ta":"நிறப்பிரிகை என்றால் என்ன? ஊடகம் ஒன்றின் நிறப்பிரிகைத் திறனுக்கான கோவையைப் பெறுக."}
 ]
