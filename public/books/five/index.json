@@ -88,5 +88,22 @@
 {"id":"u06-q7","u":6,"en":"Obtain lens maker’s formula and mention its significance.","ta":"லென்ஸ் உருவாக்குபவரின் சமன்பாட்டை வருவித்து, அதன் முக்கியத்துவத்தை எழுதுக."},
 {"id":"u06-q8","u":6,"en":"Derive the equations for thin lens and for magnification.","ta":"மெல்லிய லென்ஸ் ஒன்றிற்கான சமன்பாட்டை வருவித்து, அதிலிருந்து உருப்பெருக்கத்திற்கான கோவையைப் பெறுக."},
 {"id":"u06-q9","u":6,"en":"Derive the equation for angle of deviation produced by a prism and thus obtain the equation for refractive index of material of the prism.","ta":"முப்பட்டகம் ஒன்றின் திசைமாற்றக் கோணத்திற்கான சமன்பாட்டை வருவித்து, அதிலிருந்து முப்பட்டகம் செய்யப்பட்டுள்ள பொருளின் ஒளிவிலகல் எண்ணைக் காண்பதற்கான கோவையை வருவி."},
-{"id":"u06-q10","u":6,"en":"What is dispersion? Obtain the equation for dispersive power of a medium.","ta":"நிறப்பிரிகை என்றால் என்ன? ஊடகம் ஒன்றின் நிறப்பிரிகைத் திறனுக்கான கோவையைப் பெறுக."}
+{"id":"u06-q10","u":6,"en":"What is dispersion? Obtain the equation for dispersive power of a medium.","ta":"நிறப்பிரிகை என்றால் என்ன? ஊடகம் ஒன்றின் நிறப்பிரிகைத் திறனுக்கான கோவையைப் பெறுக."},
+{"id":"u07-q1","u":7,"en":"Prove law of reflection using Huygens’ principle.","ta":"ஹைகென்ஸ் தத்துவத்தின் அடிப்படையில் எதிரொளிப்பு விதிகளை நிரூபி."},
+{"id":"u07-q2","u":7,"en":"Prove law of refraction using Huygens’ principle.","ta":"ஹைகென்ஸ் தத்துவத்தின் அடிப்படையில் ஒளிவிலகல் விதிகளை நிரூபி."},
+{"id":"u07-q3","u":7,"en":"Obtain the equation for resultant intensity due to interference of light.","ta":"ஒளியின் குறுக்கீட்டு விளைவினால் பெறப்படும் தொகுபயன் ஒளிச் செறிவிற்கான கோவையைப் பெறுக."},
+{"id":"u07-q4","u":7,"en":"Explain the Young’s double slit experimental setup and obtain the equation for path difference.","ta":"யங் இரட்டைப் பிளவு ஆய்வு அமைப்பை விளக்கி, பாதை வேறுபாட்டிற்கான கோவையைப் பெறுக."},
+{"id":"u07-q5","u":7,"en":"Obtain the equation for bandwidth in Young’s double slit experiment.","ta":"யங் இரட்டைப் பிளவு ஆய்வில் பெறப்படும் பட்டை அகலத்திற்கான கோவையைப் பெறுக."},
+{"id":"u07-q6","u":7,"en":"Discuss the interference in thin films and obtain the equations for constructive and destructive interference for transmitted and reflected light.","ta":"மெல்லேடுகளில் ஏற்படும் குறுக்கீட்டு விளைவை விளக்கி, ஊடுருவிய மற்றும் எதிரொளித்த ஒளிக்கான ஆக்க, அழிவுக் குறுக்கீட்டு விளைவின் சமன்பாடுகளைப் பெறுக."},
+{"id":"u07-q7","u":7,"en":"Discuss the diffraction at single slit and obtain the condition for nth minimum.","ta":"ஒற்றைப் பிளவினால் ஏற்படும் விளிம்பு விளைவினை விவரித்து, n வது சிறுமத்திற்கான நிபந்தனையைப் பெறுக."},
+{"id":"u07-q8","u":7,"en":"Discuss the diffraction at a grating and obtain the condition for the mth maximum.","ta":"கீற்றணி ஒன்றில் நடைபெறும் விளிம்பு விளைவை விளக்கி, m வது பெருமத்திற்கான நிபந்தனையைப் பெறுக."},
+{"id":"u07-q9","u":7,"en":"Discuss the experiment to determine the wavelength of monochromatic light using diffraction grating.","ta":"விளிம்பு விளைவுக் கீற்றணியைப் பயன்படுத்தி, ஒற்றை நிற ஒளியின் அலைநீளத்தைக் காணும் சோதனையை விவரி."},
+{"id":"u07-q10","u":7,"en":"Discuss the experiment to determine the wavelength of different colours using diffraction grating.","ta":"விளிம்பு விளைவுக் கீற்றணியைப் பயன்படுத்திக் கூட்டு ஒளியின் (வெவ்வேறு வண்ணங்களின்) அலைநீளங்களைக் காணும் சோதனையை விவரி."},
+{"id":"u07-q11","u":7,"en":"Obtain the equation for resolving power of optical instruments.","ta":"ஒளியியல் கருவி ஒன்றின் பிரிதிறனுக்கான கோவையைப் பெறுக."},
+{"id":"u07-q12","u":7,"en":"Discuss about the simple microscope and obtain the equations for magnification for near point focusing and normal focusing.","ta":"எளிய நுண்ணோக்கி ஒன்றினை விவரித்து, அண்மைப்புள்ளி குவியப்படுத்துதல் மற்றும் இயல்புநிலைக் குவியப்படுத்துதலில் ஏற்படும் உருப்பெருக்கங்களுக்கான சமன்பாடுகளைப் பெறுக."},
+{"id":"u07-q13","u":7,"en":"Explain about compound microscope and obtain the equation for the magnification.","ta":"கூட்டு நுண்ணோக்கி ஒன்றினை விவரித்து, அதன் உருப்பெருக்கத்திற்கான கோவையைப் பெறுக."},
+{"id":"u07-q14","u":7,"en":"Obtain the equation for resolving power of microscope.","ta":"நுண்ணோக்கி ஒன்றின் பிரிதிறனுக்கான கோவையைப் பெறுக."},
+{"id":"u07-q15","u":7,"en":"Discuss about astronomical telescope.","ta":"வானியல் தொலைநோக்கி ஒன்றினைப் பற்றி விளக்குக."},
+{"id":"u07-q16","u":7,"en":"Mention different parts of spectrometer and explain the preliminary adjustments.","ta":"நிறமாலைமானி ஒன்றின் வெவ்வேறு பாகங்களைக் கூறி, நிறமாலைமானியின் தொடக்கச் சீரமைவுகளைப் பற்றி விளக்குக."},
+{"id":"u07-q17","u":7,"en":"Explain the experimental determination of refractive index of the material of the prism using spectrometer.","ta":"நிறமாலைமானியைக் கொண்டு, முப்பட்டகப் பொருளின் ஒளிவிலகல் எண்ணைக் காணும் சோதனையை விவரி."}
 ]
