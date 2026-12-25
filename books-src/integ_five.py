@@ -26,6 +26,7 @@ for f in sys.argv[1:]:
     s=one(s,d,d+'  <div id="teach-five" class="tab" style="padding-top:12px" hidden><div id="fvHost"></div></div>\n')
     s=one(s,"v==='vr'||v==='books');\n  $('#teach-books').hidden=v!=='books';\n","v==='vr'||v==='books'||v==='five');\n  $('#teach-five').hidden=v!=='five';\n  if(v==='five'&&window.fvOpen)window.fvOpen();\n  $('#teach-books').hidden=v!=='books';\n")
     o="if(b.dataset.v!=='book'&&b.dataset.v!=='exam'";s=one(s,o,"if(b.dataset.v!=='book'&&b.dataset.v!=='five'&&b.dataset.v!=='exam'")
+    o="if(b.dataset.v!=='exam'&&b.dataset.v!=='optics'";s=one(s,o,"if(b.dataset.v!=='exam'&&b.dataset.v!=='five'&&b.dataset.v!=='optics'")
     s=re.sub(r'<style id="fvcss">.*?</style>\n','',s,flags=re.S)
     s=re.sub(r'\n?<script id="fvjs">.*?</script>\n?','\n',s,flags=re.S)
     s=s.rstrip('\n')+'\n'+CSS+'<script id="fvjs">\n'+JS+'</script>\n'

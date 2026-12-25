@@ -522,7 +522,7 @@ header.top .brandrow{position:relative;z-index:1}
 
 <section class="tab" id="tab-teach" hidden>
   <div><div class="lab">For your classes</div><h2>Slides and teaching resources</h2></div>
-  <div class="seg" id="mainSeg"><button data-v="book" aria-pressed="true">Book slides</button><button data-v="books" aria-pressed="false">Story books</button><button data-v="bres" aria-pressed="false">Book resources</button><button data-v="custom" aria-pressed="false">Other topic</button><button data-v="exam" aria-pressed="false">Exam practice</button><button data-v="weekly" aria-pressed="false">Weekly plan</button><button data-v="optics" aria-pressed="false">Visual Learning</button><button data-v="prac" aria-pressed="false">Practicals</button><button data-v="vr" aria-pressed="false">Virtual Reality (VR)</button></div>
+  <div class="seg" id="mainSeg"><button data-v="book" aria-pressed="true">Book slides</button><button data-v="books" aria-pressed="false">Story books</button><button data-v="five" aria-pressed="false">5-mark animations</button><button data-v="bres" aria-pressed="false">Book resources</button><button data-v="custom" aria-pressed="false">Other topic</button><button data-v="exam" aria-pressed="false">Exam practice</button><button data-v="weekly" aria-pressed="false">Weekly plan</button><button data-v="optics" aria-pressed="false">Visual Learning</button><button data-v="prac" aria-pressed="false">Practicals</button><button data-v="vr" aria-pressed="false">Virtual Reality (VR)</button></div>
 
   <div class="panel" id="bookPick">
     <div class="grid2">
@@ -542,6 +542,7 @@ header.top .brandrow{position:relative;z-index:1}
   <div id="teach-vl" class="tab" style="padding-top:0" hidden><div id="teach-optics" style="padding-top:0" hidden></div></div>
 
   <div id="teach-books" class="tab" style="padding-top:0" hidden></div>
+  <div id="teach-five" class="tab" style="padding-top:12px" hidden><div id="fvHost"></div></div>
   <div id="teach-prac" class="tab" style="padding-top:0" hidden></div>
   <div id="teach-vr" class="tab" style="padding-top:0" hidden></div>
 
@@ -4226,7 +4227,7 @@ function renderKit(){
 seg($('#kitSeg'),function(v){ks.v=v;renderKit();if(window.navPush)navPush()});
 if(OFFLINE){
   ['saved'].forEach(function(t){var b=$('#tb-'+t);if(b)b.hidden=true});
-  $$('#mainSeg button').forEach(function(b){if(b.dataset.v!=='book'&&b.dataset.v!=='exam'&&b.dataset.v!=='weekly'&&b.dataset.v!=='optics'&&b.dataset.v!=='prac'&&b.dataset.v!=='books'&&b.dataset.v!=='vr')b.hidden=true});
+  $$('#mainSeg button').forEach(function(b){if(b.dataset.v!=='book'&&b.dataset.v!=='five'&&b.dataset.v!=='exam'&&b.dataset.v!=='weekly'&&b.dataset.v!=='optics'&&b.dataset.v!=='prac'&&b.dataset.v!=='books'&&b.dataset.v!=='vr')b.hidden=true});
   var tb=$('.tabbar');if(tb)tb.classList.add('off2');
   $$('#tab-today,#tab-ask,#tab-english,#tab-saved').forEach(function(x){x.hidden=true});
   $('#tab-teach').hidden=false;
@@ -16758,7 +16759,9 @@ $('#bresBtn').addEventListener('click',async function(){
 
 /* ---------- Main switch ---------- */
 function showMain(v){
-  $('#bookPick').hidden=(v==='custom'||v==='exam'||v==='weekly'||v==='optics'||v==='prac'||v==='vr'||v==='books');
+  $('#bookPick').hidden=(v==='custom'||v==='exam'||v==='weekly'||v==='optics'||v==='prac'||v==='vr'||v==='books'||v==='five');
+  $('#teach-five').hidden=v!=='five';
+  if(v==='five'&&window.fvOpen)window.fvOpen();
   $('#teach-books').hidden=v!=='books';
   if(v==='books'&&window.bkOpen)window.bkOpen();
   $('#teach-vl').hidden=v!=='optics';
@@ -16779,7 +16782,7 @@ function showMain(v){
 seg($('#mainSeg'),showMain);
 showMain('book');
 if(STUDENT){
-  $$('#mainSeg button').forEach(function(b){if(b.dataset.v!=='exam'&&b.dataset.v!=='optics'&&b.dataset.v!=='prac'&&b.dataset.v!=='books'&&b.dataset.v!=='vr')b.hidden=true});
+  $$('#mainSeg button').forEach(function(b){if(b.dataset.v!=='exam'&&b.dataset.v!=='five'&&b.dataset.v!=='optics'&&b.dataset.v!=='prac'&&b.dataset.v!=='books'&&b.dataset.v!=='vr')b.hidden=true});
   var tl=$('#tb-teach');if(tl){var nd=tl.lastChild;if(nd&&nd.nodeType===3)nd.textContent='Learn'}
   var th2=$('#tab-teach h2'),tlb=$('#tab-teach .lab');if(th2)th2.textContent='Practice and simulations';if(tlb)tlb.textContent='Learn';
   var te=$('#tb-tour');if(te)te.hidden=true;
@@ -21806,6 +21809,20 @@ draw:function(a){
   window.bkOpen=function(){
     fonts();if(BK)return start();
     fetch('/books/lessons.json').then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){BK=d;start()}).catch(lost);
+  };
+})();
+</script>
+<style id="fvcss">@media(max-width:760px){#fvHost{--fv-b:calc(66px + env(safe-area-inset-bottom,0px))}#mainSeg button{flex:1 1 23%}}</style>
+<script id="fvjs">
+(function(){
+  var up=null;
+  function see(){var h=document.getElementById('fvHost'),y=h.getBoundingClientRect().top;if(window.innerWidth<761&&y>120)window.scrollTo({top:window.scrollY+y-8,behavior:'smooth'})}
+  window.fvOpen=function(){
+    setTimeout(see,120);if(up)return;var h=document.getElementById('fvHost');h.textContent='Opening…';
+    var s=document.createElement('script');s.src='/books/five/player.js';
+    s.onload=function(){h.textContent='';up=FM.mount(h)};
+    s.onerror=function(){s.remove();h.textContent='This could not be opened. Please check the internet connection and tap 5-mark animations again.'};
+    document.head.appendChild(s);
   };
 })();
 </script>
