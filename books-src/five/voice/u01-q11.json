@@ -1,0 +1,20 @@
+{
+ "id": "u01-q11",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Choose the Gaussian surface. {0.5}An infinitely long straight wire has uniform linear charge density lambda. P is at a perpendicular distance R from it. {6.4}The field is radially outward and has the same magnitude at all points at distance R. So we choose a cylinder of radius R and length L.",
+  "Flux through the cylinder. {0.5}phi E {0.7}equals {0.9}closed integral {1.1}E {1.3}dot {1.5}D A, {1.7}equals {1.9}integral over the curved surface, {2.1}E {2.3}dot {2.5}D A, {2.7}plus {2.9}integral over the top, {3.1}E {3.3}dot {3.5}D A, {3.7}plus {3.9}integral over the bottom, {4.1}E {4.3}dot {4.5}D A. {6.1}Curved surface: E is parallel to D A, so E dot D A equals E D A. {10.1}Top and bottom surfaces: E is perpendicular to D A, so E dot D A equals 0.",
+  "Apply Gauss law. {0.5}E is constant on the curved surface. The charge inside is Q enclosed equals lambda L. {4.8}E {5.1}integral over the curved surface, {5.4}D A, {5.7}equals {6}lambda L by epsilon naught. {7.7}Area of the curved surface equals two pie R L, {10.1}E {10.7}two pie R L, {11}equals {11.3}lambda L by epsilon naught. {13.6}E equals one by two pie epsilon naught, into lambda by R. {15.8}In vector form, {17.3}E {17.6}equals {17.9}one by two pie epsilon naught, {18.2}into lambda by R, {18.5}R cap.",
+  "What the result tells. {0.5}The field is inversely proportional to R. {2.9}If lambda is positive, the field points away from the wire. If lambda is negative, it points towards the wire."
+ ],
+ "ta": [
+  "காஸியன் பரப்பைத் தேர்தல். {0.5}முடிவிலா நீளமுடைய நேரான கம்பியின் சீரான மின்னூட்ட நீள் அடர்த்தி லாம்டா. P கம்பியிலிருந்து R செங்குத்துத் தொலைவில் உள்ளது. {6.4}மின்புலம் ஆர வழியே வெளிநோக்கியும், R தொலைவில் எங்கும் சம மதிப்புடனும் இருக்கும். எனவே R ஆரமும் L நீளமும் கொண்ட உருளையைத் தேர்வு செய்கிறோம்.",
+  "உருளையின் வழியே மின்பாயம். {0.5}ஃபை E {0.7}சமம் {0.9}மூடிய இன்டெக்ரல் {1.1}E {1.3}டாட் {1.5}D A, {1.7}சமம் {1.9}இன்டெக்ரல் வளைபரப்பு மீது, {2.1}E {2.3}டாட் {2.5}D A, {2.7}பிளஸ் {2.9}இன்டெக்ரல் மேற்பரப்பு மீது, {3.1}E {3.3}டாட் {3.5}D A, {3.7}பிளஸ் {3.9}இன்டெக்ரல் அடிப்பரப்பு மீது, {4.1}E {4.3}டாட் {4.5}D A. {6.1}வளைபரப்பு: E-ஆனது D A-க்கு இணை. எனவே E டாட் D A சமம் E D A. {10.1}மேல், கீழ்ப் பரப்புகள்: E-ஆனது D A-க்குச் செங்குத்து. எனவே E டாட் D A சமம் சுழி.",
+  "காஸ் விதியைப் பயன்படுத்தல். {0.5}வளைபரப்பில் E மாறிலி. உள்ளே உள்ள மின்னூட்டம் Q என்க்ளோஸ்டு சமம் லாம்டா L. {4.8}E {5.1}இன்டெக்ரல் வளைபரப்பு மீது, {5.4}D A, {5.7}சமம் {6}லாம்டா L பை எப்சிலான் நாட். {7.7}வளைபரப்பின் பரப்பு சமம் இரண்டு பை R L, {10.1}E {10.7}இரண்டு பை R L, {11}சமம் {11.3}லாம்டா L பை எப்சிலான் நாட். {13.6}E சமம் ஒன்று பை இரண்டு பை எப்சிலான் நாட், இன்டூ லாம்டா பை R. {15.8}வெக்டர் வடிவில், {17.3}E {17.6}சமம் {17.9}ஒன்று பை இரண்டு பை எப்சிலான் நாட், {18.2}இன்டூ லாம்டா பை R, {18.5}R கேப்.",
+  "முடிவின் பொருள். {0.5}மின்புலம் R-க்கு எதிர்த்தகவில் உள்ளது. {2.9}லாம்டா, சுழியை விட அதிகம் எனில் மின்புலம் கம்பியிலிருந்து வெளிநோக்கியும், லாம்டா, சுழியை விடக் குறைவு எனில் கம்பியை நோக்கியும் இருக்கும்."
+ ]
+}

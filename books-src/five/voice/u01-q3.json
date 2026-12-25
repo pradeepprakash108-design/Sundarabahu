@@ -1,0 +1,22 @@
+{
+ "id": "u01-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Definition. {0.5}The electric field at a point P is the force experienced by a unit charge placed at that point. {6.1}F {6.4}equals {6.7}one by four pie epsilon naught, {7}into Q Q naught by R squared, {7.3}R cap. {9}E {9.3}equals {9.6}F by Q naught, {9.9}equals {10.2}one by four pie epsilon naught, {10.5}into Q by R squared, {10.8}R cap. {11.2}This is equation one. {12.5}It is a vector. Its S I unit is newton per coulomb.",
+  "Direction of the field. {0.5}If Q is positive, the field points away from it. {3.7}If Q is negative, the field points towards it.",
+  "Force on a charge in the field. {0.5}A charge Q naught placed in the field E experiences a force, {4}F {4.3}equals {4.6}Q naught {4.9}E. {6.6}The field does not depend on Q naught. It depends only on the source charge Q. {11.1}Q naught must be very small, so that it does not disturb the source charge.",
+  "Field and distance. {0.5}As the distance increases, the strength of the field decreases. {3.7}E {4}is proportional to {4.3}one by R squared.",
+  "Two kinds of field. {0.5}Uniform field: same magnitude and same direction at all points. {3.7}Non-uniform field: magnitude or direction changes from point to point. The field of a point charge is non-uniform."
+ ],
+ "ta": [
+  "வரையறை. {0.5}P என்ற புள்ளியில் வைக்கப்படும் ஓரலகு மின்துகள் உணரும் விசையே அப்புள்ளியின் மின்புலம் ஆகும். {6.1}F {6.4}சமம் {6.7}ஒன்று பை நான்கு பை எப்சிலான் நாட், {7}இன்டூ Q Q நாட் பை R ஸ்கொயர், {7.3}R கேப். {9}E {9.3}சமம் {9.6}F பை Q நாட், {9.9}சமம் {10.2}ஒன்று பை நான்கு பை எப்சிலான் நாட், {10.5}இன்டூ Q பை R ஸ்கொயர், {10.8}R கேப். {11.2}இது சமன்பாடு ஒன்று. {12.5}இது ஒரு வெக்டர் அளவு. S I அலகு நியூட்டன் பெர் கூலூம்.",
+  "மின்புலத்தின் திசை. {0.5}Q நேர் மின்துகள் எனில், மின்புலம் வெளிநோக்கி இருக்கும். {3.7}Q எதிர் மின்துகள் எனில், மின்புலம் உள்நோக்கி இருக்கும்.",
+  "மின்புலத்தில் உள்ள மின்துகள் மீது விசை. {0.5}E என்ற மின்புலத்தில் வைக்கப்படும் Q நாட் உணரும் விசை, {4}F {4.3}சமம் {4.6}Q நாட் {4.9}E. {6.6}மின்புலம் Q நாட்டைச் சார்ந்ததல்ல. அது மூல மின்துகள் Q-ஐ மட்டுமே சார்ந்தது. {11.1}மூல மின்துகளைப் பாதிக்காத வகையில் Q நாட் மிகச் சிறியதாக இருக்க வேண்டும்.",
+  "மின்புலமும் தொலைவும். {0.5}தொலைவு அதிகரித்தால் மின்புலத்தின் வலிமை குறையும். {3.7}E {4}நேர்த்தகவு {4.3}ஒன்று பை R ஸ்கொயர்.",
+  "மின்புலத்தின் இரு வகைகள். {0.5}சீரான மின்புலம்: எல்லாப் புள்ளிகளிலும் ஒரே எண்மதிப்பும் ஒரே திசையும் இருக்கும். {3.7}சீரற்ற மின்புலம்: எண்மதிப்போ திசையோ புள்ளிக்குப் புள்ளி மாறும். புள்ளி மின்துகளின் மின்புலம் சீரற்றது."
+ ]
+}

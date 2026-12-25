@@ -1,0 +1,20 @@
+{
+ "id": "u01-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Work done by the external torque. {0.5}In a uniform field E, a torque acts on the dipole and tries to turn it along the field. {6.1}An equal and opposite external torque turns it from angle theta dash to theta at constant angular velocity. {11.2}W {11.5}equals {11.8}integral from theta dash to theta, of {12.1}tau external {12.4}D theta. {12.8}This is equation one.",
+  "Put the value of the torque. {0.5}tau external {0.8}equals {1.1}tau E, {1.4}equals {1.7}P {2}cross {2.3}E, {2.6}equals {2.9}P E sine theta. {4.6}W {4.9}equals {5.2}integral from theta dash to theta, of {5.5}P E sine theta {5.8}D theta. {7.5}W {7.8}equals {8.1}P E into, cos theta dash, {8.4}minus {8.7}cos theta.",
+  "Potential energy. {0.5}This work is equal to the difference in potential energy. {3.7}U of theta {4}minus {4.3}U of theta dash, {4.6}equals {4.9}minus P E cos theta, {5.2}plus {5.5}P E cos theta dash. {7.2}Take the initial angle theta dash equals 90 degrees as the reference. Then U of theta dash equals P E cos 90 degrees equals 0. {12.6}U equals minus P E cos theta equals minus P dot E.",
+  "Maximum and minimum. {0.5}When the dipole is opposite to the field, theta equals 180 degrees, the energy is maximum. {5.1}When the dipole is along the field, theta equals 0 degrees, the energy is minimum."
+ ],
+ "ta": [
+  "புறத் திருப்பு விசை செய்யும் வேலை. {0.5}சீரான மின்புலம் E-இல் இருமுனை மீது செயல்படும் திருப்பு விசை, அதை மின்புலத்தின் திசையில் திருப்ப முயல்கிறது. {6.1}சமமான, எதிர்த்திசையிலான புறத் திருப்பு விசை, இருமுனையை தீட்டா டேஷிலிருந்து தீட்டாவுக்கு மாறாக் கோணத் திசைவேகத்தில் சுழற்றுகிறது. {11.2}W {11.5}சமம் {11.8}இன்டெக்ரல் தீட்டா டேஷ் முதல் தீட்டா வரை, {12.1}டௌ எக்ஸ்டர்னல் {12.4}D தீட்டா. {12.8}இது சமன்பாடு ஒன்று.",
+  "திருப்பு விசையின் மதிப்பைப் பிரதியிடல். {0.5}டௌ எக்ஸ்டர்னல் {0.8}சமம் {1.1}டௌ E, {1.4}சமம் {1.7}P {2}கிராஸ் {2.3}E, {2.6}சமம் {2.9}P E சைன் தீட்டா. {4.6}W {4.9}சமம் {5.2}இன்டெக்ரல் தீட்டா டேஷ் முதல் தீட்டா வரை, {5.5}P E சைன் தீட்டா {5.8}D தீட்டா. {7.5}W {7.8}சமம் {8.1}P E இன்டூ, காஸ் தீட்டா டேஷ், {8.4}மைனஸ் {8.7}காஸ் தீட்டா.",
+  "நிலை மின்னழுத்த ஆற்றல். {0.5}இந்த வேலை, நிலை மின்னழுத்த ஆற்றல் வேறுபாட்டுக்குச் சமம். {3.7}U ஆஃப் தீட்டா {4}மைனஸ் {4.3}U ஆஃப் தீட்டா டேஷ், {4.6}சமம் {4.9}மைனஸ் P E காஸ் தீட்டா, {5.2}பிளஸ் {5.5}P E காஸ் தீட்டா டேஷ். {7.2}தொடக்கக் கோணம் தீட்டா டேஷ் சமம் தொண்ணூறு டிகிரியைச் சுட்டுப்புள்ளியாகக் கொண்டால், U ஆஃப் தீட்டா டேஷ் சமம் P E காஸ் தொண்ணூறு டிகிரி சமம் சுழி. {12.6}U சமம் மைனஸ் P E காஸ் தீட்டா சமம் மைனஸ் P டாட் E.",
+  "பெருமம் மற்றும் சிறுமம். {0.5}இருமுனை மின்புலத்துக்கு எதிர்த்திசையில், தீட்டா சமம் நூற்று எண்பது டிகிரி, இருக்கும்போது ஆற்றல் பெருமம். {5.1}இருமுனை மின்புலத்தின் திசையில், தீட்டா சமம் சுழி டிகிரி, இருக்கும்போது ஆற்றல் சிறுமம்."
+ ]
+}

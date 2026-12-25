@@ -1,0 +1,20 @@
+{
+ "id": "u01-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Bring the first charge to A. {0.5}There is no other charge nearby, so no work is needed to bring Q one from infinity to A. {5.9}W {6.2}equals {6.5}zero.",
+  "Bring the second charge to B. {0.5}Work must be done against the field of Q one. {3.4}W {3.7}equals {4}Q two {4.3}V one B. {6}V one B is the potential at B due to Q one. This work is stored as potential energy. {10.9}U one {11.2}equals {11.5}one by four pie epsilon naught, {11.8}into Q one Q two by R one two. {12.2}This is equation one.",
+  "Bring the third charge to C. {0.5}Now work must be done against the fields of both Q one and Q two. {4.5}W {4.8}equals {5.1}Q three {5.4}V one C, {5.7}plus {6}V two C. {7.7}U two {8}equals {8.3}one by four pie epsilon naught, {8.6}into Q one Q three by R one three, plus Q two Q three by R two three. {9}This is equation two.",
+  "Total potential energy. {0.5}Add equations one and two. {2.4}U {2.6}equals {3}U one {3.2}plus {3.5}U two. {5.2}U equals one by four pie epsilon naught, into, Q one Q two by R one two, plus Q one Q three by R one three, plus Q two Q three by R two three. {7.5}The same result is obtained in whatever order the charges are brought, because Coulomb force is conservative."
+ ],
+ "ta": [
+  "முதல் மின்துகளை A-க்குக் கொண்டுவருதல். {0.5}அருகில் வேறு மின்துகள் இல்லாததால், Q ஒன்றை முடிவிலாத் தொலைவிலிருந்து A-க்குக் கொண்டுவர வேலை தேவையில்லை. {5.9}W {6.2}சமம் {6.5}சுழி.",
+  "இரண்டாவது மின்துகளை B-க்குக் கொண்டுவருதல். {0.5}Q ஒன்றின் மின்புலத்துக்கு எதிராக வேலை செய்ய வேண்டும். {3.4}W {3.7}சமம் {4}Q இரண்டு {4.3}V ஒன்று B. {6}V ஒன்று B என்பது Q ஒன்றால் B-இல் உள்ள மின்னழுத்தம். இவ்வேலை நிலை மின்னழுத்த ஆற்றலாகச் சேமிக்கப்படும். {10.9}U ஒன்று {11.2}சமம் {11.5}ஒன்று பை நான்கு பை எப்சிலான் நாட், {11.8}இன்டூ Q ஒன்று Q இரண்டு பை R ஒன்று இரண்டு. {12.2}இது சமன்பாடு ஒன்று.",
+  "மூன்றாவது மின்துகளை C-க்குக் கொண்டுவருதல். {0.5}இப்போது Q ஒன்று, Q இரண்டு இரண்டின் மின்புலங்களுக்கும் எதிராக வேலை செய்ய வேண்டும். {4.5}W {4.8}சமம் {5.1}Q மூன்று {5.4}V ஒன்று C, {5.7}பிளஸ் {6}V இரண்டு C. {7.7}U இரண்டு {8}சமம் {8.3}ஒன்று பை நான்கு பை எப்சிலான் நாட், {8.6}இன்டூ Q ஒன்று Q மூன்று பை R ஒன்று மூன்று, பிளஸ் Q இரண்டு Q மூன்று பை R இரண்டு மூன்று. {9}இது சமன்பாடு இரண்டு.",
+  "மொத்த நிலை மின்னழுத்த ஆற்றல். {0.5}சமன்பாடுகள் ஒன்று, இரண்டைக் கூட்ட, {2.4}U {2.6}சமம் {3}U ஒன்று {3.2}பிளஸ் {3.5}U இரண்டு. {5.2}U சமம் ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ, Q ஒன்று Q இரண்டு பை R ஒன்று இரண்டு, பிளஸ் Q ஒன்று Q மூன்று பை R ஒன்று மூன்று, பிளஸ் Q இரண்டு Q மூன்று பை R இரண்டு மூன்று. {7.5}கூலூம் விசை ஆற்றல் மாற்றா விசை என்பதால், எந்த வரிசையில் கொண்டுவந்தாலும் இதே முடிவு கிடைக்கும்."
+ ]
+}

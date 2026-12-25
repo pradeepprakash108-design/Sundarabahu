@@ -1,0 +1,20 @@
+{
+ "id": "u01-q13",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Point outside the shell, small R is greater than R. {0.5}A hollow spherical shell has radius R and total charge Q, spread uniformly on its surface. {5.3}Draw a Gaussian sphere of radius small R through P. By Gauss law, {9.1}closed integral {9.4}E {9.7}dot {10}D A, {10.3}equals {10.6}Q by epsilon naught. {12.3}E and D A are in the same direction and E is the same all over the surface. {17.4}E {18}four pie small R squared, {18.2}equals {18.6}Q by epsilon naught. {20.2}E equals one by four pie epsilon naught, into Q by small R squared. {22.4}It is as if the whole charge Q is at the centre of the shell.",
+  "Point on the surface, small R equals R. {0.5}E {0.8}equals {1.1}one by four pie epsilon naught, {1.4}into Q by R squared, {1.7}small R cap.",
+  "Point inside the shell, small R is less than R. {0.5}Now the Gaussian sphere is inside the shell. There is no charge inside it, so Q equals 0. {5.9}E {6.5}four pie small R squared, {6.8}equals {7.1}Q by epsilon naught, {7.4}equals {7.7}zero. {9.4}E equals zero. {11.6}The field is zero at all points inside a uniformly charged shell.",
+  "Graph of E with distance. {0.5}E is zero up to R. It is maximum at the surface. After that, it falls as one by small R squared."
+ ],
+ "ta": [
+  "கோளத்திற்கு வெளியே, ஸ்மால் R, R-ஐ விட அதிகம். {0.5}உள்ளீடற்ற கோளகக் கூட்டின் ஆரம் R; அதன் பரப்பில் சீராகப் பரவியுள்ள மொத்த மின்னூட்டம் Q. {5.3}P வழியே ஸ்மால் R ஆரமுள்ள காஸியன் கோளம் வரைக. காஸ் விதிப்படி, {9.1}மூடிய இன்டெக்ரல் {9.4}E {9.7}டாட் {10}D A, {10.3}சமம் {10.6}Q பை எப்சிலான் நாட். {12.3}E, D A ஒரே திசையில் உள்ளன. பரப்பு முழுவதும் E சமம். {17.4}E {18}நான்கு பை ஸ்மால் R ஸ்கொயர், {18.2}சமம் {18.6}Q பை எப்சிலான் நாட். {20.2}E சமம் ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ Q பை ஸ்மால் R ஸ்கொயர். {22.4}முழு மின்னூட்டம் Q வும் கோளத்தின் மையத்தில் இருப்பது போன்றே இது அமைகிறது.",
+  "கோளத்தின் பரப்பில், ஸ்மால் R சமம் R. {0.5}E {0.8}சமம் {1.1}ஒன்று பை நான்கு பை எப்சிலான் நாட், {1.4}இன்டூ Q பை R ஸ்கொயர், {1.7}ஸ்மால் R கேப்.",
+  "கோளத்திற்கு உள்ளே, ஸ்மால் R, R-ஐ விடக் குறைவு. {0.5}இப்போது காஸியன் கோளம் கூட்டின் உள்ளே உள்ளது. அதன் உள்ளே மின்னூட்டம் இல்லை; எனவே Q சமம் சுழி. {5.9}E {6.5}நான்கு பை ஸ்மால் R ஸ்கொயர், {6.8}சமம் {7.1}Q பை எப்சிலான் நாட், {7.4}சமம் {7.7}சுழி. {9.4}E சமம் சுழி. {11.6}சீராக மின்னூட்டம் பெற்ற கூட்டின் உள்ளே எல்லாப் புள்ளிகளிலும் மின்புலம் சுழி.",
+  "மின்புலம், தொலைவு வரைபடம். {0.5}R வரை E சுழி. பரப்பில் பெருமம். பின்னர் ஒன்று பை ஸ்மால் R ஸ்கொயர் ஆகக் குறையும்."
+ ]
+}

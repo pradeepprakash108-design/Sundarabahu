@@ -1,0 +1,22 @@
+{
+ "id": "u01-q17",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The capacitor. {0.5}Two parallel plates, each of area A, are separated by a small distance D. {4.8}They carry charges plus Q and minus Q. The surface charge density is sigma equals Q by A.",
+  "Electric field between the plates. {0.5}The field between two infinite parallel plates is uniform. {3.4}E {3.7}equals {4}sigma by epsilon naught, {4.3}equals {4.6}Q by A epsilon naught.",
+  "Potential difference. {0.5}Since the field is uniform, {2.4}V {2.6}equals {3}E D, {3.2}equals {3.5}Q D by A epsilon naught.",
+  "Capacitance. {0.5}C {0.8}equals {1.1}Q by V, {1.4}equals {1.7}Q by Q D by A epsilon naught. {4}C equals epsilon naught A by D.",
+  "What the result tells. {0.5}Capacitance is directly proportional to the area A of the plates. {4}Capacitance is inversely proportional to the distance D between the plates."
+ ],
+ "ta": [
+  "மின்தேக்கி. {0.5}ஒவ்வொன்றும் A பரப்பளவு கொண்ட இரு இணைத்தட்டுகள் D இடைத்தொலைவில் உள்ளன. {4.8}அவற்றின் மின்னூட்டங்கள் பிளஸ் Q, மைனஸ் Q. மின்னூட்டப் பரப்படர்த்தி சிக்மா சமம் Q பை A.",
+  "தட்டுகளுக்கு இடையே மின்புலம். {0.5}இரு முடிவிலா இணைத்தட்டுகளுக்கு இடையே மின்புலம் சீரானது. {3.4}E {3.7}சமம் {4}சிக்மா பை எப்சிலான் நாட், {4.3}சமம் {4.6}Q பை A எப்சிலான் நாட்.",
+  "மின்னழுத்த வேறுபாடு. {0.5}மின்புலம் சீரானது என்பதால், {2.4}V {2.6}சமம் {3}E D, {3.2}சமம் {3.5}Q D பை A எப்சிலான் நாட்.",
+  "மின்தேக்குத்திறன். {0.5}C {0.8}சமம் {1.1}Q பை V, {1.4}சமம் {1.7}Q பை Q D பை A எப்சிலான் நாட். {4}C சமம் எப்சிலான் நாட் A பை D.",
+  "முடிவின் பொருள். {0.5}மின்தேக்குத்திறன், தட்டுகளின் பரப்பு A-க்கு நேர்த்தகவில் உள்ளது. {4}மின்தேக்குத்திறன், தட்டுகளின் இடைத்தொலைவு D-க்கு எதிர்த்தகவில் உள்ளது."
+ ]
+}

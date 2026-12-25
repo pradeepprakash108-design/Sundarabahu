@@ -1,0 +1,20 @@
+{
+ "id": "u02-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Start from J equals sigma E. {0.5}A wire has length L and area of cross section A. A potential difference V is applied across it. {6.1}The field in the wire is uniform, so, {8.8}V {9.1}equals {9.4}E L. {11.1}J {11.4}equals {11.7}sigma E, {12}equals {12.3}sigma V by L. {12.7}This is equation one.",
+  "Bring in the current I. {0.5}Since J equals I by A, equation one becomes, {2.9}I by A, {3.2}equals {3.5}sigma V by L. {5.2}V {5.5}equals {5.8}I into, L by sigma A. {6.2}This is equation two. {7.5}The quantity L by sigma A is the resistance R of the wire. {10.7}R {11}equals {11.3}L by sigma A. {13}R is directly proportional to the length and inversely proportional to the area of cross section. {17.8}V equals I R. {20}This is the macroscopic form of Ohm’s law.",
+  "Ohmic materials. {0.5}The graph of I against V is a straight line. The slope gives one by R.",
+  "Limitations. {0.5}Ohm’s law holds only when the temperature is constant. {3.4}Some devices, like the diode, have a curved I V graph. They do not obey Ohm’s law and are called non-ohmic. Their resistance is not constant."
+ ],
+ "ta": [
+  "J சமம் சிக்மா E-இலிருந்து தொடங்குதல். {0.5}கம்பியின் நீளம் L, குறுக்குவெட்டுப் பரப்பு A. அதன் முனைகளுக்கிடையே V மின்னழுத்த வேறுபாடு அளிக்கப்படுகிறது. {6.1}கம்பியில் மின்புலம் சீரானது; எனவே, {8.8}V {9.1}சமம் {9.4}E L. {11.1}J {11.4}சமம் {11.7}சிக்மா E, {12}சமம் {12.3}சிக்மா V பை L. {12.7}இது சமன்பாடு ஒன்று.",
+  "மின்னோட்டம் I-ஐக் கொண்டுவருதல். {0.5}J சமம் I பை A என்பதால், சமன்பாடு ஒன்று, {2.9}I பை A, {3.2}சமம் {3.5}சிக்மா V பை L. {5.2}V {5.5}சமம் {5.8}I இன்டூ, L பை சிக்மா A. {6.2}இது சமன்பாடு இரண்டு. {7.5}L பை சிக்மா A என்பது கம்பியின் மின்தடை R ஆகும். {10.7}R {11}சமம் {11.3}L பை சிக்மா A. {13}R-ஆனது நீளத்துக்கு நேர்த்தகவிலும், குறுக்குவெட்டுப் பரப்புக்கு எதிர்த்தகவிலும் இருக்கும். {17.8}V சமம் I R. {20}இதுவே ஓம் விதியின் பயன்பாட்டு வடிவம்.",
+  "ஓம் விதிக்கு உட்படும் பொருள்கள். {0.5}I V வரைபடம் நேர்க்கோடு. அதன் சாய்வு ஒன்று பை R-ஐத் தரும்.",
+  "வரம்புகள். {0.5}வெப்பநிலை மாறாமல் இருக்கும்போது மட்டுமே ஓம் விதி பொருந்தும். {3.4}டையோடு போன்ற சில கருவிகளின் I V வரைபடம் வளைகோடாக இருக்கும். இவை ஓம் விதிக்கு உட்படாதவை. இவற்றின் மின்தடை மாறிலி அல்ல."
+ ]
+}

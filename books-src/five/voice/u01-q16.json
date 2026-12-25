@@ -1,0 +1,20 @@
+{
+ "id": "u01-q16",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is a dielectric? {0.5}A dielectric is a non-conducting material. It has no free electrons. Examples: ebonite, glass and mica. {5.3}Non-polar molecules: the centres of positive and negative charges coincide. No permanent dipole moment. Examples: H two, O two, C O two. {10.7}In an external field, the two centres separate by a small distance and a dipole moment is induced.",
+  "Polar molecules. {0.5}Polar molecules: the centres of charges are separated even without a field. They have a permanent dipole moment. Examples: H two O, N two O, H C L, N H three. {7.2}Without a field they point in all directions, so the net dipole moment is zero. In a field, they line up along the field.",
+  "Polarisation. {0.5}The total dipole moment per unit volume is called polarisation P. {4}P {4.3}equals {4.6}kai E {4.9}E external. {6.6}kai E is the electric susceptibility.",
+  "Induced field inside. {0.5}Place a dielectric slab between two oppositely charged plates. The field E external polarises it. {4.8}Bound charges minus sigma B and plus sigma B appear on the two faces. They cannot move freely. {9.1}They produce an internal field E internal opposite to E external. {12}E {12.3}equals {12.6}E external {12.9}minus {13.2}E internal. {14.9}So the net field inside a dielectric is not zero, but it is less than the external field."
+ ],
+ "ta": [
+  "மின்காப்பு என்றால் என்ன? {0.5}மின்காப்பு என்பது மின்னோட்டத்தைக் கடத்தாத பொருள். இதில் கட்டுறா எலக்ட்ரான்கள் இல்லை. எ.கா: எபோனைட், கண்ணாடி, மைக்கா. {5.3}மின்முனைவற்ற மூலக்கூறுகள்: நேர், எதிர் மின்னூட்ட மையங்கள் ஒன்றாகப் பொருந்தும். நிலைத்த இருமுனை திருப்புத்திறன் இல்லை. எ.கா: H இரண்டு, O இரண்டு, C O இரண்டு. {10.7}புற மின்புலத்தில் இரு மையங்களும் சிறிது விலகி, இருமுனை திருப்புத்திறன் தூண்டப்படுகிறது.",
+  "மின்முனைவுள்ள மூலக்கூறுகள். {0.5}மின்முனைவுள்ள மூலக்கூறுகள்: புலம் இல்லாதபோதும் மின்னூட்ட மையங்கள் பிரிந்திருக்கும். நிலைத்த இருமுனை திருப்புத்திறன் உண்டு. எ.கா: H இரண்டு O, N இரண்டு O, H C L, N H மூன்று. {7.2}புலம் இல்லாதபோது வெவ்வேறு திசைகளில் அமைவதால் நிகர இருமுனை திருப்புத்திறன் சுழி. புலத்தில் அவை புலத்தின் திசையில் ஒருங்கமைகின்றன.",
+  "மின்முனைவாக்கம். {0.5}ஓரலகு பருமனில் உள்ள மொத்த இருமுனை திருப்புத்திறன் மின்முனைவாக்கம் P எனப்படும். {4}P {4.3}சமம் {4.6}கை E {4.9}E எக்ஸ்டர்னல். {6.6}கை E என்பது மின் ஏற்புத்திறன்.",
+  "உள்ளே தூண்டப்படும் மின்புலம். {0.5}எதிரெதிர் மின்னூட்டம் பெற்ற இரு தட்டுகளுக்கு இடையே மின்காப்புப் பாளத்தை வைக்கவும். E எக்ஸ்டர்னல் அதை மின்முனைவாக்குகிறது. {4.8}இரு பக்கங்களிலும் மைனஸ் சிக்மா B, பிளஸ் சிக்மா B என்ற கட்டுண்ட மின்துகள்கள் தோன்றுகின்றன. இவை தன்னிச்சையாக இயங்க முடியாது. {9.1}இவை E எக்ஸ்டர்னலுக்கு எதிர்த்திசையில் அக மின்புலம் E இன்டர்னலை உருவாக்குகின்றன. {12}E {12.3}சமம் {12.6}E எக்ஸ்டர்னல் {12.9}மைனஸ் {13.2}E இன்டர்னல். {14.9}எனவே மின்காப்பின் உள்ளே நிகர மின்புலம் சுழியல்ல; ஆனால் புற மின்புலத்தை விடக் குறைவு."
+ ]
+}

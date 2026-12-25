@@ -1,0 +1,22 @@
+{
+ "id": "u02-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Primary circuit. {0.5}The potentiometer wire C D is connected to a battery B T, a key K and a rheostat R H in series.",
+  "Secondary circuit. {0.5}The end C is joined to the middle terminal M of the D P D T switch. The other terminal N is joined to the jockey through a galvanometer G and a high resistance H R. {9.6}The two cells epsilon one and epsilon two are connected to M one, N one and M two, N two. The positive terminals of B T, epsilon one and epsilon two are all joined to the side of C.",
+  "Balance the first cell. {0.5}Press the switch towards M one, N one. Move the jockey until the galvanometer shows zero. Measure the balancing length L one. {6.1}epsilon one {6.4}equals {6.7}I R L one. {7.1}This is equation one. {8.4}R is the resistance per unit length of the wire.",
+  "Balance the second cell. {0.5}Now press the switch towards M two, N two and find the balancing length L two. {4.5}epsilon two {4.8}equals {5.1}I R L two. {5.5}This is equation two.",
+  "Compare. {0.5}Divide equation one by equation two. {2.1}epsilon one by epsilon two, {2.4}equals {2.7}I R L one by I R L two. {5}epsilon one by epsilon two, equals L one by L two. {7.2}By changing the current with the rheostat, the readings can be repeated. The ratio stays the same."
+ ],
+ "ta": [
+  "முதன்மைச் சுற்று. {0.5}மின்னழுத்தமானிக் கம்பி C D, மின்கலத் தொகுப்பு B T, சாவி K, மின்தடை மாற்றி R H ஆகியவை தொடரிணைப்பில் உள்ளன.",
+  "துணைச் சுற்று. {0.5}C முனை, D P D T சாவியின் நடுமுனை M-உடன் இணைக்கப்படும். மற்ற முனை N, கால்வனா மீட்டர் G, உயர் மின்தடை H R வழியே தொடுசாவியுடன் இணைக்கப்படும். {9.6}எப்சிலான் ஒன்று, எப்சிலான் இரண்டு மின்கலங்கள் முறையே M ஒன்று, N ஒன்று மற்றும் M இரண்டு, N இரண்டு முனைகளில் இணைக்கப்படும். B T, எப்சிலான் ஒன்று, எப்சிலான் இரண்டு ஆகியவற்றின் நேர்முனைகள் C-இன் பக்கமே இருக்க வேண்டும்.",
+  "முதல் மின்கலத்தைச் சமன் செய்தல். {0.5}சாவியை M ஒன்று, N ஒன்று பக்கம் அழுத்துக. கால்வனா மீட்டர் சுழி காட்டும் வரை தொடுசாவியை நகர்த்தி, சமன்செய் நீளம் L ஒன்றை அளக்கவும். {6.1}எப்சிலான் ஒன்று {6.4}சமம் {6.7}I R L ஒன்று. {7.1}இது சமன்பாடு ஒன்று. {8.4}R என்பது கம்பியின் ஓரலகு நீளத்துக்கான மின்தடை.",
+  "இரண்டாம் மின்கலத்தைச் சமன் செய்தல். {0.5}இப்போது சாவியை M இரண்டு, N இரண்டு பக்கம் அழுத்தி, சமன்செய் நீளம் L இரண்டைக் காண்க. {4.5}எப்சிலான் இரண்டு {4.8}சமம் {5.1}I R L இரண்டு. {5.5}இது சமன்பாடு இரண்டு.",
+  "ஒப்பிடுதல். {0.5}சமன்பாடு ஒன்றைச் சமன்பாடு இரண்டால் வகுக்க, {2.1}எப்சிலான் ஒன்று பை எப்சிலான் இரண்டு, {2.4}சமம் {2.7}I R L ஒன்று பை I R L இரண்டு. {5}எப்சிலான் ஒன்று பை எப்சிலான் இரண்டு, சமம் L ஒன்று பை L இரண்டு. {7.2}மின்தடை மாற்றி மூலம் மின்னோட்டத்தை மாற்றி மீண்டும் அளவீடுகள் எடுக்கலாம். தகவு மாறாது."
+ ]
+}

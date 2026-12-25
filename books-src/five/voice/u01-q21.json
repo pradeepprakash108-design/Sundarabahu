@@ -1,0 +1,20 @@
+{
+ "id": "u01-q21",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Two charged spheres joined by a wire. {0.5}Two conducting spheres A and B of radii R one and R two, R one is greater than R two, are joined by a thin wire. {6.4}A charge given to one sphere spreads over both, until their potentials are equal. {10.7}V A {11}equals {11.3}V B. {13}one by four pie epsilon naught, into Q one by R one, {13.3}equals {13.6}one by four pie epsilon naught, into Q two by R two. {13.9}. So {14.2}Q one by R one, {14.5}equals {14.8}Q two by R two. {15.2}This is equation one.",
+  "Surface charge density. {0.5}Q one {0.8}equals {1.1}four pie R one squared sigma one, {1.4}and {1.7}Q two, {2}equals {2.3}four pie R two squared sigma two. {4}Put these in equation one. {5.6}sigma one R one equals sigma two R two. So sigma R equals constant. {7.8}So the charge density is large where the radius of curvature is small.",
+  "Action at points, corona discharge. {0.5}Charges collect at the sharp end of a conductor. The strong field there ionises the air. {5.3}Positive ions are repelled and negative ions are attracted by the sharp edge. So the charge at the edge leaks out.",
+  "Lightning conductor. {0.5}It is a long thick copper rod from the top of a building to the ground, with sharp needles at the top and a copper plate buried deep at the bottom. {9.4}A negatively charged cloud above induces positive charge on the needles. By action at points, the ionised air neutralises part of the charge of the cloud. {16.9}The repelled electrons go through the rod to the ground. {20.1}It does not stop the lightning. It diverts it to the ground and protects the building."
+ ],
+ "ta": [
+  "கம்பியால் இணைக்கப்பட்ட இரு கோளங்கள். {0.5}R ஒன்று, R இரண்டு ஆரங்கள் கொண்ட, R ஒன்று, R இரண்டை விட அதிகம், A, B என்ற இரு கடத்திக் கோளங்கள் மெல்லிய கம்பியால் இணைக்கப்பட்டுள்ளன. {6.4}ஒரு கோளத்துக்கு அளிக்கும் மின்னூட்டம், மின்னழுத்தங்கள் சமமாகும் வரை இரண்டிலும் பரவும். {10.7}V A {11}சமம் {11.3}V B. {13}ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ Q ஒன்று பை R ஒன்று, {13.3}சமம் {13.6}ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ Q இரண்டு பை R இரண்டு. {13.9}. எனவே {14.2}Q ஒன்று பை R ஒன்று, {14.5}சமம் {14.8}Q இரண்டு பை R இரண்டு. {15.2}இது சமன்பாடு ஒன்று.",
+  "மின்னூட்டப் பரப்படர்த்தி. {0.5}Q ஒன்று {0.8}சமம் {1.1}நான்கு பை R ஒன்று ஸ்கொயர் சிக்மா ஒன்று, {1.4}மற்றும் {1.7}Q இரண்டு, {2}சமம் {2.3}நான்கு பை R இரண்டு ஸ்கொயர் சிக்மா இரண்டு. {4}இவற்றைச் சமன்பாடு ஒன்றில் பிரதியிட, {5.6}சிக்மா ஒன்று R ஒன்று சமம் சிக்மா இரண்டு R இரண்டு. எனவே சிக்மா R சமம் மாறிலி. {7.8}எனவே வளைவு ஆரம் குறைவாக உள்ள இடத்தில் மின்னூட்டப் பரப்படர்த்தி அதிகம்.",
+  "கூர்முனைச் செயல்பாடு, ஒளிவட்ட மின்னிறக்கம். {0.5}கடத்தியின் கூர்முனையில் மின்துகள்கள் குவிகின்றன. அங்குள்ள வலிமையான மின்புலம் காற்றை அயனியாக்கம் செய்கிறது. {5.3}நேர் அயனிகள் விலக்கப்படுகின்றன; எதிர் அயனிகள் கவரப்படுகின்றன. எனவே கூர்முனையின் மின்னூட்டம் குறைகிறது.",
+  "மின்னல் கடத்தி. {0.5}இது கட்டடத்தின் உச்சியிலிருந்து தரை வரை செல்லும் நீண்ட தடித்த தாமிரத் தண்டு. மேல்முனையில் கூர் ஊசிகளும், அடியில் ஆழத்தில் புதைக்கப்பட்ட தாமிரத் தட்டும் உள்ளன. {9.4}எதிர் மின்னூட்டம் பெற்ற மேகம் ஊசிகளில் நேர் மின்னூட்டத்தைத் தூண்டுகிறது. கூர்முனைச் செயல்பாட்டால் அயனியாக்கப்பட்ட காற்று, மேகத்தின் மின்னூட்டத்தில் ஒரு பகுதியைச் சமன் செய்கிறது. {16.9}விரட்டப்பட்ட எலக்ட்ரான்கள் தண்டு வழியே தரைக்குச் செல்கின்றன. {20.1}இது மின்னலைத் தடுப்பதில்லை; அதைத் தரைக்குத் திருப்பிக் கட்டடத்தைப் பாதுகாக்கிறது."
+ ]
+}

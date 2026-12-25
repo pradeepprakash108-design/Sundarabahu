@@ -1,0 +1,20 @@
+{
+ "id": "u02-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Construction. {0.5}A uniform manganin wire A B of length 1 metre is stretched along a metre scale on a wooden board, between two copper strips C and D. {8}Another copper strip E leaves two gaps G one and G two. {11.2}The unknown resistance P is in gap G one. The standard resistance Q is in gap G two. {16}A jockey is connected to E through a galvanometer G and a high resistance H R. A Leclanché cell and a key K are connected across the wire.",
+  "Find the balancing point. {0.5}The jockey is moved on the wire until the galvanometer shows zero deflection. This point is J. {5.6}A J and J B take the place of R and S of the Wheatstone’s bridge. {9.9}P by Q, {10.2}equals {10.5}R by S, {10.8}equals {11.1}small R A J by small R J B. {12.8}small R is the resistance per unit length of the wire.",
+  "Value of P. {0.5}P by Q, {0.8}equals {1.1}A J by J B, {1.4}equals {1.7}L one by L two. {3.4}P equals Q L one by L two. {5.6}The contact at the ends of the wire gives a small error, called end resistance. To remove it, P and Q are interchanged and the average value of P is taken.",
+  "Specific resistance. {0.5}Measure the radius small A and the length L of the wire of P. Then, {4.8}rho equals P pie small A squared by L."
+ ],
+ "ta": [
+  "அமைப்பு. {0.5}ஒரு மீட்டர் நீளமுள்ள A B என்ற சீரான மாங்கனின் கம்பி, மரப்பலகையில் மீட்டர் அளவுகோலுக்கு இணையாக C, D என்ற தாமிரப் பட்டைகளுக்கு இடையே நீட்டப்பட்டுள்ளது. {8}E என்ற மற்றொரு தாமிரப் பட்டை G ஒன்று, G இரண்டு என்ற இரு இடைவெளிகளை உருவாக்குகிறது. {11.2}தெரியாத மின்தடை P இடைவெளி G ஒன்றிலும், தெரிந்த மின்தடை Q இடைவெளி G இரண்டிலும் இணைக்கப்படும். {16}தொடுசாவி, கால்வனா மீட்டர், G, உயர் மின்தடை, H R, வழியே E-உடன் இணைக்கப்படும். கம்பியின் குறுக்கே லெக்லாஞ்சி மின்கலமும் சாவி K-உம் இணைக்கப்படும்.",
+  "சமன்செய் புள்ளியைக் காணல். {0.5}கால்வனா மீட்டர் சுழி விலக்கம் காட்டும் வரை தொடுசாவி கம்பியின் மீது நகர்த்தப்படுகிறது. அப்புள்ளி J ஆகும். {5.6}A J, J B ஆகியவை வீட்ஸ்டோன் சமனச்சுற்றின் R, S மின்தடைகளுக்குப் பதிலாக அமைகின்றன. {9.9}P பை Q, {10.2}சமம் {10.5}R பை S, {10.8}சமம் {11.1}ஸ்மால் R A J பை ஸ்மால் R J B. {12.8}ஸ்மால் R என்பது கம்பியின் ஓரலகு நீளத்துக்கான மின்தடை.",
+  "P-இன் மதிப்பு. {0.5}P பை Q, {0.8}சமம் {1.1}A J பை J B, {1.4}சமம் {1.7}L ஒன்று பை L இரண்டு. {3.4}P சமம் Q L ஒன்று பை L இரண்டு. {5.6}கம்பியின் முனைகளில் ஏற்படும் சிறு பிழை முனை மின்தடை எனப்படும். இதை நீக்க, P, Q-ஐ இடமாற்றி மீண்டும் சோதனை செய்து P-இன் சராசரி மதிப்பு காணப்படும்.",
+  "தன் மின்தடை. {0.5}P கம்பியின் ஆரம் ஸ்மால் A, நீளம் L ஆகியவற்றை அளந்து, {4.8}ரோ சமம் P பை ஸ்மால் A ஸ்கொயர் பை L."
+ ]
+}

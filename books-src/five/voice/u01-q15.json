@@ -1,0 +1,20 @@
+{
+ "id": "u01-q15",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Charged rod near the sphere. {0.5}Charging a body without actual contact is called electrostatic induction. {3.7}Take an uncharged conducting sphere on an insulating stand. Bring a negatively charged rod near it. {8.5}The rod repels the electrons to the far side. So the near side becomes positive and the far side becomes negative. {14.7}The net charge is still zero.",
+  "Connect the sphere to the ground. {0.5}Connect the sphere to the ground by a wire. This is called grounding. {4.5}The electrons flow to the ground. The positive charges stay, because the rod attracts them.",
+  "Remove the wire. {0.5}Remove the grounding wire. The positive charges remain near the rod.",
+  "Remove the rod. {0.5}Take the rod away. The positive charges spread uniformly over the surface of the sphere. {5.1}Thus the neutral sphere becomes positively charged."
+ ],
+ "ta": [
+  "மின்னூட்டம் பெற்ற தண்டு அருகில். {0.5}தொடுதல் இன்றியே ஒரு பொருளை மின்னேற்றம் பெறச் செய்யும் நிகழ்வு நிலைமின் தூண்டல் எனப்படும். {3.7}மின்கடத்தாத் தாங்கியின் மீது உள்ள மின்னூட்டமற்ற கடத்திக் கோளத்தைக் கருதுக. எதிர் மின்னூட்டம் பெற்ற தண்டை அருகில் கொண்டு வருக. {8.5}தண்டு எலக்ட்ரான்களை எதிர்ப்பக்கத்துக்கு விரட்டுகிறது. எனவே அருகில் உள்ள பக்கம் நேர் மின்னூட்டமும், தொலைவில் உள்ள பக்கம் எதிர் மின்னூட்டமும் பெறும். {14.7}நிகர மின்னூட்டம் இன்னும் சுழியே.",
+  "தரையிணைப்பு. {0.5}கோளத்தைக் கம்பி மூலம் தரையுடன் இணைக்க வேண்டும். இது தரையிணைப்பு எனப்படும். {4.5}எலக்ட்ரான்கள் தரைக்குச் செல்கின்றன. நேர் மின்துகள்கள் தண்டினால் கவரப்படுவதால் அங்கேயே இருக்கின்றன.",
+  "கம்பியை நீக்குதல். {0.5}தரையிணைப்புக் கம்பியை நீக்குக. நேர் மின்துகள்கள் தண்டின் அருகிலேயே இருக்கும்.",
+  "தண்டை நீக்குதல். {0.5}தண்டை அப்புறப்படுத்துக. நேர் மின்துகள்கள் கோளத்தின் பரப்பில் சீராகப் பரவும். {5.1}இவ்வாறு மின்நடுநிலையில் இருந்த கோளம் நேர் மின்னூட்டம் பெறுகிறது."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "u01-q19",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Case 1: battery disconnected. {0.5}The capacitor is charged by a battery of voltage V naught. The charge is Q naught. {4.8}C naught {5.1}equals {5.4}Q naught by V naught. {7.1}The battery is removed. Then a dielectric is inserted between the plates. The field decreases. {11.6}E {11.9}equals {12.2}E naught by epsilon R, {12.5}since {12.8}epsilon R {13.1}is greater than {13.4}one {13.7}E {14}is less than {14.3}E naught.",
+  "V decreases, C increases. {0.5}The potential difference decreases. The charge Q naught is constant. {3.4}V {3.7}equals {4}E D, {4.3}equals {4.6}E naught by epsilon R, into D, {4.9}equals {5.2}V naught by epsilon R. {6.9}C {7.2}equals {7.5}Q naught by V, {7.8}equals {8.1}epsilon R Q naught by V naught, {8.4}equals {8.7}epsilon R C naught. {10.4}C equals epsilon R epsilon naught A by D, equals epsilon A by D.",
+  "Energy decreases. {0.5}U naught {0.8}equals {1.1}one by two, into Q naught squared by C naught. {2.8}U {3.1}equals {3.4}one by two, into Q naught squared by C, {3.7}equals {4}one by two, into Q naught squared by epsilon R C naught, {4.3}equals {4.6}U naught by epsilon R. {6.3}Since epsilon R is greater than one, U is less than U naught.",
+  "Case 2: battery connected. {0.5}The potential difference V naught is constant. When the dielectric is inserted, the charge increases. {4.8}Q {5.1}equals {5.4}epsilon R Q naught. {7.1}C {7.4}equals {7.7}Q by V naught, {8}equals {8.3}epsilon R Q naught by V naught, {8.6}equals {8.9}epsilon R C naught. {10.6}Energy also increases, {12.1}U {12.4}equals {12.7}one by two, into C V naught squared, {13}equals {13.3}one by two, into epsilon R C naught V naught squared, {13.6}equals {13.9}epsilon R U naught.",
+  "Summary. {0.5}In both cases the capacitance becomes epsilon R times."
+ ],
+ "ta": [
+  "நேர்வு ஒன்று: மின்கலன் துண்டிக்கப்பட்டது. {0.5}V நாட் மின்னழுத்தமுள்ள மின்கலனால் மின்தேக்கி மின்னேற்றம் பெறுகிறது. மின்னூட்டம் Q நாட். {4.8}C நாட் {5.1}சமம் {5.4}Q நாட் பை V நாட். {7.1}மின்கலன் நீக்கப்பட்ட பின், தட்டுகளுக்கு இடையே மின்காப்பு நுழைக்கப்படுகிறது. மின்புலம் குறைகிறது. {11.6}E {11.9}சமம் {12.2}E நாட் பை எப்சிலான் R, {12.5}ஏனெனில் {12.8}எப்சிலான் R {13.1}கிரேட்டர் தேன் {13.4}ஒன்று {13.7}E {14}லெஸ் தேன் {14.3}E நாட்.",
+  "V குறையும், C அதிகரிக்கும். {0.5}மின்னழுத்த வேறுபாடு குறையும். மின்னூட்டம் Q நாட் மாறாது. {3.4}V {3.7}சமம் {4}E D, {4.3}சமம் {4.6}E நாட் பை எப்சிலான் R, இன்டூ D, {4.9}சமம் {5.2}V நாட் பை எப்சிலான் R. {6.9}C {7.2}சமம் {7.5}Q நாட் பை V, {7.8}சமம் {8.1}எப்சிலான் R Q நாட் பை V நாட், {8.4}சமம் {8.7}எப்சிலான் R C நாட். {10.4}C சமம் எப்சிலான் R எப்சிலான் நாட் A பை D, சமம் எப்சிலான் A பை D.",
+  "ஆற்றல் குறையும். {0.5}U நாட் {0.8}சமம் {1.1}ஒன்று பை இரண்டு, இன்டூ Q நாட் ஸ்கொயர் பை C நாட். {2.8}U {3.1}சமம் {3.4}ஒன்று பை இரண்டு, இன்டூ Q நாட் ஸ்கொயர் பை C, {3.7}சமம் {4}ஒன்று பை இரண்டு, இன்டூ Q நாட் ஸ்கொயர் பை எப்சிலான் R C நாட், {4.3}சமம் {4.6}U நாட் பை எப்சிலான் R. {6.3}எப்சிலான் R, ஒன்றை விட அதிகம் என்பதால் U, U நாட்டை விடக் குறைவு.",
+  "நேர்வு இரண்டு: மின்கலன் இணைக்கப்பட்டுள்ளது. {0.5}மின்னழுத்த வேறுபாடு V நாட் மாறாது. மின்காப்பை நுழைக்கும்போது மின்னூட்டம் அதிகரிக்கிறது. {4.8}Q {5.1}சமம் {5.4}எப்சிலான் R Q நாட். {7.1}C {7.4}சமம் {7.7}Q பை V நாட், {8}சமம் {8.3}எப்சிலான் R Q நாட் பை V நாட், {8.6}சமம் {8.9}எப்சிலான் R C நாட். {10.6}ஆற்றலும் அதிகரிக்கிறது, {12.1}U {12.4}சமம் {12.7}ஒன்று பை இரண்டு, இன்டூ C V நாட் ஸ்கொயர், {13}சமம் {13.3}ஒன்று பை இரண்டு, இன்டூ எப்சிலான் R C நாட் V நாட் ஸ்கொயர், {13.6}சமம் {13.9}எப்சிலான் R U நாட்.",
+  "தொகுப்பு. {0.5}இரு நேர்வுகளிலும் மின்தேக்குத்திறன் எப்சிலான் R மடங்காகிறது."
+ ]
+}

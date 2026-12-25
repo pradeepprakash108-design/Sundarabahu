@@ -1,0 +1,22 @@
+{
+ "id": "u01-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Statement of the law. {0.5}Take two point charges Q one and Q two at rest in vacuum, at a distance R. {5.1}The electrostatic force is directly proportional to the product of the charges and inversely proportional to the square of the distance. {11.2}Force on Q two due to Q one, {13.3}F two one, {13.6}equals {13.9}K {14.2}Q one Q two by R squared, {14.5}R cap one two. {14.9}This is equation one.",
+  "The constant K. {0.5}The force acts along the line joining the two charges. {3.7}K {4}equals {4.3}one by four pie epsilon naught, {4.6}equals {4.9}nine {5.2}into {5.5}ten to the power nine {5.8}newton metre squared per coulomb squared. {7.5}epsilon naught is the permittivity of free space. {9.9}epsilon naught {10.2}equals {10.5}8.85 {10.8}into {11.1}ten to the power minus twelve {11.4}coulomb squared, per newton, per metre squared.",
+  "Force and distance. {0.5}When the distance is doubled, the force becomes one-fourth. {3.4}F {3.7}is proportional to {4}one by R squared.",
+  "Force in a medium. {0.5}In a medium of permittivity epsilon, {2.6}F two one, {2.9}equals {3.2}one by four pie epsilon, {3.5}into Q one Q two by R squared, {3.8}R cap one two. {5.5}Since epsilon is greater than epsilon naught, the force in a medium is always less than in vacuum. {10.1}Relative permittivity {10.4}epsilon R, {10.7}equals {11}epsilon by epsilon naught.",
+  "Other aspects. {0.5}It obeys Newton’s third law. {2.4}F one two, {2.6}equals {3}minus F two one. {4.7}Gravitational force is always attractive. Coulomb force can attract or repel. {8.1}Coulomb force is much stronger than gravitational force and it depends on the medium. {12.4}The law is true only for point charges."
+ ],
+ "ta": [
+  "விதி. {0.5}வெற்றிடத்தில் R தொலைவில் நிலையாக உள்ள Q ஒன்று, Q இரண்டு என்ற இரு புள்ளி மின்துகள்களைக் கருதுக. {5.1}நிலைமின் விசை, மின்துகள்களின் பெருக்கற்பலனுக்கு நேர்த்தகவிலும், தொலைவின் இருமடிக்கு எதிர்த்தகவிலும் இருக்கும். {11.2}Q ஒன்றால் Q இரண்டு மீது செயல்படும் விசை, {13.3}F இரண்டு ஒன்று, {13.6}சமம் {13.9}K {14.2}Q ஒன்று Q இரண்டு பை R ஸ்கொயர், {14.5}R கேப் ஒன்று இரண்டு. {14.9}இது சமன்பாடு ஒன்று.",
+  "மாறிலி K. {0.5}விசை, இரு மின்துகள்களை இணைக்கும் கோட்டின் வழியே செயல்படும். {3.7}K {4}சமம் {4.3}ஒன்று பை நான்கு பை எப்சிலான் நாட், {4.6}சமம் {4.9}ஒன்பது {5.2}இன்டூ {5.5}பத்தின் அடுக்கு ஒன்பது {5.8}நியூட்டன் மீட்டர் ஸ்கொயர், பெர் கூலூம் ஸ்கொயர். {7.5}எப்சிலான் நாட் என்பது வெற்றிடத்தின் விடுதிறன். {9.9}எப்சிலான் நாட் {10.2}சமம் {10.5}எட்டு புள்ளி எட்டு ஐந்து {10.8}இன்டூ {11.1}பத்தின் அடுக்கு மைனஸ் பன்னிரண்டு {11.4}கூலூம் ஸ்கொயர், பெர் நியூட்டன், பெர் மீட்டர் ஸ்கொயர்.",
+  "விசையும் தொலைவும். {0.5}தொலைவை இருமடங்காக்கினால், விசை நான்கில் ஒரு பங்காகும். {3.4}F {3.7}நேர்த்தகவு {4}ஒன்று பை R ஸ்கொயர்.",
+  "ஊடகத்தில் விசை. {0.5}விடுதிறன் எப்சிலான் கொண்ட ஊடகத்தில், {2.6}F இரண்டு ஒன்று, {2.9}சமம் {3.2}ஒன்று பை நான்கு பை எப்சிலான், {3.5}இன்டூ Q ஒன்று Q இரண்டு பை R ஸ்கொயர், {3.8}R கேப் ஒன்று இரண்டு. {5.5}எப்சிலான், எப்சிலான் நாட்டை விட அதிகம் என்பதால், ஊடகத்தில் விசை வெற்றிடத்தில் உள்ளதை விடக் குறைவு. {10.1}சார்பு விடுதிறன் {10.4}எப்சிலான் R, {10.7}சமம் {11}எப்சிலான் பை எப்சிலான் நாட்.",
+  "பிற தன்மைகள். {0.5}இது நியூட்டனின் மூன்றாம் விதிக்கு உட்பட்டது. {2.4}F ஒன்று இரண்டு, {2.6}சமம் {3}மைனஸ் F இரண்டு ஒன்று. {4.7}ஈர்ப்பு விசை எப்போதும் கவரும். கூலூம் விசை கவரலாம் அல்லது விலக்கலாம். {8.1}கூலூம் விசை ஈர்ப்பு விசையை விட மிக வலிமையானது; அது ஊடகத்தைச் சார்ந்தது. {12.4}இவ்விதி புள்ளி மின்துகள்களுக்கு மட்டுமே பொருந்தும்."
+ ]
+}

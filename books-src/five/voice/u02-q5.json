@@ -1,0 +1,20 @@
+{
+ "id": "u02-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "First rule: current rule. {0.5}The algebraic sum of the currents at any junction of a circuit is zero. {4.8}It is a statement of conservation of electric charge. Charge does not collect at a junction.",
+  "Apply it at junction A. {0.5}Current entering the junction is positive. Current leaving the junction is negative. {4.2}I one {4.5}plus {4.8}I two, {5.1}minus {5.4}I three {5.7}minus {6}I four, {6.3}minus {6.6}I five, {6.9}equals {7.2}zero. {8.9}I one plus I two equals I three plus I four plus I five.",
+  "Second rule: voltage rule. {0.5}In a closed circuit, the algebraic sum of the products of current and resistance of each part is equal to the total emf in that circuit. {8}It follows from the law of conservation of energy. Energy supplied by the cells equals energy taken by the resistors. {13.9}I R one {14.2}plus {14.5}I R two, {14.8}equals {15.1}epsilon.",
+  "Sign rules. {0.5}Going along the current, I R is positive. Going against the current, I R is negative. {4.8}Going from the negative to the positive terminal, the emf is positive. From positive to negative, it is negative."
+ ],
+ "ta": [
+  "முதல் விதி: மின்னோட்ட விதி, சந்தி விதி. {0.5}எந்தவொரு சந்தியிலும் சந்திக்கின்ற மின்னோட்டங்களின் குறியியல் கூட்டுத்தொகை சுழி ஆகும். {4.8}இது மின்னூட்ட மாறா விதியின் கூற்று. சந்தியில் மின்துகள்கள் தேங்குவதில்லை.",
+  "A சந்திக்குப் பயன்படுத்தல். {0.5}சந்தியை நோக்கி வரும் மின்னோட்டம் நேர்க்குறி. சந்தியை விட்டு வெளியேறும் மின்னோட்டம் எதிர்க்குறி. {4.2}I ஒன்று {4.5}பிளஸ் {4.8}I இரண்டு, {5.1}மைனஸ் {5.4}I மூன்று {5.7}மைனஸ் {6}I நான்கு, {6.3}மைனஸ் {6.6}I ஐந்து, {6.9}சமம் {7.2}சுழி. {8.9}I ஒன்று பிளஸ் I இரண்டு சமம் I மூன்று பிளஸ் I நான்கு பிளஸ் I ஐந்து.",
+  "இரண்டாம் விதி: மின்னழுத்த வேறுபாட்டு விதி, சுற்று விதி. {0.5}எந்தவொரு மூடிய சுற்றிலும், ஒவ்வொரு பகுதியின் மின்னோட்டம், மின்தடை ஆகியவற்றின் பெருக்கற்பலன்களின் குறியியல் கூட்டுத்தொகை, அச்சுற்றின் மின்னியக்கு விசைகளின் குறியியல் கூட்டுத்தொகைக்குச் சமம். {8}இது ஆற்றல் மாறா விதியின் அடிப்படையில் அமைகிறது. மின்கலங்கள் தரும் ஆற்றல் சமம் மின்தடையாக்கிகள் பெறும் ஆற்றல். {13.9}I R ஒன்று {14.2}பிளஸ் {14.5}I R இரண்டு, {14.8}சமம் {15.1}எப்சிலான்.",
+  "குறியீட்டு மரபுகள். {0.5}மின்னோட்டத்தின் திசையில் சென்றால் I R நேர்க்குறி. எதிர்த்திசையில் சென்றால் I R எதிர்க்குறி. {4.8}எதிர்முனையிலிருந்து நேர்முனைக்குச் சென்றால் மின்னியக்கு விசை நேர்க்குறி. நேர்முனையிலிருந்து எதிர்முனைக்குச் சென்றால் எதிர்க்குறி."
+ ]
+}

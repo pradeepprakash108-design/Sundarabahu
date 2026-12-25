@@ -1,0 +1,22 @@
+{
+ "id": "u01-q22",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Principle. {0.5}It is a machine that produces a very large potential difference, about ten to the power seven volt. {4.8}It works by electrostatic induction and action at points.",
+  "Construction. {0.5}A large hollow conducting sphere is fixed on an insulating stand. {4}Pulley B is at the centre of the sphere and pulley C is at the bottom. A silk or rubber belt runs over them. A motor drives pulley C. {12.3}Two comb-shaped conductors D and E are fixed near the pulleys. D is kept at ten to the power four volt. E is joined to the inside of the sphere.",
+  "Working: at comb D. {0.5}The strong field near D ionises the air. Positive charges are pushed on to the belt and stick to it. {6.4}The belt carries them up to comb E.",
+  "Working: at comb E. {0.5}By induction, E gets negative charge and the sphere gets positive charge. The positive charge spreads on the outer surface of the sphere. {7.2}By corona discharge at E, the negative charges neutralise the positive charges on the belt. So the belt comes down with almost no charge.",
+  "High voltage and use. {0.5}This goes on till the sphere reaches about ten to the power seven volt. After this, charge leaks to the air by ionisation. {6.1}The leakage is reduced by keeping the machine in a steel chamber filled with gas at very high pressure. {11.8}Use: to accelerate positive ions, protons and deuterons, for nuclear disintegration."
+ ],
+ "ta": [
+  "தத்துவம். {0.5}இது பத்தின் அடுக்கு ஏழு வோல்ட் அளவிலான மிக அதிக மின்னழுத்த வேறுபாட்டை உருவாக்கும் கருவி. {4.8}நிலைமின் தூண்டல், கூர்முனைச் செயல்பாடு ஆகியவற்றின் அடிப்படையில் இது செயல்படுகிறது.",
+  "அமைப்பு. {0.5}பெரிய உள்ளீடற்ற கடத்திக் கோளம், மின்காப்புத் தாங்கியின் மீது பொருத்தப்பட்டுள்ளது. {4}கப்பி B கோளத்தின் மையத்திலும், கப்பி C அடிப்பகுதியிலும் உள்ளன. பட்டு அல்லது ரப்பர் பட்டை அவற்றின் வழியே செல்கிறது. கப்பி C-ஐ மின்மோட்டார் இயக்குகிறது. {12.3}சீப்பு வடிவக் கடத்திகள் D, E கப்பிகளின் அருகே உள்ளன. D-ஆனது பத்தின் அடுக்கு நான்கு வோல்ட் மின்னழுத்தத்தில் உள்ளது. E கோளத்தின் உட்புறத்துடன் இணைக்கப்பட்டுள்ளது.",
+  "செயல்பாடு: சீப்பு D-இல். {0.5}D அருகே உள்ள வலிமையான மின்புலம் காற்றை அயனியாக்குகிறது. நேர் மின்துகள்கள் பட்டையில் ஒட்டிக்கொள்கின்றன. {6.4}பட்டை அவற்றைச் சீப்பு E வரை மேலே கொண்டு செல்கிறது.",
+  "செயல்பாடு: சீப்பு E-இல். {0.5}தூண்டலால் E எதிர் மின்னூட்டமும், கோளம் நேர் மின்னூட்டமும் பெறுகின்றன. நேர் மின்னூட்டம் கோளத்தின் புறப்பரப்பில் பரவுகிறது. {7.2}E-இல் ஒளிவட்ட மின்னிறக்கத்தால், எதிர் மின்துகள்கள் பட்டையின் நேர் மின்துகள்களைச் சமன் செய்கின்றன. எனவே பட்டை மின்னூட்டமின்றிக் கீழே வருகிறது.",
+  "உயர் மின்னழுத்தமும் பயனும். {0.5}கோளம் சுமார் பத்தின் அடுக்கு ஏழு வோல்ட் அடையும் வரை இது தொடர்கிறது. அதன் பின் காற்றின் அயனியாக்கத்தால் மின்துகள்கள் கசிகின்றன. {6.1}உயர் அழுத்த வாயு நிரப்பிய எஃகுக் கலத்தில் கருவியை வைத்து, கசிவைக் குறைக்கலாம். {11.8}பயன்: அணுக்கருப் பிளவுக்காக நேர் அயனிகளை, புரோட்டான், டியூட்ரான், முடுக்குவிக்க."
+ ]
+}

@@ -32,9 +32,14 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - `python3 books-src/five_page.py u02-q6 out.html` makes one page that opens anywhere.
 - `bash books-src/five_ship.sh "message"` publishes (list, check, commit, push, waits for the build).
 
-### Voice (sample: `u02-q6` only, teacher app only, until it is approved)
+### Voice
 - ElevenLabs voices: **Sudhavalli** for Tamil, **Sudhavalli English** for English. One clip for each step and language.
+- `python3 books-src/five_say.py 02 q1,q3` writes the spoken text from the lesson file, equations in words. Better words for one line: `books-src/five/voice/say.json`. A file with `"hand": true` is never overwritten.
 - What she says: `books-src/five/voice/<id>.json`. `{4.2}` means "this phrase belongs at 4.2 s of the step's drawing"; take the `{..}` out before pasting into ElevenLabs.
 - Save the clips as `en1.mp3 … ta7.mp3` in one folder, then `python3 books-src/five_voice.py u02-q6 FOLDER -v`. It evens the loudness, makes small MP3 files in `public/books/five/voice/` and writes the time table `voice/uNN.json`, so the drawing follows the voice.
 - `node books-src/five_index.js` marks the question as having a voice (`"v":"…"`, a mark that changes when the clips change); the player then shows 🔊 in the question list and the Voice button, and speaks by itself. On a slow computer the button says "Getting the voice…", the drawing begins, and the step starts again with the voice when the clip arrives.
-- To turn the voice on for students: in `public/student.html` change `FM.mount(h,{voice:false})` to `FM.mount(h)`.
+- The voice is on in both apps (approved 2026-12-25). `FM.mount(h,{voice:false})` would turn it off.
+
+### The ruled page
+- The answer side uses the handwriting of the story books (Kalam, Kavivanar, Mynerve) on a ruled page. Signs these fonts do not have (→ ⇒ ∝ ∫ ₂ ...) are drawn by `python3 books-src/pen_font.py` (`public/books/fonts/pen-400.woff2`).
+- `snap()` in player.js gives every sentence and equation a whole number of ruled lines, and writes an equation smaller when it is too long for a phone.

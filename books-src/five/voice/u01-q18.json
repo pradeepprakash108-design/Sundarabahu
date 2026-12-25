@@ -1,0 +1,20 @@
+{
+ "id": "u01-q18",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Work done to charge the capacitor. {0.5}When a battery is connected, it transfers charge from one plate to the other. For this, work is done. This work is stored as electrostatic potential energy. {8.3}Work done to transfer a small charge D Q at potential difference V, {12}D W {12.3}equals {12.6}V D Q, {12.9}where {13.2}V {13.5}equals {13.8}Q by C.",
+  "Total work. {0.5}Total work done to give a charge Q, {3.2}W {3.5}equals {3.8}integral from zero to Q, of {4.1}Q by C, {4.4}into D Q, {4.7}equals {5}Q squared by two C. {6.7}U E equals Q squared by two C, equals one by two, into C V squared. {8.9}Here Q equals C V. The energy is proportional to C and to V squared.",
+  "Where is the energy stored? {0.5}Put C equals epsilon naught A by D and V equals E D. {3.2}U E {3.5}equals {3.8}one by two, {4.1}into epsilon naught A by D, {4.4}into E D, the whole squared, {4.7}equals {5}one by two, into epsilon naught into, A D, into E squared. {6.7}A D is the volume of the space between the plates.",
+  "Energy density. {0.5}The energy stored per unit volume of space is the energy density. {4.2}small U E equals U E by Volume, equals one by two, into epsilon naught E squared. {6.4}The energy is stored in the electric field between the plates."
+ ],
+ "ta": [
+  "மின்னேற்றம் செய்யத் தேவையான வேலை. {0.5}மின்கலனை இணைக்கும்போது, அது ஒரு தட்டிலிருந்து மற்றொரு தட்டுக்கு மின்துகள்களை மாற்றுகிறது. இதற்குச் செய்யப்படும் வேலை, நிலை மின்னழுத்த ஆற்றலாகச் சேமிக்கப்படுகிறது. {8.3}V மின்னழுத்த வேறுபாட்டில் D Q மின்னூட்டத்தை மாற்றச் செய்யப்படும் வேலை, {12}D W {12.3}சமம் {12.6}V D Q, {12.9}இங்கு {13.2}V {13.5}சமம் {13.8}Q பை C.",
+  "மொத்த வேலை. {0.5}Q மின்னூட்டம் பெறச் செய்யப்படும் மொத்த வேலை, {3.2}W {3.5}சமம் {3.8}இன்டெக்ரல் சுழி முதல் Q வரை, {4.1}Q பை C, {4.4}இன்டூ D Q, {4.7}சமம் {5}Q ஸ்கொயர் பை இரண்டு C. {6.7}U E சமம் Q ஸ்கொயர் பை இரண்டு C, சமம் ஒன்று பை இரண்டு, இன்டூ C V ஸ்கொயர். {8.9}இங்கு Q சமம் C V. ஆற்றல் C-க்கும் V ஸ்கொயருக்கும் நேர்த்தகவில் உள்ளது.",
+  "ஆற்றல் எங்கே சேமிக்கப்படுகிறது? {0.5}C சமம் எப்சிலான் நாட் A பை D, V சமம் E D எனப் பிரதியிட, {3.2}U E {3.5}சமம் {3.8}ஒன்று பை இரண்டு, {4.1}இன்டூ எப்சிலான் நாட் A பை D, {4.4}இன்டூ E D, ஹோல் ஸ்கொயர், {4.7}சமம் {5}ஒன்று பை இரண்டு, இன்டூ எப்சிலான் நாட் இன்டூ, A D, இன்டூ E ஸ்கொயர். {6.7}A D என்பது தட்டுகளுக்கு இடையே உள்ள வெளியின் பருமன்.",
+  "ஆற்றல் அடர்த்தி. {0.5}ஓரலகு பருமனில் சேமிக்கப்படும் ஆற்றல், ஆற்றல் அடர்த்தி எனப்படும். {4.2}ஸ்மால் U E சமம் U E பை பருமன், சமம் ஒன்று பை இரண்டு, இன்டூ எப்சிலான் நாட் E ஸ்கொயர். {6.4}ஆற்றல், தட்டுகளுக்கு இடையே உள்ள மின்புலத்தில் சேமிக்கப்படுகிறது."
+ ]
+}

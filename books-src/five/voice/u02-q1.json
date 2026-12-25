@@ -1,0 +1,20 @@
+{
+ "id": "u02-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Electrons moving in a conductor. {0.5}A conductor has area of cross section A. The electric field E is from right to left. {5.6}There are N electrons per unit volume. All move with the same drift velocity V D. {10.1}If the electrons move a distance D X in a small time D T, {13.9}V D {14.2}equals {14.5}D X by D T. {14.8}. So {15.1}D X, {15.4}equals {15.7}V D D T. {16.1}This is equation one.",
+  "Charge that flows in time D T. {0.5}Number of electrons in the volume of length D X equals volume into N, {4.5}A D X {4.8}into {5.1}N, {5.4}equals {5.7}A V D D T, into N. {7.4}Total charge in this volume, D Q equals charge into number of electrons, {11.2}D Q {11.5}equals {11.8}small E into, A V D D T, into N. {13.5}I {13.8}equals {14.1}D Q by D T. {14.4}. So {14.7}I, {15}equals {15.2}N small E A V D. {15.7}This is equation two.",
+  "Current density J. {0.5}Current density is the current per unit area of cross section. Its unit is ampere per metre squared. {5.3}J {5.6}equals {5.9}I by A, {6.2}equals {6.5}N small E A V D by A. {8.8}J {9.1}equals {9.4}N small E V D. {9.8}This is equation three.",
+  "Microscopic form of Ohm’s law. {0.5}Drift velocity is V D equals minus small E tau by M, into E. Put this in equation three, {3.7}J {4}equals {4.3}minus N small E squared tau by M, {4.6}into E. {6.3}By convention, J is taken in the direction in which positive charge flows, that is, along E. So, {11.7}J equals sigma E. {13.9}sigma {14.2}equals {14.5}N small E squared tau by M. {16.2}sigma is the conductivity. J equals sigma E is the microscopic form of Ohm’s law."
+ ],
+ "ta": [
+  "கடத்தியில் எலக்ட்ரான்களின் இயக்கம். {0.5}கடத்தியின் குறுக்குவெட்டுப் பரப்பு A. மின்புலம் E வலமிருந்து இடமாகச் செயல்படுகிறது. {5.6}ஓரலகு பருமனில் N எலக்ட்ரான்கள் உள்ளன. அனைத்தும் சம இழுப்புத் திசைவேகம் V D-உடன் இயங்குகின்றன. {10.1}D T நேரத்தில் எலக்ட்ரான்கள் நகரும் தொலைவு D X எனில், {13.9}V D {14.2}சமம் {14.5}D X பை D T. {14.8}. எனவே {15.1}D X, {15.4}சமம் {15.7}V D D T. {16.1}இது சமன்பாடு ஒன்று.",
+  "D T நேரத்தில் பாயும் மின்னூட்டம். {0.5}D X நீளப் பருமனில் உள்ள எலக்ட்ரான்கள் சமம் பருமன் இன்டூ N, {4.5}A D X {4.8}இன்டூ {5.1}N, {5.4}சமம் {5.7}A V D D T, இன்டூ N. {7.4}இப்பருமனில் மொத்த மின்னூட்டம் D Q சமம் மின்னூட்டம் இன்டூ எலக்ட்ரான்களின் எண்ணிக்கை, {11.2}D Q {11.5}சமம் {11.8}ஸ்மால் E இன்டூ, A V D D T, இன்டூ N. {13.5}I {13.8}சமம் {14.1}D Q பை D T. {14.4}. எனவே {14.7}I, {15}சமம் {15.2}N ஸ்மால் E A V D. {15.7}இது சமன்பாடு இரண்டு.",
+  "மின்னோட்ட அடர்த்தி J. {0.5}ஓரலகு குறுக்குவெட்டுப் பரப்பு வழியே பாயும் மின்னோட்டம் மின்னோட்ட அடர்த்தி. அலகு ஆம்பியர் பெர் மீட்டர் ஸ்கொயர். {5.3}J {5.6}சமம் {5.9}I பை A, {6.2}சமம் {6.5}N ஸ்மால் E A V D பை A. {8.8}J {9.1}சமம் {9.4}N ஸ்மால் E V D. {9.8}இது சமன்பாடு மூன்று.",
+  "ஓம் விதியின் நுண் வடிவம். {0.5}இழுப்புத் திசைவேகம் V D சமம் மைனஸ் ஸ்மால் E டௌ பை M, இன்டூ E. இதைச் சமன்பாடு மூன்றில் பிரதியிட, {3.7}J {4}சமம் {4.3}மைனஸ் N ஸ்மால் E ஸ்கொயர் டௌ பை M, {4.6}இன்டூ E. {6.3}மரபுப்படி, நேர் மின்னூட்டம் பாயும் திசையே, மின்புலத்தின் திசை, J-இன் திசை. எனவே, {11.7}J சமம் சிக்மா E. {13.9}சிக்மா {14.2}சமம் {14.5}N ஸ்மால் E ஸ்கொயர் டௌ பை M. {16.2}சிக்மா என்பது மின்கடத்து எண். J சமம் சிக்மா E என்பதே ஓம் விதியின் நுண் வடிவம்."
+ ]
+}
