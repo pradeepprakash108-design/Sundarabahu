@@ -110,6 +110,8 @@ def tx(x,y,s,c=INK,a='middle',z=4.3):
     while i<len(s):
         if s[i]=='_':
             g,i=_grab(s,i+1);o+=f'<tspan dy="{z*.25}" font-size="{z*.68}">{html.escape(g)}</tspan><tspan dy="-{z*.25}">&#8203;</tspan>'
+        elif s[i]=='^':
+            g,i=_grab(s,i+1);o+=f'<tspan dy="-{z*.36}" font-size="{z*.68}">{html.escape(g)}</tspan><tspan dy="{z*.36}">&#8203;</tspan>'
         else:o+=html.escape(s[i]);i+=1
     return f'<text x="{x}" y="{y}" fill="{c}" text-anchor="{a}" font-size="{z}">{o}</text>'
 def pos(x,y,r=2.6,l='+'):return cr(x,y,r,'#f6b9b0',RED)+tx(x,y+r*.55,l,RED,z=r*1.7)
@@ -213,3 +215,14 @@ def sn(x0,y0,w,a,ph=0,cy=1,c=RED,lw=.8,f=None,n=60,da=''):
 def acaxes(x0,y0,w,h,yl='',xl='ωt',tk=1):
     s=ar(x0,y0,x0+w+7,y0,INK,.35)+ar(x0,y0+h+2,x0,y0-h-5,INK,.35)+tx(x0+w+10.5,y0+1.4,xl,z=3.6)+(tx(x0-4,y0-h-2,yl,z=3.8) if yl else '')
     return s+(tx(x0+w/2+2.6,y0-1.6,'π',z=3.5)+tx(x0+w+1.5,y0-1.8,'2π',z=3.5) if tk else '')
+def rainbow(x,y,w,h,n=36,a=0.0,b=1.0,border=1):
+    """visible spectrum, violet at x to red at x+w"""
+    stops=[(0,(110,50,170)),(.16,(60,70,215)),(.33,(40,150,225)),(.48,(50,175,85)),(.62,(240,220,60)),(.76,(245,150,45)),(1,(215,45,40))]
+    s=''
+    for i in range(n):
+        t=a+(b-a)*(i+.5)/n
+        for (t0,c0),(t1,c1) in zip(stops,stops[1:]):
+            if t0<=t<=t1:
+                k=(t-t0)/(t1-t0);c='#%02x%02x%02x'%tuple(round(p+(q-p)*k) for p,q in zip(c0,c1));break
+        s+=f'<rect x="{x+w*i/n:.2f}" y="{y}" width="{w/n+.12:.2f}" height="{h}" fill="{c}"/>'
+    return s+(rc(x,y,w,h,'none',INK,.35) if border else '')
