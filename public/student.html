@@ -21657,18 +21657,16 @@ draw:function(a){
 /* ===== Story books: in-app reader (data in /books/*.json, PDFs beside them). Shadow DOM keeps its look separate from the app. ===== */
 (function(){
   var HOST=document.getElementById('teach-books');if(!HOST)return;
-  var LS='sbBooks',st={l:'a',s:{},z:1,f:'k'};
+  var LS='sbBooks',st={u:1,l:'a',s:{},p:{},z:1,f:'k'};
   try{var o=JSON.parse(localStorage.getItem(LS)||'{}');if(o&&o.s){for(var k in o)st[k]=o[k]}}catch(e){}
+  if(!st.p||typeof st.p!=='object')st.p={};if(!st.p[st.u])st.p[st.u]=st.s;st.s=st.p[st.u];U=st.u;
   function save(){try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}
   var LESSONS=['Electrostatics','Current Electricity','Magnetism and Magnetic Effects of Electric Current','Electromagnetic Induction and Alternating Current','Electromagnetic Waves','Ray Optics','Wave Optics','Dual Nature of Radiation and Matter','Atomic and Nuclear Physics','Electronics and Communication','Recent Developments in Physics'];
   var LV={a:{n:'The lesson',d:'Every idea and every question, step by step'},b:{n:'Play with it',d:'What-ifs, things to try at home, small sums'},c:{n:'NEET and JEE',d:'Quick routes with their reasons, and practice'}};
-  /* for each lesson: file stem, plain names, matching animations and matching pages of the other two books */
-  var BK={1:{f:'u01-en',pdf:{a:'Electrostatics - the lesson',b:'Electrostatics - play with it',c:'Electrostatics - NEET and JEE'},
-    a:[['Before we begin',['T01']],['Electric charge',['T02','T03'],1,2],['Coulomb\u2019s law',['T04'],1,2],['Superposition principle',['T05'],2,3],['Electric field',['T06','T07','T08'],2,5],['Electric field lines',['T09'],3,4],['Electric dipole and its field',['T10','T11'],4,6],['Torque on a dipole',['T12'],4,6],['Electric potential',['T13','T14'],5,7],['Potential due to a dipole',['T15'],4,6],['Equipotential surfaces; field and potential',['T16','T17'],5,7],['Potential energy',['T18','T19'],5,7],['Electric flux and Gauss\u2019s law',['T20','T21','T22'],6,8],['Uses of Gauss\u2019s law: wire, sheet, shell',['T23'],6,8],['Conductors, shielding and induction',['T24','T25','T26'],7,9],['Dielectrics and polarisation',['T27','T28'],8,10],['Capacitor and its energy',['T29','T30'],8,10],['Dielectric in a capacitor',['T31'],8,10],['Capacitors in series and parallel',['T32'],8,10],['Action of points, lightning conductor',['T33','T34'],9,9],['Van de Graaff generator',['T35'],9,9],['Common mistakes',[],0,11],['Mixed questions',[],0,12],['What to underline',[]]],
-    b:[['Before we play'],['Changing one thing at a time',['T04'],2],['Forces and motion',['T06'],4],['Field lines',['T09'],5],['Dipoles',['T11'],6],['Potential and sparks',['T14'],8],['Wire, sheet, shell and flux',['T23'],13],['Shielding',['T25'],14],['Capacitors',['T29'],16],['Sharp and round',['T34'],19]],
-    c:[['Before the race'],['All the formulas'],['Ratio method',['T04'],2],['Points of zero field',['T07'],3],['Symmetry, arc and ring',['T08'],4],['Charges moving in a field',['T06'],4],['Dipole at any angle',['T11'],6],['Potential energy, quickly',['T18'],11],['Flux and the solid ball',['T22'],12],['Shells and plates',['T24'],14],['Capacitors',['T32'],16],['Traps',[],21],['Timed practice',[],22]]}};
+  /* lesson data: /books/lessons.json = {no:{f:file stem,v:animation id prefix,pdf:{a,b,c},a:[[name,[animation nos],page in b,page in c]],b:[[name,[..],page in a]],c:[..]}} */
+  var BK=null;
   var COL=[['#ffe6d5','#8a2b12'],['#e2f0cf','#2f5a16'],['#fdf3bd','#6b4e00'],['#f3e2c6','#6a3a12']];
-  var cache={},U=1,root,$,fontsOn=false,rt=0;
+  var cache={},U,root,$,fontsOn=false,rt=0;
   var CSS=':host{all:initial;display:block;font-family:var(--body,system-ui,sans-serif);color:var(--ink,#2b1a17);-webkit-text-size-adjust:100%}*{box-sizing:border-box}[hidden]{display:none!important}'
   +'button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent,#7a1f2b);outline-offset:2px}'
   +'.ctl{display:grid;gap:10px;background:var(--card,#fffbf4);border:1px solid var(--line,#e2d3bf);border-radius:16px;padding:14px}'
@@ -21706,13 +21704,14 @@ draw:function(a){
   +'@media (max-width:520px){.lv button{min-height:44px;padding:8px;text-align:center;align-content:center}.lv b{font-size:.9rem}.lv span{display:none}.ld{display:block}.ctl{padding:12px}}@media (prefers-reduced-motion:reduce){*{transition:none!important}}';
   function fonts(){if(fontsOn||!window.FontFace)return;fontsOn=true;[['Kalam','kalam-400',{weight:'400'}],['Kalam','kalam-700',{weight:'700'}],['SbMyn','greek-400',{}]].forEach(function(f){try{var x=new FontFace(f[0],'url(/books/fonts/'+f[1]+'.woff2)',f[2]);document.fonts.add(x);x.load().then(later,function(){})}catch(e){}})}
   function build(){
-    root=HOST.attachShadow?HOST.attachShadow({mode:'open'}):HOST;
+    root=HOST.attachShadow?(HOST.shadowRoot||HOST.attachShadow({mode:'open'})):HOST;
     root.innerHTML='<style>'+CSS+'</style><div class="shell"><div class="in"><div class="ctl"><div class="two"><label>Lesson<select id="les"></select></label><label>Medium<select id="med"><option value="en">English medium</option><option value="ta" disabled>Tamil medium (being prepared)</option></select></label></div><div class="lv" role="group" aria-label="Choose a book"></div><p class="ld"></p><label><span id="cl">Go to a concept</span><select id="con"></select></label><div class="bar" aria-hidden="true"><i></i></div><div class="tools"><button type="button" id="zm" aria-label="Smaller letters">A\u2212</button><button type="button" id="zp" aria-label="Bigger letters">A+</button><button type="button" id="ft"></button><button type="button" id="fs">Full screen</button><a id="dl" download>Download as PDF</a></div></div><div id="pg" aria-live="polite"></div></div></div>';
     $=function(q){return root.querySelector(q)};
     $('#les').innerHTML=LESSONS.map(function(t,i){return '<option value="'+(i+1)+'"'+(BK[i+1]?'':' disabled')+'>'+(i+1)+'. '+t+(BK[i+1]?'':' (being prepared)')+'</option>'}).join('');
     $('.lv').innerHTML=['a','b','c'].map(function(k){return '<button type="button" data-l="'+k+'"><b>'+LV[k].n+'</b><span>'+LV[k].d+'</span></button>'}).join('');
     $('.lv').addEventListener('click',function(e){var b=e.target.closest('button');if(b)go(b.dataset.l,st.s[b.dataset.l]||0)});
     $('#con').addEventListener('change',function(){go(st.l,+this.value)});
+    $('#les').value=String(U);$('#les').addEventListener('change',function(){U=st.u=+this.value;if(!st.p[U])st.p[U]={};st.s=st.p[U];go(st.l,st.s[st.l]||0)});
     $('#zm').onclick=function(){size(-.12)};$('#zp').onclick=function(){size(.12)};
     $('#ft').onclick=function(){st.f=st.f==='k'?'p':'k';save();look()};
     $('#fs').onclick=full;
@@ -21757,7 +21756,7 @@ draw:function(a){
   }
   function page(d,l,i,quiet){
     var s=d.secs[i],c=COL[i%4],m=BK[U][l][i],n=d.secs.length,h='<div class="pp" style="--bg:'+c[0]+';--hd:'+c[1]+'">'+s.b.join('')+'</div>',x='';
-    (m[1]||[]).forEach(function(t,k){var id='V1-U01-'+t;x+='<button type="button" data-vl="'+id+'">\u25B6 See it move'+((m[1].length>1)?' ('+(k+1)+')':'')+'</button>'});
+    (m[1]||[]).forEach(function(t,k){var id=BK[U].v+t;x+='<button type="button" data-vl="'+id+'">\u25B6 See it move'+((m[1].length>1)?' ('+(k+1)+')':'')+'</button>'});
     if(l==='a'){if(m[2])x+='<button type="button" data-g="b'+m[2]+'">Play with this idea</button>';if(m[3])x+='<button type="button" data-g="c'+m[3]+'">Tougher questions on this</button>'}
     else if(m[2])x+='<button type="button" data-g="a'+m[2]+'">Read this in the lesson</button>';
     if(x)h+='<div class="more">'+x+'</div>';
@@ -21785,6 +21784,11 @@ draw:function(a){
     function see(){var p=document.getElementById('taPanel')||document.getElementById('teach-vl');if(!p)return;var y=p.getBoundingClientRect().top;window.scrollTo(0,window.scrollY+y-76)}
     setTimeout(function(){if(window.VL&&VL.goto)VL.goto(id);see();setTimeout(see,600)},80);
   }
-  window.bkOpen=function(){fonts();if(!root)build();if(!$('.pp'))go(LV[st.l]?st.l:'a',Math.min(st.s[st.l]||0,BK[U][st.l]?BK[U][st.l].length-1:0),true);else later()};
+  function lost(e){HOST.innerHTML='';if(!root)root=HOST.attachShadow?(HOST.shadowRoot||HOST.attachShadow({mode:'open'})):HOST;root.innerHTML='<p style="padding:24px;text-align:center;font:16px system-ui">'+(e===401?'Your sign-in has ended. Please open the app again and sign in.':'The books could not be opened. Please check the internet connection and tap Story books again.')+'</p>';root=null}
+  function start(){if(!BK[U])U=st.u=1;if(!st.p[U])st.p[U]={};st.s=st.p[U];if(!root)build();if(!$('.pp')){var l=LV[st.l]?st.l:'a';go(l,Math.min(st.s[l]||0,BK[U][l].length-1),true)}else later()}
+  window.bkOpen=function(){
+    fonts();if(BK)return start();
+    fetch('/books/lessons.json').then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){BK=d;start()}).catch(lost);
+  };
 })();
 </script>

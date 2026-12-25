@@ -22,6 +22,7 @@ def mm(s):
     s=s.replace('@k','⟨1¦4πε_0⟩')
     s=re.sub(r'(?<=[\d}π]) (?=(?:[μnpkM]?(?:C|N|V|F|m|J|s)|cm|mm|kg|μF|pF|nC)\b)','\u00a0',s)
     s=re.sub(r'(?<=[A-Za-z}\d]) (?=(?:C|m|N|V|kg|s)\^)','\u00a0',s)
+    s=re.sub(r'(?<=[\d}]) (?=(?:[kMm]?Ω|[kMmμ]?A|[kMm]?W|kWh|kJ|MJ|GW|K|°C|T|H|mH|Hz|kHz|MHz|eV|MeV|keV|nm|Å|D|Wb|rad)(?![A-Za-z]))','\u00a0',s)
     s=re.sub(r'(?<=[NC]) (?=m\b)','\u00a0',s)
     s=re.sub(r'\(([a-e])\) (?=\S)','(\\1)\u00a0',s)
     s=re.sub(r' {2,}',lambda m:'\u2003' if len(m[0])<5 else '\u2003\u2003',s)
@@ -163,3 +164,21 @@ def flines(ch,starts,box,step=.4,arrow=.45,c=RED,w=.4):
     return out,hits
 def axes(x0,y0,w,up,down=0,xl='',yl=''):
     return ar(x0,y0,x0+w,y0)+ar(x0,y0+down,x0,y0-up)+tx(x0+w+4,y0+1.5,xl)+tx(x0-1,y0-up-2,yl)
+
+def rz(x1,y1,x2,y2,l='',lx=0,ly=-4.5,c=INK,z=4.1,n=12):
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;h=min(n,L_)/2;mx,my=(x1+x2)/2,(y1+y2)/2
+    P=[(-h,0)]+[(-h+(2*i+1)*2*h/12,1.7*(1 if i%2 else -1)) for i in range(6)]+[(h,0)]
+    d='M'+' L'.join(f'{mx+a*ux-b*uy:.2f},{my+a*uy+b*ux:.2f}' for a,b in P)
+    return ln(x1,y1,round(mx-h*ux,2),round(my-h*uy,2),c)+pt(d,c,.5)+ln(round(mx+h*ux,2),round(my+h*uy,2),x2,y2,c)+(tx(mx+lx,my+ly,l,c,z=z) if l else '')
+def cel(x1,y1,x2,y2,l='',lx=0,ly=-6,z=4.1,sg=1):
+    """cell between two points; + is on the side of point 1"""
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;mx,my=(x1+x2)/2,(y1+y2)/2;s=''
+    a,b=(mx-1.2*ux,my-1.2*uy),(mx+1.2*ux,my+1.2*uy)
+    s=ln(x1,y1,*a)+ln(*b,x2,y2)+ln(a[0]-4.2*uy,a[1]+4.2*ux,a[0]+4.2*uy,a[1]-4.2*ux,INK,.5)+ln(b[0]-2.2*uy,b[1]+2.2*ux,b[0]+2.2*uy,b[1]-2.2*ux,INK,1.2)
+    if sg:s+=tx(a[0]-3*ux-3*uy,a[1]-3*uy-2.2*ux+1.2,'+',RED,z=3.6)+tx(b[0]+3*ux-3*uy,b[1]+3*uy-2.2*ux+1.2,'−',BLU,z=3.6)
+    return s+(tx(mx+lx,my+ly,l,z=z) if l else '')
+def mt(x,y,l='G',r=3.6):return cr(x,y,r,'#fff',INK,.5)+tx(x,y+1.5,l,z=4)
+def key(x,y):return cr(x-2.2,y,.8,'#fff')+cr(x+2.2,y,.8,'#fff')+cr(x,y,.9,INK)
+def bulb(x,y,l='',on=1,r=3.4):return cr(x,y,r,'#ffe27a' if on else '#e6e6ee',ORG,.5)+ln(x-r*.7,y-r*.7,x+r*.7,y+r*.7,ORG,.4)+ln(x-r*.7,y+r*.7,x+r*.7,y-r*.7,ORG,.4)+(tx(x,y-r-1.6,l) if l else '')
+def wr(*p,c=INK,w=.45):return pt('M'+' L'.join(f'{x},{y}' for x,y in p),c,w)
+def grid(x0,y0,w,h,nx,ny):return ''.join(ln(x0+w*i/nx,y0,x0+w*i/nx,y0-h,'#b5b5c4',.2) for i in range(nx+1))+''.join(ln(x0,y0-h*i/ny,x0+w,y0-h*i/ny,'#b5b5c4',.2) for i in range(ny+1))

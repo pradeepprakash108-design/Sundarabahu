@@ -12,7 +12,7 @@ with sync_playwright() as p:
         open('/tmp/crop.html','w').write(f'<meta charset=utf-8><style>{css}</style><p style="font-family:Kalam">a</p><p style="font-family:Myn">α</p>{html}')
         g.goto('file:///tmp/crop.html');g.evaluate('document.fonts.ready')
         r=g.evaluate("""()=>[...document.querySelectorAll('svg')].map(s=>{const v=s.viewBox.baseVal;let b=s.getBBox();
-          const x0=Math.max(v.x,b.x-1.5),y0=Math.max(v.y,b.y-1.2),x1=Math.min(v.x+v.width,b.x+b.width+1.5),y1=Math.min(v.y+v.height,b.y+b.height+1.2);return [x0,y0,x1-x0,y1-y0]})""")
+          const x0=b.x-1.5,y0=b.y-1.2,x1=b.x+b.width+1.5,y1=b.y+b.height+1.2;return [x0,y0,x1-x0,y1-y0]})""")
         for (s,i),(x,y,w,h) in zip(svgs,r):
             s['b'][i]=re.sub(r'<svg viewBox="[^"]*" style="[^"]*">',f'<svg viewBox="{x:.1f} {y:.1f} {w:.1f} {h:.1f}" style="--w:{w:.1f}">',s['b'][i]);n+=1
         json.dump(d,open(f,'w'),ensure_ascii=False,separators=(',',':'));print(f,n,'drawings')

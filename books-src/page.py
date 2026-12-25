@@ -54,6 +54,7 @@ let s='';for(let y=15.2;y<292;y+=7.6)s+=`<line x1="0" x2="210" y1="${y+0}" y2="$
 pg.innerHTML=`<svg class="rl" viewBox="0 0 210 297">${s}<line x1="37.5" x2="37.5" y1="0" y2="297" stroke="#dd6b6b" stroke-width=".45"/></svg><div class="in"></div><div class="no">${k+1}</div>`;
 document.getElementById('out').appendChild(pg);inn=pg.querySelector('.in');used=0;k++}
 document.fonts.ready.then(async()=>{await Promise.all([...document.fonts].map(f=>f.load()));
+document.querySelectorAll('#src .fig svg').forEach(s=>{const v=s.viewBox.baseVal,k=parseFloat(s.style.width)/v.width,b=s.getBBox(),y0=b.y-1.5,h=b.height+3,x0=Math.min(v.x,b.x-1),x1=Math.max(v.x+v.width,b.x+b.width+1);let w=x1-x0,q=Math.min(k,158/w);s.setAttribute('viewBox',`${x0} ${y0} ${w} ${h}`);s.style.width=w*q+'mm';s.style.height=h*q+'mm'});
 const src=[...document.querySelectorAll('#src>*')];np();const log=[];
 function put(b){inn.appendChild(b);b.style.height='';const h=b.getBoundingClientRect().height;let n=Math.ceil((h-3)/L);const mn=b.querySelector('.mn');if(mn)b.dataset.mh=mn.getBoundingClientRect().height;
  b.style.height=n*L+'px';if(b.matches('.fig,.f,.tb')){b.style.paddingTop=Math.max(0,(n*L-h)/2)+'px'}b.dataset.n=n;return n}
