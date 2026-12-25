@@ -138,5 +138,22 @@
 {"id":"u09-q14","u":9,"en":"Discuss the process of nuclear fusion and how energy is generated in stars?","ta":"அணுக்கரு இணைவினை விளக்கி விண்மீன்களில் ஆற்றல் உருவாதலை விரிவாக எழுதுக."},
 {"id":"u09-q15","u":9,"en":"Describe the working of nuclear reactor with a block diagram.","ta":"படத்தின் உதவியுடன் அணுக்கரு உலை வேலை செய்யும் விதத்தை விளக்கவும்."},
 {"id":"u09-q16","u":9,"en":"Discuss in detail the four fundamental forces.","ta":"நான்கு அடிப்படை விசைகளைப் பற்றி விரிவாக எழுதவும்."},
-{"id":"u09-q17","u":9,"en":"Briefly explain the elementary particles of nature.","ta":"இயற்கையில் உள்ள அடிப்படைத் துகள்களைப் பற்றி விளக்குக."}
+{"id":"u09-q17","u":9,"en":"Briefly explain the elementary particles of nature.","ta":"இயற்கையில் உள்ள அடிப்படைத் துகள்களைப் பற்றி விளக்குக."},
+{"id":"u10-q1","u":10,"en":"Elucidate the formation of n-type extrinsic semiconductors.","ta":"n–வகை புறவியலான குறைகடத்திகள் உருவாக்கப்படுவதை விளக்கமாக எழுதுக."},
+{"id":"u10-q2","u":10,"en":"Explain the formation of depletion region and barrier potential in PN junction diode.","ta":"ஒரு PN சந்தி டையோடின் இயக்கமில்லாத பகுதி மற்றும் மின்னழுத்த அரண் ஆகியவை உருவாவதை விவரி."},
+{"id":"u10-q3","u":10,"en":"Draw the circuit diagram of a half wave rectifier and explain its working.","ta":"ஒரு அரை அலைதிருத்தியின் படம் வரைந்து அதன் செயல்பாட்டினை விளக்குக."},
+{"id":"u10-q4","u":10,"en":"Explain the construction and working of a full wave rectifier.","ta":"ஒரு முழு அலைதிருத்தியின் அமைப்பு மற்றும் செயல்படும் விதத்தினை விளக்குக."},
+{"id":"u10-q5","u":10,"en":"What is an LED? Give the principle of its operation with a diagram.","ta":"ஒளி உமிழ் டையோடு என்றால் என்ன? செயல்படும் தத்துவத்தைப் படத்துடன் தருக."},
+{"id":"u10-q6","u":10,"en":"Write a note on photodiode.","ta":"ஒளி டையோடு என்பதனைப் பற்றிக் குறிப்பெழுதுக."},
+{"id":"u10-q7","u":10,"en":"Explain the working principle of a solar cell. Mention its applications.","ta":"சூரிய மின்கலம் வேலை செய்யும் தத்துவத்தை விவரி. அதன் பயன்பாடுகளைக் குறிப்பிடுக."},
+{"id":"u10-q8","u":10,"en":"Sketch the static characteristics of a common emitter transistor and bring out the essential features of input and output characteristics.","ta":"பொது உமிழ்ப்பான் டிரான்சிஸ்டரின் நிலை சிறப்பியல்புகளை வரைந்து உள்ளீடு மற்றும் வெளியீடு சிறப்பியல்புகளின் முக்கியமான கருத்துகளைத் தருக."},
+{"id":"u10-q9","u":10,"en":"Transistor functions as a switch. Explain.","ta":"ஒரு டிரான்சிஸ்டர் சாவியாக செயல்படுவதை விவரி."},
+{"id":"u10-q10","u":10,"en":"Describe the function of a transistor as an amplifier with the neat circuit diagram. Sketch the input and output wave forms.","ta":"தெளிவான மின்சுற்று படத்துடன் டிரான்சிஸ்டர் பெருக்கியாகச் செயல்படுவதை விவரிக்கவும். உள்ளீடு மற்றும் வெளியீடு அலைவடிவங்களை வரைக."},
+{"id":"u10-q11","u":10,"en":"Give circuit symbol, logical operation, truth table, and Boolean expression of (i) AND gate (ii) OR gate (iii) NOT gate (iv) NAND gate (v) NOR gate and (vi) EX-OR gate.","ta":"பின்வரும் லாஜிக் கேட்டுகளின் மின்சுற்று குறியீடு, லாஜிக் செயல்பாடு, உண்மை அட்டவணை மற்றும் பூலியன் சமன்பாடுகளைத் தருக. (i) AND கேட் (ii) OR கேட் (iii) NOT கேட் (iv) NAND கேட் (v) NOR கேட் (vi) EX-OR கேட்"},
+{"id":"u10-q12","u":10,"en":"State and prove De Morgan’s first and second theorem.","ta":"டீ மார்கன் முதல் மற்றும் இரண்டாவது தேற்றங்களை கூறி நிரூபிக்கவும்."},
+{"id":"u10-q13","u":10,"en":"Explain the amplitude modulation with necessary diagrams.","ta":"வீச்சு பண்பேற்றத்தை தேவையான படங்களுடன் விவரி."},
+{"id":"u10-q14","u":10,"en":"Explain the basic elements of communication system with the necessary block diagram.","ta":"தகவல்தொடர்பு அமைப்பின் அடிப்படை உறுப்புகளைத் தேவையான கட்டப்படத்துடன் விவரி."},
+{"id":"u10-q15","u":10,"en":"Explain the ground wave propagation and space wave propagation of electromagnetic waves through space.","ta":"வெளியின் வழியாக மின்காந்த அலை பரவுதலில் தரை அலை பரவல் மற்றும் வெளி அலை பரவல் ஆகியவற்றை விவரி."},
+{"id":"u10-q16","u":10,"en":"List out the advantages and limitations of frequency modulation.","ta":"அதிர்வெண் பண்பேற்றத்தின் நன்மை மற்றும் தீமைகளை வரிசைப்படுத்து."},
+{"id":"u10-q17","u":10,"en":"What is meant by satellite communication? Give its applications.","ta":"செயற்கைக்கோள் தகவல்தொடர்பு என்பதன் பொருள் என்ன? அதன் பயன்பாடுகள் யாவை?"}
 ]
