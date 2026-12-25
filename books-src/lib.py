@@ -254,3 +254,23 @@ def ang(x,y,r,a1,a2,c=INK,w=.35):
 def eye(x,y,d=1,s=1):
     return pt(f'M{x-3.6*s*d},{y} Q{x},{y-3.6*s} {x+3*s*d},{y-.4*s} Q{x},{y+3*s} {x-3.6*s*d},{y} Z',INK,.45,'#fff')+cr(round(x+.6*s*d,2),y,1.25*s,'#7a5a3a',INK,.3)+cr(round(x+.8*s*d,2),y,.5*s,INK)
 def obj(x,y,h,l='',c=GRN,w=.9,lx=-3):return ar(x,y,x,y-h,c,w)+(tx(x+lx,y-h/2+1,l,c,z=3.8) if l else '')
+def wav(x1,y1,x2,y2,a=1.8,n=6,c=RED,w=.6,ph=0):
+    """a small wave running from point 1 to point 2"""
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;N=n*12
+    return pt('M'+' L'.join(f'{x1+ux*L_*i/N-uy*a*math.sin(2*math.pi*n*i/N+ph):.2f},{y1+uy*L_*i/N+ux*a*math.sin(2*math.pi*n*i/N+ph):.2f}' for i in range(N+1)),c,w)
+def arcs(x,y,rs,a1,a2,c=RED,w=.45,da=''):
+    return ''.join(pt(f'M{x+r*math.cos(math.radians(a1)):.2f},{y+r*math.sin(math.radians(a1)):.2f} A{r},{r} 0 0 1 {x+r*math.cos(math.radians(a2)):.2f},{y+r*math.sin(math.radians(a2)):.2f}',c,w,'none',da) for r in rs)
+def pold(x,y,rot=0,l='',c=BLU,rx=6,ry_=12):
+    """polaroid sheet seen at a slant; rot = direction of its axis from the vertical"""
+    s=el(x,y,rx,ry_,'rgba(140,180,230,.4)',INK,.5);k=math.radians(rot)
+    for d in(-.75,-.5,-.25,0,.25,.5,.75):
+        # chord of unit circle at offset d along direction rot, squeezed in x
+        h=math.sqrt(1-d*d);px,py=d*math.cos(k),d*math.sin(k);qx,qy=h*math.sin(k),-h*math.cos(k)
+        s+=ln(round(x+rx*(px-qx),2),round(y+ry_*(py-qy),2),round(x+rx*(px+qx),2),round(y+ry_*(py+qy),2),c,.35)
+    return s+(tx(x,y+ry_+5,l,z=3.7) if l else '')
+def star(x,y,r=5,n=4,c=RED):
+    return ''.join(ar(round(x-r*math.cos(math.pi*i/n),2),round(y-r*math.sin(math.pi*i/n),2),round(x+r*math.cos(math.pi*i/n),2),round(y+r*math.sin(math.pi*i/n),2),c,.35)+ar(round(x+r*math.cos(math.pi*i/n),2),round(y+r*math.sin(math.pi*i/n),2),round(x-r*math.cos(math.pi*i/n),2),round(y-r*math.sin(math.pi*i/n),2),c,.35) for i in range(n))
+def dbl(x1,y1,x2,y2,c=RED,w=.4):
+    mx_,my_=(x1+x2)/2,(y1+y2)/2;return ar(mx_,my_,x1,y1,c,w)+ar(mx_,my_,x2,y2,c,w)
+def dim(x1,x2,y,l,dy=-1.6,z=3.8):
+    return dbl(x1,y,x2,y,INK,.3)+tx((x1+x2)/2,y+dy,l,z=z)
