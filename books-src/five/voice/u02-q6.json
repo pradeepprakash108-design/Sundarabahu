@@ -1,0 +1,27 @@
+{
+ "id": "u02-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "note": "One text per step, in the words a teacher says. {5.6} = from here on the drawing is at 5.6 s of that step. Remove the {..} marks before pasting the text into ElevenLabs. Then: python3 books-src/five_voice.py u02-q6 FOLDER (en1.mp3 ... ta7.mp3)",
+ "en": [
+  "Wheatstone's bridge. Let us see how it is made. {0.1}Wheatstone's bridge is an important application of Kirchhoff's rules. {1}Four resistances, P, Q, R and S, {4}are connected to form the bridge A, B, C, D. {5.6}A galvanometer, G, is connected between the points B and D. {7.8}A battery is connected between the points A and C.",
+  "Now, the currents in the bridge. {0.3}At A, the current I divides into two parts. {1.2}I one goes through P, {2.3}and I two goes through R. {3.6}At B, I one divides again. {4.5}I G goes through the galvanometer, {5.6}and I three goes through Q. {6.8}At D, I two and I G join together to form I four, which goes through S. {9.4}The resistance of the galvanometer is G.",
+  "Let us use Kirchhoff's current rule at B and D. {0.1}Current coming to the junction is plus. Current leaving the junction is minus. {0.3}At junction B, {1.2}I one, {2.2}minus I G, {3.4}minus I three, {4.5}equals zero. {4.9}This is equation one. {5.8}At junction D, {6.6}I two, {7.6}plus I G, {8.8}minus I four, {9.9}equals zero. {10.3}This is equation two.",
+  "Now, Kirchhoff's voltage rule for the closed loop A, B, D, A. {0.4}Along the current it is plus. Against the current it is minus. {1.2}I one P, {3.9}plus I G G, {6.4}minus I two R, {8}equals zero. {8.4}This is equation three. {8.8}There is no battery in this loop, so the sum is zero.",
+  "Next, the closed loop A, B, C, D, A. {1.1}I one P, {3.9}plus I three Q, {6.1}minus I four S, {8.3}minus I two R, {10}equals zero. {10.4}This is equation four. {10.9}Here also there is no battery, so the sum is zero.",
+  "Now the balanced bridge. {0.4}Watch the needle. {0.8}When the points B and D are at the same potential, the bridge is balanced. {2.4}So no current flows through the galvanometer. {3.2}I G is zero. {5}Put I G equal to zero in equations one, two and three. {6.6}We get, {7.9}I one equals I three. {11.6}I two equals I four. {15.4}And I one P equals I two R.",
+  "Finally, the condition for bridge balance. {0.3}Use equation seven in equation four. {1.3}I one P and I two R cancel. {3.7}So, I three Q equals I four S. {6}Divide equation eight by equation seven. {8.4}The currents cancel, {10.8}and we get Q by P equals S by R. {13.3}That is, P by Q equals R by S. {15.4}This is the condition for bridge balance. {17}Only under this condition, the galvanometer shows zero deflection. {18.6}The bridge is used to compare resistances. {20.6}If three resistances are known, the fourth one can be found."
+ ],
+ "ta": [
+  "வீட்ஸ்டோன் சமனச்சுற்று. முதலில் அதன் அமைப்பைப் பார்ப்போம். {0.1}வீட்ஸ்டோன் சமனச்சுற்று, கிர்க்காஃப் விதிகளின் முக்கியமான பயன்பாடு ஆகும். {1}P, Q, R, S ஆகிய நான்கு மின்தடையாக்கிகள், {4}A, B, C, D என்ற சுற்றாக இணைக்கப்பட்டுள்ளன. {5.6}B, D புள்ளிகளுக்கிடையே, G என்ற கால்வனா மீட்டர் இணைக்கப்பட்டுள்ளது. {7.8}A, C புள்ளிகளுக்கிடையே, மின்கலம் இணைக்கப்பட்டுள்ளது.",
+  "இப்போது, சுற்றில் பாயும் மின்னோட்டங்கள். {0.3}A சந்தியில், மின்னோட்டம் I, இரண்டாகப் பிரிகிறது. {1.2}I ஒன்று, P வழியே செல்கிறது. {2.3}I இரண்டு, R வழியே செல்கிறது. {3.6}B சந்தியில், I ஒன்று மீண்டும் பிரிகிறது. {4.5}I G, கால்வனா மீட்டர் வழியே செல்கிறது. {5.6}I மூன்று, Q வழியே செல்கிறது. {6.8}D சந்தியில், I இரண்டும், I G-யும் சேர்ந்து, I நான்காக, S வழியே பாய்கிறது. {9.4}கால்வனா மீட்டரின் மின்தடை G ஆகும்.",
+  "B, D சந்திகளுக்குக் கிர்க்காஃப் மின்னோட்ட விதியைப் பயன்படுத்துவோம். {0.1}சந்திக்கு வரும் மின்னோட்டம் பிளஸ். சந்தியை விட்டு வெளியேறும் மின்னோட்டம் மைனஸ். {0.3}B சந்தியில், {1.2}I ஒன்று, {2.2}மைனஸ் I G, {3.4}மைனஸ் I மூன்று, {4.5}சமம் சுழி. {4.9}இது சமன்பாடு ஒன்று. {5.8}D சந்தியில், {6.6}I இரண்டு, {7.6}பிளஸ் I G, {8.8}மைனஸ் I நான்கு, {9.9}சமம் சுழி. {10.3}இது சமன்பாடு இரண்டு.",
+  "அடுத்து, A, B, D, A என்ற மூடிய சுற்றுக்குக் கிர்க்காஃப் மின்னழுத்த வேறுபாட்டு விதி. {0.4}மின்னோட்டத்தின் திசையில் சென்றால் பிளஸ். எதிர்த்திசையில் சென்றால் மைனஸ். {1.2}I ஒன்று P, {3.9}பிளஸ் I G G, {6.4}மைனஸ் I இரண்டு R, {8}சமம் சுழி. {8.4}இது சமன்பாடு மூன்று. {8.8}இந்த மூடிய சுற்றில் மின்கலம் இல்லை. எனவே கூட்டுத்தொகை சுழி ஆகும்.",
+  "அடுத்து, A, B, C, D, A என்ற மூடிய சுற்று. {1.1}I ஒன்று P, {3.9}பிளஸ் I மூன்று Q, {6.1}மைனஸ் I நான்கு S, {8.3}மைனஸ் I இரண்டு R, {10}சமம் சுழி. {10.4}இது சமன்பாடு நான்கு. {10.9}இங்கும் மின்கலம் இல்லை. எனவே கூட்டுத்தொகை சுழி ஆகும்.",
+  "இப்போது சமநிலை. {0.4}முள்ளைக் கவனியுங்கள். {0.8}B, D புள்ளிகள் சமமின்னழுத்தத்தில் இருந்தால், சுற்று சமநிலையில் இருக்கும். {2.4}எனவே கால்வனா மீட்டர் வழியே மின்னோட்டம் பாயாது. {3.2}I G சுழி ஆகும். {5}I G சுழி என, சமன்பாடுகள் ஒன்று, இரண்டு, மூன்றில் பிரதியிடுவோம். {7.9}I ஒன்று, சமம் I மூன்று. {11.6}I இரண்டு, சமம் I நான்கு. {15.4}மேலும், I ஒன்று P, சமம் I இரண்டு R.",
+  "இறுதியாக, சமநிலைக்கான நிபந்தனை. {0.3}சமன்பாடு ஏழை, சமன்பாடு நான்கில் பிரதியிடுவோம். {1.3}I ஒன்று P-யும், I இரண்டு R-உம் நீங்கிவிடும். {3.7}எனவே, I மூன்று Q, சமம் I நான்கு S. {6}சமன்பாடு எட்டை, சமன்பாடு ஏழால் வகுப்போம். {8.4}மின்னோட்டங்கள் நீங்கிவிடும். {10.8}Q பை P, சமம் S பை R. {13.3}அதாவது, P பை Q, சமம் R பை S. {15.4}இதுவே சமநிலைக்கான நிபந்தனை ஆகும். {17}இந்நிலையில் மட்டுமே கால்வனா மீட்டர் சுழி விலக்கத்தைக் காட்டும். {18.6}இதன் மூலம் மின்தடைகளை ஒப்பிடலாம். {20.6}மூன்று மின்தடைகள் தெரிந்தால், தெரியாத நான்காவது மின்தடையைக் கணக்கிடலாம்."
+ ],
+ "model": "Eleven v4"
+}

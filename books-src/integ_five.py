@@ -1,5 +1,6 @@
 """Add (or refresh) the "5-mark animations" section.  python3 integ_five.py public/index.html
-The player is public/books/five/player.js; each question is public/books/five/uNN-qN.js and one line in index.json."""
+The player is public/books/five/player.js; each question is public/books/five/uNN-qN.js and one line in index.json.
+Until the voice sample is approved, public/student.html calls FM.mount(h,{voice:false}): no voice in the student app."""
 import sys,re
 JS='''(function(){
   var up=null;

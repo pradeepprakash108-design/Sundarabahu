@@ -31,3 +31,10 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - Follow the book's own answer, order, symbols and Tamil terms. No page numbers or source text on screen.
 - `python3 books-src/five_page.py u02-q6 out.html` makes one page that opens anywhere.
 - `bash books-src/five_ship.sh "message"` publishes (list, check, commit, push, waits for the build).
+
+### Voice (sample: `u02-q6` only, teacher app only, until it is approved)
+- ElevenLabs voices: **Sudhavalli** for Tamil, **Sudhavalli English** for English. One clip for each step and language.
+- What she says: `books-src/five/voice/<id>.json`. `{4.2}` means "this phrase belongs at 4.2 s of the step's drawing"; take the `{..}` out before pasting into ElevenLabs.
+- Save the clips as `en1.mp3 … ta7.mp3` in one folder, then `python3 books-src/five_voice.py u02-q6 FOLDER -v`. It evens the loudness, makes small MP3 files in `public/books/five/voice/` and writes the time table `voice/uNN.json`, so the drawing follows the voice.
+- `node books-src/five_index.js` marks the question as having a voice (`"v":1`); the player then shows the Voice button and speaks by itself.
+- To turn the voice on for students: in `public/student.html` change `FM.mount(h,{voice:false})` to `FM.mount(h)`.

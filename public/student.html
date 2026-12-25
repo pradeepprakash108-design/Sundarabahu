@@ -21820,7 +21820,7 @@ draw:function(a){
   window.fvOpen=function(){
     setTimeout(see,120);if(up)return;var h=document.getElementById('fvHost');h.textContent='Opening…';
     var s=document.createElement('script');s.src='/books/five/player.js';
-    s.onload=function(){h.textContent='';up=FM.mount(h)};
+    s.onload=function(){h.textContent='';up=FM.mount(h,{voice:false})};
     s.onerror=function(){s.remove();h.textContent='This could not be opened. Please check the internet connection and tap 5-mark animations again.'};
     document.head.appendChild(s);
   };
