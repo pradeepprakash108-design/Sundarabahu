@@ -1,0 +1,165 @@
+import re,html
+def _grab(s,i):
+    if s[i]!='{': return s[i],i+1
+    d=0
+    for j in range(i,len(s)):
+        if s[j]=='{':d+=1
+        elif s[j]=='}':
+            d-=1
+            if d==0:return s[i+1:j],j+1
+    raise ValueError(s)
+def _frac(s,i):
+    d=0;mid=None
+    for j in range(i,len(s)):
+        if s[j]=='⟨':d+=1
+        elif s[j]=='⟩':
+            d-=1
+            if d==0:return s[i+1:mid],s[mid+1:j],j+1
+        elif s[j]=='¦' and d==1:mid=j
+    raise ValueError(s)
+def mm(s):
+    s=re.sub(r'(?<=\d) (?=\d{3}\b)','\u00a0',s)
+    s=s.replace('@k','⟨1¦4πε_0⟩')
+    s=re.sub(r'(?<=[\d}π]) (?=(?:[μnpkM]?(?:C|N|V|F|m|J|s)|cm|mm|kg|μF|pF|nC)\b)','\u00a0',s)
+    s=re.sub(r'(?<=[A-Za-z}\d]) (?=(?:C|m|N|V|kg|s)\^)','\u00a0',s)
+    s=re.sub(r'(?<=[NC]) (?=m\b)','\u00a0',s)
+    s=re.sub(r'\(([a-e])\) (?=\S)','(\\1)\u00a0',s)
+    s=re.sub(r' {2,}',lambda m:'\u2003' if len(m[0])<5 else '\u2003\u2003',s)
+    s=re.sub(r' × (?=10)','\u00a0×\u00a0',s)
+    return _m(s)
+def _m(s):
+    o='';i=0
+    while i<len(s):
+        c=s[i]
+        if s.startswith('**',i):
+            j=s.index('**',i+2);o+='<b>'+_m(s[i+2:j])+'</b>';i=j+2
+        elif c=='⟨':
+            a,b,i=_frac(s,i);o+='<span class="fr"><span>'+_m(a)+'</span><span>'+_m(b)+'</span></span>'
+        elif c in '^_' and i+1<len(s):
+            a,i=_grab(s,i+1);sup='⟨' in a
+            t='sup' if c=='^' else 'sub'
+            # stacked sub+sup not needed
+            o+=f'<{t}>'+_m(a)+f'</{t}>'
+        elif c=='√':
+            a,i=_grab(s,i+1);o+='<span class="rt"><span class="rs">√</span><span class="rb">'+_m(a)+'</span></span>'
+        elif s.startswith('\\v',i):
+            a,i=_grab(s,i+2);o+='<span class="vec">'+_m(a)+'</span>'
+        elif s.startswith('\\I',i):
+            a,i=_grab(s,i+2);b,i=_grab(s,i);o+='<span class="lim"><span>'+_m(b)+'</span><span>'+_m(a)+'</span></span>'
+        elif s.startswith('\\h',i):
+            a,i=_grab(s,i+2);o+='<span class="hat">'+_m(a)+'</span>'
+        else:
+            o+=html.escape(c);i+=1
+    return o
+B=[];ANS=[];N=[0];note=[None]
+def add(cls,inner,keep=False,tag=''):
+    n='';
+    if note[0]:n=f'<div class="mn">{mm(note[0])}</div>';note[0]=None
+    B.append(f'<div class="b {cls}"{" data-keep=1" if keep else ""} {tag}>{n}{inner}</div>')
+def M(t):note[0]=t
+def brk():B.append('<div class="brk"></div>')
+def H(t):add('h',mm(t),True)
+def T(t):add('t',mm(t),True)
+def P(t,keep=False):add('p',mm(t),keep)
+def L(items,keep=False):
+    for i,x in enumerate(items):add('li',mm(x),keep and i==0)
+def F(t,keep=False):add('f',mm(t),keep)
+def BOX(t,keep=False):
+    if B and 'data-keep' not in B[-1]:B[-1]=B[-1].replace('" ','" data-keep=1 ',1)
+    add('f box','<span>'+mm(t)+'</span>',keep)
+def S(t):add('p sm',mm('Here, '+t))
+def D(title,steps):
+    T(title)
+    for i,(a,f) in enumerate(steps):
+        add('st',f'<i class="n">{i+1}</i>'+mm(a)+(f'<div class="ff">{mm(f)}</div>' if f else ''))
+def E(q,g,f,s,a,title=None):
+    if title:T(title)
+    add('q',mm(q),True)
+    r=''
+    if g:add('ws','<b class="k">Given</b><span>'+mm(g)+'</span>',True)
+    add('ws','<b class="k">Formula</b><span>'+mm(f)+'</span>',True)
+    for i,x in enumerate(s if isinstance(s,list) else [s]):add('ws','<b class="k">'+('Substitution' if i==0 else '')+'</b><span>'+mm(x)+'</span>',True)
+    add('ws an','<b class="k">Answer</b><span>'+mm(a)+'</span>')
+def Q(title,qa):
+    T(title)
+    for q,a in qa:add('wq','<div class="qq">'+mm(q)+'</div><div class="aa">'+mm(a)+'</div>')
+def R(title,qa):
+    T(title)
+    for q,a in qa:
+        N[0]+=1;add('pr',f'<i class="n">{N[0]}</i>'+mm(q));ANS.append((N[0],a))
+def FIG(svg,w,h,cap,s=1):
+    add('fig',f'<svg viewBox="0 0 {w} {h}" style="width:{w*s}mm;height:{h*s}mm">{svg}</svg><div class="cap">{mm(cap)}</div>')
+def TAB(rows):
+    add('tb','<table>'+''.join('<tr>'+''.join(f'<{"th" if i==0 else "td"}>{mm(c)}</{"th" if i==0 else "td"}>' for c in r)+'</tr>' for i,r in enumerate(rows))+'</table>')
+# svg helpers (units = mm)
+INK='#23233f';RED='#b3261e';BLU='#1f4fa3';GRN='#1d7a45';ORG='#b35a00'
+def ln(x1,y1,x2,y2,c=INK,w=.45,d=''):return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{c}" stroke-width="{w}" {f"stroke-dasharray={chr(34)}{d}{chr(34)}" if d else ""} stroke-linecap="round"/>'
+import math
+def head(x,y,ang,c,s=2.4):
+    p=[(x,y)]+[(x-s*math.cos(ang+k),y-s*math.sin(ang+k)) for k in(.42,-.42)]
+    return '<polygon points="'+' '.join(f'{a:.2f},{b:.2f}' for a,b in p)+f'" fill="{c}"/>'
+def ar(x1,y1,x2,y2,c=INK,w=.5,d=''):
+    a=math.atan2(y2-y1,x2-x1);return ln(x1,y1,round(x2-1.2*math.cos(a),2),round(y2-1.2*math.sin(a),2),c,w,d)+head(x2,y2,a,c)
+def cr(x,y,r,f='none',c=INK,w=.45,d=''):return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}" stroke="{c}" stroke-width="{w}" {f"stroke-dasharray={chr(34)}{d}{chr(34)}" if d else ""}/>'
+def rc(x,y,w,h,f='none',c=INK,sw=.45,d='',r=0):return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{f}" stroke="{c}" stroke-width="{sw}" {f"stroke-dasharray={chr(34)}{d}{chr(34)}" if d else ""}/>'
+def el(x,y,a,b,f='none',c=INK,w=.45,d=''):return f'<ellipse cx="{x}" cy="{y}" rx="{a}" ry="{b}" fill="{f}" stroke="{c}" stroke-width="{w}" {f"stroke-dasharray={chr(34)}{d}{chr(34)}" if d else ""}/>'
+def pt(d,c=INK,w=.45,f='none',da=''):return f'<path d="{d}" fill="{f}" stroke="{c}" stroke-width="{w}" {f"stroke-dasharray={chr(34)}{da}{chr(34)}" if da else ""} stroke-linecap="round" stroke-linejoin="round"/>'
+def tx(x,y,s,c=INK,a='middle',z=4.3):
+    o='';i=0
+    while i<len(s):
+        if s[i]=='_':
+            g,i=_grab(s,i+1);o+=f'<tspan dy="{z*.25}" font-size="{z*.68}">{html.escape(g)}</tspan><tspan dy="-{z*.25}">&#8203;</tspan>'
+        else:o+=html.escape(s[i]);i+=1
+    return f'<text x="{x}" y="{y}" fill="{c}" text-anchor="{a}" font-size="{z}">{o}</text>'
+def pos(x,y,r=2.6,l='+'):return cr(x,y,r,'#f6b9b0',RED)+tx(x,y+r*.55,l,RED,z=r*1.7)
+def neg(x,y,r=2.6,l='−'):return cr(x,y,r,'#b9cdf2',BLU)+tx(x,y+r*.55,l,BLU,z=r*1.7)
+# ---------- extras
+def MC(q,opts,ans,why,title=None):
+    if title:T(title)
+    add('q',mm(q),True)
+    long=max(len(re.sub(r'[\^_{}⟨⟩¦\\]','',o)) for o in opts)
+    add('op'+(' op1' if long>34 else ''),''.join('<span>('+'abcd'[i]+') '+mm(o)+'</span>' for i,o in enumerate(opts)),True)
+    add('aw','<b class="k">Answer ('+'abcd'[ans]+')</b> '+mm(why))
+_seen=[None];_kp=['The points to remember','In clear words','Now the physics of it','What we can say for sure','Keep these in your notes']
+_oldL=L
+def L(items,keep=False):
+    if _seen[0] is not None and _seen[0]==len(B) and _kp:
+        T(_kp[0]);_kp.append(_kp.pop(0))
+    _oldL(items,keep)
+def SEE(title,items):
+    T(title);_oldL(items);_seen[0]=len(B)
+def AN(q,a,title=None):
+    if title:T(title)
+    add('q',mm(q),True)
+    for i,x in enumerate(a if isinstance(a,list) else [a]):add('li' if isinstance(a,list) else 'p',mm(x))
+def capseg(x1,y1,x2,y2,l='',lx=0,ly=0,c=INK,z=4.3):
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;mx,my=(x1+x2)/2,(y1+y2)/2;s=''
+    for sg,(px,py) in((-1,(x1,y1)),(1,(x2,y2))):
+        gx,gy=mx+sg*1.1*ux,my+sg*1.1*uy
+        s+=ln(px,py,gx,gy)+ln(gx-3.6*uy,gy+3.6*ux,gx+3.6*uy,gy-3.6*ux,INK,.8)
+    return s+(tx(mx+lx,my+ly,l,c,z=z) if l else '')
+def dot(x,y,r=.9,c=INK):return cr(x,y,r,c,c)
+def flines(ch,starts,box,step=.4,arrow=.45,c=RED,w=.4):
+    """ch: (x,y,q). starts: (index,n,phase,sign)"""
+    out='';hits={}
+    for idx,n,ph,sg in starts:
+        for k in range(n):
+            a=2*math.pi*k/n+ph;x=ch[idx][0]+2.6*math.cos(a);y=ch[idx][1]+2.6*math.sin(a);P_=[(x,y)];end=None
+            for _ in range(2500):
+                def f(x,y):
+                    ex=ey=0
+                    for cx,cy,q in ch:
+                        dx,dy=x-cx,y-cy;r3=dx*dx+dy*dy;ex+=q*dx/r3;ey+=q*dy/r3
+                    m=math.hypot(ex,ey) or 1;return sg*ex/m,sg*ey/m
+                e1=f(x,y);e2=f(x+step/2*e1[0],y+step/2*e1[1]);x+=step*e2[0];y+=step*e2[1];P_.append((x,y))
+                if not(box[0]<x<box[2] and box[1]<y<box[3]):break
+                h=[i for i,(cx,cy,q) in enumerate(ch) if i!=idx and math.hypot(x-cx,y-cy)<2.6]
+                if h:end=h[0];break
+            hits[end]=hits.get(end,0)+1
+            if len(P_)<4:continue
+            out+=pt('M'+' L'.join(f'{a_:.1f},{b_:.1f}' for a_,b_ in P_[::4]+[P_[-1]]),c,w)
+            m=int(len(P_)*arrow);m=max(2,min(len(P_)-2,m));p,q=P_[m-1],P_[m+1]
+            an=math.atan2(q[1]-p[1],q[0]-p[0])+(0 if sg>0 else math.pi);out+=head(P_[m][0],P_[m][1],an,c,2.2)
+    return out,hits
+def axes(x0,y0,w,up,down=0,xl='',yl=''):
+    return ar(x0,y0,x0+w,y0)+ar(x0,y0+down,x0,y0-up)+tx(x0+w+4,y0+1.5,xl)+tx(x0-1,y0-up-2,yl)

@@ -1578,6 +1578,14 @@ export default {
     if (p === '/admin/review') return s && s.r === 'admin' ? html(pwaHtml(reviewPage())) : Response.redirect(url.origin + '/', 302);
     if (p === '/upload') return html(pwaHtml(s ? UPLOAD_HTML : LOGIN_HTML));
     if (p === '/review') return html(pwaHtml(s ? userReviewPage() : LOGIN_HTML));
+    if (p.startsWith('/books/')) {   /* story books: data, fonts and PDFs for any signed-in user, teacher or student */
+      if (!s) return json({ error: 'Please sign in again.' }, 401);
+      if (!/^\/books\/[\w\/-]+\.(json|pdf|woff2)$/.test(p) || (req.method !== 'GET' && req.method !== 'HEAD')) return new Response('Not found', { status: 404 });
+      const br = await env.ASSETS.fetch(req);
+      if (!br.ok && br.status !== 304) return new Response('Not found', { status: 404 });
+      const bh = new Headers(br.headers); bh.set('cache-control', p.endsWith('.woff2') ? 'private, max-age=604800' : 'private, no-cache');
+      return new Response(br.body, { status: br.status, headers: bh });
+    }
     if (!s) return html(pwaHtml(LOGIN_HTML));
     let areq = req;
     if (s.r === 'student') areq = new Request(url.origin + '/student', req);
