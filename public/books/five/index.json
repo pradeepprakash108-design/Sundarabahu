@@ -21,5 +21,12 @@
 {"id":"u01-q20","u":1,"en":"Derive the expression for resultant capacitance, when capacitors are connected in series and in parallel.","ta":"தொடரிணைப்பு மற்றும் பக்க இணைப்பில் மின்தேக்கிகள் இணைக்கப்படும்போது விளையும் தொகுபயன் மின்தேக்குத்திறனுக்கான சமன்பாடுகளைப் பெறுக."},
 {"id":"u01-q21","u":1,"en":"Explain in detail how charges are distributed in a conductor, and the principle behind the lightning conductor.","ta":"ஒரு கடத்தியில் மின்துகள்களின் பரவலைப் பற்றி விரிவாக எழுதுக. மின்னல் கடத்தியின் தத்துவத்தை விளக்குக."},
 {"id":"u01-q22","u":1,"en":"Explain in detail the construction and working of a Van de Graaff generator.","ta":"வான் டி கிராப் இயற்றியின் அமைப்பு மற்றும் வேலை செய்யும் விதத்தை விரிவாக விளக்கவும்."},
-{"id":"u02-q6","u":2,"en":"Obtain the condition for bridge balance in Wheatstone’s bridge.","ta":"வீட்ஸ்டோன் சமனச்சுற்றில் சமன்செய் நிலைக்கான நிபந்தனையைப் பெறுக."}
+{"id":"u02-q1","u":2,"en":"Describe the microscopic model of current and obtain microscopic form of Ohm’s law.","ta":"மின்னோட்டத்தின் நுண்மாதிரிக் கொள்கையை விவரித்து அதிலிருந்து ஓம் விதியின் நுண் வடிவத்தைப் பெறுக."},
+{"id":"u02-q2","u":2,"en":"Obtain the macroscopic form of Ohm’s law from its microscopic form and discuss its limitation.","ta":"ஓம் விதியின் நுண்மாதிரி அமைப்பிலிருந்து ஓம் விதியின் பயன்பாட்டு வடிவத்தைப் பெறுக. அதன் வரம்புகளை விவாதி."},
+{"id":"u02-q3","u":2,"en":"Explain the equivalent resistance of a series and parallel resistor network.","ta":"மின்தடையாக்கிகள் தொடர் இணைப்பு மற்றும் பக்க இணைப்புகளில் இணைக்கப்படும்போது அதன் தொகுபயன் மின்தடை மதிப்புகளைத் தருவி."},
+{"id":"u02-q4","u":2,"en":"Explain the determination of the internal resistance of a cell using voltmeter.","ta":"வோல்ட்மீட்டரைப் பயன்படுத்தி மின்கலத்தின் அக மின்தடையைக் காண்பதை விளக்குக."},
+{"id":"u02-q5","u":2,"en":"State and explain Kirchhoff’s rules.","ta":"கிர்க்காஃப் விதிகளைக் கூறி விளக்குக."},
+{"id":"u02-q6","u":2,"en":"Obtain the condition for bridge balance in Wheatstone’s bridge.","ta":"வீட்ஸ்டோன் சமனச்சுற்றில் சமன்செய் நிலைக்கான நிபந்தனையைப் பெறுக."},
+{"id":"u02-q7","u":2,"en":"Explain the determination of unknown resistance using meter bridge.","ta":"மீட்டர் சமனச்சுற்றைப் பயன்படுத்தித் தெரியாத மின்தடையைக் காண்பதை விளக்குக."},
+{"id":"u02-q8","u":2,"en":"How the emf of two cells are compared using potentiometer?","ta":"மின்னழுத்தமானியைப் பயன்படுத்தி இரு மின்கலங்களின் மின்னியக்கு விசைகள் எவ்வாறு ஒப்பிடப்படுகின்றன?"}
 ]
