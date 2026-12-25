@@ -1,0 +1,22 @@
+{
+ "id": "u06-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Path of the ray. {0.5}Ray P Q falls on the face A B. Q R is the path inside the prism. R S is the emergent ray. {6.1}I one, R one: angles of incidence and refraction at A B. R two, I two: angles of incidence and emergence at A C. {11.5}The angle between the incident ray and the emergent ray is the angle of deviation small D.",
+  "Angle of deviation. {0.5}At A B, {2}small D one, {2.3}equals {2.6}I one {2.9}minus {3.2}R one. {4.9}At A C, {6.4}small D two, {6.7}equals {7}I two {7.3}minus {7.6}R two. {9.3}Total deviation, {10.8}small D {11.1}equals {11.4}small D one, {11.7}plus {12}small D two, {12.3}equals {12.6}I one {12.9}plus {13.2}I two, {13.5}minus {13.8}R one {14.1}plus {14.4}R two. {14.8}This is equation one.",
+  "Find R one plus R two. {0.5}In quadrilateral A Q N R, {2}A {2.3}plus {2.6}angle Q N R, {2.9}equals {3.2}180 degrees. {3.6}This is equation two. {4.9}In triangle Q N R, {6.4}R one {6.7}plus {7}R two, {7.3}plus {7.6}angle Q N R, {7.9}equals {8.2}180 degrees. {8.6}This is equation three. {9.9}From equation two and equation three, {11.5}R one {11.8}plus {12.1}R two, {12.4}equals {12.7}A. {13.1}This is equation four. {14.4}Put this in equation one. {16}small D equals I one plus I two minus A.",
+  "Angle of minimum deviation. {0.5}The minimum value of the angle of deviation is called angle of minimum deviation D. {5.1}At minimum deviation I one equals I two and R one equals R two. The ray inside the prism is parallel to the base.",
+  "Refractive index. {0.5}Put I one equals I two equals I and R one equals R two equals R. {4.2}D {4.5}equals {4.8}two I {5.1}minus {5.4}A. {5.7}So {6}I {6.3}equals {6.6}A plus D, by two. {8.3}two R {8.6}equals {8.9}A. {9.2}So {9.5}R {9.8}equals {10.1}A by two. {11.8}By Snell’s law, {13.3}N {13.6}equals {13.9}sine I by sine R. {15.6}N equals sine of A plus D, by two by sine of A by two."
+ ],
+ "ta": [
+  "கதிரின் பாதை. {0.5}P Q கதிர் A B முகத்தில் விழுகிறது. Q R முப்பட்டகத்தினுள் கதிரின் பாதை. R S வெளியேறு கதிர். {6.1}I ஒன்று, R ஒன்று: A B-இல் படுகோணம், விலகுகோணம். R இரண்டு, I இரண்டு: A C-இல் படுகோணம், வெளியேறு கோணம். {11.5}படுகதிரின் திசைக்கும் வெளியேறும் கதிருக்கும் இடையே உள்ள கோணம் திசைமாற்றக் கோணம் ஸ்மால் D.",
+  "திசைமாற்றக் கோணம். {0.5}A B-இல், {2}ஸ்மால் D ஒன்று, {2.3}சமம் {2.6}I ஒன்று {2.9}மைனஸ் {3.2}R ஒன்று. {4.9}A C-இல், {6.4}ஸ்மால் D இரண்டு, {6.7}சமம் {7}I இரண்டு {7.3}மைனஸ் {7.6}R இரண்டு. {9.3}மொத்தத் திசைமாற்றக் கோணம், {10.8}ஸ்மால் D {11.1}சமம் {11.4}ஸ்மால் D ஒன்று, {11.7}பிளஸ் {12}ஸ்மால் D இரண்டு, {12.3}சமம் {12.6}I ஒன்று {12.9}பிளஸ் {13.2}I இரண்டு, {13.5}மைனஸ் {13.8}R ஒன்று {14.1}பிளஸ் {14.4}R இரண்டு. {14.8}இது சமன்பாடு ஒன்று.",
+  "R ஒன்று பிளஸ் R இரண்டைக் காணல். {0.5}நாற்கரம் A Q N R-இல், {2}A {2.3}பிளஸ் {2.6}கோணம் Q N R, {2.9}சமம் {3.2}நூற்று எண்பது டிகிரி. {3.6}இது சமன்பாடு இரண்டு. {4.9}முக்கோணம் Q N R-இல், {6.4}R ஒன்று {6.7}பிளஸ் {7}R இரண்டு, {7.3}பிளஸ் {7.6}கோணம் Q N R, {7.9}சமம் {8.2}நூற்று எண்பது டிகிரி. {8.6}இது சமன்பாடு மூன்று. {9.9}சமன்பாடு இரண்டு, சமன்பாடு மூன்றிலிருந்து, {11.5}R ஒன்று {11.8}பிளஸ் {12.1}R இரண்டு, {12.4}சமம் {12.7}A. {13.1}இது சமன்பாடு நான்கு. {14.4}இதைச் சமன்பாடு ஒன்றில் பிரதியிட, {16}ஸ்மால் D சமம் I ஒன்று பிளஸ் I இரண்டு மைனஸ் A.",
+  "சிறும திசைமாற்றக் கோணம். {0.5}திசைமாற்றக் கோணத்தின் சிறும மதிப்பு சிறும திசைமாற்றக் கோணம் D எனப்படும். {5.1}சிறும நிலையில் I ஒன்று சமம் I இரண்டு, R ஒன்று சமம் R இரண்டு. முப்பட்டகத்தினுள் விலகுகதிர் அடிப்பரப்புக்கு இணையாகச் செல்லும்.",
+  "ஒளிவிலகல் எண். {0.5}I ஒன்று சமம் I இரண்டு சமம் I, R ஒன்று சமம் R இரண்டு சமம் R எனப் பிரதியிட, {4.2}D {4.5}சமம் {4.8}இரண்டு I {5.1}மைனஸ் {5.4}A. {5.7}எனவே {6}I {6.3}சமம் {6.6}A பிளஸ் D, பை இரண்டு. {8.3}இரண்டு R {8.6}சமம் {8.9}A. {9.2}எனவே {9.5}R {9.8}சமம் {10.1}A பை இரண்டு. {11.8}ஸ்னெல் விதிப்படி, {13.3}N {13.6}சமம் {13.9}சைன் I பை சைன் R. {15.6}N சமம் சைன் A பிளஸ் D, பை இரண்டு பை சைன் A பை இரண்டு."
+ ]
+}

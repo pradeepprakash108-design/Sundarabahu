@@ -1,0 +1,20 @@
+{
+ "id": "u08-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Hertz. {0.5}In 1887 Hertz produced electromagnetic waves with a spark and detected them with a copper wire bent in a circle. The spark in the detector was very small. {8.6}He noticed that the spark became more vigorous when it was exposed to ultraviolet light. Electrons were emitted from the metal by the light.",
+  "Hallwachs: uncharged plate. {0.5}In 1888 Hallwachs connected a clean zinc plate to a gold leaf electroscope. When ultraviolet light fell on the uncharged plate, it became positive and the leaves opened.",
+  "Hallwachs: charged plates. {0.5}If the plate is negatively charged, the leaves come closer. The charge leaks away quickly. {5.1}If the plate is positively charged, it becomes more positive and the leaves open further. {9.6}So electrons are emitted from zinc under the action of ultraviolet light.",
+  "Lenard. {0.5}In 1902 Lenard used two metal plates A and C in an evacuated quartz bulb, with a galvanometer G and a battery B. {7.2}When ultraviolet light falls on the negative plate C, a current flows. When it falls on the positive plate, there is no current. {13.9}So the light ejects electrons from the negative plate. They are attracted by A and the circuit is completed. {19.6}The ejection of electrons from a metal plate when illuminated by light of suitable wavelength is called photoelectric effect."
+ ],
+ "ta": [
+  "ஹெர்ட்ஸ். {0.5}ஆயிரமத்து எண்ணூற்று எண்பத்து ஏழில் ஹெர்ட்ஸ் தீப்பொறியால் மின்காந்த அலைகளை உருவாக்கி, வட்டமாக வளைத்த தாமிரக் கம்பியால் கண்டறிந்தார். கண்டறியும் சுற்றில் தீப்பொறி மிகச் சிறியதாக இருந்தது. {8.6}புறஊதா ஒளி படும்போது தீப்பொறி மேலும் தீவிரமடைவதைக் கண்டார். ஒளியால் உலோகத்திலிருந்து எலக்ட்ரான்கள் உமிழப்பட்டதே காரணம்.",
+  "ஹால்வாக்ஸ்: மின்னூட்டமற்ற தட்டு. {0.5}ஆயிரமத்து எண்ணூற்று எண்பத்து எட்டில் ஹால்வாக்ஸ் ஒரு தூய துத்தநாகத் தட்டைத் தங்க இலை மின்னூட்டங்காட்டியுடன் இணைத்தார். மின்னூட்டமற்ற தட்டின் மீது புறஊதாக் கதிர் பட்டபோது, தட்டு நேர்மின்னூட்டம் பெற்று இலைகள் விலகின.",
+  "ஹால்வாக்ஸ்: மின்னூட்டம் பெற்ற தட்டுகள். {0.5}தட்டு எதிர்மின்னூட்டம் பெற்றிருந்தால், மின்னூட்டம் வேகமாகக் கசிவதால் இலைகள் நெருங்குகின்றன. {5.1}தட்டு நேர்மின்னூட்டம் பெற்றிருந்தால், அது மேலும் நேர்மின்னூட்டம் பெற்று இலைகள் மேலும் விலகுகின்றன. {9.6}எனவே புறஊதா ஒளியால் துத்தநாகத்திலிருந்து எலக்ட்ரான்கள் உமிழப்படுகின்றன.",
+  "லெனார்டு. {0.5}ஆயிரமத்து தொள்ளாயிரமத்து இரண்டில் லெனார்டு வெற்றிடமாக்கப்பட்ட குவார்ட்ஸ் குழாயில் A, C என்ற இரு உலோகத் தட்டுகளை வைத்து, கால்வனோமீட்டர் G, மின்கலத் தொகுப்பு B-உடன் இணைத்தார். {7.2}புறஊதா ஒளி எதிர்மின் தட்டு C மீது விழும்போது மின்னோட்டம் பாய்கிறது. நேர்மின் தட்டின் மீது விழும்போது மின்னோட்டம் இல்லை. {13.9}எனவே ஒளி எதிர்மின் தட்டிலிருந்து எலக்ட்ரான்களை வெளியேற்றுகிறது. அவை A-ஆல் கவரப்பட்டுச் சுற்று மூடப்படுகிறது. {19.6}தகுந்த அலைநீளம் கொண்ட ஒளி படும்போது உலோகத் தட்டிலிருந்து எலக்ட்ரான்கள் உமிழப்படுவது ஒளிமின் விளைவு எனப்படும்."
+ ]
+}

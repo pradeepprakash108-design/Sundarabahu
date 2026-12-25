@@ -1,0 +1,22 @@
+{
+ "id": "u09-q13",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is fission? {0.5}The process of breaking up of the nucleus of a heavier atom into two smaller nuclei with the release of a large amount of energy is called nuclear fission. Neutrons are also released. {9.9}It was discovered in 1939 by the German scientists Otto Hahn and F. Strassman.",
+  "The steps. {0.5}A slow neutron is absorbed by uranium. It becomes 92 U 236 star in an excited state. This does not last even ten to the power minus twelve S. {6.7}It decays into two daughter nuclei with 2 or 3 neutrons. On average 2.5 neutrons are emitted.",
+  "Reactions. {0.5}92 U 235 {0.8}plus {1.1}zero N one {1.4}to {1.7}92 U 236 star {2}to {2.3}56 B A 141, {2.6}plus {2.9}36 K R 92, {3.2}plus {3.5}three zero N one, {3.8}plus {4.1}Q. {5.8}92 U 235 {6.1}plus {6.4}zero N one {6.7}to {7}92 U 236 star {7.3}to {7.6}54 X E 140, {7.9}plus {8.2}38 S R 94, {8.5}plus {8.8}two zero N one, {9.1}plus {9.4}Q.",
+  "Energy released. {0.5}The products have less mass than uranium and the neutron. The lost mass is delta M equals 0.225303 U. {5.9}Q {6.2}equals {6.5}0.225303 {6.8}into {7.1}931 {7.4}million electron volt {7.7}is nearly equal to {8}200 {8.3}million electron volt. {10}This energy first appears as kinetic energy of the daughter nuclei and neutrons. Later it becomes heat.",
+  "Chain reaction. {0.5}The three neutrons from one fission cause fission in three more nuclei. These give nine neutrons, then 27 and so on. This is called a chain reaction. {8.3}Uncontrolled: the neutrons multiply without limit and all the energy is released in a fraction of a second. Example: atom bomb. {14.5}Controlled: the average number of neutrons released in each stage is kept as one. Example: nuclear reactor."
+ ],
+ "ta": [
+  "பிளவு என்றால் என்ன? {0.5}கனமான அணுவின் அணுக்கரு ஒன்று இரு சிறிய அணுக்கருக்களாக, அதிக ஆற்றல் வெளிப்படும் வண்ணம் பிளவுறும் நிகழ்வு அணுக்கரு பிளவு எனப்படும். நியூட்ரான்களும் வெளிவருகின்றன. {9.9}இதை ஆயிரமத்து தொள்ளாயிரமத்து முப்பத்து ஒன்பதில் ஜெர்மானிய அறிவியல் அறிஞர்கள் ஆட்டோ ஹான், ஸ்டிராஸ்மன் ஆகியோர் கண்டுபிடித்தனர்.",
+  "படிநிலைகள். {0.5}மெதுவான நியூட்ரானை யுரேனியம் உட்கவர்ந்து, கிளர்வு நிலை தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து ஆறு ஸ்டார் ஆகிறது. இது பத்தின் அடுக்கு மைனஸ் பன்னிரண்டு S கூட நிலைக்காது. {6.7}இது இரண்டு அல்லது மூன்று நியூட்ரான்களுடன் இரு சேய் அணுக்கருக்களாகச் சிதைவுறுகிறது. சராசரியாக இரண்டு புள்ளி ஐந்து நியூட்ரான்கள் வெளிவருகின்றன.",
+  "வினைகள். {0.5}தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து ஐந்து, {0.8}பிளஸ் {1.1}சுழி N ஒன்று {1.4}டு {1.7}தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து ஆறு ஸ்டார் {2}டு {2.3}ஐம்பத்து ஆறு B A நூற்று நாற்பத்து ஒன்று, {2.6}பிளஸ் {2.9}முப்பத்து ஆறு K R தொண்ணூற்று இரண்டு, {3.2}பிளஸ் {3.5}மூன்று சுழி N ஒன்று, {3.8}பிளஸ் {4.1}Q. {5.8}தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து ஐந்து, {6.1}பிளஸ் {6.4}சுழி N ஒன்று {6.7}டு {7}தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து ஆறு ஸ்டார் {7.3}டு {7.6}ஐம்பத்து நான்கு X E நூற்று நாற்பது, {7.9}பிளஸ் {8.2}முப்பத்து எட்டு S R தொண்ணூற்று நான்கு, {8.5}பிளஸ் {8.8}இரண்டு சுழி N ஒன்று, {9.1}பிளஸ் {9.4}Q.",
+  "வெளிப்படும் ஆற்றல். {0.5}வினைவிளை பொருள்களின் நிறை, யுரேனியம் மற்றும் நியூட்ரானின் நிறையை விடக் குறைவு. நிறை இழப்பு டெல்டா M சமம் சுழி புள்ளி இரண்டு இரண்டு ஐந்து மூன்று சுழி மூன்று U. {5.9}Q {6.2}சமம் {6.5}சுழி புள்ளி இரண்டு இரண்டு ஐந்து மூன்று சுழி மூன்று {6.8}இன்டூ {7.1}தொள்ளாயிரமத்து முப்பத்து ஒன்று {7.4}மில்லியன் எலக்ட்ரான் வோல்ட் {7.7}தோராயமாக {8}இருநூறு {8.3}மில்லியன் எலக்ட்ரான் வோல்ட். {10}இவ்வாற்றல் முதலில் சேய் அணுக்கருக்கள் மற்றும் நியூட்ரான்களின் இயக்க ஆற்றலாக வெளிப்பட்டு, பின்னர் வெப்பமாகிறது.",
+  "தொடர் வினை. {0.5}ஒரு பிளவில் வெளிவரும் மூன்று நியூட்ரான்கள் மேலும் மூன்று அணுக்கருக்களைப் பிளக்கும். அவை ஒன்பது நியூட்ரான்களையும், பின் இருபத்து ஏழு நியூட்ரான்களையும் தரும். இதுவே தொடர் வினை. {8.3}கட்டுப்பாடற்ற தொடர்வினை: நியூட்ரான்கள் வரையின்றிப் பெருகி, நொடியின் ஒரு பகுதியில் மொத்த ஆற்றலும் வெளிப்படும். எ.கா. அணுகுண்டு. {14.5}கட்டுப்பாட்டிலுள்ள தொடர்வினை: ஒவ்வொரு நிலையிலும் வெளிவரும் நியூட்ரான்களின் சராசரி எண்ணிக்கை ஒன்று என வைக்கப்படும். எ.கா. அணுக்கரு உலை."
+ ]
+}

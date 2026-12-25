@@ -1,0 +1,22 @@
+{
+ "id": "u07-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Single slit. {0.5}A parallel beam of light falls normally on a slit A B of width A. The diffracted beam falls on a screen. C is the centre of the slit and O is the centre of the screen. {10.7}The light reaching a point P from different points of the slit makes an angle theta with C O. These waves interfere at P. {17.4}To explain a minimum, the slit is divided into an even number of equal parts.",
+  "First minimum. {0.5}Divide the slit into two halves A C and C B. Each has width A by two. {4.5}The waves from corresponding points interfere destructively at P. {7.4}delta {7.7}equals {8}A by two, {8.3}into sine theta, {8.6}equals {8.9}lambda by two. {10.6}A sine theta equals lambda.",
+  "Second minimum. {0.5}Divide the slit into four equal parts of width A by four. {3.7}delta {4}equals {4.3}A by four, {4.6}into sine theta, {4.9}equals {5.2}lambda by two. {6.9}A sine theta equals two lambda.",
+  "Third minimum. {0.5}Divide the slit into six equal parts. {2.9}A by six, {3.2}into sine theta, {3.5}equals {3.8}lambda by two. {4.1}So {4.4}A {4.7}sine theta, {5}equals {5.3}three lambda.",
+  "nth minimum. {0.5}Divide the slit into two N equal parts. The light from each point is cancelled by its corresponding point. {5.9}A by two N, {6.2}into sine theta, {6.5}equals {6.8}lambda by two. {8.5}A sine theta equals N lambda. {10.7}Here N equals 1, 2, 3. is the order of the diffraction minimum."
+ ],
+ "ta": [
+  "ஒற்றைப் பிளவு. {0.5}இணை ஒளிக்கற்றை A அகலமுள்ள A B பிளவின் மீது செங்குத்தாக விழுகிறது. விளிம்பு விளைவடைந்த ஒளி திரையில் விழுகிறது. C பிளவின் மையம்; O திரையின் மையம். {10.7}பிளவின் வெவ்வேறு புள்ளிகளிலிருந்து P-ஐ அடையும் ஒளி, C O-உடன் தீட்டா கோணத்தை ஏற்படுத்தும். இவ்வலைகள் P-இல் குறுக்கிடுகின்றன. {17.4}சிறுமத்தை விளக்க, பிளவை இரட்டைப்படை எண்ணிக்கையுள்ள சமபகுதிகளாகப் பிரிக்க வேண்டும்.",
+  "முதல் சிறுமம். {0.5}பிளவை A C, C B என இரு சமபகுதிகளாகப் பிரிக்க. ஒவ்வொன்றின் அகலம் A பை இரண்டு. {4.5}ஒப்பு புள்ளிகளிலிருந்து வரும் அலைகள் P-இல் அழிவுக் குறுக்கீட்டு விளைவை ஏற்படுத்துகின்றன. {7.4}டெல்டா {7.7}சமம் {8}A பை இரண்டு, {8.3}இன்டூ சைன் தீட்டா, {8.6}சமம் {8.9}லாம்டா பை இரண்டு. {10.6}A சைன் தீட்டா சமம் லாம்டா.",
+  "இரண்டாம் சிறுமம். {0.5}பிளவை A பை நான்கு அகலமுள்ள நான்கு சமபகுதிகளாகப் பிரிக்க. {3.7}டெல்டா {4}சமம் {4.3}A பை நான்கு, {4.6}இன்டூ சைன் தீட்டா, {4.9}சமம் {5.2}லாம்டா பை இரண்டு. {6.9}A சைன் தீட்டா சமம் இரண்டு லாம்டா.",
+  "மூன்றாம் சிறுமம். {0.5}பிளவை ஆறு சமபகுதிகளாகப் பிரிக்க. {2.9}A பை ஆறு, {3.2}இன்டூ சைன் தீட்டா, {3.5}சமம் {3.8}லாம்டா பை இரண்டு. {4.1}எனவே {4.4}A {4.7}சைன் தீட்டா, {5}சமம் {5.3}மூன்று லாம்டா.",
+  "N வது சிறுமம். {0.5}பிளவை இரண்டு N சமபகுதிகளாகப் பிரிக்க. ஒவ்வொரு புள்ளியின் ஒளியையும் அதன் ஒப்பு புள்ளியின் ஒளி அழிக்கிறது. {5.9}A பை இரண்டு N, {6.2}இன்டூ சைன் தீட்டா, {6.5}சமம் {6.8}லாம்டா பை இரண்டு. {8.5}A சைன் தீட்டா சமம் N லாம்டா. {10.7}இங்கு N சமம் ஒன்று, இரண்டு, மூன்று. என்பது சிறுமத்தின் வரிசை."
+ ]
+}

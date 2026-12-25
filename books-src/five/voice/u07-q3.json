@@ -1,0 +1,24 @@
+{
+ "id": "u07-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Two waves meet at P. {0.5}Superposition of two light waves increases the intensity at some points and decreases it at some other points. This is interference of light. {7.2}The waves from S one and S two at the point P at time T, {11.2}Y one {11.5}equals {11.8}small A one {12.1}sine omega T. {12.7}Y two {13}equals {13.3}small A two {13.6}sine of omega T, {13.9}plus {14.2}phi. {15.9}Here phi is the phase difference.",
+  "Resultant amplitude. {0.5}Y {0.8}equals {1.1}Y one {1.4}plus {1.7}Y two, {2}equals {2.3}small A one {2.6}sine omega T, {2.9}plus {3.2}small A two {3.5}sine of omega T, {3.8}plus {4.1}phi. {5.8}On simplifying, {7.3}Y {7.6}equals {7.9}A {8.2}sine of omega T, {8.5}plus {8.8}theta. {10.5}A {10.8}equals {11.1}root of small A one squared plus small A two squared plus two small A one small A two cos phi. {11.5}This is equation one. {12.8}theta {13.1}equals {13.4}tan inverse into, small A two sine phi by small A one plus small A two cos phi.",
+  "Resultant intensity. {0.5}Intensity is proportional to the square of the amplitude: I is proportional to A squared. Square equation one, {4.8}I equals I one plus I two plus two root of I one I two, cos phi.",
+  "Constructive interference. {0.5}When phi equals 0, plus or minus 2 pie, plus or minus 4 pie. the intensity is maximum. {4}I max {4.3}is proportional to {4.6}small A one, {4.9}plus {5.2}small A two, the whole squared. {6.9}I max {7.2}equals {7.5}I one, {7.8}plus {8.1}I two {8.4}plus {8.7}two root of I one I two.",
+  "Destructive interference. {0.5}When phi equals plus or minus pie, plus or minus 3 pie, plus or minus 5 pie. the intensity is minimum. {4}I min {4.3}is proportional to {4.6}small A one, {4.9}minus {5.2}small A two, the whole squared. {6.9}I min {7.2}equals {7.5}I one, {7.8}plus {8.1}I two {8.4}minus {8.7}two root of I one I two.",
+  "Special case: equal amplitudes. {0.5}If small A one equals small A two equals small A, {2.6}A {2.9}equals {3.2}root of two small A squared into, one plus cos phi, {3.5}equals {3.8}two small A {4.1}cos of phi by two. {5.8}I equals four I naught cos squared into, phi by two. {8}I max equals 4 I naught and I min equals 0. So the phase difference phi decides the intensity at that point."
+ ],
+ "ta": [
+  "இரு அலைகள் P-இல் சந்தித்தல். {0.5}இரண்டு ஒளி அலைகள் மேற்பொருந்துவதால் சில புள்ளிகளில் ஒளிச்செறிவு அதிகரிக்கும்; வேறு சில புள்ளிகளில் குறையும். இது ஒளியின் குறுக்கீட்டு விளைவு. {7.2}T நேரத்தில் S ஒன்று, S இரண்டிலிருந்து P-ஐ அடையும் அலைகள், {11.2}Y ஒன்று {11.5}சமம் {11.8}ஸ்மால் A ஒன்று {12.1}சைன் ஒமேகா T. {12.7}Y இரண்டு {13}சமம் {13.3}ஸ்மால் A இரண்டு {13.6}சைன் ஒமேகா T, {13.9}பிளஸ் {14.2}ஃபை. {15.9}இங்கு ஃபை கட்ட வேறுபாடு.",
+  "தொகுபயன் வீச்சு. {0.5}Y {0.8}சமம் {1.1}Y ஒன்று {1.4}பிளஸ் {1.7}Y இரண்டு, {2}சமம் {2.3}ஸ்மால் A ஒன்று {2.6}சைன் ஒமேகா T, {2.9}பிளஸ் {3.2}ஸ்மால் A இரண்டு {3.5}சைன் ஒமேகா T, {3.8}பிளஸ் {4.1}ஃபை. {5.8}சுருக்கும்போது, {7.3}Y {7.6}சமம் {7.9}A {8.2}சைன் ஒமேகா T, {8.5}பிளஸ் {8.8}தீட்டா. {10.5}A {10.8}சமம் {11.1}ரூட் ஸ்மால் A ஒன்று ஸ்கொயர் பிளஸ் ஸ்மால் A இரண்டு ஸ்கொயர் பிளஸ் இரண்டு ஸ்மால் A ஒன்று ஸ்மால் A இரண்டு காஸ் ஃபை. {11.5}இது சமன்பாடு ஒன்று. {12.8}தீட்டா {13.1}சமம் {13.4}டேன் இன்வர்ஸ் இன்டூ, ஸ்மால் A இரண்டு சைன் ஃபை பை ஸ்மால் A ஒன்று பிளஸ் ஸ்மால் A இரண்டு காஸ் ஃபை.",
+  "தொகுபயன் ஒளிச்செறிவு. {0.5}ஒளிச்செறிவு வீச்சின் இருமடிக்கு நேர்த்தகவு: I நேர்த்தகவு A ஸ்கொயர். சமன்பாடு ஒன்றை இருமடியாக்க, {4.8}I சமம் I ஒன்று பிளஸ் I இரண்டு பிளஸ் இரண்டு ரூட் I ஒன்று I இரண்டு, காஸ் ஃபை.",
+  "ஆக்கக் குறுக்கீட்டு விளைவு. {0.5}ஃபை சமம் சுழி, பிளஸ் ஆர் மைனஸ் இரண்டு பை, பிளஸ் ஆர் மைனஸ் நான்கு பை. எனில் ஒளிச்செறிவு பெருமம். {4}I மேக்ஸ் {4.3}நேர்த்தகவு {4.6}ஸ்மால் A ஒன்று, {4.9}பிளஸ் {5.2}ஸ்மால் A இரண்டு, ஹோல் ஸ்கொயர். {6.9}I மேக்ஸ் {7.2}சமம் {7.5}I ஒன்று, {7.8}பிளஸ் {8.1}I இரண்டு {8.4}பிளஸ் {8.7}இரண்டு ரூட் I ஒன்று I இரண்டு.",
+  "அழிவுக் குறுக்கீட்டு விளைவு. {0.5}ஃபை சமம் பிளஸ் ஆர் மைனஸ் பை, பிளஸ் ஆர் மைனஸ் மூன்று பை, பிளஸ் ஆர் மைனஸ் ஐந்து பை. எனில் ஒளிச்செறிவு சிறுமம். {4}I மின் {4.3}நேர்த்தகவு {4.6}ஸ்மால் A ஒன்று, {4.9}மைனஸ் {5.2}ஸ்மால் A இரண்டு, ஹோல் ஸ்கொயர். {6.9}I மின் {7.2}சமம் {7.5}I ஒன்று, {7.8}பிளஸ் {8.1}I இரண்டு {8.4}மைனஸ் {8.7}இரண்டு ரூட் I ஒன்று I இரண்டு.",
+  "சிறப்பு நேர்வு: சம வீச்சுகள். {0.5}ஸ்மால் A ஒன்று சமம் ஸ்மால் A இரண்டு சமம் ஸ்மால் A எனில், {2.6}A {2.9}சமம் {3.2}ரூட் இரண்டு ஸ்மால் A ஸ்கொயர் இன்டூ, ஒன்று பிளஸ் காஸ் ஃபை, {3.5}சமம் {3.8}இரண்டு ஸ்மால் A {4.1}காஸ் ஃபை பை இரண்டு. {5.8}I சமம் நான்கு I நாட் காஸ் ஸ்கொயர் இன்டூ, ஃபை பை இரண்டு. {8}I மேக்ஸ் சமம் நான்கு I நாட்; I மின் சமம் சுழி. எனவே அப்புள்ளியின் ஒளிச்செறிவைக் கட்ட வேறுபாடு ஃபை தீர்மானிக்கிறது."
+ ]
+}

@@ -37,6 +37,14 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - `python3 books-src/five_say.py 02 q1,q3` writes the spoken text from the lesson file, equations in words. Better words for one line: `books-src/five/voice/say.json`. A file with `"hand": true` is never overwritten.
 - What she says: `books-src/five/voice/<id>.json`. `{4.2}` means "this phrase belongs at 4.2 s of the step's drawing"; take the `{..}` out before pasting into ElevenLabs.
 - Save the clips as `en1.mp3 … ta7.mp3` in one folder, then `python3 books-src/five_voice.py u02-q6 FOLDER -v`. It evens the loudness, makes small MP3 files in `public/books/five/voice/` and writes the time table `voice/uNN.json`, so the drawing follows the voice.
+- **Many questions at once (ElevenCreative connector, flow "Sundarabahu 5-mark voice"):**
+  1. `python3 books-src/five_pack.py FOLDER u03-q1,u03-q2 u03-q3,u03-q4` joins the steps of several questions to one text for each language, `[long pause]` between steps (about 5,000 letters is good; below 2,000 letters the connector does not take it from a file).
+  2. Put the texts in a text list node (not more than 64 KB in one call), then a speech node (`eleven_v4`, the voice) connected from the list, ask for the price first (`estimate_only`), then run it with one take. **Run one node at a time, and 3 texts at a time is best:** the plan makes 3 clips at once, and with 20 waiting some gave up (not charged) and had to be run again.
+  3. Save the run status to a file; `python3 books-src/five_links.py FOLDER status.txt` lists the clips. They are fetched and saved as one file in the owner's Chrome; `python3 books-src/five_unpack.py FILE FOLDER` puts each clip beside its text.
+  4. `python3 books-src/five_cut.py FOLDER` cuts the clips into steps. `AGAIN` = steps to make again. `FOLDER/byhand.json` can hold cut places found by listening.
+  5. `python3 books-src/five_hear.py FOLDER` listens to every step and prints the words the voice **left out**. This is needed: the voice jumped over a sentence in about 1 of 14 steps in Tamil, mostly where two places in a text begin with the same words. `five_check.py` shows steps that are too short or too long.
+  6. Make those steps again: `five_pack.py FOLDER again1=ta=u01-q2:5,u01-q4:3`, and listen again. Then `five_voice.py` for each question.
+- Price with the half-price offer of the connector: about 0.48 credits a letter. Lesson files marked `"made": true` hold the exact words that were spoken; do not write them again.
 - `node books-src/five_index.js` marks the question as having a voice (`"v":"…"`, a mark that changes when the clips change); the player then shows 🔊 in the question list and the Voice button, and speaks by itself. On a slow computer the button says "Getting the voice…", the drawing begins, and the step starts again with the voice when the clip arrives.
 - The voice is on in both apps (approved 2026-12-25). `FM.mount(h,{voice:false})` would turn it off.
 

@@ -1,0 +1,21 @@
+{
+ "id": "u03-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Two opposite elements of the loop. {0.5}A current I flows in a circular loop of radius R. P is on the axis at a distance Z from the centre O. {7.5}Take elements of length D L at C and D. By Biot-Savart law, {11.2}D B {11.5}equals {11.8}mew naught by four pie, {12.1}into I D L cross small R cap by small R squared. {13.8}Here the angle between D L and small R is 90 degrees, so, {17}D B {17.3}equals {17.6}mew naught by four pie, {17.9}into I D L by small R squared. {18.3}This is equation one.",
+  "Resolve D B into components. {0.5}The horizontal components D B cos phi of opposite elements cancel each other. {4.2}Only the vertical components D B sin phi add up along the axis. {8}B {8.3}equals {8.6}integral {8.9}D B sine phi {9.2}K cap, {9.5}equals {9.8}mew naught I by four pie, {10.1}integral {10.4}D L by small R squared, {10.7}into sine phi {11}K cap. {11.4}This is equation two.",
+  "Put sin phi and small R. {0.5}From triangle O C P, {2}sine phi {2.3}equals {2.6}R, by R squared plus Z squared, the whole to the power one by two. {3.2}small R squared, {3.5}equals {3.8}R squared {4.1}plus {4.4}Z squared. {6.1}B {6.4}equals {6.7}mew naught I by four pie, {7}into R, by R squared plus Z squared, the whole to the power three by two, {7.3}K cap {7.6}into, integral D L. {9.3}For the whole loop, integral D L equals two pie R. {11.7}B equals mew naught I by two, into R squared, by R squared plus Z squared, the whole to the power three by two, K cap.",
+  "Coil of N turns. {0.5}B {0.8}equals {1.1}mew naught N I by two, {1.4}into R squared, by R squared plus Z squared, the whole to the power three by two, {1.7}K cap. {3.4}At the centre of the coil, Z equals 0, {6.3}B equals mew naught N I by two R, K cap."
+ ],
+ "ta": [
+  "வளையத்தின் எதிரெதிர்க் கூறுகள். {0.5}R ஆரமுள்ள வட்ட வளையத்தில் I மின்னோட்டம் பாய்கிறது. P அச்சில் மையம் O-இலிருந்து Z தொலைவில் உள்ளது. {7.5}C, D-இல் D L நீளக் கூறுகளைக் கருதுக. பயட், சாவர்ட் விதிப்படி, {11.2}D B {11.5}சமம் {11.8}மியூ நாட் பை நான்கு பை, {12.1}இன்டூ I D L கிராஸ் ஸ்மால் R கேப் பை ஸ்மால் R ஸ்கொயர். {13.8}இங்கு D L, ஸ்மால் R-க்கு இடையே கோணம் தொண்ணூறு டிகிரி. எனவே, {17}D B {17.3}சமம் {17.6}மியூ நாட் பை நான்கு பை, {17.9}இன்டூ I D L பை ஸ்மால் R ஸ்கொயர். {18.3}இது சமன்பாடு ஒன்று.",
+  "D B-ஐக் கூறுகளாகப் பிரித்தல். {0.5}எதிரெதிர்க் கூறுகளின் கிடைத்தளக் கூறுகள் D B காஸ் ஃபை ஒன்றையொன்று சமன் செய்யும். {4.2}செங்குத்துக் கூறுகள் D B சைன் ஃபை மட்டுமே அச்சின் வழியே கூடும். {8}B {8.3}சமம் {8.6}இன்டெக்ரல் {8.9}D B சைன் ஃபை {9.2}K கேப், {9.5}சமம் {9.8}மியூ நாட் I பை நான்கு பை, {10.1}இன்டெக்ரல் {10.4}D L பை ஸ்மால் R ஸ்கொயர், {10.7}இன்டூ சைன் ஃபை {11}K கேப். {11.4}இது சமன்பாடு இரண்டு.",
+  "சைன் ஃபை, ஸ்மால் R-ஐப் பிரதியிடல். {0.5}O C P முக்கோணத்திலிருந்து, {2}சைன் ஃபை {2.3}சமம் {2.6}R, பை R ஸ்கொயர் பிளஸ் Z ஸ்கொயர், ஹோல், அடுக்கு ஒன்று பை இரண்டு. {3.2}ஸ்மால் R ஸ்கொயர், {3.5}சமம் {3.8}R ஸ்கொயர் {4.1}பிளஸ் {4.4}Z ஸ்கொயர். {6.1}B {6.4}சமம் {6.7}மியூ நாட் I பை நான்கு பை, {7}இன்டூ R, பை R ஸ்கொயர் பிளஸ் Z ஸ்கொயர், ஹோல், அடுக்கு மூன்று பை இரண்டு, {7.3}K கேப் {7.6}இன்டூ, இன்டெக்ரல் D L. {9.3}முழு வளையத்துக்கு இன்டெக்ரல் D L சமம் இரண்டு பை R. {11.7}B சமம் மியூ நாட் I பை இரண்டு, இன்டூ R ஸ்கொயர், பை R ஸ்கொயர் பிளஸ் Z ஸ்கொயர், ஹோல், அடுக்கு மூன்று பை இரண்டு, K கேப்.",
+  "N சுற்றுகள் கொண்ட சுருள். {0.5}B {0.8}சமம் {1.1}மியூ நாட் N I பை இரண்டு, {1.4}இன்டூ R ஸ்கொயர், பை R ஸ்கொயர் பிளஸ் Z ஸ்கொயர், ஹோல், அடுக்கு மூன்று பை இரண்டு, {1.7}K கேப். {3.4}சுருளின் மையத்தில் Z சமம் சுழி, {6.3}B சமம் மியூ நாட் N I பை இரண்டு R, K கேப்."
+ ],
+ "made": true
+}

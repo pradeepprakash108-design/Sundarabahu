@@ -1,0 +1,25 @@
+{
+ "id": "u04-q13",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The arrangement. {0.5}In a single-phase A C generator, the armature conductors are connected in series to form a single circuit. {5.6}A stationary rectangular loop P Q R S is mounted on the stator. The field magnet rotates inside the stator.",
+  "Initial position, 0 degrees. {0.5}The field is perpendicular to the plane of P Q R S. The induced emf is zero. It is the point O in the graph.",
+  "After 90 degrees. {0.5}The field is parallel to P Q R S. The emfs in P Q and R S are maximum and they add up. The current flows along P Q R S, point A.",
+  "After 180 degrees. {0.5}The field is again perpendicular to P Q R S. The emf is zero, point B.",
+  "After 270 degrees. {0.5}The emf is maximum again, but in the opposite direction. The current flows along S R Q P, point C.",
+  "After 360 degrees. {0.5}The emf is zero again, point D. One rotation of the field magnet gives one cycle of the emf. {6.1}epsilon equals epsilon M sine omega T. {8.3}The frequency of the induced emf depends on the speed at which the field magnet rotates."
+ ],
+ "ta": [
+  "அமைப்பு. {0.5}ஒரு, கட்ட மின்னியற்றியில் சுருளிக் கடத்திகள் தொடரிணைப்பில் ஒரே சுற்றாக உள்ளன. {5.6}P Q R S என்ற நிலையான செவ்வகச் சுற்று நிலையியில் பொருத்தப்பட்டுள்ளது. புலக்காந்தம் நிலையியின் உள்ளே சுழல்கிறது.",
+  "தொடக்க நிலை, சுழி டிகிரி. {0.5}காந்தப்புலம் P Q R S தளத்துக்குச் செங்குத்து. தூண்டப்பட்ட மின்னியக்கு விசை சுழி. வரைபடத்தில் இது O.",
+  "தொண்ணூறு டிகிரி சுழன்ற பின். {0.5}காந்தப்புலம் P Q R S-க்கு இணை. P Q, R S-இல் தூண்டப்படும் மின்னியக்கு விசைகள் பெருமம்; அவை கூடும். மின்னோட்டம் P Q R S வழியே பாயும், புள்ளி A.",
+  "நூற்று எண்பது டிகிரி சுழன்ற பின். {0.5}காந்தப்புலம் மீண்டும் P Q R S-க்குச் செங்குத்து. மின்னியக்கு விசை சுழி, புள்ளி B.",
+  "இருநூற்று எழுபது டிகிரி சுழன்ற பின். {0.5}மின்னியக்கு விசை மீண்டும் பெருமம்; ஆனால் எதிர்த்திசையில். மின்னோட்டம் S R Q P வழியே பாயும், புள்ளி C.",
+  "முந்நூற்று அறுபது டிகிரி சுழன்ற பின். {0.5}மின்னியக்கு விசை மீண்டும் சுழி, புள்ளி D. புலக்காந்தத்தின் ஒரு சுழற்சி மின்னியக்கு விசையின் ஒரு சுற்றைத் தருகிறது. {6.1}எப்சிலான் சமம் எப்சிலான் M சைன் ஒமேகா T. {8.3}தூண்டப்பட்ட மின்னியக்கு விசையின் அதிர்வெண், புலக்காந்தம் சுழலும் வேகத்தைப் பொருத்தது."
+ ],
+ "made": true
+}

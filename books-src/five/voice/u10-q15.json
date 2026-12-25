@@ -1,0 +1,22 @@
+{
+ "id": "u10-q15",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Ground wave propagation. {0.5}If the electromagnetic waves glide over the surface of the Earth to reach the receiver, it is called ground wave propagation or surface wave propagation. {7.8}Both the transmitting and receiving antennas must be close to the Earth’s surface.",
+  "Uses of ground waves. {0.5}It is mainly used in local broadcasting, radio navigation, and for ship-to-ship, ship-to-shore and mobile communication.",
+  "Space wave propagation. {0.5}The process of sending and receiving information signal through space is called space wave communication. Electromagnetic waves above 30 mega hertz are called space waves. {7.5}These waves travel in a straight line from the transmitter to the receiver. So it is used for line of sight, L O S, communication.",
+  "Range of space waves. {0.5}The range or distance of coverage, D, depends on the height, H, of the antenna. {5.1}D equals root of two R H.",
+  "Uses of space waves. {0.5}Television telecast, satellite communication and RADAR are based on space wave propagation."
+ ],
+ "ta": [
+  "தரை அலைப் பரவல். {0.5}பரப்பியிலிருந்து வரும் மின்காந்த அலைகள் புவியின் தரையைத் தழுவிக்கொண்டு ஏற்பியை அடைந்தால் அது தரை அலைப் பரவல் அல்லது மேற்பரப்பு அலைப் பரவல் எனப்படும். {7.8}பரப்பும் மற்றும் ஏற்கும் விண்ணலைக்கம்பிகள் இரண்டும் புவிப்பரப்புக்கு அருகில் இருக்க வேண்டும்.",
+  "தரை அலைகளின் பயன்கள். {0.5}இது முக்கியமாக உள்ளூர் ஒலிபரப்பு, ரேடியோ வழி கடற்பயணம், கப்பல், கப்பல், கப்பல், கரை, செல்பேசித் தகவல்தொடர்பில் பயன்படுகிறது.",
+  "வெளி அலைப் பரவல். {0.5}தகவல் சைகையை வெளியின் வழியே அனுப்பும் மற்றும் பெறும் செயல்முறை வெளி அலைப் பரவல் எனப்படும். முப்பது மெகா ஹெர்ட்ஸுக்கு மேற்பட்ட மின்காந்த அலைகள் வெளி அலைகள் எனப்படும். {7.5}இந்த அலைகள் பரப்பியிலிருந்து ஏற்பிக்கு நேர்க்கோட்டில் செல்கின்றன. எனவே இது நேர்க்கோட்டுப் பார்வைத் தகவல்தொடர்புக்குப், L O S, பயன்படுகிறது.",
+  "வெளி அலைகளின் தொலைவு. {0.5}பரப்புகை நிகழும் தொலைவு, D, விண்ணலைக்கம்பியின் உயரத்தைப், H, பொருத்தது. {5.1}D சமம் ரூட் இரண்டு R H.",
+  "வெளி அலைகளின் பயன்கள். {0.5}தொலைக்காட்சி ஒளிபரப்பு, செயற்கைக்கோள் தகவல்தொடர்பு, ரேடார் ஆகியவை வெளி அலைப் பரவலை அடிப்படையாகக் கொண்டவை."
+ ]
+}

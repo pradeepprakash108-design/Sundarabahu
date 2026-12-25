@@ -1,0 +1,23 @@
+{
+ "id": "u04-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The experiment. {0.5}A closed circuit has only a coil C of insulated wire and a galvanometer G. A bar magnet is kept near the coil. {7.2}When the magnet and the coil are at rest, the galvanometer shows no deflection.",
+  "Magnet moves towards the coil. {0.5}When the north pole is moved towards the coil, there is a momentary deflection. A current flows in the coil. {6.4}The magnetic flux linked with the coil increases. This induces an emf.",
+  "Magnet at rest inside the coil. {0.5}The flux is large, but it does not change. So there is no deflection.",
+  "Magnet moves away from the coil. {0.5}When the magnet is taken out, the flux decreases. An emf is induced in the opposite direction, so the deflection is opposite. {6.9}If the magnet is moved faster, the deflection is larger.",
+  "Conclusion. {0.5}The same results are obtained if the magnet is fixed and the coil is moved. {5.1}So an emf is induced in the closed coil whenever there is relative motion between the coil and the magnet. {11}epsilon equals minus D of N phi B by D T."
+ ],
+ "ta": [
+  "சோதனை. {0.5}மூடிய சுற்றில் காப்பிடப்பட்ட கம்பிச்சுருள் C-உம் கால்வனோமீட்டர் G-உம் மட்டுமே உள்ளன. அருகில் ஒரு சட்டகாந்தம் உள்ளது. {7.2}காந்தமும் சுருளும் ஓய்வில் உள்ளபோது கால்வனோமீட்டரில் விலகல் இல்லை.",
+  "காந்தம் சுருளை நோக்கி நகர்தல். {0.5}வடமுனையைச் சுருளை நோக்கி நகர்த்தும்போது கணநேர விலகல் ஏற்படுகிறது. சுருளில் மின்னோட்டம் பாய்கிறது. {6.4}சுருளுடன் தொடர்புடைய காந்தப்பாயம் அதிகரிக்கிறது. இது மின்னியக்கு விசையைத் தூண்டுகிறது.",
+  "சுருளினுள் காந்தம் ஓய்வில். {0.5}பாயம் அதிகம்; ஆனால் அது மாறவில்லை. எனவே விலகல் இல்லை.",
+  "காந்தம் சுருளை விட்டு விலகுதல். {0.5}காந்தத்தை வெளியே எடுக்கும்போது பாயம் குறைகிறது. எதிர்த்திசையில் மின்னியக்கு விசை தூண்டப்படுவதால் விலகலும் எதிர்த்திசையில் ஏற்படுகிறது. {6.9}காந்தத்தை வேகமாக நகர்த்தினால் விலகல் அதிகமாகும்.",
+  "முடிவு. {0.5}காந்தத்தை நிலையாக வைத்துச் சுருளை நகர்த்தினாலும் இதே முடிவுகள் கிடைக்கும். {5.1}எனவே கம்பிச்சுருளுக்கும் காந்தத்துக்கும் இடையே சார்பு இயக்கம் உள்ளபோதெல்லாம் மூடிய சுருளில் மின்னியக்கு விசை தூண்டப்படுகிறது. {11}எப்சிலான் சமம் மைனஸ் D ஆஃப் N ஃபை B பை D T."
+ ],
+ "made": true
+}

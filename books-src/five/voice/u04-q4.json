@@ -1,0 +1,21 @@
+{
+ "id": "u04-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Magnetic force on the electrons. {0.5}A straight conducting rod A B of length L moves with constant velocity small V to the right in a uniform magnetic field B into the page. {7.8}The free electrons in the rod also move with velocity small V. So a Lorentz force acts on them from B to A. {14.2}F B {14.5}equals {14.8}minus small E into, small V {15.1}cross {15.4}B. {15.8}This is equation one.",
+  "Electric force builds up. {0.5}Electrons collect at the end A. So A becomes negative and B becomes positive. An electric field E is set up along B A. {7.2}The Coulomb force on the electrons is along A B. {10.1}F E {10.4}equals {10.7}minus small E E. {11.1}This is equation two.",
+  "At equilibrium. {0.5}F B {0.8}equals {1.1}F E. {2.8}small E small V B sine 90 degrees, {3.1}equals {3.4}small E E. {5.1}small V B, {5.4}equals {5.7}E.",
+  "Motional emf. {0.5}Potential difference between the two ends of the rod, {3.4}V {3.7}equals {4}E L, {4.3}equals {4.6}small V B L. {6.3}This is due to the Lorentz force on the free electrons. So the emf produced is, {11.2}epsilon equals B L small V. {13.4}As it is produced by the motion of the rod, it is called motional emf."
+ ],
+ "ta": [
+  "எலக்ட்ரான்கள் மீதான காந்த விசை. {0.5}L நீளமுள்ள A B என்ற நேரான கடத்தும் தண்டு, தாளின் உள்நோக்கிய சீரான காந்தப்புலம் B-இல் ஸ்மால் V என்ற மாறாத் திசைவேகத்தில் வலப்புறம் நகர்கிறது. {7.8}தண்டில் உள்ள கட்டுறா எலக்ட்ரான்களும் ஸ்மால் V-உடன் நகர்கின்றன. எனவே அவற்றின் மீது B-இலிருந்து A நோக்கி லாரன்ஸ் விசை செயல்படுகிறது. {14.2}F B {14.5}சமம் {14.8}மைனஸ் ஸ்மால் E இன்டூ, ஸ்மால் V {15.1}கிராஸ் {15.4}B. {15.8}இது சமன்பாடு ஒன்று.",
+  "மின்விசை உருவாதல். {0.5}எலக்ட்ரான்கள் A முனையில் குவிகின்றன. A எதிர்க்குறியும் B நேர்க்குறியும் பெறும். B A திசையில் மின்புலம் E உருவாகிறது. {7.2}எலக்ட்ரான்கள் மீதான கூலூம் விசை A B திசையில் செயல்படும். {10.1}F E {10.4}சமம் {10.7}மைனஸ் ஸ்மால் E E. {11.1}இது சமன்பாடு இரண்டு.",
+  "சமநிலையில். {0.5}F B {0.8}சமம் {1.1}F E. {2.8}ஸ்மால் E ஸ்மால் V B சைன் தொண்ணூறு டிகிரி, {3.1}சமம் {3.4}ஸ்மால் E E. {5.1}ஸ்மால் V B, {5.4}சமம் {5.7}E.",
+  "இயக்க மின்னியக்கு விசை. {0.5}தண்டின் இரு முனைகளுக்கிடையே மின்னழுத்த வேறுபாடு, {3.4}V {3.7}சமம் {4}E L, {4.3}சமம் {4.6}ஸ்மால் V B L. {6.3}இது கட்டுறா எலக்ட்ரான்கள் மீதான லாரன்ஸ் விசையால் ஏற்படுகிறது. எனவே உருவாகும் மின்னியக்கு விசை, {11.2}எப்சிலான் சமம் B L ஸ்மால் V. {13.4}இது தண்டின் இயக்கத்தால் உருவாவதால் இயக்க மின்னியக்கு விசை எனப்படும்."
+ ],
+ "made": true
+}

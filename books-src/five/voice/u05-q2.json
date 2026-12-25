@@ -1,0 +1,20 @@
+{
+ "id": "u05-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "a, Microwaves. {0.5}Produced by: special vacuum tubes such as klystron, magnetron and Gunn diode. {4.2}Frequency range: ten to the power nine hertz to ten to the power eleven hertz. {6.6}Properties: they undergo reflection and can be polarised. {9.3}Uses: radar for aircraft navigation, speed of vehicles, microwave oven, very long distance wireless communication through satellites.",
+  "B, X-rays. {0.5}Produced by: sudden stopping of high speed electrons at a high atomic number target, and electronic transitions among the innermost orbits of atoms. {7.2}Frequency range: ten to the power 17 hertz to ten to the power 19 hertz. {9.6}Properties: they have more penetrating power than ultraviolet radiation. {12.5}Uses: to detect fractures and diseased organs, to observe the healing of bones, to study crystal structure, to find cracks and holes in metal products.",
+  "C, Radio waves. {0.5}Produced by: accelerated motion of charges in conducting wires. {3.4}Frequency range: a few Hz to ten to the power nine hertz. {6.1}Properties: they show reflection and diffraction. {8.2}Uses: radio and television communication, cellular phones, ultra high frequency band.",
+  "D, Visible spectrum. {0.5}Produced by: incandescent bodies and excited atoms in gases. {3.4}Frequency range: 4 into ten to the power 14 hertz to 8 into ten to the power 14 hertz. {6.9}Properties: reflection, refraction, interference, diffraction, polarisation, photoelectric effect. {9.6}Uses: gives the sensation of vision; to study the structure of molecules and the arrangement of electrons in the outer shells of atoms."
+ ],
+ "ta": [
+  "அ, மைக்ரோ அலைகள். {0.5}உருவாக்கம்: கிளிஸ்ட்ரான், மேக்னட்ரான், கன் டையோடு. {4.2}அதிர்வெண் நெடுக்கம்: பத்தின் அடுக்கு ஒன்பது ஹெர்ட்ஸ் முதல் பத்தின் அடுக்கு பதினொன்று ஹெர்ட்ஸ் வரை. {6.6}பண்புகள்: எதிரொளிப்பு மற்றும் தளவிளைவுக்கு உட்படும். {9.3}பயன்கள்: விமானங்களை வழிநடத்தும் ரேடார், வாகனங்களின் வேகத்தைக் கண்டறிதல், மைக்ரோ அலை சமையற்கலன், செயற்கைக்கோள் வழியே நீண்டதூரக் கம்பியில்லாச் செய்தித்தொடர்பு.",
+  "ஆ, X, கதிர்கள். {0.5}உருவாக்கம்: உயர் அணு எண் கொண்ட தனிமத்தால் வேகமாகச் செல்லும் எலக்ட்ரான்கள் திடீரென நிறுத்தப்படும்போதும், அணுவின் உட்புறச் சுற்றுப்பாதைகளில் எலக்ட்ரான் மாற்றத்தாலும். {7.2}அதிர்வெண் நெடுக்கம்: பத்தின் அடுக்கு பதினேழு ஹெர்ட்ஸ் முதல் பத்தின் அடுக்கு பத்தொன்பது ஹெர்ட்ஸ் வரை. {9.6}பண்புகள்: புறஊதாக் கதிர்களை விட ஊடுருவுதிறன் அதிகம். {12.5}பயன்கள்: எலும்பு முறிவு, நோயுற்ற உறுப்புகளைக் கண்டறிதல், எலும்பு வளர்ச்சியைக் காணுதல், படிக அமைப்பை ஆராய்தல், உலோகப் பொருள்களின் வெடிப்பு, துளைகளைக் கண்டறிதல்.",
+  "இ, ரேடியோ அலைகள். {0.5}உருவாக்கம்: கடத்தும் கம்பிகளில் மின்துகள்களின் முடுக்கப்பட்ட இயக்கம். {3.4}அதிர்வெண் நெடுக்கம்: சில Hz முதல் பத்தின் அடுக்கு ஒன்பது ஹெர்ட்ஸ் வரை. {6.1}பண்புகள்: எதிரொளிப்பு மற்றும் விளிம்பு விளைவுக்கு உட்படும். {8.2}பயன்கள்: வானொலி, தொலைக்காட்சிச் செய்தித்தொடர்பு, கைப்பேசிகள், மீஉயர் அதிர்வெண் பட்டை.",
+  "ஈ, கண்ணுறு நிறமாலை. {0.5}உருவாக்கம்: வெந்தழல் நிலையில் உள்ள பொருள்கள், வாயுக்களில் கிளர்ச்சியுற்ற அணுக்கள். {3.4}அதிர்வெண் நெடுக்கம்: நான்கு இன்டூ பத்தின் அடுக்கு பதினான்கு ஹெர்ட்ஸ் முதல் எட்டு இன்டூ பத்தின் அடுக்கு பதினான்கு ஹெர்ட்ஸ் வரை. {6.9}பண்புகள்: எதிரொளிப்பு, ஒளிவிலகல், குறுக்கீட்டு விளைவு, விளிம்பு விளைவு, தளவிளைவு, ஒளிமின் விளைவு. {9.6}பயன்கள்: பார்வை உணர்வை அளிக்கிறது; மூலக்கூறு அமைப்பையும், அணுக்களின் வெளிக்கூட்டு எலக்ட்ரான்களின் அமைப்பையும் ஆராயப் பயன்படுகிறது."
+ ]
+}

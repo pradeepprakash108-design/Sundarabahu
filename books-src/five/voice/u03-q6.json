@@ -1,0 +1,21 @@
+{
+ "id": "u03-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Field due to each pole. {0.5}C is a point on the equatorial line, at a distance R from O. A unit north pole is placed at C. {6.9}Distance from each pole, {8.5}R dash {8.8}equals {9.1}R squared, {9.4}plus {9.7}L squared, the whole to the power one by two. {11.4}B N is along N C, away from N. B S is along C S, towards S. {15.4}B N {15.7}equals {16}B S, {16.3}equals {16.6}mew naught by four pie, {16.9}into Q M by R dash squared. {17.3}This is equation one.",
+  "Resolve the fields. {0.5}B N {0.8}equals {1.1}minus B N cos theta {1.4}I cap, {1.7}plus {2}B N sine theta {2.3}J cap. {4}B S {4.3}equals {4.6}minus B S cos theta {4.9}I cap, {5.2}minus {5.5}B S sine theta {5.8}J cap. {7.5}Adding these, the sin theta terms cancel. {9.9}B {10.2}equals {10.5}minus B N, {10.8}plus {11.1}B S, into cos theta {11.4}I cap, {11.7}equals {12}minus two mew naught by four pie, {12.3}into Q M by R squared plus L squared, {12.6}into cos theta {12.9}I cap. {13.3}This is equation two.",
+  "Put cos theta. {0.5}In the right angled triangle N O C, {2.6}cos theta {2.9}equals {3.2}L by R dash, {3.5}equals {3.8}L, by R squared plus L squared, the whole to the power one by two. {5.5}B {5.8}equals {6.1}minus mew naught by four pie, {6.4}into Q M into, two L, by R squared plus L squared, the whole to the power three by two, {6.7}I cap. {8.4}Since P M equals Q M into, two L, {10}B equator {10.3}equals {10.6}minus mew naught by four pie, {10.9}into P M, by R squared plus L squared, the whole to the power three by two, {11.2}I cap.",
+  "For a short magnet. {0.5}If R is much greater than L, {2.1}B equator equals minus mew naught by four pie, into P M by R cubed. {4.3}The minus sign shows that the field is opposite to P M. The axial field is twice the equatorial field."
+ ],
+ "ta": [
+  "ஒவ்வொரு முனையின் காந்தப்புலம். {0.5}C என்பது நடுவரைக்கோட்டில் O-இலிருந்து R தொலைவில் உள்ள புள்ளி. அங்கு ஓரலகு வடமுனை வைக்கப்படுகிறது. {6.9}ஒவ்வொரு முனையிலிருந்தும் தொலைவு, {8.5}R டேஷ் {8.8}சமம் {9.1}R ஸ்கொயர், {9.4}பிளஸ் {9.7}L ஸ்கொயர், ஹோல், அடுக்கு ஒன்று பை இரண்டு. {11.4}B N-ஆனது N C திசையிலும், B S-ஆனது C S திசையிலும் அமையும். {15.4}B N {15.7}சமம் {16}B S, {16.3}சமம் {16.6}மியூ நாட் பை நான்கு பை, {16.9}இன்டூ Q M பை R டேஷ் ஸ்கொயர். {17.3}இது சமன்பாடு ஒன்று.",
+  "புலங்களைக் கூறுகளாகப் பிரித்தல். {0.5}B N {0.8}சமம் {1.1}மைனஸ் B N காஸ் தீட்டா {1.4}I கேப், {1.7}பிளஸ் {2}B N சைன் தீட்டா {2.3}J கேப். {4}B S {4.3}சமம் {4.6}மைனஸ் B S காஸ் தீட்டா {4.9}I கேப், {5.2}மைனஸ் {5.5}B S சைன் தீட்டா {5.8}J கேப். {7.5}இவற்றைக் கூட்ட, சைன் தீட்டா உறுப்புகள் நீங்கும். {9.9}B {10.2}சமம் {10.5}மைனஸ் B N, {10.8}பிளஸ் {11.1}B S, இன்டூ காஸ் தீட்டா {11.4}I கேப், {11.7}சமம் {12}மைனஸ் இரண்டு மியூ நாட் பை நான்கு பை, {12.3}இன்டூ Q M பை R ஸ்கொயர் பிளஸ் L ஸ்கொயர், {12.6}இன்டூ காஸ் தீட்டா {12.9}I கேப். {13.3}இது சமன்பாடு இரண்டு.",
+  "காஸ் தீட்டாவைப் பிரதியிடல். {0.5}N O C செங்கோண முக்கோணத்தில், {2.6}காஸ் தீட்டா {2.9}சமம் {3.2}L பை R டேஷ், {3.5}சமம் {3.8}L, பை R ஸ்கொயர் பிளஸ் L ஸ்கொயர், ஹோல், அடுக்கு ஒன்று பை இரண்டு. {5.5}B {5.8}சமம் {6.1}மைனஸ் மியூ நாட் பை நான்கு பை, {6.4}இன்டூ Q M இன்டூ, இரண்டு L, பை R ஸ்கொயர் பிளஸ் L ஸ்கொயர், ஹோல், அடுக்கு மூன்று பை இரண்டு, {6.7}I கேப். {8.4}P M சமம் Q M இன்டூ, இரண்டு L என்பதால், {10}B ஈக்வேட்டர் {10.3}சமம் {10.6}மைனஸ் மியூ நாட் பை நான்கு பை, {10.9}இன்டூ P M, பை R ஸ்கொயர் பிளஸ் L ஸ்கொயர், ஹோல், அடுக்கு மூன்று பை இரண்டு, {11.2}I கேப்.",
+  "சிறிய காந்தத்துக்கு. {0.5}R, L-ஐ விட மிக அதிகம் எனில், {2.1}B ஈக்வேட்டர் சமம் மைனஸ் மியூ நாட் பை நான்கு பை, இன்டூ P M பை R கியூப். {4.3}எதிர்க்குறி, புலம் P M-க்கு எதிர்த்திசையில் இருப்பதைக் காட்டுகிறது. அச்சுக்கோட்டின் புலம் நடுவரைக்கோட்டின் புலத்தைப் போல் இரு மடங்கு."
+ ],
+ "made": true
+}

@@ -1,0 +1,22 @@
+{
+ "id": "u06-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Refraction at the two surfaces. {0.5}For surface 1, light goes from N one to N two. {3.4}N two by V dash, {3.7}minus {4}N one by U, {4.3}equals {4.6}N two minus N one, by R one. {5}This is equation one. {6.3}For surface 2, light goes from N two to N one. {9.3}N one by V {9.6}minus {9.9}N two by V dash, {10.2}equals {10.5}N one minus N two, by R two. {10.9}This is equation two. {12.2}Add equation one and equation two and divide by N one. {14.8}one by V {15.1}minus {15.4}one by U, {15.7}equals {16}N two by N one, minus one, into, one by R one, minus one by R two. {16.4}This is equation three.",
+  "Object at infinity. {0.5}If U equals infinity, then V equals F. {3.2}one by F, {3.5}equals {3.8}N two by N one, minus one, into, one by R one, minus one by R two. {4.2}This is equation four.",
+  "Lens equation. {0.5}Comparing equation three and equation four, {2.1}one by V, minus one by U, equals one by F. {4.3}This relates the object distance, the image distance and the focal length. It holds good for any type of lens.",
+  "Magnification. {0.5}O O dash is an object of height H. The ray through P goes straight. The ray parallel to the axis passes through F. They meet at I dash. {8}Lateral magnification is the ratio of the height of the image to the height of the object. {13.1}M {13.4}equals {13.7}I I dash by O O dash. {15.4}From similar triangles P O O dash and P I I dash, {17.5}I I dash by O O dash, {17.8}equals {18.1}P I by P O.",
+  "Apply sign convention. {0.5}minus H dash by H, {0.8}equals {1.1}V by minus U. {2.8}M equals H dash by H, equals V by U. {5}Using the lens equation, {6.6}M {6.9}equals {7.2}F by F plus U, {7.5}equals {7.8}F minus V, by F. {9.5}The magnification is negative for a real image and positive for a virtual image."
+ ],
+ "ta": [
+  "இரு பரப்புகளில் ஒளிவிலகல். {0.5}பரப்பு ஒன்றில் ஒளி N ஒன்றிலிருந்து N இரண்டுக்குச் செல்கிறது. {3.4}N இரண்டு பை V டேஷ், {3.7}மைனஸ் {4}N ஒன்று பை U, {4.3}சமம் {4.6}N இரண்டு மைனஸ் N ஒன்று, பை R ஒன்று. {5}இது சமன்பாடு ஒன்று. {6.3}பரப்பு இரண்டில் ஒளி N இரண்டிலிருந்து N ஒன்றுக்குச் செல்கிறது. {9.3}N ஒன்று பை V {9.6}மைனஸ் {9.9}N இரண்டு பை V டேஷ், {10.2}சமம் {10.5}N ஒன்று மைனஸ் N இரண்டு, பை R இரண்டு. {10.9}இது சமன்பாடு இரண்டு. {12.2}சமன்பாடு ஒன்று, சமன்பாடு இரண்டைக் கூட்டி N ஒன்றால் வகுக்க, {14.8}ஒன்று பை V {15.1}மைனஸ் {15.4}ஒன்று பை U, {15.7}சமம் {16}N இரண்டு பை N ஒன்று, மைனஸ் ஒன்று, இன்டூ, ஒன்று பை R ஒன்று, மைனஸ் ஒன்று பை R இரண்டு. {16.4}இது சமன்பாடு மூன்று.",
+  "பொருள் ஈறிலாத் தொலைவில். {0.5}U சமம் முடிவிலி எனில் V சமம் F. {3.2}ஒன்று பை F, {3.5}சமம் {3.8}N இரண்டு பை N ஒன்று, மைனஸ் ஒன்று, இன்டூ, ஒன்று பை R ஒன்று, மைனஸ் ஒன்று பை R இரண்டு. {4.2}இது சமன்பாடு நான்கு.",
+  "லென்ஸ் சமன்பாடு. {0.5}சமன்பாடு மூன்று, சமன்பாடு நான்கை ஒப்பிட, {2.1}ஒன்று பை V, மைனஸ் ஒன்று பை U, சமம் ஒன்று பை F. {4.3}இது பொருளின் தூரம், பிம்பத்தின் தூரம், குவியத்தூரம் ஆகியவற்றைத் தொடர்புபடுத்துகிறது. இது அனைத்து லென்ஸ்களுக்கும் பொருந்தும்.",
+  "உருப்பெருக்கம். {0.5}O O டேஷ் என்பது H உயரமுள்ள பொருள். P வழியே செல்லும் கதிர் நேராகச் செல்லும். அச்சுக்கு இணையான கதிர் F வழியே செல்லும். இரண்டும் I டேஷில் சந்திக்கின்றன. {8}பிம்பத்தின் உயரத்திற்கும் பொருளின் உயரத்திற்கும் உள்ள விகிதமே பக்கவாட்டு உருப்பெருக்கம். {13.1}M {13.4}சமம் {13.7}I I டேஷ் பை O O டேஷ். {15.4}P O O டேஷ், P I I டேஷ் ஒத்த முக்கோணங்களிலிருந்து, {17.5}I I டேஷ் பை O O டேஷ், {17.8}சமம் {18.1}P I பை P O.",
+  "குறியீட்டு மரபு. {0.5}மைனஸ் H டேஷ் பை H, {0.8}சமம் {1.1}V பை மைனஸ் U. {2.8}M சமம் H டேஷ் பை H, சமம் V பை U. {5}லென்ஸ் சமன்பாட்டைப் பயன்படுத்த, {6.6}M {6.9}சமம் {7.2}F பை F பிளஸ் U, {7.5}சமம் {7.8}F மைனஸ் V, பை F. {9.5}உருப்பெருக்கம் மெய்பிம்பத்துக்கு எதிர்க்குறி; மாயபிம்பத்துக்கு நேர்க்குறி."
+ ]
+}

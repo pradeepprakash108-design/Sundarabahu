@@ -1,0 +1,22 @@
+{
+ "id": "u08-q13",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Idea. {0.5}In 1927 Davisson and Germer confirmed D E Broglie’s hypothesis of matter waves by experiment. {4.8}A crystal acts as a three-dimensional diffraction grating for matter waves.",
+  "Set up. {0.5}The filament F is heated by a low tension, L.T., battery. Electrons are emitted by thermionic emission. {5.6}They are accelerated by a high tension, H.T., battery connected between the filament and the anode aluminium cylinder. {10.9}Two thin aluminium diaphragms collimate the beam. It strikes a single crystal of nickel.",
+  "Measurement. {0.5}The electrons scattered by the nickel atoms are received by the electron detector. It measures the intensity of the scattered beam. {6.7}The detector can be rotated so that the angle theta between the incident beam and the scattered beam can be changed.",
+  "Result. {0.5}For V equals 54 volt, the intensity has a peak at theta equals 50 degrees. It is due to the constructive interference of electrons diffracted from various atomic layers. {8.6}From the known interplanar spacing of nickel, the wavelength was calculated as 1.65 angstrom.",
+  "Compare with D E Broglie relation. {0.5}lambda {0.8}equals {1.1}12.27 by root of V, {1.4}angstrom, {1.7}equals {2}12.27 by root of 54, {2.3}angstrom. {4}lambda equals 1.67 angstrom. {6.2}This agrees very well with the experimental value of 1.65 angstrom. So the experiment directly verifies the wave nature of moving particles."
+ ],
+ "ta": [
+  "கருத்து. {0.5}ஆயிரமத்து தொள்ளாயிரமத்து இருபத்து ஏழில் டேவிசனும் ஜெர்மரும் டி ப்ராயின் பருப்பொருள் அலைகள் பற்றிய எடுகோளைச் சோதனை மூலம் உறுதி செய்தனர். {4.8}பருப்பொருள் அலைகளுக்குப் படிகம் ஒரு முப்பரிமாண விளிம்பு விளைவுக் கீற்றணியாகச் செயல்படுகிறது.",
+  "அமைப்பு. {0.5}குறைந்த மின்னழுத்த, L.T., மின்கலத்தால் மின்னிழை F சூடாக்கப்பட்டு, வெப்ப அயனி உமிழ்வால் எலக்ட்ரான்கள் உமிழப்படுகின்றன. {5.6}மின்னிழைக்கும் அலுமினிய உருளை ஆனோடுக்கும் இடையே இணைக்கப்பட்ட உயர் மின்னழுத்த, H.T., மின்கலத்தால் அவை முடுக்கப்படுகின்றன. {10.9}இரு மெல்லிய அலுமினியத் தகடுகள் கற்றையை இணைக்கற்றையாக்குகின்றன. அது நிக்கல் ஒற்றைப் படிகத்தின் மீது மோதுகிறது.",
+  "அளவீடு. {0.5}நிக்கல் அணுக்களால் சிதறடிக்கப்பட்ட எலக்ட்ரான்களை எலக்ட்ரான் பகுப்பான் பெற்று, சிதறிய கற்றையின் செறிவை அளக்கிறது. {6.7}படுகற்றைக்கும் சிதறிய கற்றைக்கும் இடையே உள்ள கோணம் தீட்டாவை மாற்றுமாறு பகுப்பானைச் சுழற்றலாம்.",
+  "முடிவு. {0.5}V சமம் ஐம்பத்து நான்கு வோல்டுக்கு, தீட்டா சமம் ஐம்பது டிகிரியில் செறிவு பெருமமாகிறது. பல்வேறு அணு அடுக்குகளிலிருந்து விளிம்பு விளைவடைந்த எலக்ட்ரான் அலைகளின் ஆக்கக் குறுக்கீட்டு விளைவே இதற்குக் காரணம். {8.6}நிக்கலின் அணுத்தள இடைவெளியிலிருந்து எலக்ட்ரான் அலையின் அலைநீளம் ஒன்று புள்ளி ஆறு ஐந்து ஆங்ஸ்ட்ராம் எனக் கணக்கிடப்பட்டது.",
+  "டி ப்ராய் தொடர்புடன் ஒப்பிடுதல். {0.5}லாம்டா {0.8}சமம் {1.1}பன்னிரண்டு புள்ளி இரண்டு ஏழு பை ரூட் V, {1.4}ஆங்ஸ்ட்ராம், {1.7}சமம் {2}பன்னிரண்டு புள்ளி இரண்டு ஏழு பை ரூட் ஐம்பத்து நான்கு, {2.3}ஆங்ஸ்ட்ராம். {4}லாம்டா சமம் ஒன்று புள்ளி ஆறு ஏழு ஆங்ஸ்ட்ராம். {6.2}இது சோதனை மதிப்பு ஒன்று புள்ளி ஆறு ஐந்து ஆங்ஸ்ட்ராமுடன் நன்கு பொருந்துகிறது. எனவே இயங்கும் துகள்களின் அலை இயல்பை இச்சோதனை நேரடியாக உறுதி செய்கிறது."
+ ]
+}

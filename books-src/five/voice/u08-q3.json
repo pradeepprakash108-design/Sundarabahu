@@ -1,0 +1,22 @@
+{
+ "id": "u08-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The experiment. {0.5}The frequency and the intensity of the incident light are kept constant. The potential of A is kept positive with respect to C.",
+  "A is positive. {0.5}As the potential of A is increased, the photocurrent also increases. {4}At one stage all the electrons from C are collected by A. The current becomes constant. It is called saturation current.",
+  "A is negative. {0.5}When a negative, retarding, potential is given to A, the current does not become zero at once. Some electrons have enough kinetic energy to reach A. {8}As it is made more negative, more electrons are repelled and the current decreases.",
+  "Stopping potential. {0.5}At a particular negative potential V naught the photocurrent becomes zero. V naught is called stopping potential or cut-off potential. {5.9}K max {6.2}equals {6.5}one by two, into M small V max squared, {6.8}equals {7.1}E V naught. {8.8}small V max, {9.1}equals {9.4}root of two E V naught by M.",
+  "Different intensities. {0.5}When the intensity alone is increased, the saturation current increases but V naught remains the same. {5.1}So for a given frequency, the stopping potential and the maximum kinetic energy do not depend on the intensity of light."
+ ],
+ "ta": [
+  "சோதனை. {0.5}படுகதிரின் அதிர்வெண்ணும் செறிவும் மாறாமல் வைக்கப்படுகின்றன. C-ஐப் பொருத்து A நேர் மின்னழுத்தத்தில் வைக்கப்படுகிறது.",
+  "A நேர் மின்னழுத்தத்தில். {0.5}A-இன் மின்னழுத்தம் அதிகரிக்கும்போது ஒளிமின்னோட்டமும் அதிகரிக்கிறது. {4}ஒரு நிலையில் C-இலிருந்து வரும் அனைத்து எலக்ட்ரான்களும் A-ஆல் சேகரிக்கப்படுகின்றன. மின்னோட்டம் மாறாமல் இருக்கும். இது தெவிட்டு மின்னோட்டம்.",
+  "A எதிர் மின்னழுத்தத்தில். {0.5}A-க்கு எதிர், எதிர்முடுக்கு, மின்னழுத்தம் அளிக்கும்போது மின்னோட்டம் உடனே சுழியாவதில்லை. சில எலக்ட்ரான்கள் A-ஐ அடையப் போதுமான இயக்க ஆற்றலைக் கொண்டுள்ளன. {8}எதிர் மின்னழுத்தத்தை மேலும் அதிகரிக்கும்போது அதிக எலக்ட்ரான்கள் விரட்டப்பட்டு மின்னோட்டம் குறைகிறது.",
+  "நிறுத்து மின்னழுத்தம். {0.5}V நாட் என்ற குறிப்பிட்ட எதிர் மின்னழுத்தத்தில் ஒளிமின்னோட்டம் சுழியாகிறது. V நாட் நிறுத்து மின்னழுத்தம் எனப்படும். {5.9}K மேக்ஸ் {6.2}சமம் {6.5}ஒன்று பை இரண்டு, இன்டூ M ஸ்மால் V மேக்ஸ் ஸ்கொயர், {6.8}சமம் {7.1}E V நாட். {8.8}ஸ்மால் V மேக்ஸ், {9.1}சமம் {9.4}ரூட் இரண்டு E V நாட் பை M.",
+  "வெவ்வேறு ஒளிச்செறிவுகள். {0.5}ஒளிச்செறிவை மட்டும் அதிகரித்தால் தெவிட்டு மின்னோட்டம் அதிகரிக்கும்; ஆனால் V நாட் மாறாது. {5.1}எனவே கொடுக்கப்பட்ட அதிர்வெண்ணுக்கு, நிறுத்து மின்னழுத்தமும் பெரும இயக்க ஆற்றலும் ஒளிச்செறிவைப் பொருத்தவை அல்ல."
+ ]
+}

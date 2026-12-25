@@ -1,0 +1,21 @@
+{
+ "id": "u04-q11",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Coil in a magnetic field. {0.5}A rectangular coil of N turns and area A is kept in a uniform magnetic field B. It rotates anti-clockwise with angular velocity omega. {7.5}At T equals 0, the plane of the coil is perpendicular to the field. The flux linked is maximum: phi M equals B A.",
+  "Flux after a time T. {0.5}In a time T, the coil turns through an angle theta equals omega T. Only the component B cos omega T is perpendicular to the plane of the coil. {8.3}N phi B, {8.6}equals {8.9}N B A cos theta, {9.2}equals {9.5}N B A cos omega T. {9.9}This is equation one.",
+  "Induced emf. {0.5}By Faraday’s law, {2}epsilon {2.3}equals {2.6}minus D by D T, into, N phi B, {2.9}equals {3.2}minus D by D T, into, N B A cos omega T. {4.9}epsilon {5.2}equals {5.5}minus N B A into, minus sine omega T, into omega, {5.8}equals {6.1}N B A omega {6.4}sine omega T. {8.1}When omega T equals 90 degrees, the emf is maximum, {10.8}epsilon M {11.1}equals {11.4}N B A omega. {13.1}epsilon equals epsilon M sine omega T.",
+  "One rotation, one cycle. {0.5}The emf varies as a sine function of omega T. Such an emf is called sinusoidal or alternating emf. {5.9}0 degrees: 0; 90 degrees: plus epsilon M; 180 degrees: 0; 270 degrees: minus epsilon M; 360 degrees: 0. So one rotation gives one cycle of alternating emf."
+ ],
+ "ta": [
+  "காந்தப்புலத்தில் சுருள். {0.5}N சுற்றுகளும் A பரப்பும் கொண்ட செவ்வகச் சுருள் சீரான காந்தப்புலம் B-இல் உள்ளது. அது ஒமேகா கோணத் திசைவேகத்தில் இடஞ்சுழியாகச் சுழல்கிறது. {7.5}T சமம் சுழியில் சுருளின் தளம் புலத்துக்குச் செங்குத்து. தொடர்புடைய பாயம் பெருமம்: ஃபை M சமம் B A.",
+  "T நேரத்துக்குப் பின் பாயம். {0.5}T நேரத்தில் சுருள் தீட்டா சமம் ஒமேகா T கோணம் திரும்பும். B காஸ் ஒமேகா T என்ற கூறு மட்டுமே சுருளின் தளத்துக்குச் செங்குத்தாக இருக்கும். {8.3}N ஃபை B, {8.6}சமம் {8.9}N B A காஸ் தீட்டா, {9.2}சமம் {9.5}N B A காஸ் ஒமேகா T. {9.9}இது சமன்பாடு ஒன்று.",
+  "தூண்டப்பட்ட மின்னியக்கு விசை. {0.5}பாரடே விதிப்படி, {2}எப்சிலான் {2.3}சமம் {2.6}மைனஸ் D பை D T, இன்டூ, N ஃபை B, {2.9}சமம் {3.2}மைனஸ் D பை D T, இன்டூ, N B A காஸ் ஒமேகா T. {4.9}எப்சிலான் {5.2}சமம் {5.5}மைனஸ் N B A இன்டூ, மைனஸ் சைன் ஒமேகா T, இன்டூ ஒமேகா, {5.8}சமம் {6.1}N B A ஒமேகா {6.4}சைன் ஒமேகா T. {8.1}ஒமேகா T சமம் தொண்ணூறு டிகிரி எனில் மின்னியக்கு விசை பெருமம், {10.8}எப்சிலான் M {11.1}சமம் {11.4}N B A ஒமேகா. {13.1}எப்சிலான் சமம் எப்சிலான் M சைன் ஒமேகா T.",
+  "ஒரு சுழற்சி, ஒரு சுற்று. {0.5}மின்னியக்கு விசை ஒமேகா T-இன் சைன் சார்பாக மாறுகிறது. இது சைன் வடிவ அல்லது மாறுதிசை மின்னியக்கு விசை எனப்படும். {5.9}சுழி டிகிரி: சுழி; தொண்ணூறு டிகிரி: பிளஸ் எப்சிலான் M; நூற்று எண்பது டிகிரி: சுழி; இருநூற்று எழுபது டிகிரி: மைனஸ் எப்சிலான் M; முந்நூற்று அறுபது டிகிரி: சுழி. எனவே ஒரு சுழற்சி, மாறுதிசை மின்னியக்கு விசையின் ஒரு சுற்றைத் தருகிறது."
+ ],
+ "made": true
+}

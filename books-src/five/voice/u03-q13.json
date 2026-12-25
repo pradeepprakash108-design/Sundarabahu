@@ -1,0 +1,21 @@
+{
+ "id": "u03-q13",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Field of conductor A. {0.5}Two long parallel conductors A and B are at a distance R in air. Currents I one and I two flow in the same direction. {7.2}Field at B due to the current in A, {10.1}B one {10.4}equals {10.7}mew naught I one by two pie R, into, minus small I cap, {11}equals {11.3}minus mew naught I one by two pie R, small I cap.",
+  "Force on conductor B. {0.5}Lorentz force on a small element D L of B, {3.4}D F {3.7}equals {4}I two D L {4.3}cross {4.6}B one, {4.9}equals {5.2}minus I two D L mew naught I one by two pie R, into, K cap {5.5}cross {5.8}small I cap. {7.5}D F {7.8}equals {8.1}minus mew naught I one I two D L by two pie R, J cap. {9.8}So B is pulled towards A. Force per unit length on B, {13.6}F by L, {13.9}equals {14.2}minus mew naught I one I two by two pie R, J cap. {14.6}This is equation one.",
+  "Force on conductor A. {0.5}Field at A due to the current in B, {3.4}B two {3.7}equals {4}mew naught I two by two pie R, small I cap. {5.7}In the same way, the force per unit length on A is, {9.5}F by L, {9.8}equals {10.1}mew naught I one I two by two pie R, J cap. {10.5}This is equation two. {11.8}So A is pulled towards B.",
+  "Result. {0.5}Two parallel conductors attract each other when the currents are in the same direction. {4.8}They repel each other when the currents are in opposite directions. {8.2}F by L, equals mew naught I one I two by two pie R."
+ ],
+ "ta": [
+  "A கடத்தியின் காந்தப்புலம். {0.5}A, B என்ற நீண்ட இணைக் கடத்திகள் காற்றில் R தொலைவில் உள்ளன. I ஒன்று, I இரண்டு மின்னோட்டங்கள் ஒரே திசையில் பாய்கின்றன. {7.2}A-இன் மின்னோட்டத்தால் B-இல் காந்தப்புலம், {10.1}B ஒன்று {10.4}சமம் {10.7}மியூ நாட் I ஒன்று பை இரண்டு பை R, இன்டூ, மைனஸ் ஸ்மால் I கேப், {11}சமம் {11.3}மைனஸ் மியூ நாட் I ஒன்று பை இரண்டு பை R, ஸ்மால் I கேப்.",
+  "B கடத்தி மீதான விசை. {0.5}B-இன் D L நீளச் சிறு கூறு உணரும் லாரன்ஸ் விசை, {3.4}D F {3.7}சமம் {4}I இரண்டு D L {4.3}கிராஸ் {4.6}B ஒன்று, {4.9}சமம் {5.2}மைனஸ் I இரண்டு D L மியூ நாட் I ஒன்று பை இரண்டு பை R, இன்டூ, K கேப் {5.5}கிராஸ் {5.8}ஸ்மால் I கேப். {7.5}D F {7.8}சமம் {8.1}மைனஸ் மியூ நாட் I ஒன்று I இரண்டு D L பை இரண்டு பை R, J கேப். {9.8}எனவே B-ஆனது A-ஐ நோக்கி ஈர்க்கப்படுகிறது. B-இன் ஓரலகு நீளத்தின் மீதான விசை, {13.6}F பை L, {13.9}சமம் {14.2}மைனஸ் மியூ நாட் I ஒன்று I இரண்டு பை இரண்டு பை R, J கேப். {14.6}இது சமன்பாடு ஒன்று.",
+  "A கடத்தி மீதான விசை. {0.5}B-இன் மின்னோட்டத்தால் A-இல் காந்தப்புலம், {3.4}B இரண்டு {3.7}சமம் {4}மியூ நாட் I இரண்டு பை இரண்டு பை R, ஸ்மால் I கேப். {5.7}இதேபோல், A-இன் ஓரலகு நீளத்தின் மீதான விசை, {9.5}F பை L, {9.8}சமம் {10.1}மியூ நாட் I ஒன்று I இரண்டு பை இரண்டு பை R, J கேப். {10.5}இது சமன்பாடு இரண்டு. {11.8}எனவே A-ஆனது B-ஐ நோக்கி ஈர்க்கப்படுகிறது.",
+  "முடிவு. {0.5}மின்னோட்டங்கள் ஒரே திசையில் பாய்ந்தால் இரு இணைக் கடத்திகளும் ஒன்றையொன்று ஈர்க்கும். {4.8}மின்னோட்டங்கள் எதிரெதிர்த் திசைகளில் பாய்ந்தால் அவை ஒன்றையொன்று விலக்கும். {8.2}F பை L, சமம் மியூ நாட் I ஒன்று I இரண்டு பை இரண்டு பை R."
+ ],
+ "made": true
+}

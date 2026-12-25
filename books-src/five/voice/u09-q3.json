@@ -1,0 +1,22 @@
+{
+ "id": "u09-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Radius of the nth orbit. {0.5}The nucleus of charge plus Z small E is at rest. The electron revolves in a circular orbit of radius R N with velocity V N. {6.7}one by four pie epsilon naught, into Z small E squared by R N squared, {7}equals {7.3}M V N squared by R N. {7.6}So {7.9}R N {8.2}equals {8.5}four pie epsilon naught into, M V N R N, the whole squared by Z M small E squared. {10.2}By Bohr’s assumption, M V N R N equals N H by two pie. So, {12.6}R N {12.9}equals {13.2}epsilon naught H squared by pie M small E squared, into N squared by Z. {13.6}This is equation one.",
+  "Potential energy. {0.5}U N {0.8}equals {1.1}one by four pie epsilon naught, into plus Z small E, into, minus small E, by R N, {1.4}equals {1.7}minus one by four pie epsilon naught, into Z small E squared by R N. {3.4}Put the value of R N from equation one. {5.8}U N {6.1}equals {6.4}minus one by four epsilon naught squared, into Z squared M small E to the power four by H squared N squared.",
+  "Kinetic energy. {0.5}K E N, {0.8}equals {1.1}one by two, into M V N squared, {1.4}equals {1.7}M small E to the power four by eight epsilon naught squared H squared, into Z squared by N squared. {3.4}Comparing the two, {4.9}U N {5.2}equals {5.5}minus two K E N.",
+  "Total energy. {0.5}E N {0.8}equals {1.1}K E N, {1.4}plus {1.7}U N, {2}equals {2.3}K E N {2.6}minus {2.9}two K E N, {3.2}equals {3.5}minus K E N. {5.2}E N {5.5}equals {5.8}minus M small E to the power four by eight epsilon naught squared H squared, into Z squared by N squared.",
+  "Hydrogen atom. {0.5}For hydrogen, Z equals 1. {2.4}E N {2.6}equals {3}minus M small E to the power four by eight epsilon naught squared H squared, into one by N squared, {3.2}joule. {5}Put the values of M, small E, epsilon naught and H and express in eV. {9}E N equals minus 13.6, into one by N squared, electron volt. {11.2}E one equals minus 13.6 electron volt, ground state, E two equals minus 3.4 electron volt, E three equals minus 1.51 electron volt."
+ ],
+ "ta": [
+  "N ஆவது சுற்றுப்பாதையின் ஆரம். {0.5}பிளஸ் Z ஸ்மால் E மின்னூட்டம் கொண்ட அணுக்கரு நிலையாக உள்ளது. எலக்ட்ரான் R N ஆரமுள்ள வட்டப்பாதையில் V N திசைவேகத்தில் சுற்றுகிறது. {6.7}ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ Z ஸ்மால் E ஸ்கொயர் பை R N ஸ்கொயர், {7}சமம் {7.3}M V N ஸ்கொயர் பை R N. {7.6}எனவே {7.9}R N {8.2}சமம் {8.5}நான்கு பை எப்சிலான் நாட் இன்டூ, M V N R N, ஹோல் ஸ்கொயர் பை Z M ஸ்மால் E ஸ்கொயர். {10.2}போரின் எடுகோளின்படி M V N R N சமம் N H பை இரண்டு பை. எனவே, {12.6}R N {12.9}சமம் {13.2}எப்சிலான் நாட் H ஸ்கொயர் பை பை M ஸ்மால் E ஸ்கொயர், இன்டூ N ஸ்கொயர் பை Z. {13.6}இது சமன்பாடு ஒன்று.",
+  "நிலை ஆற்றல். {0.5}U N {0.8}சமம் {1.1}ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ பிளஸ் Z ஸ்மால் E, இன்டூ, மைனஸ் ஸ்மால் E, பை R N, {1.4}சமம் {1.7}மைனஸ் ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ Z ஸ்மால் E ஸ்கொயர் பை R N. {3.4}சமன்பாடு ஒன்றிலிருந்து R N மதிப்பைப் பிரதியிட, {5.8}U N {6.1}சமம் {6.4}மைனஸ் ஒன்று பை நான்கு எப்சிலான் நாட் ஸ்கொயர், இன்டூ Z ஸ்கொயர் M ஸ்மால் E-இன் அடுக்கு நான்கு பை H ஸ்கொயர் N ஸ்கொயர்.",
+  "இயக்க ஆற்றல். {0.5}K E N, {0.8}சமம் {1.1}ஒன்று பை இரண்டு, இன்டூ M V N ஸ்கொயர், {1.4}சமம் {1.7}M ஸ்மால் E-இன் அடுக்கு நான்கு பை எட்டு எப்சிலான் நாட் ஸ்கொயர் H ஸ்கொயர், இன்டூ Z ஸ்கொயர் பை N ஸ்கொயர். {3.4}இரண்டையும் ஒப்பிட, {4.9}U N {5.2}சமம் {5.5}மைனஸ் இரண்டு K E N.",
+  "மொத்த ஆற்றல். {0.5}E N {0.8}சமம் {1.1}K E N, {1.4}பிளஸ் {1.7}U N, {2}சமம் {2.3}K E N {2.6}மைனஸ் {2.9}இரண்டு K E N, {3.2}சமம் {3.5}மைனஸ் K E N. {5.2}E N {5.5}சமம் {5.8}மைனஸ் M ஸ்மால் E-இன் அடுக்கு நான்கு பை எட்டு எப்சிலான் நாட் ஸ்கொயர் H ஸ்கொயர், இன்டூ Z ஸ்கொயர் பை N ஸ்கொயர்.",
+  "ஹைட்ரஜன் அணு. {0.5}ஹைட்ரஜனுக்கு Z சமம் ஒன்று. {2.4}E N {2.6}சமம் {3}மைனஸ் M ஸ்மால் E-இன் அடுக்கு நான்கு பை எட்டு எப்சிலான் நாட் ஸ்கொயர் H ஸ்கொயர், இன்டூ ஒன்று பை N ஸ்கொயர், {3.2}ஜூல். {5}M, ஸ்மால் E, எப்சிலான் நாட், H மதிப்புகளைப் பிரதியிட்டு eV அலகில் எழுத, {9}E N சமம் மைனஸ் பதின்மூன்று புள்ளி ஆறு ஒன்று பை N ஸ்கொயர், எலக்ட்ரான் வோல்ட். {11.2}E ஒன்று சமம் மைனஸ் பதின்மூன்று புள்ளி ஆறு எலக்ட்ரான் வோல்ட், அடிநிலை, E இரண்டு சமம் மைனஸ் மூன்று புள்ளி நான்கு எலக்ட்ரான் வோல்ட், E மூன்று சமம் மைனஸ் ஒன்று புள்ளி ஐந்து ஒன்று எலக்ட்ரான் வோல்ட்."
+ ]
+}

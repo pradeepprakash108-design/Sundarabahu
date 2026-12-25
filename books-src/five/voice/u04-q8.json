@@ -1,0 +1,21 @@
+{
+ "id": "u04-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Why work is needed. {0.5}When a current is established in the circuit, the inductance opposes the growth of the current. {5.3}So work is done against this opposition. This work is stored as magnetic potential energy. {9.9}Induced emf at any instant T, {12}epsilon {12.3}equals {12.6}minus L D I by D T. {13}This is equation one.",
+  "Small work D W. {0.5}Work done in moving a charge D Q in a time D T against the opposition, {4.8}D W {5.1}equals {5.4}minus epsilon D Q, {5.7}equals {6}minus epsilon I {6.3}D T, {6.6}D Q equals I D T. {8.3}Put the value of epsilon, {10.1}D W {10.4}equals {10.7}minus of minus L D I by D T, into I {11}D T, {11.3}equals {11.6}L I {11.9}D I.",
+  "Total work. {0.5}W {0.8}equals {1.1}integral from zero to I, of {1.4}L I {1.7}D I, {2}equals {2.3}L into, I squared by two, between the limits zero and I. {4}U B equals one by two, into L I squared.",
+  "Energy density. {0.5}It is the energy stored per unit volume inside the solenoid. Volume equals A small L and L equals mew naught N squared A small L. {5.9}small U B, {6.2}equals {6.5}U B by A small L, {6.8}equals {7.1}L I squared by two A small L, {7.4}equals {7.7}mew naught N squared I squared by two. {9.4}Since B equals mew naught N I, {10.9}small U B equals B squared by two mew naught."
+ ],
+ "ta": [
+  "வேலை ஏன் தேவை. {0.5}சுற்றில் மின்னோட்டத்தைச் செலுத்தும்போது, மின்தூண்டல் அதன் அதிகரிப்பை எதிர்க்கிறது. {5.3}இந்த எதிர்ப்புக்கு எதிராக வேலை செய்யப்படுகிறது. இவ்வேலை காந்த நிலையாற்றலாகச் சேமிக்கப்படுகிறது. {9.9}எந்த ஒரு கணத்திலும் தூண்டப்பட்ட மின்னியக்கு விசை, {12}எப்சிலான் {12.3}சமம் {12.6}மைனஸ் L D I பை D T. {13}இது சமன்பாடு ஒன்று.",
+  "சிறு வேலை D W. {0.5}எதிர்ப்புக்கு எதிராக D T நேரத்தில் D Q மின்னூட்டத்தை நகர்த்தச் செய்யப்படும் வேலை, {4.8}D W {5.1}சமம் {5.4}மைனஸ் எப்சிலான் D Q, {5.7}சமம் {6}மைனஸ் எப்சிலான் I {6.3}D T, {6.6}D Q சமம் I D T. {8.3}எப்சிலானின் மதிப்பைப் பிரதியிட, {10.1}D W {10.4}சமம் {10.7}மைனஸ் இன்டூ மைனஸ் L D I பை D T, இன்டூ I {11}D T, {11.3}சமம் {11.6}L I {11.9}D I.",
+  "மொத்த வேலை. {0.5}W {0.8}சமம் {1.1}இன்டெக்ரல் சுழி முதல் I வரை, {1.4}L I {1.7}D I, {2}சமம் {2.3}L இன்டூ, I ஸ்கொயர் பை இரண்டு, எல்லைகள் சுழி முதல் I வரை. {4}U B சமம் ஒன்று பை இரண்டு, இன்டூ L I ஸ்கொயர்.",
+  "ஆற்றல் அடர்த்தி. {0.5}இது வரிச்சுருளின் உள்ளே ஓரலகு பருமனில் சேமிக்கப்பட்ட ஆற்றல். பருமன் சமம் A ஸ்மால் L; L சமம் மியூ நாட் N ஸ்கொயர் A ஸ்மால் L. {5.9}ஸ்மால் U B, {6.2}சமம் {6.5}U B பை A ஸ்மால் L, {6.8}சமம் {7.1}L I ஸ்கொயர் பை இரண்டு A ஸ்மால் L, {7.4}சமம் {7.7}மியூ நாட் N ஸ்கொயர் I ஸ்கொயர் பை இரண்டு. {9.4}B சமம் மியூ நாட் N I என்பதால், {10.9}ஸ்மால் U B சமம் B ஸ்கொயர் பை இரண்டு மியூ நாட்."
+ ],
+ "made": true
+}

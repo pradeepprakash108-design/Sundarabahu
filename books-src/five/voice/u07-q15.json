@@ -1,0 +1,22 @@
+{
+ "id": "u07-q15",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Use. {0.5}An astronomical telescope is used to get the magnification of distant objects like stars, planets and the moon. The image formed is inverted.",
+  "Construction. {0.5}The objective has a long focal length and a much larger aperture than the eyepiece.",
+  "Working. {0.5}Light from a distant object enters the objective. A real image A dash B dash is formed in the tube at its focal point. {6.7}The eyepiece magnifies this image and gives a final inverted image.",
+  "Magnification. {0.5}It is the ratio of the angle beta subtended by the image to the angle alpha subtended by the object with the principal axis. {7.5}M {7.8}equals {8.1}beta by alpha. {9.8}From the figure, {11.3}alpha {11.6}equals {11.9}H by F O. {12.5}beta {12.8}equals {13.1}H by F E. {14.8}M {15.1}equals {15.4}H by F E by H by F O. {17.1}M equals F O by F E.",
+  "Length of the telescope. {0.5}Approximate length of the telescope, {2.4}L equals F O plus F E."
+ ],
+ "ta": [
+  "பயன். {0.5}விண்மீன்கள், கோள்கள், நிலவு போன்ற தொலைவிலுள்ள வான்பொருள்களை உருப்பெருக்கம் செய்து காண வானியல் தொலைநோக்கி பயன்படுகிறது. இதில் தோன்றும் பிம்பம் தலைகீழானது.",
+  "அமைப்பு. {0.5}பொருளருகு லென்ஸ் நீண்ட குவியத்தூரமும், கண்ணருகு லென்ஸை விடப் பெரிய துளையும் கொண்டது.",
+  "செயல்பாடு. {0.5}தொலைவிலுள்ள பொருளின் ஒளி, பொருளருகு லென்ஸ் வழியே நுழைந்து அதன் குவியத்தில் A டேஷ் B டேஷ் என்ற மெய்பிம்பத்தை ஏற்படுத்துகிறது. {6.7}கண்ணருகு லென்ஸ் இப்பிம்பத்தை உருப்பெருக்கித் தலைகீழான இறுதிப் பிம்பத்தைத் தருகிறது.",
+  "உருப்பெருக்கம். {0.5}பிம்பம் ஏற்படுத்தும் கோணம் பீட்டாவுக்கும், பொருள் முதன்மை அச்சுடன் ஏற்படுத்தும் கோணம் ஆல்ஃபாவுக்கும் உள்ள விகிதமே உருப்பெருக்கம். {7.5}M {7.8}சமம் {8.1}பீட்டா பை ஆல்ஃபா. {9.8}படத்திலிருந்து, {11.3}ஆல்ஃபா {11.6}சமம் {11.9}H பை F O. {12.5}பீட்டா {12.8}சமம் {13.1}H பை F E. {14.8}M {15.1}சமம் {15.4}H பை F E பை H பை F O. {17.1}M சமம் F O பை F E.",
+  "தொலைநோக்கியின் நீளம். {0.5}தொலைநோக்கியின் தோராய நீளம், {2.4}L சமம் F O பிளஸ் F E."
+ ]
+}

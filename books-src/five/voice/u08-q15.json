@@ -1,0 +1,20 @@
+{
+ "id": "u08-q15",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Switches and sensors. {0.5}Photo cells have many applications, especially as switches and sensors. {3.7}Automatic lights that turn on when it gets dark use photo cells. {7.4}Street lights that switch on and off according to night or day use photo cells.",
+  "Sound in motion pictures. {0.5}Photo cells are used for the reproduction of sound in motion pictures.",
+  "Timers in races. {0.5}They are used as timers to measure the speeds of athletes during a race.",
+  "Exposure meters in photography. {0.5}In photography they are used to measure the intensity of the given light and to calculate the exact time of exposure."
+ ],
+ "ta": [
+  "இயக்கிகளும் உணர்விகளும். {0.5}ஒளி மின்கலங்கள் குறிப்பாக மின் இயக்கிகளாகவும் மின் உணர்விகளாகவும் பயன்படுகின்றன. {3.7}இருள் நேரத்தில் தானாக ஒளிரும் விளக்குகளில் ஒளி மின்கலங்கள் பயன்படுகின்றன. {7.4}இரவு, பகலுக்கேற்ப ஒளிரும் அல்லது அணையும் தெருவிளக்குகளில் பயன்படுகின்றன.",
+  "திரைப்படங்களில் ஒலி. {0.5}திரைப்படங்களில் ஒலியைத் திரும்பப் பெறுவதற்கு ஒளி மின்கலங்கள் பயன்படுகின்றன.",
+  "பந்தயங்களில் கடிகாரம். {0.5}ஓட்டப்பந்தயங்களில் தடகள வீரர்களின் வேகத்தை அளவிடும் கடிகாரங்களில் பயன்படுகின்றன.",
+  "புகைப்படத் துறையில் ஒளி அளவி. {0.5}புகைப்படத் துறையில் ஒளிச்செறிவை அளவிடவும், ஒளி படுவதற்குத் தேவையான நேரத்தைக் கணக்கிடவும் பயன்படுகின்றன."
+ ]
+}

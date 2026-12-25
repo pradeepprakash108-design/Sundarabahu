@@ -1,0 +1,20 @@
+{
+ "id": "u08-q16",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is it? {0.5}When the target is hit by fast electrons, the X-ray spectrum shows some narrow peaks at some well-defined wavelengths. {6.1}The line spectrum showing these peaks is called characteristic X-ray spectrum. It is due to electronic transitions within the atoms.",
+  "A vacancy in the K-shell. {0.5}An energetic electron penetrates into the target atom and removes an electron from the K-shell.",
+  "X-ray photon. {0.5}An electron from an outer orbit jumps to fill up the vacancy in the K-shell. {5.1}During this downward transition, the energy difference between the levels is given out as an X-ray photon of definite wavelength. {11}These wavelengths are characteristic of the target and form the line spectrum.",
+  "K-series and L-series. {0.5}K-series: electronic transitions from L, M, N. levels to the K-level. {4.2}L-series: an L-electron is knocked out and the vacancy is filled from M, N, O. levels. It has longer wavelengths. {10.4}The two peaks in the X-ray spectrum of molybdenum are its K alpha and K beta lines."
+ ],
+ "ta": [
+  "இது என்ன? {0.5}வேகமான எலக்ட்ரான்கள் இலக்கைத் தாக்கும்போது, நன்கு வரையறுக்கப்பட்ட சில அலைநீளங்களில் குறுகிய முகடுகள் X, கதிர் நிறமாலையில் தோன்றுகின்றன. {6.1}இந்த முகடுகளைக் காட்டும் வரி நிறமாலை சிறப்பு X, கதிர் நிறமாலை எனப்படும். இது அணுவினுள் ஏற்படும் எலக்ட்ரான் நிலைமாற்றத்தால் தோன்றுகிறது.",
+  "K, கூட்டில் காலியிடம். {0.5}அதிக ஆற்றல் கொண்ட எலக்ட்ரான் இலக்கு அணுவின் உள்ளே ஊடுருவி K, கூட்டிலிருந்து ஓர் எலக்ட்ரானை வெளியேற்றுகிறது.",
+  "X, கதிர் ஃபோட்டான். {0.5}வெளிச் சுற்றுப்பாதையிலிருந்து ஓர் எலக்ட்ரான் தாவி K, கூட்டின் காலியிடத்தை நிரப்புகிறது. {5.1}இந்தக் கீழ்நோக்கிய நிலைமாற்றத்தில், ஆற்றல் மட்டங்களின் வேறுபாடு குறிப்பிட்ட அலைநீளமுள்ள X, கதிர் ஃபோட்டானாக வெளிவருகிறது. {11}இந்த அலைநீளங்கள் இலக்குப் பொருளின் சிறப்புப் பண்பாக அமைந்து வரி நிறமாலையை உருவாக்குகின்றன.",
+  "K, வரிசை, L, வரிசை. {0.5}K, வரிசை: L, M, N. மட்டங்களிலிருந்து K மட்டத்திற்கு எலக்ட்ரான் நிலைமாற்றம். {4.2}L, வரிசை: ஓர் L, எலக்ட்ரான் வெளியேற்றப்பட்டு, அக்காலியிடம் M, N, O. மட்டங்களிலிருந்து நிரப்பப்படுகிறது. இதன் அலைநீளம் அதிகம். {10.4}மாலிப்டினத்தின் X, கதிர் நிறமாலையில் காணப்படும் இரு முகடுகள் K ஆல்ஃபா, K பீட்டா வரிகள்."
+ ]
+}

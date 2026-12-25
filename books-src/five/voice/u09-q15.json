@@ -1,0 +1,24 @@
+{
+ "id": "u09-q15",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What it is. {0.5}A nuclear reactor is a system in which nuclear fission takes place in a self-sustained controlled manner. The energy is used for research or for producing electric power.",
+  "Fuel. {0.5}The fuel is a fissionable material, usually uranium or plutonium. Natural uranium has only 0.7 percent of 92 U 235, so it is enriched to have 2 to 4 percent of it. {8.6}A neutron source, beryllium mixed with plutonium or polonium, starts the chain reaction.",
+  "Moderator. {0.5}It converts fast neutrons into slow neutrons, because slow neutrons cause fission easily. Heavy water, D two O, and graphite are used.",
+  "Control rods. {0.5}They adjust the reaction rate by absorbing the extra neutrons. Cadmium or boron is used. {5.1}If the average number of neutrons per fission is equal to one, the reactor is in the critical state. If it is more than one, it becomes super-critical and may explode.",
+  "Shielding. {0.5}A concrete wall of thickness 2 to 2.5 metre around the reactor protects us from harmful radiations.",
+  "Cooling system and power. {0.5}The coolant removes the heat produced in the reactor core. Water, heavy water or liquid sodium is used. {5.9}It passes through the fuel block and carries the heat to the steam generator through a heat exchanger. The steam runs the turbines, which produce electricity."
+ ],
+ "ta": [
+  "இது என்ன? {0.5}அணுக்கரு உலை என்பது தற்சார்புடைய, கட்டுக்குள் இருக்கும் வகையில் அணுக்கரு பிளவு நடைபெறும் அமைப்பு. இதன் ஆற்றல் ஆராய்ச்சிக்கோ மின்திறன் உருவாக்கத்திற்கோ பயன்படுகிறது.",
+  "எரிபொருள். {0.5}எரிபொருள் என்பது பிளவுக்கு உட்படும் பொருள்; பொதுவாக யுரேனியம் அல்லது புளூட்டோனியம். இயற்கை யுரேனியத்தில் தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து ஐந்து சுழி புள்ளி ஏழு சதவீதம் மட்டுமே உள்ளது. எனவே அது இரண்டு, நான்கு சதவீதம் ஆகச் செறிவூட்டப்படுகிறது. {8.6}தொடர் வினையைத் துவக்க ஒரு நியூட்ரான் மூலம், புளூட்டோனியம் அல்லது பொலோனியத்துடன் கலந்த பெரிலியம், தேவை.",
+  "தணிப்பான். {0.5}இது வேக நியூட்ரான்களைக் குறைவேக நியூட்ரான்களாக மாற்றுகிறது; குறைவேக நியூட்ரான்களே எளிதில் பிளவை ஏற்படுத்தும். கனநீர், D இரண்டு O, கிராபைட் பயன்படுத்தப்படுகின்றன.",
+  "கட்டுப்படுத்தும் தண்டுகள். {0.5}அதிகப்படி நியூட்ரான்களை உட்கவர்ந்து வினை வீதத்தைக் கட்டுப்படுத்துகின்றன. காட்மியம் அல்லது போரான் பயன்படுகிறது. {5.1}ஒரு பிளவுக்கான சராசரி நியூட்ரான்களின் எண்ணிக்கை ஒன்று எனில் உலை செயல்பாட்டு நிலையில், critical state, உள்ளது. ஒன்றை விட அதிகமானால் மீச்செயல்பாட்டு நிலையை அடைந்து வெடிக்கக்கூடும்.",
+  "தடுப்பு அமைப்பு. {0.5}உலையைச் சுற்றி இரண்டு முதல் இரண்டு புள்ளி ஐந்து மீட்டர் தடிமனுள்ள கற்காரைச் சுவர், தீங்கு தரும் கதிர்வீச்சுகளிலிருந்து பாதுகாக்கிறது.",
+  "குளிர்விக்கும் அமைப்பும் மின்திறனும். {0.5}குளிர்விப்பான், உலையின் உள்ளகத்தில் உருவாகும் வெப்பத்தை நீக்குகிறது. நீர், கனநீர், திரவ சோடியம் பயன்படுகின்றன. {5.9}இது எரிபொருள் வழியே சென்று, வெப்பப் பரிமாற்றி மூலம் வெப்பத்தை நீராவி உருவாக்கும் பகுதிக்குக் கடத்துகிறது. நீராவி சுழலிகளை இயக்க, மின்னாற்றல் உற்பத்தியாகிறது."
+ ]
+}

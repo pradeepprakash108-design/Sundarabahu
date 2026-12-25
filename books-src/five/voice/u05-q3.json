@@ -1,0 +1,24 @@
+{
+ "id": "u05-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Aim. {0.5}Maxwell predicted electromagnetic waves. Heinrich Rudolf Hertz confirmed this by experiment in 1888.",
+  "Set up. {0.5}There are two electrodes made of small spherical metals. They are connected to larger spheres. {5.1}Their ends are connected to an induction coil with a very large number of turns. It gives a very high emf. {11.2}The receiver is a ring electrode with a small gap. It is kept far away.",
+  "Spark at the transmitter. {0.5}Due to the very high potential, the air between the electrodes gets ionised and a spark is produced.",
+  "Spark at the receiver. {0.5}A spark is seen in the gap of the ring also. So energy is transmitted from the transmitter to the receiver in the form of waves. These are electromagnetic waves.",
+  "Receiver turned through 90 degrees. {0.5}If the receiver is rotated by 90 degrees, no spark is seen. This confirms that electromagnetic waves are transverse waves.",
+  "Result. {0.5}Hertz detected radio waves. He found that their speed is equal to the speed of light. {5.3}C equals three into ten to the power eight metre per second."
+ ],
+ "ta": [
+  "நோக்கம். {0.5}மேக்ஸ்வெல் மின்காந்த அலைகளைக் கணித்தார். ஹென்ரிக் ருடால்ப் ஹெர்ட்ஸ் ஆயிரமத்து எண்ணூற்று எண்பத்து எட்டில் அதை ஆய்வின் மூலம் நிரூபித்தார்.",
+  "ஆய்வு அமைப்பு. {0.5}சிறிய உலோகக் கோளங்களாலான இரண்டு மின்வாய்கள் உள்ளன. இவை பெரிய கோளங்களுடன் இணைக்கப்பட்டுள்ளன. {5.1}இவற்றின் மறுமுனைகள் மிக அதிகச் சுற்றுகளுடைய தூண்டு சுருளுடன் இணைக்கப்பட்டுள்ளன. இது மிக அதிக மின்னியக்கு விசையை உருவாக்கும். {11.2}ஏற்பி என்பது சிறிய இடைவெளியுடைய வளைய மின்வாய். இது தொலைவில் வைக்கப்பட்டுள்ளது.",
+  "பரப்பியில் தீப்பொறி. {0.5}மிக உயர்ந்த மின்னழுத்தத்தால் மின்வாய்களுக்கு இடையே உள்ள காற்று அயனியாகித் தீப்பொறி ஏற்படுகிறது.",
+  "ஏற்பியில் தீப்பொறி. {0.5}வளையத்தின் இடைவெளியிலும் தீப்பொறி தோன்றுகிறது. எனவே ஆற்றல், பரப்பியிலிருந்து ஏற்பிக்கு அலை வடிவில் கடத்தப்படுகிறது. இவையே மின்காந்த அலைகள்.",
+  "ஏற்பியை தொண்ணூறு டிகிரி சுழற்றுதல். {0.5}ஏற்பியை தொண்ணூறு டிகிரி சுழற்றினால் தீப்பொறி தோன்றாது. மின்காந்த அலைகள் குறுக்கலைகள் என்பதை இது உறுதிப்படுத்துகிறது.",
+  "முடிவு. {0.5}ஹெர்ட்ஸ் ரேடியோ அலைகளைக் கண்டறிந்தார். அவற்றின் வேகம் ஒளியின் வேகத்துக்குச் சமம் எனக் கண்டார். {5.3}C சமம் மூன்று இன்டூ பத்தின் அடுக்கு எட்டு மீட்டர் பெர் செகண்ட்."
+ ]
+}

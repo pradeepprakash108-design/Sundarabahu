@@ -1,0 +1,21 @@
+{
+ "id": "u04-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Lenz’s law. {0.5}When a magnet is moved towards or away from a coil, the induced current opposes this motion.",
+  "Work is done against the opposing force. {0.5}So there is always a force that opposes the motion. To move the magnet, work has to be done against this force.",
+  "Work becomes electrical energy. {0.5}This mechanical energy is converted into electrical energy, and then into Joule heat in the coil. Energy is converted from one form to another.",
+  "If Lenz’s law were wrong. {0.5}Suppose the induced current helps the motion. Then a small push would make the magnet move faster and faster without any energy being given. {7.5}Kinetic energy and electrical energy would come from nothing. This violates the law of conservation of energy. {12.6}So Lenz’s law is in accordance with the law of conservation of energy."
+ ],
+ "ta": [
+  "லென்ஸ் விதி. {0.5}காந்தம் சுருளை நோக்கியோ விலகியோ நகரும்போது, தூண்டப்பட்ட மின்னோட்டம் அந்த இயக்கத்தை எதிர்க்கும்.",
+  "எதிர்ப்பு விசைக்கு எதிராக வேலை. {0.5}எனவே இயக்கத்தை எதிர்க்கும் விசை எப்போதும் உள்ளது. காந்தத்தை நகர்த்த இவ்விசைக்கு எதிராக வேலை செய்ய வேண்டும்.",
+  "வேலை மின் ஆற்றலாகிறது. {0.5}இந்த இயந்திர ஆற்றல் மின் ஆற்றலாகவும், பின்னர் சுருளில் ஜூல் வெப்பமாகவும் மாறுகிறது. ஆற்றல் ஒரு வடிவிலிருந்து மற்றொரு வடிவுக்கு மாறுகிறது.",
+  "லென்ஸ் விதி தவறு எனில். {0.5}தூண்டப்பட்ட மின்னோட்டம் இயக்கத்துக்கு உதவுவதாகக் கொள்வோம். அப்போது ஒரு சிறு உந்துதலே போதும்; ஆற்றல் எதுவும் அளிக்காமலே காந்தம் மேலும் மேலும் வேகமாக நகரும். {7.5}இயக்க ஆற்றலும் மின் ஆற்றலும் எதுவுமின்றி உருவாகும். இது ஆற்றல் மாறா விதிக்கு முரணானது. {12.6}எனவே லென்ஸ் விதி ஆற்றல் மாறா விதிக்கு உட்பட்டது."
+ ],
+ "made": true
+}

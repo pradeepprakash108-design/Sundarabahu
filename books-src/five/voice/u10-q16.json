@@ -1,0 +1,18 @@
+{
+ "id": "u10-q16",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Frequency modulation, F M. {0.5}The frequency of the carrier signal is modified in proportion to the instantaneous amplitude of the baseband signal. The amplitude and phase of the carrier signal remain constant.",
+  "Advantages. {0.5}There is a large decrease in noise. So the signal-noise ratio increases. {4.5}The operating range is quite large. {6.9}The transmission efficiency is very high, as all the transmitted power is useful. {11.2}F M bandwidth covers the entire frequency range which humans can hear. So F M radio has better quality compared to A M radio.",
+  "Limitations. {0.5}F M requires a much wider channel. {2.9}F M transmitters and receivers are more complex and costly. {6.1}In F M reception, less area is covered compared to A M."
+ ],
+ "ta": [
+  "அதிர்வெண் பண்பேற்றம், F M. {0.5}அடிக்கற்றை சைகையின் கணநேர வீச்சுக்கு ஏற்ப ஊர்தி சைகையின் அதிர்வெண் மாற்றப்படுகிறது. ஊர்தி சைகையின் வீச்சும் கட்டமும் மாறாமல் இருக்கும்.",
+  "நன்மைகள். {0.5}இரைச்சல் மிகவும் குறைவு. எனவே சைகை, இரைச்சல் விகிதம் அதிகரிக்கிறது. {4.5}செயல்படும் நெடுக்கம் மிக அதிகம். {6.9}பரப்பப்பட்ட திறன் முழுதும் பயன்படுவதால் பரப்புகை பயனுறுதிறன் மிகவும் அதிகம். {11.2}F M பட்டை அகலம் மனிதனால் கேட்கக்கூடிய அதிர்வெண் நெடுக்கம் முழுவதையும் உள்ளடக்கியது. எனவே A M-ஐ விட F M வானொலி சிறந்த தரம் கொண்டது.",
+  "வரம்புகள். {0.5}F M-க்கு மிகவும் அகலமான அலைவரிசை தேவை. {2.9}F M பரப்பிகளும் ஏற்பிகளும் மிகவும் சிக்கலானவை; விலை அதிகமானவை. {6.1}A M-உடன் ஒப்பிடும்போது F M ஏற்பில் பரப்பு குறைவு."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "u08-q11",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "An electron is accelerated. {0.5}An electron of mass M is accelerated through a potential difference of V volt. The kinetic energy acquired by it is, {6.7}one by two, into M small V squared, {7}equals {7.3}E V. {9}So the speed of the electron is, {11.4}small V {11.7}equals {12}root of two E V by M. {12.4}This is equation one.",
+  "D E Broglie wavelength. {0.5}A moving particle of momentum M small V has a wave associated with it. Its wavelength is, {5.1}lambda {5.4}equals {5.7}H by M small V. {7.4}Put equation one in this. {8.9}lambda {9.2}equals {9.5}H by M root of two E V by M. {11.2}lambda equals H by root of two E M V.",
+  "Put the values. {0.5}lambda {0.8}equals {1.1}6.626 into ten to the power minus 34 by root of two V into 1.6 into ten to the power minus 19 into 9.11 into ten to the power minus 31. {2.8}lambda {3.1}equals {3.4}12.27 into ten to the power minus ten by root of V, {3.7}metre. {5.4}lambda equals 12.27 by root of V, angstrom.",
+  "Example and another form. {0.5}For V equals 100 volt, lambda equals 1.227 angstrom. {3.4}The kinetic energy is K equals E V. So the wavelength can also be written as, {8}lambda {8.3}equals {8.6}H by root of two M K."
+ ],
+ "ta": [
+  "எலக்ட்ரான் முடுக்கப்படுதல். {0.5}M நிறை கொண்ட எலக்ட்ரான் V வோல்ட் மின்னழுத்த வேறுபாட்டினால் முடுக்கப்படுகிறது. அது பெறும் இயக்க ஆற்றல், {6.7}ஒன்று பை இரண்டு, இன்டூ M ஸ்மால் V ஸ்கொயர், {7}சமம் {7.3}E V. {9}எனவே எலக்ட்ரானின் திசைவேகம், {11.4}ஸ்மால் V {11.7}சமம் {12}ரூட் இரண்டு E V பை M. {12.4}இது சமன்பாடு ஒன்று.",
+  "டி ப்ராய் அலைநீளம். {0.5}M ஸ்மால் V உந்தம் கொண்ட இயங்கும் துகளுடன் ஓர் அலை தொடர்புடையது. அதன் அலைநீளம், {5.1}லாம்டா {5.4}சமம் {5.7}H பை M ஸ்மால் V. {7.4}இதில் சமன்பாடு ஒன்றைப் பிரதியிட, {8.9}லாம்டா {9.2}சமம் {9.5}H பை M ரூட் இரண்டு E V பை M. {11.2}லாம்டா சமம் H பை ரூட் இரண்டு E M V.",
+  "மதிப்புகளைப் பிரதியிட. {0.5}லாம்டா {0.8}சமம் {1.1}ஆறு புள்ளி ஆறு இரண்டு ஆறு இன்டூ பத்தின் அடுக்கு மைனஸ் முப்பத்து நான்கு பை ரூட் இரண்டு V இன்டூ ஒன்று புள்ளி ஆறு இன்டூ பத்தின் அடுக்கு மைனஸ் பத்தொன்பது இன்டூ ஒன்பது புள்ளி ஒன்று ஒன்று இன்டூ பத்தின் அடுக்கு மைனஸ் முப்பத்து ஒன்று. {2.8}லாம்டா {3.1}சமம் {3.4}பன்னிரண்டு புள்ளி இரண்டு ஏழு இன்டூ பத்தின் அடுக்கு மைனஸ் பத்து பை ரூட் V, {3.7}மீட்டர். {5.4}லாம்டா சமம் பன்னிரண்டு புள்ளி இரண்டு ஏழு பை ரூட் V, ஆங்ஸ்ட்ராம்.",
+  "எடுத்துக்காட்டும் மற்றொரு வடிவமும். {0.5}V சமம் நூறு வோல்ட் எனில் லாம்டா சமம் ஒன்று புள்ளி இரண்டு இரண்டு ஏழு ஆங்ஸ்ட்ராம். {3.4}இயக்க ஆற்றல் K சமம் E V. எனவே அலைநீளத்தைப் பின்வருமாறும் எழுதலாம், {8}லாம்டா {8.3}சமம் {8.6}H பை ரூட் இரண்டு M K."
+ ]
+}

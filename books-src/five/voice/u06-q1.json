@@ -1,0 +1,22 @@
+{
+ "id": "u06-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Image by a concave mirror. {0.5}An object A B is kept on the principal axis beyond the centre of curvature C. {5.1}Ray B D is parallel to the axis. It is reflected through the focus F. {9.3}Ray B P falls on the pole P and is reflected along P B dash. Ray B C falls normally at E and comes back along the same path. {16.6}The three reflected rays meet at B dash. A dash B dash is the real, inverted image.",
+  "Similar triangles. {0.5}Triangles B P A and B dash P A dash are similar. {2.6}A dash B dash by A B, {2.9}equals {3.2}P A dash by P A. {3.6}This is equation one. {4.9}Triangles D P F and B dash A dash F are similar and P D equals A B. {8.1}A dash B dash by P D, {8.4}equals {8.7}A dash F by P F. {9}So {9.3}A dash B dash by A B, {9.6}equals {9.9}A dash F by P F. {10.3}This is equation two.",
+  "Combine equation one and equation two. {0.5}P A dash by P A, {0.8}equals {1.1}A dash F by P F. {2.8}Since A dash F equals P A dash minus P F, {4.4}P A dash by P A, {4.7}equals {5}P A dash minus P F, by P F. {5.4}This is equation three.",
+  "Apply sign convention. {0.5}P A {0.8}equals {1.1}minus U. {1.7}P A dash, {2}equals {2.3}minus V. {2.9}P F {3.2}equals {3.5}minus small F. {5.2}minus V by minus U, {5.5}equals {5.8}minus V minus of minus small F, by minus small F. {6.1}So {6.4}V by U, {6.7}equals {7}V by small F, {7.3}minus {7.6}one. {9.3}Divide both sides by V. {11.2}one by U, {11.5}equals {11.8}one by small F, {12.1}minus {12.3}one by V. {14.1}one by V, plus one by U, equals one by small F.",
+  "Lateral magnification. {0.5}It is the ratio of the height of the image to the height of the object. {5.3}M {5.6}equals {5.9}H dash by H. {7.6}In equation one, A dash B dash equals minus H dash, A B equals H, P A dash equals minus V, P A equals minus U, {11.9}minus H dash by H, {12.2}equals {12.5}minus V by minus U. {14.2}M equals H dash by H, equals minus V by U. {16.4}Using the mirror equation, {18}M {18.3}equals {18.6}small F minus V, by small F, {18.9}equals {19.2}small F by small F minus U."
+ ],
+ "ta": [
+  "குழி ஆடியில் பிம்பம். {0.5}A B என்ற பொருள், முதன்மை அச்சில் வளைவு மையம் C-க்கு அப்பால் வைக்கப்பட்டுள்ளது. {5.1}B D கதிர் அச்சுக்கு இணை. அது குவியம் F வழியே எதிரொளிக்கிறது. {9.3}B P கதிர் ஆடிமுனை P-இல் பட்டு P B டேஷ் வழியே எதிரொளிக்கிறது. B C கதிர் E-இல் செங்குத்தாகப் பட்டு அதே பாதையில் திரும்புகிறது. {16.6}மூன்று எதிரொளிப்புக் கதிர்களும் B டேஷில் சந்திக்கின்றன. A டேஷ் B டேஷ் மெய்யான, தலைகீழான பிம்பம்.",
+  "ஒத்த முக்கோணங்கள். {0.5}முக்கோணங்கள் B P A, B டேஷ் P A டேஷ் ஒத்த முக்கோணங்கள். {2.6}A டேஷ் B டேஷ் பை A B, {2.9}சமம் {3.2}P A டேஷ் பை P A. {3.6}இது சமன்பாடு ஒன்று. {4.9}முக்கோணங்கள் D P F, B டேஷ் A டேஷ் F ஒத்த முக்கோணங்கள்; P D சமம் A B. {8.1}A டேஷ் B டேஷ் பை P D, {8.4}சமம் {8.7}A டேஷ் F பை P F. {9}எனவே {9.3}A டேஷ் B டேஷ் பை A B, {9.6}சமம் {9.9}A டேஷ் F பை P F. {10.3}இது சமன்பாடு இரண்டு.",
+  "சமன்பாடு ஒன்று, சமன்பாடு இரண்டை இணைத்தல். {0.5}P A டேஷ் பை P A, {0.8}சமம் {1.1}A டேஷ் F பை P F. {2.8}A டேஷ் F சமம் P A டேஷ் மைனஸ் P F என்பதால், {4.4}P A டேஷ் பை P A, {4.7}சமம் {5}P A டேஷ் மைனஸ் P F, பை P F. {5.4}இது சமன்பாடு மூன்று.",
+  "குறியீட்டு மரபு. {0.5}P A {0.8}சமம் {1.1}மைனஸ் U. {1.7}P A டேஷ், {2}சமம் {2.3}மைனஸ் V. {2.9}P F {3.2}சமம் {3.5}மைனஸ் ஸ்மால் F. {5.2}மைனஸ் V பை மைனஸ் U, {5.5}சமம் {5.8}மைனஸ் V மைனஸ் இன்டூ மைனஸ் ஸ்மால் F, பை மைனஸ் ஸ்மால் F. {6.1}எனவே {6.4}V பை U, {6.7}சமம் {7}V பை ஸ்மால் F, {7.3}மைனஸ் {7.6}ஒன்று. {9.3}இருபுறமும் V-ஆல் வகுக்க, {11.2}ஒன்று பை U, {11.5}சமம் {11.8}ஒன்று பை ஸ்மால் F, {12.1}மைனஸ் {12.3}ஒன்று பை V. {14.1}ஒன்று பை V, பிளஸ் ஒன்று பை U, சமம் ஒன்று பை ஸ்மால் F.",
+  "பக்கவாட்டு உருப்பெருக்கம். {0.5}பிம்பத்தின் உயரத்திற்கும் பொருளின் உயரத்திற்கும் உள்ள விகிதம். {5.3}M {5.6}சமம் {5.9}H டேஷ் பை H. {7.6}சமன்பாடு ஒன்றில் A டேஷ் B டேஷ் சமம் மைனஸ் H டேஷ், A B சமம் H, P A டேஷ் சமம் மைனஸ் V, P A சமம் மைனஸ் U, {11.9}மைனஸ் H டேஷ் பை H, {12.2}சமம் {12.5}மைனஸ் V பை மைனஸ் U. {14.2}M சமம் H டேஷ் பை H, சமம் மைனஸ் V பை U. {16.4}ஆடிச்சமன்பாட்டைப் பயன்படுத்த, {18}M {18.3}சமம் {18.6}ஸ்மால் F மைனஸ் V, பை ஸ்மால் F, {18.9}சமம் {19.2}ஸ்மால் F பை ஸ்மால் F மைனஸ் U."
+ ]
+}

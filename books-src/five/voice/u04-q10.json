@@ -1,0 +1,21 @@
+{
+ "id": "u04-q10",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "A frame with a sliding rod. {0.5}A conducting rod A B of length L moves to the left with velocity V on a rectangular metal frame. The whole arrangement is in a uniform magnetic field B perpendicular to the plane, into the page. {10.7}As the rod moves from A B to D C in a time D T, the area enclosed by the frame decreases. So the flux decreases.",
+  "Change in flux. {0.5}Change in flux in time D T equals B into change in area, {4.2}D phi B, {4.5}equals {4.8}B {5.1}into, {5.4}area {5.7}A B C D. {7.4}D phi B, {7.7}equals {8}B L into, V D T. {9.7}D phi B by D T, {10}equals {10.3}B L V.",
+  "Induced emf. {0.5}The change in flux induces an emf in the frame. Its magnitude is, {4.5}epsilon {4.8}equals {5.1}D phi B by D T. {6.8}epsilon equals B L V. {9}This is called motional emf, because it is produced by the motion of the rod.",
+  "Induced current. {0.5}If R is the resistance of the loop, {3.2}I {3.5}equals {3.8}epsilon by R, {4.1}equals {4.4}B L V by R. {6.1}The induced current is clockwise."
+ ],
+ "ta": [
+  "நகரும் தண்டு கொண்ட சட்டம். {0.5}L நீளமுள்ள கடத்தும் தண்டு A B, செவ்வக உலோகச் சட்டத்தின் மீது V திசைவேகத்தில் இடப்புறம் நகர்கிறது. முழு அமைப்பும் தளத்துக்குச் செங்குத்தான, தாளின் உள்நோக்கிய சீரான காந்தப்புலம் B-இல் உள்ளது. {10.7}தண்டு D T நேரத்தில் A B-இலிருந்து D C-க்கு நகரும்போது சட்டம் உள்ளடக்கிய பரப்பு குறைகிறது. எனவே காந்தப்பாயமும் குறைகிறது.",
+  "பாய மாற்றம். {0.5}D T நேரத்தில் பாய மாற்றம் சமம் B இன்டூ பரப்பு மாற்றம், {4.2}D ஃபை B, {4.5}சமம் {4.8}B {5.1}இன்டூ, {5.4}பரப்பு {5.7}A B C D. {7.4}D ஃபை B, {7.7}சமம் {8}B L இன்டூ, V D T. {9.7}D ஃபை B பை D T, {10}சமம் {10.3}B L V.",
+  "தூண்டப்பட்ட மின்னியக்கு விசை. {0.5}பாய மாற்றத்தால் சட்டத்தில் மின்னியக்கு விசை தூண்டப்படும். அதன் எண்மதிப்பு, {4.5}எப்சிலான் {4.8}சமம் {5.1}D ஃபை B பை D T. {6.8}எப்சிலான் சமம் B L V. {9}இது தண்டின் இயக்கத்தால் உருவாவதால் இயக்க மின்னியக்கு விசை எனப்படும்.",
+  "தூண்டப்பட்ட மின்னோட்டம். {0.5}சுற்றின் மின்தடை R எனில், {3.2}I {3.5}சமம் {3.8}எப்சிலான் பை R, {4.1}சமம் {4.4}B L V பை R. {6.1}தூண்டப்பட்ட மின்னோட்டம் வலஞ்சுழியாகப் பாயும்."
+ ],
+ "made": true
+}

@@ -1,0 +1,22 @@
+{
+ "id": "u08-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Einstein’s explanation. {0.5}Light energy is not spread over the wavefront. It is concentrated in small packets called photons. {5.3}H new {5.6}equals {5.9}phi naught, {6.2}plus {6.5}K max. {6.8}So {7.1}K max {7.4}equals {7.7}H new, {8}minus {8.3}phi naught.",
+  "Intensity and photocurrent. {0.5}Each photon liberates one electron. When the intensity increases, the number of photons falling per unit area per unit time increases. So the number of electrons and the photocurrent increase.",
+  "Kinetic energy and frequency. {0.5}From K max equals H new minus phi naught, K max depends on the frequency of light and not on its intensity.",
+  "Threshold frequency. {0.5}The photon must have a minimum energy equal to the work function of the metal. So there is a minimum frequency below which there is no emission. {8.3}H new naught, {8.6}equals {8.9}phi naught.",
+  "No time lag. {0.5}The transfer of photon energy to the electron is instantaneous. So there is no time lag between the incidence of photons and the ejection of electrons. {8}Thus the photoelectric effect is explained on the basis of the quantum concept of light."
+ ],
+ "ta": [
+  "ஐன்ஸ்டீனின் விளக்கம். {0.5}ஒளி ஆற்றல் அலைமுகப்பில் பரவியிருப்பதில்லை; ஃபோட்டான்கள் எனும் சிறு சிப்பங்களில் குவிந்துள்ளது. {5.3}H நியூ {5.6}சமம் {5.9}ஃபை நாட், {6.2}பிளஸ் {6.5}K மேக்ஸ். {6.8}எனவே {7.1}K மேக்ஸ் {7.4}சமம் {7.7}H நியூ, {8}மைனஸ் {8.3}ஃபை நாட்.",
+  "செறிவும் ஒளிமின்னோட்டமும். {0.5}ஒவ்வொரு ஃபோட்டானும் ஒரு எலக்ட்ரானை வெளியேற்றும். செறிவு அதிகரிக்கும்போது ஓரலகு நேரத்தில் ஓரலகு பரப்பில் விழும் ஃபோட்டான்களின் எண்ணிக்கை அதிகரிக்கிறது. எனவே எலக்ட்ரான்களும் ஒளிமின்னோட்டமும் அதிகரிக்கின்றன.",
+  "இயக்க ஆற்றலும் அதிர்வெண்ணும். {0.5}K மேக்ஸ் சமம் H நியூ மைனஸ் ஃபை நாட்டிலிருந்து, K மேக்ஸ் அதிர்வெண்ணைப் பொருத்தது; ஒளிச்செறிவைப் பொருத்ததல்ல.",
+  "பயன்தொடக்க அதிர்வெண். {0.5}ஃபோட்டானுக்கு உலோகத்தின் வெளியேற்று ஆற்றலுக்குச் சமமான சிறும ஆற்றல் தேவை. எனவே ஒரு சிறும அதிர்வெண்ணுக்குக் கீழ் உமிழ்வு இருக்காது. {8.3}H நியூ நாட், {8.6}சமம் {8.9}ஃபை நாட்.",
+  "காலதாமதம் இல்லை. {0.5}ஃபோட்டான் ஆற்றல் எலக்ட்ரானுக்கு மாற்றப்படுவது உடனடி நிகழ்வு. எனவே ஃபோட்டான் படுவதற்கும் எலக்ட்ரான் வெளியேறுவதற்கும் இடையே காலதாமதம் இல்லை. {8}இவ்வாறு ஒளியின் குவாண்டம் கொள்கையின் அடிப்படையில் ஒளிமின் விளைவு விளக்கப்படுகிறது."
+ ]
+}

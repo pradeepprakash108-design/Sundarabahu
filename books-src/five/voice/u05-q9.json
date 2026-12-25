@@ -1,0 +1,22 @@
+{
+ "id": "u05-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Absorption spectrum. {0.5}When light is passed through an absorbing substance, the spectrum obtained is called absorption spectrum. It is the characteristic of the absorbing substance. {7.2}It is of three types: continuous, line and band absorption spectrum.",
+  "Continuous absorption spectrum. {0.5}When white light passes through a blue glass plate, the glass absorbs all the colours except blue.",
+  "Line absorption spectrum. {0.5}Light from an incandescent lamp is passed through a cold gas. The spectrum obtained with the prism has dark lines. {6.4}Example: light from a carbon arc passed through sodium vapour gives two dark lines in the yellow region.",
+  "Band absorption spectrum. {0.5}When white light passes through iodine vapour, dark bands are seen on a continuous bright background. {5.3}It is also obtained with diluted solutions of blood or chlorophyll and with certain solutions of organic and inorganic compounds.",
+  "Fraunhofer lines. {0.5}The dark lines in the solar spectrum are called Fraunhofer lines. They help to identify the elements present in the Sun’s atmosphere."
+ ],
+ "ta": [
+  "உட்கவர் நிறமாலை. {0.5}ஒரு உட்கவர் பொருளின் வழியே ஒளியைச் செலுத்திப் பெறப்படும் நிறமாலை உட்கவர் நிறமாலை எனப்படும். இது உட்கவர் பொருளின் பண்பைக் காட்டும். {7.2}இது மூன்று வகைப்படும்: தொடர், வரி, பட்டை உட்கவர் நிறமாலை.",
+  "தொடர் உட்கவர் நிறமாலை. {0.5}நீலநிறக் கண்ணாடி வழியே வெள்ளை ஒளியைச் செலுத்தினால், நீலத்தைத் தவிர மற்ற அனைத்து நிறங்களையும் அக்கண்ணாடி உட்கவரும்.",
+  "வரி உட்கவர் நிறமாலை. {0.5}ஒளிரும் மின்னிழை விளக்கின் ஒளியைக் குளிர்நிலை வாயுவின் வழியே செலுத்தி முப்பட்டகத்தால் பெறப்படும் நிறமாலையில் கருங்கோடுகள் இருக்கும். {6.4}எடுத்துக்காட்டு: கார்பன் வில் விளக்கின் ஒளியைச் சோடிய ஆவி வழியே செலுத்தினால் மஞ்சள் பகுதியில் இரண்டு கருங்கோடுகள் தோன்றும்.",
+  "பட்டை உட்கவர் நிறமாலை. {0.5}வெள்ளை ஒளியை அயோடின் ஆவி வழியே செலுத்தினால், பிரகாசமான தொடர் பின்னணியில் கரும்பட்டைகள் தோன்றும். {5.3}நீர்த்த இரத்தம், பச்சையம், சில கரிம, கனிமக் கரைசல்கள் வழியே வெள்ளை ஒளியைச் செலுத்தும்போதும் இது கிடைக்கும்.",
+  "ஃபிரனாஃபர் வரிகள். {0.5}சூரிய நிறமாலையில் காணப்படும் கருங்கோடுகள் ஃபிரனாஃபர் வரிகள் எனப்படும். சூரிய வளிமண்டலத்தில் உள்ள தனிமங்களைக் கண்டறிய இவை உதவும்."
+ ]
+}

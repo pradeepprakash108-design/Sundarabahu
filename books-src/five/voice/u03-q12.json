@@ -1,0 +1,19 @@
+{
+ "id": "u03-q12",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The solenoid and the loop A B C D. {0.5}A solenoid of length L has N turns. Its length is very large compared with its diameter. {5.6}The field inside is uniform and parallel to the axis. The field outside is negligible. {10.1}Take a rectangular loop A B C D. By Ampere’s circuital law, {13.1}closed integral {13.4}B {13.7}dot {14}D small L, {14.3}equals {14.6}mew naught I enclosed. {15}This is equation one.",
+  "Go round the loop. {0.5}closed integral B dot D small L, {0.8}equals {1.1}integral from A to small B, of B dot D small L, {1.4}plus {1.7}integral from small B to C, of B dot D small L, {2}plus {2.3}integral from C to D, of B dot D small L, {2.6}plus {2.9}integral from D to A, of B dot D small L. {4.6}Along B C and D A, the field is perpendicular to D small L. So these are zero. {8.9}Along C D, the field outside is zero. So this is also zero. {12.6}integral from A to small B, of {12.9}B {13.2}dot {13.5}D small L, {13.8}equals {14.1}B integral from A to small B, of {14.4}D small L, {14.7}equals {15}B H. {16.7}If the side A B is taken equal to the length L of the solenoid, this becomes B L.",
+  "Field inside. {0.5}The current enclosed by N turns is N I. {3.2}B L {3.5}equals {3.8}mew naught N I. {4.1}So {4.4}B {4.7}equals {5}mew naught N I by L. {6.7}Number of turns per unit length small N equals N by L. {9.6}B equals mew naught small N I. {11.8}For a fixed current, small N and mew naught are constants. So the field inside a long solenoid is uniform. {17.1}Outside the long solenoid, B equals 0."
+ ],
+ "ta": [
+  "வரிச்சுருளும் A B C D சுற்றும். {0.5}L நீளமும் N சுற்றுகளும் கொண்ட வரிச்சுருள். விட்டத்தை ஒப்பிட அதன் நீளம் மிக அதிகம். {5.6}உள்ளே காந்தப்புலம் சீரானது; அச்சுக்கு இணையானது. வெளியே காந்தப்புலம் புறக்கணிக்கத்தக்கது. {10.1}A B C D என்ற செவ்வகச் சுற்றைக் கருதுக. ஆம்பியரின் சுற்று விதிப்படி, {13.1}மூடிய இன்டெக்ரல் {13.4}B {13.7}டாட் {14}D ஸ்மால் L, {14.3}சமம் {14.6}மியூ நாட் I என்க்ளோஸ்டு. {15}இது சமன்பாடு ஒன்று.",
+  "சுற்றைச் சுற்றி வருதல். {0.5}மூடிய இன்டெக்ரல் B டாட் D ஸ்மால் L, {0.8}சமம் {1.1}இன்டெக்ரல் A முதல் ஸ்மால் B வரை, B டாட் D ஸ்மால் L, {1.4}பிளஸ் {1.7}இன்டெக்ரல் ஸ்மால் B முதல் C வரை, B டாட் D ஸ்மால் L, {2}பிளஸ் {2.3}இன்டெக்ரல் C முதல் D வரை, B டாட் D ஸ்மால் L, {2.6}பிளஸ் {2.9}இன்டெக்ரல் D முதல் A வரை, B டாட் D ஸ்மால் L. {4.6}B C, D A வழியே காந்தப்புலம் D ஸ்மால் L-க்குச் செங்குத்து. எனவே இவை சுழி. {8.9}C D வெளியே உள்ளது; அங்கு காந்தப்புலம் சுழி. எனவே இதுவும் சுழி. {12.6}இன்டெக்ரல் A முதல் ஸ்மால் B வரை, {12.9}B {13.2}டாட் {13.5}D ஸ்மால் L, {13.8}சமம் {14.1}B இன்டெக்ரல் A முதல் ஸ்மால் B வரை, {14.4}D ஸ்மால் L, {14.7}சமம் {15}B H. {16.7}A B-ஐ வரிச்சுருளின் நீளம் L-க்குச் சமமாக எடுத்தால் இது B L ஆகும்.",
+  "உட்புறக் காந்தப்புலம். {0.5}N சுற்றுகளால் சூழப்பட்ட மின்னோட்டம் N I. {3.2}B L {3.5}சமம் {3.8}மியூ நாட் N I. {4.1}எனவே {4.4}B {4.7}சமம் {5}மியூ நாட் N I பை L. {6.7}ஓரலகு நீளத்தில் சுற்றுகளின் எண்ணிக்கை ஸ்மால் N சமம் N பை L. {9.6}B சமம் மியூ நாட் ஸ்மால் N I. {11.8}நிலையான மின்னோட்டத்துக்கு ஸ்மால் N, மியூ நாட் மாறிலிகள். எனவே நீண்ட வரிச்சுருளின் உள்ளே காந்தப்புலம் சீரானது. {17.1}நீண்ட வரிச்சுருளின் வெளியே B சமம் சுழி."
+ ],
+ "made": true
+}

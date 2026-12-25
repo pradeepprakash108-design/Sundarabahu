@@ -1,0 +1,22 @@
+{
+ "id": "u10-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "P-N junction. {0.5}A single semiconductor crystal is doped such that one side is P-type and the other side is N-type. The contact surface between the two is called the P-N junction.",
+  "Diffusion. {0.5}The N-side has more electrons and the P-side has more holes. So electrons diffuse from N-side to P-side and holes diffuse from P-side to N-side. {7.8}The current due to the diffusion of majority carriers is called diffusion current.",
+  "Depletion region. {0.5}When an electron leaves the N-side, a pentavalent atom becomes a positive ion. The electron combines with a hole in the P-side and a trivalent atom becomes a negative ion. {9.1}A layer of positive ions and a layer of negative ions form on either side of the junction. This thin region, free from charge carriers, is called the depletion region.",
+  "Drift current. {0.5}The ions set up an electric field from the N-side to the P-side. It drives the minority carriers across the junction. This current is called drift current. {8.3}Diffusion current and drift current flow in opposite directions. When they become equal, no net current flows across the junction.",
+  "Barrier potential. {0.5}The immobile ions on both sides produce a potential difference across the junction. It stops further diffusion of charges. {6.1}This potential difference across the depletion layer is called the barrier potential V B."
+ ],
+ "ta": [
+  "P, N சந்தி. {0.5}ஒரே குறைகடத்திப் படிகத்தின் ஒரு பகுதி P, வகையாகவும் மறுபகுதி N, வகையாகவும் மாசூட்டப்படுகிறது. இரு பகுதிகளுக்கு இடையேயுள்ள தொடும் பரப்பு P, N சந்தி எனப்படும்.",
+  "விரவல். {0.5}N, பகுதியில் எலக்ட்ரான் செறிவும் P, பகுதியில் துளைச் செறிவும் அதிகம். எனவே எலக்ட்ரான்கள் N, பகுதியிலிருந்து P, பகுதிக்கும், துளைகள் P, பகுதியிலிருந்து N, பகுதிக்கும் விரவுகின்றன. {7.8}பெரும்பான்மை ஊர்திகளின் விரவலால் ஏற்படும் மின்னோட்டம் விரவல் மின்னோட்டம் எனப்படும்.",
+  "இயக்கமில்லா பகுதி. {0.5}எலக்ட்ரான் N, பகுதியை விட்டு வெளியேறும்போது ஐந்து இணைதிறன் அணு நேர் அயனியாகிறது. அது P, பகுதியில் துளையுடன் இணையும்போது மூன்று இணைதிறன் அணு எதிர் அயனியாகிறது. {9.1}சந்தியின் இருபுறமும் நேர் அயனி அடுக்கும் எதிர் அயனி அடுக்கும் உருவாகின்றன. மின்னூட்ட ஊர்திகளற்ற இந்த மெல்லிய பகுதி இயக்கமில்லா பகுதி எனப்படும்.",
+  "இழுப்பு மின்னோட்டம். {0.5}அயனிகள் N, பகுதியிலிருந்து P, பகுதிக்கு ஒரு மின்புலத்தை ஏற்படுத்துகின்றன. இது சிறுபான்மை ஊர்திகளைச் சந்தியின் வழியே இழுக்கிறது. இம்மின்னோட்டம் இழுப்பு மின்னோட்டம் எனப்படும். {8.3}விரவல் மின்னோட்டமும் இழுப்பு மின்னோட்டமும் எதிரெதிர் திசையில் பாய்கின்றன. இரண்டும் சமமாகும்போது சந்தியின் குறுக்கே நிகர மின்னோட்டம் இல்லை.",
+  "மின்னழுத்த அரண். {0.5}இருபுறமும் உள்ள நகர இயலாத அயனிகள் சந்தியின் குறுக்கே மின்னழுத்த வேறுபாட்டை ஏற்படுத்துகின்றன. இது மேலும் ஊர்திகள் விரவுவதைத் தடுக்கிறது. {6.1}இயக்கமில்லா பகுதியின் குறுக்கே உள்ள இந்த மின்னழுத்த வேறுபாடு மின்னழுத்த அரண் V B எனப்படும்."
+ ]
+}

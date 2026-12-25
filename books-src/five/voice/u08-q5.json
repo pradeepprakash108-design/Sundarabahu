@@ -1,0 +1,22 @@
+{
+ "id": "u08-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Law 1: threshold frequency. {0.5}For a given metallic surface, photoelectrons are emitted only if the frequency of the incident light is greater than a certain minimum frequency called the threshold frequency.",
+  "Law 2: number of electrons. {0.5}For a given frequency above the threshold value, the number of photoelectrons emitted is directly proportional to the intensity of the incident light. The saturation current is also directly proportional to the intensity.",
+  "Law 3: kinetic energy and intensity. {0.5}The maximum kinetic energy of the photoelectrons does not depend on the intensity of the incident light.",
+  "Law 4: kinetic energy and frequency. {0.5}The maximum kinetic energy of the photoelectrons from a given metal is directly proportional to the frequency of the incident light.",
+  "Law 5: no time lag. {0.5}There is no time lag between the incidence of light and the ejection of photoelectrons."
+ ],
+ "ta": [
+  "விதி ஒன்று: பயன்தொடக்க அதிர்வெண். {0.5}கொடுக்கப்பட்ட உலோகப் பரப்பிற்கு, படுகதிரின் அதிர்வெண் ஒரு குறிப்பிட்ட சிறும அதிர்வெண்ணை விட அதிகமாக இருந்தால் மட்டுமே ஒளிஎலக்ட்ரான்கள் உமிழப்படும். இது பயன்தொடக்க அதிர்வெண்.",
+  "விதி இரண்டு: எலக்ட்ரான்களின் எண்ணிக்கை. {0.5}பயன்தொடக்க மதிப்பை விட அதிகமான ஒரு குறிப்பிட்ட அதிர்வெண்ணுக்கு, உமிழப்படும் ஒளிஎலக்ட்ரான்களின் எண்ணிக்கை படுகதிரின் செறிவுக்கு நேர்த்தகவு. தெவிட்டு மின்னோட்டமும் செறிவுக்கு நேர்த்தகவு.",
+  "விதி மூன்று: இயக்க ஆற்றலும் செறிவும். {0.5}ஒளிஎலக்ட்ரான்களின் பெரும இயக்க ஆற்றல் படுகதிரின் செறிவைப் பொருத்ததல்ல.",
+  "விதி நான்கு: இயக்க ஆற்றலும் அதிர்வெண்ணும். {0.5}கொடுக்கப்பட்ட உலோகத்திலிருந்து வரும் ஒளிஎலக்ட்ரான்களின் பெரும இயக்க ஆற்றல் படுகதிரின் அதிர்வெண்ணுக்கு நேர்த்தகவு.",
+  "விதி ஐந்து: காலதாமதம் இல்லை. {0.5}உலோகத்தின் மீது ஒளி படுவதற்கும் ஒளிஎலக்ட்ரான்கள் உமிழப்படுவதற்கும் இடையே காலதாமதம் இல்லை."
+ ]
+}

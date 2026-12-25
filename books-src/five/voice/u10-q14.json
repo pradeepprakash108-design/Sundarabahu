@@ -1,0 +1,22 @@
+{
+ "id": "u10-q14",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Information and input transducer. {0.5}Information is in the form of speech, music, pictures or computer data. {4.2}The input transducer converts the information into electrical signals. This electrical signal is called the baseband signal.",
+  "Transmitter. {0.5}Amplifier: strengthens the weak output of the transducer. {3.2}Oscillator: generates the high frequency carrier wave. {5.6}Modulator: superimposes the baseband signal onto the carrier signal. {8.5}Power amplifier: increases the power level to cover a large distance.",
+  "Antenna and channel. {0.5}The transmitting antenna radiates the radio signal into space in all directions. {4.2}The communication channel carries the signal from transmitter to receiver. Examples: wires, cables, optical fibres, wireline, and free space, wireless.",
+  "Receiver. {0.5}The receiving antenna converts E M waves into R F signals and feeds the receiver. {4.5}The demodulator extracts the baseband signal from the modulated signal. The amplifier strengthens it.",
+  "Repeater and output transducer. {0.5}Repeaters are used to increase the range. They receive, amplify and retransmit the signal. Example: communication satellite. {5.6}The output transducer converts the electrical signal back to its original form such as sound, music or pictures."
+ ],
+ "ta": [
+  "தகவலும் உள்ளீடு ஆற்றல் மாற்றியும். {0.5}தகவல் என்பது பேச்சு, இசை, படங்கள் அல்லது கணினித் தரவு வடிவில் இருக்கும். {4.2}உள்ளீடு ஆற்றல் மாற்றி, தகவலை மின் சைகைகளாக மாற்றுகிறது. இந்த மின் சைகை அடிக்கற்றை சைகை எனப்படும்.",
+  "பரப்பி. {0.5}பெருக்கி: ஆற்றல் மாற்றியின் வலிமை குறைந்த வெளியீட்டைப் பெருக்குகிறது. {3.2}அலையியற்றி: உயர் அதிர்வெண் ஊர்தி அலையை உருவாக்குகிறது. {5.6}பண்பேற்றி: அடிக்கற்றை சைகையை ஊர்தி சைகையின் மீது மேற்பொருத்துகிறது. {8.5}திறன்பெருக்கி: நீண்ட தொலைவு செல்லச் சைகையின் திறனை அதிகரிக்கிறது.",
+  "விண்ணலைக்கம்பியும் வழித்தடமும். {0.5}பரப்பும் விண்ணலைக்கம்பி, ரேடியோ சைகையை வெளியில் அனைத்துத் திசைகளிலும் பரப்புகிறது. {4.2}தகவல்தொடர்பு வழித்தடம், பரப்பியிலிருந்து ஏற்பிக்குச் சைகையைக் கொண்டு செல்கிறது. எ.கா. கம்பிகள், கம்பி வடங்கள், ஒளி இழைகள், கம்பிவழி, வெற்றிடம், கம்பியில்லா.",
+  "ஏற்பி. {0.5}ஏற்கும் விண்ணலைக்கம்பி மின்காந்த அலைகளை ரேடியோ அதிர்வெண் சைகைகளாக மாற்றி ஏற்பிக்கு அளிக்கிறது. {4.5}பண்பிறக்கி, பண்பேற்றப்பட்ட சைகையிலிருந்து அடிக்கற்றை சைகையைப் பிரிக்கிறது. பெருக்கி அதைப் பெருக்குகிறது.",
+  "மறுபரப்பியும் வெளியீடு ஆற்றல் மாற்றியும். {0.5}மறுபரப்பிகள் சைகை செல்லும் தொலைவை அதிகரிக்கின்றன. இவை சைகையை ஏற்று, பெருக்கி, மீண்டும் பரப்பும். எ.கா. தகவல்தொடர்பு செயற்கைக்கோள். {5.6}வெளியீடு ஆற்றல் மாற்றி, மின் சைகையை மீண்டும் ஒலி, இசை, படங்கள் போன்ற தொடக்க வடிவத்துக்கு மாற்றுகிறது."
+ ]
+}

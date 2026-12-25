@@ -1,0 +1,23 @@
+{
+ "id": "u03-q14",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Force on a moving charge. {0.5}When a charge Q moves with velocity V in a magnetic field B, it experiences a force. This is the magnetic Lorentz force. {7.2}F M {7.5}equals {7.8}Q into, V {8.1}cross {8.4}B. {10.1}Its magnitude is, {11.6}F M equals Q V B sine theta.",
+  "What the force depends on. {0.5}F M is directly proportional to the magnetic field B, the velocity V and the charge Q. {5.3}F M is directly proportional to sin theta, the sine of the angle between V and B. {10.1}The force on a negative charge is opposite to that on a positive charge.",
+  "Special cases. {0.5}If the charge moves along the field, theta equals 0 degrees or 180 degrees, the force is zero. {5.3}If the charge moves perpendicular to the field, theta equals 90 degrees, the force is maximum: F equals Q V B. {10.7}If the charge is at rest, there is no force.",
+  "Work done is zero. {0.5}The force is always perpendicular to the velocity. So it changes only the direction, not the speed. {5.6}Hence the magnetic Lorentz force does no work, and the kinetic energy of the charge does not change.",
+  "Definition of tesla. {0.5}One tesla is the field in which a unit charge moving perpendicular to it with unit velocity experiences a unit force. {6.7}one {7}tesla {7.3}equals {7.6}one newton by one ampere one metre, {7.9}equals {8.2}one {8.5}newton per ampere metre."
+ ],
+ "ta": [
+  "இயங்கும் மின்துகள் மீதான விசை. {0.5}Q மின்துகள் V திசைவேகத்தில் காந்தப்புலம் B-இல் இயங்கும்போது ஒரு விசையை உணரும். இது காந்தவியல் லாரன்ஸ் விசை. {7.2}F M {7.5}சமம் {7.8}Q இன்டூ, V {8.1}கிராஸ் {8.4}B. {10.1}இதன் எண்மதிப்பு, {11.6}F M சமம் Q V B சைன் தீட்டா.",
+  "விசை சார்ந்துள்ள காரணிகள். {0.5}F M-ஆனது காந்தப்புலம் B, திசைவேகம் V, மின்னூட்டம் Q ஆகியவற்றுக்கு நேர்த்தகவில் உள்ளது. {5.3}F M-ஆனது V, B-க்கு இடையே உள்ள கோணத்தின் சைன் தீட்டாவுக்கு நேர்த்தகவில் உள்ளது. {10.1}எதிர் மின்துகள் மீதான விசை, நேர் மின்துகள் மீதான விசைக்கு எதிர்த்திசையில் அமையும்.",
+  "சிறப்பு நேர்வுகள். {0.5}மின்துகள் புலத்தின் திசையில் இயங்கினால், தீட்டா சமம் சுழி டிகிரி அல்லது நூற்று எண்பது டிகிரி, விசை சுழி. {5.3}மின்துகள் புலத்துக்குச் செங்குத்தாக இயங்கினால், தீட்டா சமம் தொண்ணூறு டிகிரி, விசை பெருமம்: F சமம் Q V B. {10.7}மின்துகள் ஓய்வில் இருந்தால் விசை இல்லை.",
+  "செய்யப்படும் வேலை சுழி. {0.5}விசை எப்போதும் திசைவேகத்துக்குச் செங்குத்து. எனவே அது திசையை மட்டுமே மாற்றும்; வேகத்தை மாற்றாது. {5.6}எனவே காந்தவியல் லாரன்ஸ் விசை வேலை செய்யாது; மின்துகளின் இயக்க ஆற்றல் மாறாது.",
+  "டெஸ்லா வரையறை. {0.5}ஓரலகு மின்துகள், புலத்துக்குச் செங்குத்தாக ஓரலகு திசைவேகத்தில் இயங்கி ஓரலகு விசையை உணர்ந்தால், அப்புலத்தின் வலிமை ஒரு டெஸ்லா. {6.7}ஒன்று {7}டெஸ்லா {7.3}சமம் {7.6}ஒன்று நியூட்டன் பை ஒரு ஆம்பியர் ஒரு மீட்டர், {7.9}சமம் {8.2}ஒன்று {8.5}நியூட்டன் பெர் ஆம்பியர் மீட்டர்."
+ ],
+ "made": true
+}

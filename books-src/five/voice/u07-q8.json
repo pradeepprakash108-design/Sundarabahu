@@ -1,0 +1,20 @@
+{
+ "id": "u07-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Diffraction grating. {0.5}A grating has many slits of equal width. It is a plane sheet of transparent material on which opaque rulings are made. {6.9}The width of a slit is A and the width of a ruling is B. E equals A plus B is called grating element. {13.4}Points on the slits separated by A plus B are corresponding points.",
+  "Path difference. {0.5}A plane wavefront of wavelength lambda falls on the grating. A convex lens focuses the diffracted waves at a point P in the direction theta. {7.8}delta {8.1}equals {8.3}A {8.7}plus {8.9}B, {9.2}into sine theta. {11}P is a maximum when delta equals M lambda. {13.6}A {13.9}plus {14.2}B, {14.5}into sine theta, {14.8}equals {15.1}M lambda. {15.5}This is equation one. {16.8}M equals 0, 1, 2, 3. is the order of diffraction maximum.",
+  "Different orders. {0.5}Zeroth, central, maximum, M equals 0: sin theta equals 0, so theta equals 0. {4.8}First maximum, M equals 1, {6.6}A {6.9}plus {7.2}B, {7.5}into sine theta one, {7.8}equals {8.1}lambda. {9.8}Second maximum, M equals 2, {11.7}A {12}plus {12.3}B, {12.6}into sine theta two, {12.9}equals {13.2}two lambda.",
+  "mth maximum. {0.5}Higher order maxima are formed on both sides of the central maximum. {4.2}N {4.5}equals {4.8}one by A plus B. {6.5}Put this in equation one. {8.1}one by N, {8.4}into sine theta, {8.7}equals {9}M lambda. {10.7}sine theta equals N M lambda."
+ ],
+ "ta": [
+  "விளிம்பு விளைவுக் கீற்றணி. {0.5}கீற்றணியில் சம அகலமுள்ள பல பிளவுகள் உள்ளன. இது ஒளிபுகாக் கோடுகள் வரையப்பட்ட ஒளிபுகும் பொருளாலான தளத்தகடு. {6.9}பிளவின் அகலம் A; கோட்டின் அகலம் B. E சமம் A பிளஸ் B கீற்றணி மூலம் எனப்படும். {13.4}A பிளஸ் B இடைவெளியில் உள்ள பிளவுப் புள்ளிகள் ஒப்பு புள்ளிகள் எனப்படும்.",
+  "பாதை வேறுபாடு. {0.5}லாம்டா அலைநீளமுள்ள சமதள அலைமுகப்பு கீற்றணி மீது விழுகிறது. விளிம்பு விளைவடைந்த அலைகளைக் குவிலென்ஸ் தீட்டா திசையில் P-இல் குவிக்கிறது. {7.8}டெல்டா {8.1}சமம் {8.3}A {8.7}பிளஸ் {8.9}B, {9.2}இன்டூ சைன் தீட்டா. {11}டெல்டா சமம் M லாம்டா எனில் P பெருமம். {13.6}A {13.9}பிளஸ் {14.2}B, {14.5}இன்டூ சைன் தீட்டா, {14.8}சமம் {15.1}M லாம்டா. {15.5}இது சமன்பாடு ஒன்று. {16.8}M சமம் சுழி, ஒன்று, இரண்டு, மூன்று. என்பது பெருமத்தின் வரிசை.",
+  "வெவ்வேறு வரிசைகள். {0.5}சுழி வரிசை, மையப், பெருமம், M சமம் சுழி: சைன் தீட்டா சமம் சுழி; எனவே தீட்டா சமம் சுழி. {4.8}முதல் வரிசைப் பெருமம், M சமம் ஒன்று, {6.6}A {6.9}பிளஸ் {7.2}B, {7.5}இன்டூ சைன் தீட்டா ஒன்று, {7.8}சமம் {8.1}லாம்டா. {9.8}இரண்டாம் வரிசைப் பெருமம், M சமம் இரண்டு, {11.7}A {12}பிளஸ் {12.3}B, {12.6}இன்டூ சைன் தீட்டா இரண்டு, {12.9}சமம் {13.2}இரண்டு லாம்டா.",
+  "M வது பெருமம். {0.5}மையப் பெருமத்தின் இருபுறமும் உயர் வரிசைப் பெருமங்கள் கிடைக்கின்றன. {4.2}N {4.5}சமம் {4.8}ஒன்று பை A பிளஸ் B. {6.5}இதைச் சமன்பாடு ஒன்றில் பிரதியிட, {8.1}ஒன்று பை N, {8.4}இன்டூ சைன் தீட்டா, {8.7}சமம் {9}M லாம்டா. {10.7}சைன் தீட்டா சமம் N M லாம்டா."
+ ]
+}

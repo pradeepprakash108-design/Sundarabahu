@@ -1,0 +1,23 @@
+{
+ "id": "u04-q19",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The circuit. {0.5}A resistor R, an inductor L and a capacitor C are connected in series across an alternating voltage source. {6.1}small V {6.4}equals {6.7}V M {7}sine omega T. {8.7}V R is in phase with small I. V L leads small I by pie by two. V C lags behind small I by pie by two.",
+  "Phasor diagram. {0.5}Length of the phasors, {2.1}V R {2.4}equals {2.7}I M R. {3.3}V L {3.6}equals {3.9}I M X L. {4.5}V C {4.8}equals {5.1}I M X C. {6.8}Take V L is greater than V C. The net voltage across L and C is V L minus V C.",
+  "Resultant voltage and impedance. {0.5}The diagonal of the parallelogram gives V M. {2.9}V M squared, {3.2}equals {3.5}V R squared {3.8}plus {4.1}V L, {4.4}minus {4.7}V C, the whole squared. {6.4}V M {6.7}equals {7}root of I M R, the whole squared, plus I M X L minus I M X C, the whole squared. {8.7}V M {9}equals {9.3}I M root of R squared plus X L minus X C, the whole squared. {11}I M {11.3}equals {11.6}V M by Z. {12.2}Z {12.5}equals {12.8}root of R squared plus X L minus X C, the whole squared. {14.5}Z is the impedance of the circuit.",
+  "Phase angle. {0.5}From the phasor diagram, {2.1}tan phi equals V L minus V C, by V R, equals X L minus X C, by R.",
+  "Special cases. {0.5}If X L is greater than X C: phi is positive. The voltage leads the current. The circuit is inductive. {5.3}If X L is less than X C: phi is negative. The voltage lags behind the current. The circuit is capacitive. {10.4}If X L equals X C: phi equals 0. The voltage and current are in phase. The circuit is resistive."
+ ],
+ "ta": [
+  "சுற்று. {0.5}மின்தடையாக்கி R, மின்தூண்டி L, மின்தேக்கி C ஆகியவை தொடரிணைப்பில் மாறுதிசை மின்னழுத்த மூலத்துடன் இணைக்கப்பட்டுள்ளன. {6.1}ஸ்மால் V {6.4}சமம் {6.7}V M {7}சைன் ஒமேகா T. {8.7}V R-ஆனது ஸ்மால் I-உடன் ஒரே கட்டத்தில் உள்ளது. V L-ஆனது ஸ்மால் I-ஐ விட பை பை இரண்டு முந்தியும், V C-ஆனது பை பை இரண்டு பின்தங்கியும் இருக்கும்.",
+  "கட்ட விளக்கப்படம். {0.5}கட்ட வெக்டர்களின் நீளங்கள், {2.1}V R {2.4}சமம் {2.7}I M R. {3.3}V L {3.6}சமம் {3.9}I M X L. {4.5}V C {4.8}சமம் {5.1}I M X C. {6.8}V L, V C-ஐ விட அதிகம் எனக் கொள்க. L, C குறுக்கே நிகர மின்னழுத்தம் V L மைனஸ் V C.",
+  "தொகுபயன் மின்னழுத்தமும் மின்எதிர்ப்பும். {0.5}இணைகரத்தின் மூலைவிட்டம் V M-ஐத் தரும். {2.9}V M ஸ்கொயர், {3.2}சமம் {3.5}V R ஸ்கொயர் {3.8}பிளஸ் {4.1}V L, {4.4}மைனஸ் {4.7}V C, ஹோல் ஸ்கொயர். {6.4}V M {6.7}சமம் {7}ரூட் I M R, ஹோல் ஸ்கொயர், பிளஸ் I M X L மைனஸ் I M X C, ஹோல் ஸ்கொயர். {8.7}V M {9}சமம் {9.3}I M ரூட் R ஸ்கொயர் பிளஸ் X L மைனஸ் X C, ஹோல் ஸ்கொயர். {11}I M {11.3}சமம் {11.6}V M பை Z. {12.2}Z {12.5}சமம் {12.8}ரூட் R ஸ்கொயர் பிளஸ் X L மைனஸ் X C, ஹோல் ஸ்கொயர். {14.5}Z என்பது சுற்றின் மின்எதிர்ப்பு.",
+  "கட்டக்கோணம். {0.5}கட்ட விளக்கப்படத்திலிருந்து, {2.1}டேன் ஃபை சமம் V L மைனஸ் V C, பை V R, சமம் X L மைனஸ் X C, பை R.",
+  "சிறப்பு நேர்வுகள். {0.5}X L, X C-ஐ விட அதிகம் எனில்: ஃபை நேர்க்குறி. மின்னழுத்தம் மின்னோட்டத்தை முந்தும். சுற்று மின்தூண்டிப் பண்புடையது. {5.3}X L, X C-ஐ விடக் குறைவு எனில்: ஃபை எதிர்க்குறி. மின்னழுத்தம் மின்னோட்டத்தை விடப் பின்தங்கும். சுற்று மின்தேக்கிப் பண்புடையது. {10.4}X L சமம் X C எனில்: ஃபை சமம் சுழி. மின்னழுத்தமும் மின்னோட்டமும் ஒரே கட்டத்தில் உள்ளன. சுற்று மின்தடைப் பண்புடையது."
+ ],
+ "made": true
+}

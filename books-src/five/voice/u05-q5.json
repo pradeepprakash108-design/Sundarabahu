@@ -1,0 +1,20 @@
+{
+ "id": "u05-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The problem. {0.5}The Earth receives radiation from the Sun and other stars. It travels through empty space, where there is no electric current. {6.7}Ampere’s law says that only an electric current can produce a magnetic field. If this law alone is true, there cannot be any radiation.",
+  "Maxwell’s correction. {0.5}The correction term mew naught epsilon naught D phi E by D T ensures that a time-varying electric field, or displacement current, also produces a magnetic field. {5.9}In empty space the conduction current is zero, but displacement current exists. So, {9.9}closed integral over L, B dot D L equals mew naught epsilon naught D phi E by D T.",
+  "Fields produce each other. {0.5}In stars, due to thermal excitation of atoms, a time-varying electric field is produced. It produces a time-varying magnetic field. {6.4}By Faraday’s law, this again produces a time-varying electric field, and so on.",
+  "Electromagnetic wave. {0.5}The coupled electric and magnetic fields travel through empty space with the speed of light. This is the electromagnetic wave. {6.4}So Maxwell’s correction explains the existence of electromagnetic waves, an important aspect of the universe."
+ ],
+ "ta": [
+  "சிக்கல். {0.5}சூரியன் மற்றும் பிற விண்மீன்களிலிருந்து புவி கதிர்வீச்சைப் பெறுகிறது. அது மின்னோட்டம் இல்லாத வெற்றிட வெளி வழியே வருகிறது. {6.7}ஆம்பியர் விதிப்படி மின்னோட்டம் மட்டுமே காந்தப்புலத்தை உருவாக்கும். இவ்விதி மட்டுமே உண்மை எனில் எந்தக் கதிர்வீச்சும் உருவாக முடியாது.",
+  "மேக்ஸ்வெல் திருத்தம். {0.5}நேரத்தைப் பொறுத்து மாறும் மின்புலமும், இடப்பெயர்ச்சி மின்னோட்டமும், காந்தப்புலத்தை உருவாக்கும் என்பதை மியூ நாட் எப்சிலான் நாட் D ஃபை E பை D T என்ற திருத்தப் பதம் உறுதி செய்கிறது. {5.9}வெற்றிட வெளியில் கடத்து மின்னோட்டம் சுழி; ஆனால் இடப்பெயர்ச்சி மின்னோட்டம் உண்டு. எனவே, {9.9}மூடிய இன்டெக்ரல் L-இன் மீது, B டாட் D L சமம் மியூ நாட் எப்சிலான் நாட் D ஃபை E பை D T.",
+  "புலங்கள் ஒன்றையொன்று உருவாக்குதல். {0.5}விண்மீன்களில் அணுக்களின் வெப்பக் கிளர்ச்சியால், மாறும் மின்புலம் உருவாகிறது. அது மாறும் காந்தப்புலத்தை உருவாக்குகிறது. {6.4}பாரடே விதிப்படி இது மீண்டும் மாறும் மின்புலத்தை உருவாக்கும். இது தொடர்ந்து நிகழும்.",
+  "மின்காந்த அலை. {0.5}ஒன்றுக்கொன்று தொடர்புடைய மின்புலமும் காந்தப்புலமும் வெற்றிட வெளியில் ஒளியின் வேகத்தில் பரவுகின்றன. இதுவே மின்காந்த அலை. {6.4}எனவே அண்டத்தின் முக்கிய இயல்பான மின்காந்த அலைகளின் இருப்பை மேக்ஸ்வெல்லின் திருத்தம் விளக்குகிறது."
+ ]
+}

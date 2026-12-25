@@ -1,0 +1,21 @@
+{
+ "id": "u04-q20",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Inductive reactance. {0.5}The peak value of the current in an inductive circuit is, {4}I M {4.3}equals {4.6}V M by omega L. {6.3}Compare this with I M equals V M by R of a resistive circuit. The quantity omega L plays the same role as resistance. {11.9}The opposition offered by the inductor to the alternating current is called inductive reactance X L. Its unit is ohm. {17.5}X L equals omega L equals two pie F L.",
+  "Inductor and frequency. {0.5}For steady current, F equals 0. So X L equals 0. An ideal inductor offers no resistance to steady, D C, current.",
+  "Capacitive reactance. {0.5}The peak value of the current in a capacitive circuit is, {4}I M {4.3}equals {4.6}V M, by one by C omega. {6.3}The quantity one by omega C plays the role of resistance. The opposition offered by the capacitor to the alternating current is called capacitive reactance X C. Its unit is ohm. {14.1}X C equals one by omega C, equals one by two pie F C.",
+  "Capacitor and frequency. {0.5}For steady current, F equals 0. So X C equals infinity. A capacitor blocks steady, D C, current, but allows A C."
+ ],
+ "ta": [
+  "மின்தூண்டியின் மின்மறுப்பு. {0.5}மின்தூண்டிச் சுற்றில் மின்னோட்டத்தின் பெரும மதிப்பு, {4}I M {4.3}சமம் {4.6}V M பை ஒமேகா L. {6.3}இதை மின்தடைச் சுற்றின் I M சமம் V M பை R-உடன் ஒப்பிடுக. ஒமேகா L என்ற அளவு மின்தடையின் பங்கை வகிக்கிறது. {11.9}மாறுதிசை மின்னோட்டத்துக்கு மின்தூண்டி அளிக்கும் எதிர்ப்பு, மின்தூண்டியின் மின்மறுப்பு X L எனப்படும். அலகு ஓம். {17.5}X L சமம் ஒமேகா L சமம் இரண்டு பை F L.",
+  "மின்தூண்டியும் அதிர்வெண்ணும். {0.5}நேர்த்திசை மின்னோட்டத்துக்கு F சமம் சுழி. எனவே X L சமம் சுழி. இலட்சிய மின்தூண்டி, நேர்த்திசை மின்னோட்டத்துக்கு மின்மறுப்பை அளிக்காது.",
+  "மின்தேக்கியின் மின்மறுப்பு. {0.5}மின்தேக்கிச் சுற்றில் மின்னோட்டத்தின் பெரும மதிப்பு, {4}I M {4.3}சமம் {4.6}V M, பை ஒன்று பை C ஒமேகா. {6.3}ஒன்று பை ஒமேகா C என்ற அளவு மின்தடையின் பங்கை வகிக்கிறது. மாறுதிசை மின்னோட்டத்துக்கு மின்தேக்கி அளிக்கும் எதிர்ப்பு, மின்தேக்கியின் மின்மறுப்பு X C எனப்படும். அலகு ஓம். {14.1}X C சமம் ஒன்று பை ஒமேகா C, சமம் ஒன்று பை இரண்டு பை F C.",
+  "மின்தேக்கியும் அதிர்வெண்ணும். {0.5}நேர்த்திசை மின்னோட்டத்துக்கு F சமம் சுழி. எனவே X C சமம் முடிவிலி. மின்தேக்கி நேர்த்திசை மின்னோட்டத்தைத் தடுக்கும்; A C-ஐ அனுமதிக்கும்."
+ ],
+ "made": true
+}

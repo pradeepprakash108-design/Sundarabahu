@@ -1,0 +1,21 @@
+{
+ "id": "u04-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Two co-axial solenoids. {0.5}Two long co-axial solenoids have the same length L. Their areas are A one and A two, A one is greater than A two. Their turn densities are small N one and small N two.",
+  "Current in solenoid 1. {0.5}The current I one in solenoid 1 gives a field inside it, {4}B one {4.3}equals {4.6}mew naught small N one I one. {6.3}Flux linked with each turn of solenoid 2, {8.9}phi two one, {9.2}equals {9.5}B one A two, {9.8}equals {10.1}mew naught small N one I one, into A two. {11.8}Solenoid 2 has N two equals small N two L turns. Total flux linkage, {15}N two phi two one, {15.3}equals {15.6}small N two L, into, mew naught small N one I one, into A two, {15.9}equals {16.2}mew naught small N one small N two A two L, into I one. {17.9}But N two phi two one equals M two one I one. So, {19.8}M two one, {20.1}equals {20.4}mew naught small N one small N two A two L. {20.8}This is equation one.",
+  "Current in solenoid 2. {0.5}The current I two in solenoid 2 gives a field inside it, {4}B two {4.3}equals {4.6}mew naught small N two I two. {6.3}The field B two is only within the area A two. Flux linked with each turn of solenoid 1, {11.4}phi one two, {11.7}equals {12}B two A two, {12.3}equals {12.6}mew naught small N two I two, into A two. {14.3}N one phi one two, {14.6}equals {14.9}small N one L, into, mew naught small N two I two, into A two, {15.2}equals {15.5}mew naught small N one small N two A two L, into I two. {17.2}But N one phi one two equals M one two I two. So, {19}M one two, {19.3}equals {19.6}mew naught small N one small N two A two L. {20}This is equation two.",
+  "Result. {0.5}From equation one and equation two, {2.1}M one two equals M two one equals M. {4.3}In general, for two long co-axial solenoids, {6.7}M {7}equals {7.3}mew naught small N one small N two A two L. {9}With a medium of relative permeability mew R inside, {11.6}M {11.9}equals {12.2}mew naught mew R small N one small N two A two L."
+ ],
+ "ta": [
+  "இரு பொதுஅச்சு வரிச்சுருள்கள். {0.5}இரு நீண்ட பொதுஅச்சு வரிச்சுருள்களின் நீளம் L. பரப்புகள் A ஒன்று, A இரண்டு, A ஒன்று, A இரண்டை விட அதிகம். சுற்று அடர்த்திகள் ஸ்மால் N ஒன்று, ஸ்மால் N இரண்டு.",
+  "வரிச்சுருள் ஒன்றில் மின்னோட்டம். {0.5}வரிச்சுருள் ஒன்றில் பாயும் I ஒன்று உருவாக்கும் காந்தப்புலம், {4}B ஒன்று {4.3}சமம் {4.6}மியூ நாட் ஸ்மால் N ஒன்று I ஒன்று. {6.3}வரிச்சுருள் இரண்டின் ஒவ்வொரு சுற்றுடனும் தொடர்புடைய பாயம், {8.9}ஃபை இரண்டு ஒன்று, {9.2}சமம் {9.5}B ஒன்று A இரண்டு, {9.8}சமம் {10.1}மியூ நாட் ஸ்மால் N ஒன்று I ஒன்று, இன்டூ A இரண்டு. {11.8}வரிச்சுருள் இரண்டின் சுற்றுகள் N இரண்டு சமம் ஸ்மால் N இரண்டு L. மொத்தப் பாயத்தொடர்பு, {15}N இரண்டு ஃபை இரண்டு ஒன்று, {15.3}சமம் {15.6}ஸ்மால் N இரண்டு L, இன்டூ, மியூ நாட் ஸ்மால் N ஒன்று I ஒன்று, இன்டூ A இரண்டு, {15.9}சமம் {16.2}மியூ நாட் ஸ்மால் N ஒன்று ஸ்மால் N இரண்டு A இரண்டு L, இன்டூ I ஒன்று. {17.9}ஆனால் N இரண்டு ஃபை இரண்டு ஒன்று சமம் M இரண்டு ஒன்று I ஒன்று. எனவே, {19.8}M இரண்டு ஒன்று, {20.1}சமம் {20.4}மியூ நாட் ஸ்மால் N ஒன்று ஸ்மால் N இரண்டு A இரண்டு L. {20.8}இது சமன்பாடு ஒன்று.",
+  "வரிச்சுருள் இரண்டில் மின்னோட்டம். {0.5}வரிச்சுருள் இரண்டில் பாயும் I இரண்டு உருவாக்கும் காந்தப்புலம், {4}B இரண்டு {4.3}சமம் {4.6}மியூ நாட் ஸ்மால் N இரண்டு I இரண்டு. {6.3}B இரண்டு புலம் A இரண்டு பரப்பினுள் மட்டுமே உள்ளது. வரிச்சுருள் ஒன்றின் ஒவ்வொரு சுற்றுடனும் தொடர்புடைய பாயம், {11.4}ஃபை ஒன்று இரண்டு, {11.7}சமம் {12}B இரண்டு A இரண்டு, {12.3}சமம் {12.6}மியூ நாட் ஸ்மால் N இரண்டு I இரண்டு, இன்டூ A இரண்டு. {14.3}N ஒன்று ஃபை ஒன்று இரண்டு, {14.6}சமம் {14.9}ஸ்மால் N ஒன்று L, இன்டூ, மியூ நாட் ஸ்மால் N இரண்டு I இரண்டு, இன்டூ A இரண்டு, {15.2}சமம் {15.5}மியூ நாட் ஸ்மால் N ஒன்று ஸ்மால் N இரண்டு A இரண்டு L, இன்டூ I இரண்டு. {17.2}ஆனால் N ஒன்று ஃபை ஒன்று இரண்டு சமம் M ஒன்று இரண்டு I இரண்டு. எனவே, {19}M ஒன்று இரண்டு, {19.3}சமம் {19.6}மியூ நாட் ஸ்மால் N ஒன்று ஸ்மால் N இரண்டு A இரண்டு L. {20}இது சமன்பாடு இரண்டு.",
+  "முடிவு. {0.5}சமன்பாடு ஒன்று, சமன்பாடு இரண்டிலிருந்து, {2.1}M ஒன்று இரண்டு சமம் M இரண்டு ஒன்று சமம் M. {4.3}பொதுவாக, இரு நீண்ட பொதுஅச்சு வரிச்சுருள்களுக்கு, {6.7}M {7}சமம் {7.3}மியூ நாட் ஸ்மால் N ஒன்று ஸ்மால் N இரண்டு A இரண்டு L. {9}மியூ R ஒப்புமை உட்புகுதிறன் கொண்ட ஊடகம் உள்ளே இருந்தால், {11.6}M {11.9}சமம் {12.2}மியூ நாட் மியூ R ஸ்மால் N ஒன்று ஸ்மால் N இரண்டு A இரண்டு L."
+ ],
+ "made": true
+}

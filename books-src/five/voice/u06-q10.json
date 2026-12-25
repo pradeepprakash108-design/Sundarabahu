@@ -1,0 +1,22 @@
+{
+ "id": "u06-q10",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Dispersion. {0.5}Dispersion is the splitting of white light into its constituent colours. This band of colours is called spectrum. {5.9}In a medium, different colours travel with different speeds. So the refractive index is different for different colours.",
+  "Small angle prism. {0.5}A is the angle of the prism and delta is the angle of minimum deviation. {5.1}N {5.4}equals {5.7}sine of A plus delta, by two by sine of A by two. {7.4}For small angles, sine of the angle is equal to the angle. {11.1}N {11.4}equals {11.7}A plus delta, by two, by A by two, {12}equals {12.3}one {12.6}plus {12.9}delta by A. {13.2}So {13.5}delta {13.8}equals {14.1}N {14.4}minus {14.7}one, into A. {15.1}This is equation one.",
+  "Deviation of violet and red. {0.5}delta V {0.8}equals {1.1}N V, {1.4}minus {1.7}one, into A. {2.3}delta R {2.6}equals {2.9}N R, {3.2}minus {3.5}one, into A.",
+  "Angular dispersion. {0.5}delta V {0.8}minus {1.1}delta R, {1.4}equals {1.7}N V {2}minus {2.3}N R, into A. {2.7}This is equation two.",
+  "Dispersive power. {0.5}It is the ratio of the angular dispersion of the extreme colours to the deviation of any middle colour. {6.1}omega {6.4}equals {6.7}angular dispersion by middle deviation, {7}equals {7.3}delta V minus delta R, by delta. {9}omega {9.3}equals {9.6}N V minus N R, into A, by N minus one, into A. {11.9}omega equals N V minus N R, by N minus one. {14.1}It has no unit and is always positive. It depends only on the material of the prism, not on the angle of the prism."
+ ],
+ "ta": [
+  "நிறப்பிரிகை. {0.5}வெள்ளை ஒளியில் உள்ள வண்ணங்கள் தனித்தனியாகப் பிரியும் நிகழ்வு நிறப்பிரிகை எனப்படும். இவ்வண்ணங்களின் தொகுப்பு நிறமாலை எனப்படும். {5.9}ஊடகத்தில் வெவ்வேறு வண்ணங்கள் வெவ்வேறு வேகங்களில் செல்கின்றன. எனவே ஒளிவிலகல் எண்ணும் வண்ணத்துக்கு வண்ணம் மாறுபடும்.",
+  "சிறுகோண முப்பட்டகம். {0.5}A முப்பட்டகக் கோணம்; டெல்டா சிறும திசைமாற்றக் கோணம். {5.1}N {5.4}சமம் {5.7}சைன் A பிளஸ் டெல்டா, பை இரண்டு பை சைன் A பை இரண்டு. {7.4}சிறிய கோணங்களுக்கு சைன் மதிப்பு கோணத்துக்குச் சமம். {11.1}N {11.4}சமம் {11.7}A பிளஸ் டெல்டா, பை இரண்டு, பை A பை இரண்டு, {12}சமம் {12.3}ஒன்று {12.6}பிளஸ் {12.9}டெல்டா பை A. {13.2}எனவே {13.5}டெல்டா {13.8}சமம் {14.1}N {14.4}மைனஸ் {14.7}ஒன்று, இன்டூ A. {15.1}இது சமன்பாடு ஒன்று.",
+  "ஊதா, சிவப்பின் திசைமாற்றம். {0.5}டெல்டா V {0.8}சமம் {1.1}N V, {1.4}மைனஸ் {1.7}ஒன்று, இன்டூ A. {2.3}டெல்டா R {2.6}சமம் {2.9}N R, {3.2}மைனஸ் {3.5}ஒன்று, இன்டூ A.",
+  "கோண நிறப்பிரிகை. {0.5}டெல்டா V {0.8}மைனஸ் {1.1}டெல்டா R, {1.4}சமம் {1.7}N V {2}மைனஸ் {2.3}N R, இன்டூ A. {2.7}இது சமன்பாடு இரண்டு.",
+  "நிறப்பிரிகைத் திறன். {0.5}இறுதி வண்ணங்களின் கோண நிறப்பிரிகைக்கும், நடு வண்ணத்தின் திசைமாற்றக் கோணத்துக்கும் உள்ள விகிதம் நிறப்பிரிகைத் திறன். {6.1}ஒமேகா {6.4}சமம் {6.7}கோண நிறப்பிரிகை பை நடு வண்ணத் திசைமாற்றம், {7}சமம் {7.3}டெல்டா V மைனஸ் டெல்டா R, பை டெல்டா. {9}ஒமேகா {9.3}சமம் {9.6}N V மைனஸ் N R, இன்டூ A, பை N மைனஸ் ஒன்று, இன்டூ A. {11.9}ஒமேகா சமம் N V மைனஸ் N R, பை N மைனஸ் ஒன்று. {14.1}இதற்கு அலகு இல்லை; எப்போதும் நேர்க்குறி. இது முப்பட்டகப் பொருளை மட்டுமே சார்ந்தது; முப்பட்டகக் கோணத்தைச் சார்ந்ததல்ல."
+ ]
+}

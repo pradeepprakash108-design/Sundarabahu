@@ -1,0 +1,21 @@
+{
+ "id": "u04-q16",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Core loss: hysteresis loss. {0.5}Core loss, iron loss, has two parts: hysteresis loss and eddy current loss. {4.5}When the core is magnetised and demagnetised repeatedly by the alternating voltage, some energy is lost as heat. {9.9}Remedy: use steel with high silicon content for the core.",
+  "Core loss: eddy current loss. {0.5}The changing flux induces eddy currents in the core. They produce heat. {4.2}Remedy: make the core with very thin laminations.",
+  "Copper loss. {0.5}The windings have resistance. When a current flows, heat is produced, I squared R. {4.2}Remedy: use wires of larger diameter.",
+  "Flux leakage. {0.5}Flux leakage happens when the magnetic lines of the primary coil are not completely linked with the secondary coil. {6.1}Remedy: wind the two coils one over the other."
+ ],
+ "ta": [
+  "உள்ளக இழப்பு: காந்தத்தயக்க இழப்பு. {0.5}உள்ளக இழப்பு, இரும்பு இழப்பு, இரு வகை: காந்தத்தயக்க இழப்பு, சுழல் மின்னோட்ட இழப்பு. {4.5}மாறுதிசை மின்னழுத்தத்தால் உள்ளகம் திரும்பத்திரும்பக் காந்தமாக்கப்பட்டு நீக்கப்படும்போது, சிறிது ஆற்றல் வெப்பமாக இழக்கப்படுகிறது. {9.9}குறைக்கும் வழி: அதிக சிலிக்கான் கொண்ட எஃகால் உள்ளகம் செய்தல்.",
+  "உள்ளக இழப்பு: சுழல் மின்னோட்ட இழப்பு. {0.5}மாறும் பாயம் உள்ளகத்தில் சுழல் மின்னோட்டத்தைத் தூண்டுகிறது. அது வெப்பத்தை உருவாக்கும். {4.2}குறைக்கும் வழி: மிக மெல்லிய தகடுகளால் உள்ளகம் செய்தல்.",
+  "தாமிர இழப்பு. {0.5}கம்பிச்சுருள்களுக்கு மின்தடை உண்டு. மின்னோட்டம் பாயும்போது வெப்பம், I ஸ்கொயர் R, உருவாகும். {4.2}குறைக்கும் வழி: அதிக விட்டமுள்ள கம்பிகளைப் பயன்படுத்துதல்.",
+  "பாயக்கசிவு. {0.5}முதன்மைச் சுருளின் காந்தப்புலக் கோடுகள் துணைச்சுருளுடன் முழுமையாகத் தொடர்பு கொள்ளாதபோது பாயக்கசிவு ஏற்படும். {6.1}குறைக்கும் வழி: சுருள்களை ஒன்றின் மீது ஒன்றாகச் சுற்றுதல்."
+ ],
+ "made": true
+}

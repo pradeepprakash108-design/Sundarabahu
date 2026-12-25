@@ -1,0 +1,20 @@
+{
+ "id": "u09-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What happens. {0.5}When an unstable nucleus emits an alpha particle, two H E four, it loses two protons and two neutrons. {5.3}So its atomic number Z decreases by 2 and its mass number A decreases by 4. {10.1}Z X A to Z minus two Y A minus four plus two H E four. {12.3}X is the parent nucleus and Y is the daughter nucleus.",
+  "Example. {0.5}Uranium 92 U 238 decays to thorium 90 T H 234 by emitting an alpha particle. {4}92 U 238 {4.3}to {4.6}90 T H 234, {4.9}plus {5.2}two H E four.",
+  "Disintegration energy. {0.5}The total mass of the daughter nucleus and the alpha particle is less than the mass of the parent nucleus. {6.4}delta M {6.7}equals {7}M X, {7.3}minus {7.6}M Y {7.9}minus {8.2}M alpha. {9.9}This difference in mass is released as energy, called the disintegration energy Q. {13.9}Q equals M X minus M Y minus M alpha, into C squared.",
+  "When does it happen? {0.5}For spontaneous decay Q is greater than zero. If the parent is at rest, Q is the total kinetic energy of the daughter nucleus and the alpha particle. {8}If Q is less than zero, the decay cannot occur on its own; energy must be supplied."
+ ],
+ "ta": [
+  "நிகழ்வது என்ன. {0.5}நிலைத்தன்மையற்ற அணுக்கரு ஆல்ஃபா, துகளை, இரண்டு H E நான்கு, வெளியிடும்போது, இரு புரோட்டான்களையும் இரு நியூட்ரான்களையும் இழக்கிறது. {5.3}எனவே அணு எண் Z இரண்டும், நிறை எண் A நான்கும் குறையும். {10.1}Z X A டு Z மைனஸ் இரண்டு Y A மைனஸ் நான்கு பிளஸ் இரண்டு H E நான்கு. {12.3}X என்பது தாய் அணுக்கரு, Y என்பது சேய் அணுக்கரு.",
+  "எடுத்துக்காட்டு. {0.5}யுரேனியம் தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து எட்டு, ஆல்ஃபா, துகளை உமிழ்ந்து தோரியம் தொண்ணூறு T H இருநூற்று முப்பத்து நான்கு ஆகச் சிதைவுறுகிறது. {4}தொண்ணூற்று இரண்டு U இருநூற்று முப்பத்து எட்டு {4.3}டு {4.6}தொண்ணூறு T H இருநூற்று முப்பத்து நான்கு, {4.9}பிளஸ் {5.2}இரண்டு H E நான்கு.",
+  "சிதைவு ஆற்றல். {0.5}சேய் அணுக்கரு மற்றும் ஆல்ஃபா, துகளின் மொத்த நிறை, தாய் அணுக்கருவின் நிறையை விடக் குறைவு. {6.4}டெல்டா M {6.7}சமம் {7}M X, {7.3}மைனஸ் {7.6}M Y {7.9}மைனஸ் {8.2}M ஆல்ஃபா. {9.9}இந்த நிறை வேறுபாடு ஆற்றலாக வெளிப்படுகிறது. இது சிதைவு ஆற்றல் Q எனப்படும். {13.9}Q சமம் M X மைனஸ் M Y மைனஸ் M ஆல்ஃபா, இன்டூ C ஸ்கொயர்.",
+  "எப்போது நிகழும்? {0.5}தன்னியல்பான சிதைவுக்கு Q, சுழியை விட அதிகம். தாய் அணுக்கரு ஓய்வில் இருந்தால், Q என்பது சேய் அணுக்கரு மற்றும் ஆல்ஃபா, துகளின் மொத்த இயக்க ஆற்றல். {8}Q, சுழியை விடக் குறைவு எனில் சிதைவு தன்னிச்சையாக நிகழாது; ஆற்றல் அளிக்க வேண்டும்."
+ ]
+}

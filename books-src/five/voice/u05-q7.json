@@ -1,0 +1,22 @@
+{
+ "id": "u05-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Charge at rest. {0.5}A stationary charge produces only an electric field.",
+  "Charge with uniform velocity. {0.5}Charges moving with uniform velocity give a steady current. It produces a steady magnetic field around the conductor.",
+  "Accelerated charge. {0.5}When a charge accelerates, both the electric and magnetic fields change with time. So electromagnetic waves are produced. {5.9}Any oscillatory motion is an accelerated motion. So a charge oscillating about its mean position produces electromagnetic waves.",
+  "The wave. {0.5}If the wave travels along Z and the electric field is along X, the magnetic field is along Y. {6.1}E X {6.4}equals {6.7}E naught {7}sine of K Z, {7.3}minus {7.6}omega T. {9.3}B Y {9.6}equals {9.9}B naught {10.2}sine of K Z, {10.5}minus {10.8}omega T. {12.5}K is the wave number and omega is the angular frequency. The fields oscillate with the frequency of the source.",
+  "Speed and energy. {0.5}In vacuum, {2}C {2.3}equals {2.6}E naught by B naught. {4.3}In a medium, {5.8}V {6.1}equals {6.4}E naught by B naught {6.7}is less than {7}C. {8.7}The energy of electromagnetic waves comes from the energy of the oscillating charge."
+ ],
+ "ta": [
+  "ஓய்வில் உள்ள மின்துகள். {0.5}ஓய்வில் உள்ள மின்துகள் மின்புலத்தை மட்டுமே உருவாக்கும்.",
+  "சீரான திசைவேகத்தில் மின்துகள். {0.5}சீரான திசைவேகத்தில் இயங்கும் மின்துகள்கள் மாறாத மின்னோட்டத்தைத் தரும். இது கடத்தியைச் சுற்றி மாறாத காந்தப்புலத்தை உருவாக்கும்.",
+  "முடுக்கப்பட்ட மின்துகள். {0.5}மின்துகள் முடுக்கமடையும்போது மின்புலம், காந்தப்புலம் இரண்டும் நேரத்தைப் பொறுத்து மாறும். எனவே மின்காந்த அலைகள் உருவாகின்றன. {5.9}எந்த ஒரு அலைவு இயக்கமும் முடுக்கப்பட்ட இயக்கமே. எனவே மையப்புள்ளியைப் பொறுத்து அலைவுறும் மின்துகள் மின்காந்த அலைகளைத் தோற்றுவிக்கும்.",
+  "அலை. {0.5}அலை Z அச்சிலும் மின்புலம் X அச்சிலும் இருந்தால், காந்தப்புலம் Y அச்சில் இருக்கும். {6.1}E X {6.4}சமம் {6.7}E நாட் {7}சைன் K Z, {7.3}மைனஸ் {7.6}ஒமேகா T. {9.3}B Y {9.6}சமம் {9.9}B நாட் {10.2}சைன் K Z, {10.5}மைனஸ் {10.8}ஒமேகா T. {12.5}K அலை எண், ஒமேகா கோண அதிர்வெண். புலங்கள், மூலத்தின் அதிர்வெண்ணிலேயே அலைவுறும்.",
+  "வேகமும் ஆற்றலும். {0.5}வெற்றிடத்தில், {2}C {2.3}சமம் {2.6}E நாட் பை B நாட். {4.3}ஊடகத்தில், {5.8}V {6.1}சமம் {6.4}E நாட் பை B நாட் {6.7}லெஸ் தேன் {7}C. {8.7}மின்காந்த அலைகளின் ஆற்றல், அலைவுறும் மின்துகளின் ஆற்றலிலிருந்து கிடைக்கிறது."
+ ]
+}

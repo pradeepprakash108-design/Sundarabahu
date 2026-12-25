@@ -1,0 +1,23 @@
+{
+ "id": "u04-q15",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Principle. {0.5}A transformer transfers electrical power from one circuit to another without changing its frequency. {4.8}The principle is mutual induction between two coils. When the current in one coil changes, an emf is induced in the neighbouring coil.",
+  "Construction. {0.5}Two coils of high mutual inductance are wound over the same laminated transformer core. The laminations reduce eddy current loss. {6.4}The coil to which the alternating voltage is applied is the primary coil P. The coil from which the output is taken is the secondary coil S.",
+  "Working. {0.5}The alternating current in P sets up an alternating magnetic flux in the core. This flux is linked with S also. {6.7}Emf in the primary, back emf, {8.8}V P {9.1}equals {9.4}minus N P D phi B by D T. {9.8}This is equation one. {11.1}Emf in the secondary, {12.7}V S {13}equals {13.3}minus N S D phi B by D T. {13.7}This is equation two.",
+  "Transformation ratio. {0.5}Divide equation two by equation one. {2.1}V S by V P, {2.4}equals {2.7}N S by N P, {3}equals {3.3}K. {5}For an ideal transformer, input power equals output power, {7.9}V P I P, {8.2}equals {8.5}V S I S. {10.2}V S by V P, equals N S by N P, equals I P by I S, equals K.",
+  "Step-up and step-down. {0.5}If N S is greater than N P, K is greater than one, the voltage increases and the current decreases. This is a step-up transformer. {6.1}If N S is less than N P, K is less than one, the voltage decreases and the current increases. This is a step-down transformer. {11.8}Efficiency {12.1}eta {12.4}equals {12.7}output power by input power {13}into {13.3}100 percent."
+ ],
+ "ta": [
+  "தத்துவம். {0.5}மின்மாற்றி, அதிர்வெண்ணை மாற்றாமல் ஒரு சுற்றிலிருந்து மற்றொன்றுக்கு மின்திறனை மாற்றும் கருவி. {4.8}இரு சுருள்களுக்கு இடையே உள்ள பரிமாற்று மின்தூண்டலே இதன் தத்துவம். ஒரு சுருளில் மின்னோட்டம் மாறினால், அருகில் உள்ள சுருளில் மின்னியக்கு விசை தூண்டப்படும்.",
+  "அமைப்பு. {0.5}பரிமாற்று மின்தூண்டல் அதிகமுள்ள இரு சுருள்கள், மெல்லிய தகடுகளாலான ஒரே உள்ளகத்தின் மீது சுற்றப்பட்டுள்ளன. தகடுகள் சுழல் மின்னோட்ட இழப்பைக் குறைக்கும். {6.4}மாறுதிசை மின்னழுத்தம் அளிக்கப்படும் சுருள் முதன்மைச் சுருள் P. வெளியீடு பெறப்படும் சுருள் துணைச்சுருள் S.",
+  "செயல்பாடு. {0.5}P-இல் பாயும் மாறுதிசை மின்னோட்டம், உள்ளகத்தில் மாறும் காந்தப்பாயத்தை உருவாக்குகிறது. இப்பாயம் S உடனும் தொடர்பு கொள்கிறது. {6.7}முதன்மைச் சுருளில், பின்னோக்கிய, மின்னியக்கு விசை, {8.8}V P {9.1}சமம் {9.4}மைனஸ் N P D ஃபை B பை D T. {9.8}இது சமன்பாடு ஒன்று. {11.1}துணைச்சுருளில் மின்னியக்கு விசை, {12.7}V S {13}சமம் {13.3}மைனஸ் N S D ஃபை B பை D T. {13.7}இது சமன்பாடு இரண்டு.",
+  "மின்னழுத்த மாற்ற விகிதம். {0.5}சமன்பாடு இரண்டைச் சமன்பாடு ஒன்றால் வகுக்க, {2.1}V S பை V P, {2.4}சமம் {2.7}N S பை N P, {3}சமம் {3.3}K. {5}இலட்சிய மின்மாற்றிக்கு, உள்ளீடு திறன் சமம் வெளியீடு திறன், {7.9}V P I P, {8.2}சமம் {8.5}V S I S. {10.2}V S பை V P, சமம் N S பை N P, சமம் I P பை I S, சமம் K.",
+  "ஏற்று, இறக்கு மின்மாற்றிகள். {0.5}N S, N P-ஐ விட அதிகம், K, ஒன்றை விட அதிகம், எனில் மின்னழுத்தம் அதிகரிக்கும், மின்னோட்டம் குறையும். இது ஏற்று மின்மாற்றி. {6.1}N S, N P-ஐ விடக் குறைவு, K, ஒன்றை விடக் குறைவு, எனில் மின்னழுத்தம் குறையும், மின்னோட்டம் அதிகரிக்கும். இது இறக்கு மின்மாற்றி. {11.8}பயனுறு திறன் {12.1}ஈட்டா, {12.4}சமம் {12.7}வெளியீடு திறன் பை உள்ளீடு திறன் {13}இன்டூ {13.3}நூறு சதவீதம்."
+ ],
+ "made": true
+}

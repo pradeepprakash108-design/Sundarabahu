@@ -1,0 +1,21 @@
+{
+ "id": "u03-q11",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Galvanometer to ammeter. {0.5}An ammeter measures the current in a circuit. It is connected in series, so it must have very low resistance. {6.4}A galvanometer is converted into an ammeter by connecting a low resistance in parallel with it. This is called shunt resistance S.",
+  "Value of the shunt. {0.5}At A, the current I divides: I G goes through the galvanometer and I minus I G through S. {5.1}The potential difference across both is the same. {7.7}I G R G, {8}equals {8.3}I {8.6}minus {8.9}I G, into S. {10.6}S equals I G by I minus I G, into R G. {12.8}Resistance of the ammeter, {14.4}one by R A, {14.7}equals {15}one by R G, {15.3}plus {15.6}one by S. {15.9}So {16.2}R A {16.5}equals {16.8}R G S by R G plus S. {18.5}R A is very small. An ideal ammeter has zero resistance.",
+  "Galvanometer to voltmeter. {0.5}A voltmeter measures the potential difference between two points. It is connected in parallel, so it must not draw current. It must have high resistance. {7.8}A galvanometer is converted into a voltmeter by connecting a high resistance R H in series with it.",
+  "Value of the high resistance. {0.5}The same current I G flows through both. {2.9}I G {3.2}equals {3.5}V by R G plus R H. {5.2}R H equals V by I G, minus R G. {7.4}R V {7.7}equals {8}R G, {8.3}plus {8.6}R H. {10.3}R V is very large. An ideal voltmeter has infinite resistance."
+ ],
+ "ta": [
+  "கால்வனோமீட்டரை அம்மீட்டராக மாற்றுதல். {0.5}அம்மீட்டர் மின்சுற்றில் பாயும் மின்னோட்டத்தை அளக்கும். இது தொடராக இணைக்கப்படுவதால் மிகக் குறைந்த மின்தடையைப் பெற்றிருக்க வேண்டும். {6.4}கால்வனோமீட்டருடன் குறைந்த மின்தடையைப் பக்க இணைப்பில் இணைத்தால் அது அம்மீட்டராக மாறும். இந்த மின்தடை இணைதட மின்தடை S எனப்படும்.",
+  "இணைதட மின்தடையின் மதிப்பு. {0.5}A-இல் மின்னோட்டம் I பிரிகிறது: I G கால்வனோமீட்டர் வழியே, I மைனஸ் I G-ஆனது S வழியே. {5.1}இரண்டின் குறுக்கேயும் மின்னழுத்த வேறுபாடு சமம். {7.7}I G R G, {8}சமம் {8.3}I {8.6}மைனஸ் {8.9}I G, இன்டூ S. {10.6}S சமம் I G பை I மைனஸ் I G, இன்டூ R G. {12.8}அம்மீட்டரின் மின்தடை, {14.4}ஒன்று பை R A, {14.7}சமம் {15}ஒன்று பை R G, {15.3}பிளஸ் {15.6}ஒன்று பை S. {15.9}எனவே {16.2}R A {16.5}சமம் {16.8}R G S பை R G பிளஸ் S. {18.5}R A மிகக் குறைவு. நல்லியல்பு அம்மீட்டரின் மின்தடை சுழி.",
+  "கால்வனோமீட்டரை வோல்ட்மீட்டராக மாற்றுதல். {0.5}வோல்ட்மீட்டர் இரு புள்ளிகளுக்கிடையே மின்னழுத்த வேறுபாட்டை அளக்கும். இது பக்க இணைப்பில் இணைக்கப்படுவதால் மின்னோட்டத்தை எடுக்கக் கூடாது. எனவே உயர் மின்தடை வேண்டும். {7.8}கால்வனோமீட்டருடன் உயர் மின்தடை R H-ஐத் தொடராக இணைத்தால் அது வோல்ட்மீட்டராக மாறும்.",
+  "உயர் மின்தடையின் மதிப்பு. {0.5}இரண்டின் வழியேயும் ஒரே மின்னோட்டம் I G பாயும். {2.9}I G {3.2}சமம் {3.5}V பை R G பிளஸ் R H. {5.2}R H சமம் V பை I G, மைனஸ் R G. {7.4}R V {7.7}சமம் {8}R G, {8.3}பிளஸ் {8.6}R H. {10.3}R V மிக அதிகம். நல்லியல்பு வோல்ட்மீட்டரின் மின்தடை முடிவிலி."
+ ],
+ "made": true
+}

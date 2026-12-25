@@ -1,0 +1,24 @@
+{
+ "id": "u09-q16",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Four forces in nature. {0.5}There are four fundamental forces in nature: gravitational, electromagnetic, strong nuclear and weak nuclear force.",
+  "Gravitational force. {0.5}It exists between any two masses and is universal in nature. {4}Our planets are bound to the Sun through the gravitational force of the Sun.",
+  "Electromagnetic force. {0.5}It acts between two charged particles. {2.6}It plays an important role in most of our day-to-day events.",
+  "Strong nuclear force. {0.5}It acts between two nucleons, protons and neutrons. {3.2}It is responsible for the stability of the nucleus.",
+  "Weak nuclear force. {0.5}It acts at distances even shorter than the strong nuclear force. {4}It plays an important role in beta decay and in the energy production of stars. During the fusion of hydrogen into helium in the Sun, neutrinos and enormous radiations are produced through the weak force.",
+  "All four around us. {0.5}Gravitational, electromagnetic, strong and weak forces are the fundamental forces of nature. Even our life on Earth depends on all of them."
+ ],
+ "ta": [
+  "இயற்கையின் நான்கு விசைகள். {0.5}இயற்கையில் நான்கு அடிப்படை விசைகள் உள்ளன: ஈர்ப்பு விசை, மின்காந்த விசை, வலிமையான அணுக்கரு விசை, வலிமை குன்றிய அணுக்கரு விசை.",
+  "ஈர்ப்பு விசை. {0.5}இது எந்த இரு நிறைகளுக்கும் இடையே செயல்படும்; அனைத்துக்கும் பொதுவானது. {4}சூரியனின் ஈர்ப்பு விசையால்தான் கோள்கள் சூரியனைச் சுற்றி வருகின்றன.",
+  "மின்காந்த விசை. {0.5}இது இரு மின்துகள்களுக்கு இடையே செயல்படும். {2.6}நம் அன்றாட நிகழ்வுகளில் பெரும்பாலானவற்றில் இது முக்கியப் பங்காற்றுகிறது.",
+  "வலிமையான அணுக்கரு விசை. {0.5}இது இரு நியூக்ளியான்களுக்கு, புரோட்டான், நியூட்ரான், இடையே செயல்படும். {3.2}அணுக்கருவின் நிலைத்தன்மைக்கு இதுவே காரணம்.",
+  "வலிமை குன்றிய அணுக்கரு விசை. {0.5}இது அணுக்கரு விசையை விடக் குறைந்த தொலைவுகளிலேயே செயல்படும். {4}பீட்டா சிதைவு, விண்மீன்களில் ஆற்றல் உருவாதல் ஆகியவற்றில் முக்கியப் பங்காற்றுகிறது. சூரியனில் ஹைட்ரஜன் ஹீலியமாகும்போது நியூட்ரினோக்களும் ஏராளமான கதிர்வீச்சும் இவ்விசையினாலேயே உருவாகின்றன.",
+  "நம்மைச் சுற்றி நான்கும். {0.5}ஈர்ப்பு, மின்காந்த, வலிமையான மற்றும் வலிமை குன்றிய விசைகளே இயற்கையின் அடிப்படை விசைகள். புவியில் நம் வாழ்வும் இவை அனைத்தையும் சார்ந்தே உள்ளது."
+ ]
+}

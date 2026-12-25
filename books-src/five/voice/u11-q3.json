@@ -1,0 +1,26 @@
+{
+ "id": "u11-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Three main parts. {0.5}Most robots are composed of three main parts: controller, mechanical parts and sensors.",
+  "Controller. {0.5}The controller is also known as the “brain”. It is run by a computer program. It gives commands for the moving parts to perform the job.",
+  "Mechanical parts and actuators. {0.5}Motors, pistons, grippers, wheels and gears make the robot move, grab, turn and lift. {4.8}Actuators convert energy into movement. Most of them produce rotational or linear motion.",
+  "Power conversion unit. {0.5}Robots are powered by batteries, solar power and hydraulics.",
+  "Motors and muscles. {0.5}Electric motors drive the wheels, arms, fingers, legs, sensors and camera. {4}Pneumatic air muscles contract and expand when air is pumped inside. They contract almost 40 percent. {8.5}Muscle wires are thin wires of shape memory alloys. They contract by 5 percent when current passes. Piezo motors and ultrasonic motors are used in industrial robots.",
+  "Sensors. {0.5}Sensors tell the robot about its surroundings. They help to find the sizes and shapes of the objects, the distance between them and the directions.",
+  "Locomotion. {0.5}It gives the types of movement to a robot: legged, wheeled, combination of legged and wheeled, and tracked slip or skid."
+ ],
+ "ta": [
+  "மூன்று முக்கிய பாகங்கள். {0.5}பெரும்பாலான ரோபோக்கள் கட்டுப்பாட்டாளர், இயந்திரவியல் பாகங்கள், உணர்விகள் ஆகிய மூன்று முக்கிய பாகங்களால் ஆனவை.",
+  "கட்டுப்பாட்டாளர். {0.5}கட்டுப்பாட்டாளர் “மூளை” எனவும் அழைக்கப்படும். இது கணினி நிரலால் இயங்குகிறது. பணியைச் செய்ய இயங்கும் பாகங்களுக்குக் கட்டளைகளை வழங்குகிறது.",
+  "இயந்திரவியல் பாகங்களும் இயக்கிகளும். {0.5}மோட்டார்கள், பிஸ்டன்கள், பிடிப்பான்கள், சக்கரங்கள், கியர்கள் ஆகியவை ரோபோவை இயங்க, பிடிக்க, திரும்ப, தூக்கச் செய்கின்றன. {4.8}இயக்கிகள் ஆற்றலை இயக்கமாக மாற்றுகின்றன. பெரும்பாலானவை சுழல் இயக்கம் அல்லது நேர்க்கோட்டு இயக்கத்தை உருவாக்கும்.",
+  "திறன் மாற்றும் அலகு. {0.5}ரோபோக்கள் மின்கலன்கள், சூரிய மின்திறன், நீர்மவியல் அமைப்புகளிலிருந்து திறனைப் பெறுகின்றன.",
+  "மோட்டார்களும் தசைகளும். {0.5}மின் மோட்டார்கள் சக்கரங்கள், கைகள், விரல்கள், கால்கள், உணர்விகள், கேமராவை இயக்குகின்றன. {4}காற்றழுத்தத் தசைகள் காற்று செலுத்தப்படும்போது சுருங்கி விரியும். ஏறத்தாழ நாற்பது சதவீதம் சுருங்கும். {8.5}தசைக்கம்பிகள் வடிவ நினைவு உலோகக்கலவையால் ஆன மெல்லிய கம்பிகள்; மின்னோட்டம் பாயும்போது ஐந்து சதவீதம் சுருங்கும். பீசோ மோட்டார்களும் மீயொலி மோட்டார்களும் தொழிற்சாலை ரோபோக்களில் பயன்படுகின்றன.",
+  "உணர்விகள். {0.5}உணர்விகள் சுற்றுப்புறத்தைப் பற்றி ரோபோவுக்குத் தெரிவிக்கின்றன. பொருள்களின் அளவு, வடிவம், இடையே உள்ள தொலைவு, திசை ஆகியவற்றை அறிய உதவுகின்றன.",
+  "இடம்பெயரும் அமைப்பு. {0.5}இது ரோபோவின் இயக்க வகைகளை அளிக்கிறது: கால் உள்ளது, சக்கரம் உள்ளது, காலும் சக்கரமும் சேர்ந்தது, கட்டுப்படுத்தப்பட்ட நழுவுதல் அல்லது சறுக்குதல்."
+ ]
+}

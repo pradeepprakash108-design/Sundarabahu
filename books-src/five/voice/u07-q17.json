@@ -1,0 +1,20 @@
+{
+ "id": "u07-q17",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What we must measure. {0.5}The preliminary adjustments of the spectrometer are done. Then A and D are measured.",
+  "Angle of the prism A. {0.5}The prism is placed on the prism table with its refracting angle A facing the collimator. The slit is illuminated by sodium light. {7.2}The parallel rays fall on the faces A B and A C and get reflected. {11.2}The telescope is turned to the positions T one and T two to see the reflected images. The two readings are noted. {17.1}Difference {17.4}equals {17.7}two A. {19.4}Half of this value gives A.",
+  "Angle of minimum deviation D. {0.5}The prism is placed so that light falls on one refracting face. The refracted image is seen through the telescope. {6.4}The prism table alone is rotated so that the deviation decreases. At one stage the image stops and returns. This is the minimum deviation position. The reading is noted. {14.7}The prism is removed. The telescope is turned to receive the direct ray and the reading is noted. {20.1}The difference between the two readings gives D.",
+  "Refractive index. {0.5}N equals sine of A plus D, by two by sine of A by two. {2.7}The refractive index of a liquid may be found in the same way using a hollow prism filled with the liquid."
+ ],
+ "ta": [
+  "அளக்க வேண்டியவை. {0.5}நிறமாலைமானியின் தொடக்கச் சீரமைப்புகளைச் செய்த பின் A, D ஆகியவற்றை அளக்க வேண்டும்.",
+  "முப்பட்டகக் கோணம் A. {0.5}ஒளிவிலகு கோணம் A இணையாக்கியைப் பார்க்குமாறு முப்பட்டகத்தை மேடை மீது வைக்க வேண்டும். பிளவு சோடிய ஒளியால் ஒளியூட்டப்படுகிறது. {7.2}இணைக்கதிர்கள் A B, A C முகங்களில் விழுந்து எதிரொளிக்கின்றன. {11.2}எதிரொளித்த பிம்பங்களைக் காண, தொலைநோக்கியை T ஒன்று, T இரண்டு நிலைகளுக்குத் திருப்பி இரு அளவீடுகளையும் குறிக்க வேண்டும். {17.1}வேறுபாடு {17.4}சமம் {17.7}இரண்டு A. {19.4}இம்மதிப்பில் பாதி A.",
+  "சிறும திசைமாற்றக் கோணம் D. {0.5}ஒளி ஒரு ஒளிவிலகு முகத்தில் விழுமாறு முப்பட்டகத்தை வைத்து, விலகிய பிம்பத்தைத் தொலைநோக்கி வழியே காண வேண்டும். {6.4}திசைமாற்றக் கோணம் குறையுமாறு மேடையை மட்டும் சுழற்ற வேண்டும். ஒரு கட்டத்தில் பிம்பம் நின்று திரும்பும். இதுவே சிறும திசைமாற்ற நிலை. அளவீட்டைக் குறிக்க வேண்டும். {14.7}முப்பட்டகத்தை நீக்கி, நேரடிக் கதிரைக் காணுமாறு தொலைநோக்கியைத் திருப்பி அளவீட்டைக் குறிக்க வேண்டும். {20.1}இரு அளவீடுகளின் வேறுபாடு D.",
+  "ஒளிவிலகல் எண். {0.5}N சமம் சைன் A பிளஸ் D, பை இரண்டு பை சைன் A பை இரண்டு. {2.7}திரவத்தை நிரப்பிய உள்ளீடற்ற முப்பட்டகத்தைக் கொண்டு இதே முறையில் திரவத்தின் ஒளிவிலகல் எண்ணையும் காணலாம்."
+ ]
+}

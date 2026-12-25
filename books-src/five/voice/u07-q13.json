@@ -1,0 +1,20 @@
+{
+ "id": "u07-q13",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Two lenses. {0.5}The lens near the object is the objective. It forms a real, inverted and magnified image A dash B dash. {5.6}The lens close to the eye is the eyepiece. A dash B dash is within the focus of the eyepiece. The eyepiece acts as a simple microscope and gives the final enlarged virtual image A double dash B double dash. {14.7}The final image is inverted with respect to the object.",
+  "Magnification by the objective. {0.5}M O {0.8}equals {1.1}H dash by H. {2.8}From the figure, tan beta equals H by F O equals H dash by L, {5.7}M O {6}equals {6.3}L by F O. {6.7}This is equation one. {8}L is the distance between the first focal point of the eyepiece and the second focal point of the objective.",
+  "Final image at the near point. {0.5}Magnification of the eyepiece, {2.1}M E {2.4}equals {2.7}one {3}plus {3.3}D by F E. {5}Total magnification, {6.5}M equals M O M E equals L by F O, into, one plus D by F E.",
+  "Final image at infinity, normal focusing. {0.5}M E {0.8}equals {1.1}D by F E. {2.8}Total magnification, {4.3}M equals M O M E equals L by F O, into, D by F E."
+ ],
+ "ta": [
+  "இரு லென்ஸ்கள். {0.5}பொருளுக்கு அருகே உள்ள லென்ஸ் பொருளருகு லென்ஸ். இது A டேஷ் B டேஷ் என்ற மெய்யான, தலைகீழான, பெரிதாக்கப்பட்ட பிம்பத்தை உருவாக்கும். {5.6}கண்ணுக்கு அருகே உள்ள லென்ஸ் கண்ணருகு லென்ஸ். A டேஷ் B டேஷ் அதன் குவியத்திற்குள் உள்ளது. அது எளிய நுண்ணோக்கி போல் செயல்பட்டு A டபுள் டேஷ் B டபுள் டேஷ் என்ற பெரிய மாயபிம்பத்தைத் தரும். {14.7}இறுதிப் பிம்பம் பொருளைப் பொருத்துத் தலைகீழாக இருக்கும்.",
+  "பொருளருகு லென்ஸின் உருப்பெருக்கம். {0.5}M O {0.8}சமம் {1.1}H டேஷ் பை H. {2.8}படத்திலிருந்து டேன் பீட்டா சமம் H பை F O சமம் H டேஷ் பை L, {5.7}M O {6}சமம் {6.3}L பை F O. {6.7}இது சமன்பாடு ஒன்று. {8}L என்பது கண்ணருகு லென்ஸின் முதல் குவியப்புள்ளிக்கும் பொருளருகு லென்ஸின் இரண்டாம் குவியப்புள்ளிக்கும் இடைத்தொலைவு.",
+  "இறுதிப் பிம்பம் அண்மைப்புள்ளியில். {0.5}கண்ணருகு லென்ஸின் உருப்பெருக்கம், {2.1}M E {2.4}சமம் {2.7}ஒன்று {3}பிளஸ் {3.3}D பை F E. {5}மொத்த உருப்பெருக்கம், {6.5}M சமம் M O M E சமம் L பை F O, இன்டூ, ஒன்று பிளஸ் D பை F E.",
+  "இறுதிப் பிம்பம் ஈறிலாத் தொலைவில், இயல்புநிலை. {0.5}M E {0.8}சமம் {1.1}D பை F E. {2.8}மொத்த உருப்பெருக்கம், {4.3}M சமம் M O M E சமம் L பை F O, இன்டூ, D பை F E."
+ ]
+}

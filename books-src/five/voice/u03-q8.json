@@ -1,0 +1,23 @@
+{
+ "id": "u03-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Principle. {0.5}A cyclotron is a device used to accelerate charged particles and give them large kinetic energy. {5.3}When a charged particle moves perpendicular to a magnetic field, it experiences magnetic Lorentz force.",
+  "Construction. {0.5}Two semi-circular metal containers called Dees, D one and D two, are kept in a vacuum chamber, with a small gap between them. {6.7}An electromagnet gives a uniform magnetic field perpendicular to the plane of the Dees. {10.9}A source S in the middle of the gap ejects the ions. The Dees are connected to a high frequency alternating potential.",
+  "Working. {0.5}A positive ion from S is accelerated towards the Dee that is negative at that time. Inside the Dee, it moves in a semicircle because of the magnetic field. {8.8}When it comes back to the gap, the polarity of the Dees is reversed. So it is accelerated again. {14.5}M V squared by R, {14.8}equals {15.1}Q V B. {15.4}So {15.7}R {16}equals {16.3}M by Q B, into V. {16.6}So {16.9}R {17.2}is proportional to {17.5}V. {17.9}This is equation one. {19.2}As the speed increases, the radius increases. The path is a spiral. Near the edge, a deflecting plate takes the ion out to hit the target T.",
+  "Resonance condition. {0.5}The frequency of the ion in the magnetic field must be equal to the frequency of the oscillator. {5.9}F oscillation equals Q B by two pie M. {8.1}T {8.4}equals {8.7}two pie M by Q B. {10.4}K E {10.7}equals {11}one by two, into M V squared, {11.3}equals {11.6}Q squared B squared R squared by two M.",
+  "Limitations. {0.5}The speed of the ion is limited. {2.9}Electrons cannot be accelerated. {4.5}Uncharged particles cannot be accelerated."
+ ],
+ "ta": [
+  "தத்துவம். {0.5}மின்துகள்களை முடுக்குவித்து அதிக இயக்க ஆற்றலைப் பெறச் செய்யும் கருவி சைக்ளோட்ரான். {5.3}மின்துகள் காந்தப்புலத்துக்குச் செங்குத்தாகச் செல்லும்போது லாரன்ஸ் விசையை உணரும்.",
+  "கட்டமைப்பு. {0.5}D ஒன்று, D இரண்டு எனும் இரு அரைவட்ட உலோகக் கொள்கலன்கள், D-க்கள், வெற்றிட அறையில் சிறு இடைவெளியுடன் வைக்கப்பட்டுள்ளன. {6.7}மின்காந்தம், D-க்களின் தளத்துக்குச் செங்குத்தாகச் சீரான காந்தப்புலத்தைத் தருகிறது. {10.9}இடைவெளியின் நடுவில் உள்ள மூலம் S அயனிகளை வெளியிடுகிறது. D-க்கள் உயர் அதிர்வெண் மாறுதிசை மின்னழுத்த மூலத்துடன் இணைக்கப்பட்டுள்ளன.",
+  "வேலை செய்யும் முறை. {0.5}S-இலிருந்து வரும் நேர் அயனி, அப்போது எதிர் மின்னழுத்தத்தில் உள்ள D-ஐ நோக்கி முடுக்கப்படுகிறது. D-இன் உள்ளே காந்தப்புலத்தால் அரைவட்டப் பாதையில் செல்கிறது. {8.8}மீண்டும் இடைவெளிக்கு வரும்போது D-க்களின் துருவம் மாறுகிறது. எனவே அயனி மீண்டும் முடுக்கப்படுகிறது. {14.5}M V ஸ்கொயர் பை R, {14.8}சமம் {15.1}Q V B. {15.4}எனவே {15.7}R {16}சமம் {16.3}M பை Q B, இன்டூ V. {16.6}எனவே {16.9}R {17.2}நேர்த்தகவு {17.5}V. {17.9}இது சமன்பாடு ஒன்று. {19.2}வேகம் அதிகரிக்க ஆரமும் அதிகரிக்கும். பாதை சுருள் வடிவமாகும். ஓரத்தில் விலக்கத்தகடு அயனியை வெளியேற்றி இலக்கு T மீது மோதச் செய்கிறது.",
+  "ஒத்திசைவு நிபந்தனை. {0.5}காந்தப்புலத்தில் சுழலும் அயனியின் அதிர்வெண், அலையியற்றியின் அதிர்வெண்ணுக்குச் சமமாக இருக்க வேண்டும். {5.9}F ஆஸிலேஷன் சமம் Q B பை இரண்டு பை M. {8.1}T {8.4}சமம் {8.7}இரண்டு பை M பை Q B. {10.4}K E {10.7}சமம் {11}ஒன்று பை இரண்டு, இன்டூ M V ஸ்கொயர், {11.3}சமம் {11.6}Q ஸ்கொயர் B ஸ்கொயர் R ஸ்கொயர் பை இரண்டு M.",
+  "வரம்புகள். {0.5}அயனியின் வேகம் வரம்புக்குட்பட்டது. {2.9}எலக்ட்ரான்களை முடுக்குவிக்க இயலாது. {4.5}மின்னூட்டமற்ற துகள்களை முடுக்குவிக்க இயலாது."
+ ],
+ "made": true
+}

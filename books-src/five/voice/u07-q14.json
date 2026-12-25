@@ -1,0 +1,24 @@
+{
+ "id": "u07-q14",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What must a good microscope do? {0.5}It should not only magnify the object but also resolve two points separated by the smallest distance D min. {5.9}D min is the resolution. Its reciprocal is the resolving power.",
+  "Radius of the central maximum. {0.5}Spatial resolution: small R naught equals 1.22 lambda F by A. In a microscope the image is formed at a distance V. So F is replaced by V. {6.9}small R naught, {7.2}equals {7.5}1.22 lambda V by A. {7.9}This is equation one.",
+  "Smallest distance on the object. {0.5}The magnification is M equals small R naught by D min. {2.6}D min {2.9}equals {3.2}small R naught by M, {3.5}equals {3.8}1.22 lambda V by A M, {4.1}equals {4.4}1.22 lambda U by A, {4.7}M equals V by U. {6.4}The object is very near the focus: U is nearly F. {9.6}D min {9.9}equals {10.2}1.22 lambda F by A. {10.6}This is equation two.",
+  "In terms of the angle beta. {0.5}On the object side, 2tan beta is nearly 2sin beta equals A by F. {4}D min {4.3}equals {4.6}1.22 lambda by two sine beta.",
+  "Oil immersed objective. {0.5}To reduce D min further, the objective is immersed in oil of refractive index N. {4.8}D min {5.1}equals {5.4}1.22 lambda by two N sine beta, {5.7}equals {6}1.22 lambda by two into, N A. {7.7}N sin beta is called numerical aperture N A.",
+  "Resolving power. {0.5}R M equals one by D min, equals two N sine beta by 1.22 lambda, equals two into, N A by 1.22 lambda."
+ ],
+ "ta": [
+  "நல்ல நுண்ணோக்கி என்ன செய்ய வேண்டும்? {0.5}அது பொருளைப் பெரிதாக்குவதோடு, D மின் என்ற மிகக் குறைந்த தொலைவில் உள்ள இரு புள்ளிகளையும் பிரித்துக்காட்ட வேண்டும். {5.9}D மின் பிரிப்பு; அதன் தலைகீழி பிரிதிறன்.",
+  "மையப் பெருமத்தின் ஆரம். {0.5}இடம்சார் பிரிப்பு: ஸ்மால் R நாட் சமம் ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா F பை A. நுண்ணோக்கியில் பிம்பம் V தொலைவில் ஏற்படுவதால் F க்குப் பதில் V இடப்படுகிறது. {6.9}ஸ்மால் R நாட், {7.2}சமம் {7.5}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா V பை A. {7.9}இது சமன்பாடு ஒன்று.",
+  "பொருளில் மிகக் குறைந்த தொலைவு. {0.5}உருப்பெருக்கம் M சமம் ஸ்மால் R நாட் பை D மின். {2.6}D மின் {2.9}சமம் {3.2}ஸ்மால் R நாட் பை M, {3.5}சமம் {3.8}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா V பை A M, {4.1}சமம் {4.4}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா U பை A, {4.7}M சமம் V பை U. {6.4}பொருள் குவியத்துக்கு மிக அருகில்: U, தோராயமாக F. {9.6}D மின் {9.9}சமம் {10.2}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா F பை A. {10.6}இது சமன்பாடு இரண்டு.",
+  "பீட்டா கோணம் மூலம். {0.5}பொருள் உள்ள பக்கத்தில் இரண்டுடேன் பீட்டா, தோராயமாக இரண்டுசைன் பீட்டா சமம் A பை F. {4}D மின் {4.3}சமம் {4.6}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா பை இரண்டு சைன் பீட்டா.",
+  "எண்ணெய்யில் மூழ்கிய பொருளருகு லென்ஸ். {0.5}D மினை மேலும் குறைக்க, பொருளருகு லென்ஸை N ஒளிவிலகல் எண் கொண்ட எண்ணெய்யில் மூழ்க வைக்கிறோம். {4.8}D மின் {5.1}சமம் {5.4}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா பை இரண்டு N சைன் பீட்டா, {5.7}சமம் {6}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா பை இரண்டு இன்டூ, N A. {7.7}N சைன் பீட்டா எண்ணியல் துளை N A எனப்படும்.",
+  "பிரிதிறன். {0.5}R M சமம் ஒன்று பை D மின், சமம் இரண்டு N சைன் பீட்டா பை ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா, சமம் இரண்டு இன்டூ, N A பை ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா."
+ ]
+}

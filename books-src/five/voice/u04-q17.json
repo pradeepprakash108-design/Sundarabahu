@@ -1,0 +1,23 @@
+{
+ "id": "u04-q17",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Loss in the lines. {0.5}Electric power is sent from power stations to towns through long transmission lines. A part of it is lost as heat I squared R in the lines. {7.8}Reducing R needs very thick wires and is costly. So the current I is reduced.",
+  "A C voltage can be changed. {0.5}At the sending end, a step-up transformer increases the voltage and so reduces the current. The power goes through the lines with little loss. {7.5}At the receiving end, a step-down transformer brings the voltage down for use. The voltage of A C can be changed easily with transformers.",
+  "Illustration 1: V equals 10 kilo volt. {0.5}P equals 2 mega watt is sent through lines of resistance R equals 40 ohm. {4.8}I {5.1}equals {5.4}P by V, {5.7}equals {6}two into ten to the power six by ten into ten to the power three, {6.3}equals {6.6}200 {6.9}ampere. {8.6}Loss {8.9}equals {9.2}I squared R, {9.5}equals {9.8}200 squared {10.1}into {10.4}40, {10.7}equals {11}1.6 {11.3}into {11.6}ten to the power six {11.9}watt. {13.6}percent loss {13.9}equals {14.2}1.6 into ten to the power six by two into ten to the power six {14.5}into {14.8}100, {15.1}equals {15.4}80 percent.",
+  "Illustration 2: V equals 100 kilo volt. {0.5}I {0.8}equals {1.1}P by V, {1.4}equals {1.7}two into ten to the power six by 100 into ten to the power three, {2}equals {2.3}20 {2.6}ampere. {4.3}Loss {4.6}equals {4.9}I squared R, {5.2}equals {5.5}20 squared {5.8}into {6.1}40, {6.4}equals {6.7}0.016 {7}into {7.3}ten to the power six {7.6}watt. {9.3}percent loss {9.6}equals {9.9}0.016 into ten to the power six by two into ten to the power six {10.2}into {10.5}100, {10.8}equals {11.1}0.8 percent.",
+  "Conclusion. {0.5}At high voltage, the power loss is reduced to a large extent. So power is sent at high voltage and low current, using A C."
+ ],
+ "ta": [
+  "அனுப்புகைக் கம்பிகளில் இழப்பு. {0.5}மின்நிலையங்களிலிருந்து நகரங்களுக்கு நீண்ட அனுப்புகைக் கம்பிகள் வழியே மின்திறன் அனுப்பப்படுகிறது. அதன் ஒரு பகுதி கம்பிகளில் I ஸ்கொயர் R வெப்பமாக இழக்கப்படுகிறது. {7.8}R-ஐக் குறைக்க மிகத் தடித்த கம்பிகள் வேண்டும்; செலவு அதிகம். எனவே மின்னோட்டம் I குறைக்கப்படுகிறது.",
+  "A C மின்னழுத்தத்தை மாற்றலாம். {0.5}அனுப்பும் இடத்தில் ஏற்று மின்மாற்றி மின்னழுத்தத்தை உயர்த்தி மின்னோட்டத்தைக் குறைக்கிறது. திறன் சிறிய இழப்புடன் கம்பிகள் வழியே செல்கிறது. {7.5}பெறும் இடத்தில் இறக்கு மின்மாற்றி மின்னழுத்தத்தைக் குறைக்கிறது. மின்மாற்றிகளைக் கொண்டு A C மின்னழுத்தத்தை எளிதில் மாற்றலாம்.",
+  "எடுத்துக்காட்டு ஒன்று: V சமம் பத்து கிலோ வோல்ட். {0.5}P சமம் இரண்டு மெகா வாட் திறன், R சமம் நாற்பது ஓம் மின்தடையுள்ள கம்பிகள் வழியே அனுப்பப்படுகிறது. {4.8}I {5.1}சமம் {5.4}P பை V, {5.7}சமம் {6}இரண்டு இன்டூ பத்தின் அடுக்கு ஆறு பை பத்து இன்டூ பத்தின் அடுக்கு மூன்று, {6.3}சமம் {6.6}இருநூறு {6.9}ஆம்பியர். {8.6}இழப்பு {8.9}சமம் {9.2}I ஸ்கொயர் R, {9.5}சமம் {9.8}இருநூறு ஸ்கொயர் {10.1}இன்டூ {10.4}நாற்பது, {10.7}சமம் {11}ஒன்று புள்ளி ஆறு {11.3}இன்டூ {11.6}பத்தின் அடுக்கு ஆறு {11.9}வாட். {13.6}சதவீதம் இழப்பு {13.9}சமம் {14.2}ஒன்று புள்ளி ஆறு இன்டூ பத்தின் அடுக்கு ஆறு பை இரண்டு இன்டூ பத்தின் அடுக்கு ஆறு {14.5}இன்டூ {14.8}நூறு, {15.1}சமம் {15.4}எண்பது சதவீதம்.",
+  "எடுத்துக்காட்டு இரண்டு: V சமம் நூறு கிலோ வோல்ட். {0.5}I {0.8}சமம் {1.1}P பை V, {1.4}சமம் {1.7}இரண்டு இன்டூ பத்தின் அடுக்கு ஆறு பை நூறு இன்டூ பத்தின் அடுக்கு மூன்று, {2}சமம் {2.3}இருபது {2.6}ஆம்பியர். {4.3}இழப்பு {4.6}சமம் {4.9}I ஸ்கொயர் R, {5.2}சமம் {5.5}இருபது ஸ்கொயர் {5.8}இன்டூ {6.1}நாற்பது, {6.4}சமம் {6.7}சுழி புள்ளி சுழி ஒன்று ஆறு {7}இன்டூ {7.3}பத்தின் அடுக்கு ஆறு {7.6}வாட். {9.3}சதவீதம் இழப்பு {9.6}சமம் {9.9}சுழி புள்ளி சுழி ஒன்று ஆறு இன்டூ பத்தின் அடுக்கு ஆறு பை இரண்டு இன்டூ பத்தின் அடுக்கு ஆறு {10.2}இன்டூ {10.5}நூறு, {10.8}சமம் {11.1}சுழி புள்ளி எட்டு சதவீதம்.",
+  "முடிவு. {0.5}உயர் மின்னழுத்தத்தில் திறன் இழப்பு பெருமளவு குறைகிறது. எனவே A C-ஐப் பயன்படுத்தி உயர் மின்னழுத்தம், குறைந்த மின்னோட்டத்தில் திறன் அனுப்பப்படுகிறது."
+ ],
+ "made": true
+}

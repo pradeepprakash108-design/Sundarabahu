@@ -1,0 +1,22 @@
+{
+ "id": "u10-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Circuit. {0.5}An N P N transistor is connected in the common emitter mode. Using the rheostats R one and R two, the base current I B and the collector current I C are varied.",
+  "Input characteristics. {0.5}V C E is kept at a particular value. V B E is increased in steps and I B is recorded. This is repeated for other values of V C E.",
+  "Features of the input curves. {0.5}The curve looks like the forward characteristics of a P-N junction diode. {4.2}Below the knee voltage the base current is very small. Beyond it, the base current increases with V B E. {9.6}When V C E increases, the base current decreases and the curve shifts outward. {13.3}Input impedance {13.6}small R I, {13.9}equals {14.2}delta V B E by delta I B, V C E.",
+  "Output characteristics. {0.5}I B is kept at a particular value. V C E is increased in steps and I C is recorded. This is repeated for other values of I B.",
+  "Regions of the output curves. {0.5}Saturation region: I C rises rapidly with V C E, up to the knee point A. {4.5}Cut-off region: below the curve for I B equals 0. The main collector current is cut off. {9.3}Active region: the central part. The base-emitter junction is forward biased and the collector-emitter junction is reverse biased. Used for amplification. {15.5}Breakdown region: if V C E is too high, I C increases enormously and damages the transistor. {19.8}Output impedance {20.1}small R O, {20.4}equals {20.7}delta V C E by delta I C, I B."
+ ],
+ "ta": [
+  "மின்சுற்று. {0.5}N P N டிரான்சிஸ்டர் பொது உமிழ்ப்பான் அமைப்பில் இணைக்கப்படுகிறது. R ஒன்று, R இரண்டு மின்தடை மாற்றிகளால் அடிவாய் மின்னோட்டம் I B, ஏற்பான் மின்னோட்டம் I C மாற்றப்படுகின்றன.",
+  "உள்ளீடு சிறப்பியல்பு. {0.5}V C E ஒரு குறிப்பிட்ட மதிப்பில் வைக்கப்படுகிறது. V B E படிப்படியாக அதிகரிக்கப்பட்டு I B குறிக்கப்படுகிறது. V C E-இன் வேறு மதிப்புகளுக்கும் இது திரும்பச் செய்யப்படுகிறது.",
+  "உள்ளீடு வளைகோட்டின் கருத்துகள். {0.5}வளைகோடு P, N சந்தி டையோடின் முன்னோக்குச் சார்பு சிறப்பியல்பைப் போன்றது. {4.2}வளைவுப் பகுதி மின்னழுத்தத்துக்குக் கீழே அடிவாய் மின்னோட்டம் மிகச் சிறியது. அதற்கு மேல் V B E-உடன் அதிகரிக்கிறது. {9.6}V C E அதிகரிக்கும்போது அடிவாய் மின்னோட்டம் குறைந்து வளைகோடு வெளிப்புறமாக நகரும். {13.3}உள்ளீட்டு மின்னெதிர்ப்பு {13.6}ஸ்மால் R I, {13.9}சமம் {14.2}டெல்டா V B E பை டெல்டா I B, V C E.",
+  "வெளியீடு சிறப்பியல்பு. {0.5}I B ஒரு குறிப்பிட்ட மதிப்பில் வைக்கப்படுகிறது. V C E படிப்படியாக அதிகரிக்கப்பட்டு I C குறிக்கப்படுகிறது. I B-இன் வேறு மதிப்புகளுக்கும் இது திரும்பச் செய்யப்படுகிறது.",
+  "வெளியீடு வளைகோட்டின் பகுதிகள். {0.5}தெவிட்டிய பகுதி: A புள்ளி வரை V C E-உடன் I C வேகமாக அதிகரிக்கிறது. {4.5}வெட்டுப்பகுதி: I B சமம் சுழி வளைகோட்டுக்குக் கீழுள்ள பகுதி. ஏற்பான் மின்னோட்டம் நிறுத்தப்படுகிறது. {9.3}செயல்படும் பகுதி: மையப்பகுதி. அடிவாய், உமிழ்ப்பான் சந்தி முன்னோக்குச் சார்பிலும், ஏற்பான், உமிழ்ப்பான் சந்தி பின்னோக்குச் சார்பிலும் இருக்கும். பெருக்கத்துக்குப் பயன்படுகிறது. {15.5}முறிவுப் பகுதி: V C E மிக அதிகமானால் I C மிகப்பெரிய அளவு அதிகரித்து டிரான்சிஸ்டரைச் சேதமடையச் செய்யும். {19.8}வெளியீடு மின்னெதிர்ப்பு {20.1}ஸ்மால் R O, {20.4}சமம் {20.7}டெல்டா V C E பை டெல்டா I C, I B."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "u10-q17",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Meaning. {0.5}Satellite communication is a mode of transmission of the signal between transmitter and receiver via satellite.",
+  "Uplink. {0.5}The message signal from the Earth station is transmitted to the satellite via an uplink, frequency band 6 giga hertz.",
+  "Transponder and downlink. {0.5}In the satellite it is amplified by a transponder. Then it is retransmitted to another Earth station via a downlink, frequency band 4 giga hertz.",
+  "Applications. {0.5}Weather satellites: monitor the weather and climate of the Earth. By measuring cloud mass they help us to predict rain and dangerous storms. {7.2}Communication satellites: transmit television, radio and internet signals. Many satellites are used for long distances. {11.8}Navigation satellites: find the geographic location of ships, aircraft or any other object."
+ ],
+ "ta": [
+  "பொருள். {0.5}செயற்கைக்கோள் தகவல்தொடர்பு என்பது செயற்கைக்கோள் வழியாகப் பரப்பி மற்றும் ஏற்பி இடையே சைகையைப் பரிமாற்றும் முறையாகும்.",
+  "மேலிணைப்பு. {0.5}புவி நிலையத்திலிருந்து தகவல் சைகை, மேலிணைப்பு, அதிர்வெண் பட்டை ஆறு கிகா ஹெர்ட்ஸ், மூலம் செயற்கைக்கோளுக்குப் பரப்பப்படுகிறது.",
+  "டிரான்ஸ்பான்டரும் கீழிணைப்பும். {0.5}செயற்கைக்கோளில் டிரான்ஸ்பான்டர் என்ற கருவி அதைப் பெருக்குகிறது. பின் கீழிணைப்பு, அதிர்வெண் பட்டை நான்கு கிகா ஹெர்ட்ஸ், மூலம் மற்றொரு புவி நிலையத்துக்கு மீண்டும் பரப்பப்படுகிறது.",
+  "பயன்பாடுகள். {0.5}வானிலை செயற்கைக்கோள்கள்: புவியின் வானிலையையும் தட்பவெப்ப நிலையையும் கண்காணிக்கின்றன. மேகங்களின் நிறையை அளந்து மழை, புயல், சூறாவளியை முன்கணிக்க உதவுகின்றன. {7.2}தகவல்தொடர்பு செயற்கைக்கோள்கள்: தொலைக்காட்சி, வானொலி, இணையச் சைகைகளைப் பரப்புகின்றன. நீண்ட தொலைவுக்குப் பல செயற்கைக்கோள்கள் பயன்படுகின்றன. {11.8}வழிநடத்தும் செயற்கைக்கோள்கள்: கப்பல்கள், விமானங்கள் அல்லது வேறு எந்தப் பொருளின் புவிசார் அமைவிடத்தைக் கண்டறிகின்றன."
+ ]
+}

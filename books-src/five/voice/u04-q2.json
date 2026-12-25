@@ -1,0 +1,21 @@
+{
+ "id": "u04-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Lenz’s law. {0.5}The direction of the induced current is such that it always opposes the cause responsible for its production. {5.9}epsilon {6.2}equals {6.5}minus D of N phi B by D T.",
+  "A metal frame in a magnetic field. {0.5}A rectangular metal frame A B C D is in a uniform magnetic field into the page. The arm A B can slide to the right or to the left.",
+  "Arm A B moves to the right. {0.5}The flux through the frame increases. A current is induced. {3.7}By Lenz’s law, it must oppose the increase. So it makes a field out of the page. {8.8}By the right hand thumb rule, the induced current is anti-clockwise.",
+  "Arm A B moves to the left. {0.5}The flux through the frame decreases. The induced current opposes the decrease. So it makes a field into the page, along the given field. {7.5}Now the induced current is clockwise."
+ ],
+ "ta": [
+  "லென்ஸ் விதி. {0.5}தூண்டப்பட்ட மின்னோட்டத்தின் திசையானது, அது உருவாகக் காரணமானதை எப்போதும் எதிர்க்கும் விதத்தில் அமையும். {5.9}எப்சிலான் {6.2}சமம் {6.5}மைனஸ் D ஆஃப் N ஃபை B பை D T.",
+  "காந்தப்புலத்தில் உலோகச் சட்டம். {0.5}A B C D என்ற செவ்வக உலோகச் சட்டம், தாளின் உள்நோக்கிய சீரான காந்தப்புலத்தில் உள்ளது. A B என்ற புயம் வலது அல்லது இடதுபுறம் நகரும்.",
+  "புயம் A B வலப்புறம் நகர்தல். {0.5}சட்டத்தின் வழியே காந்தப்பாயம் அதிகரிக்கிறது. மின்னோட்டம் தூண்டப்படுகிறது. {3.7}லென்ஸ் விதிப்படி அது அதிகரிப்பை எதிர்க்க வேண்டும். எனவே தாளிலிருந்து வெளிநோக்கிய புலத்தை உருவாக்கும். {8.8}வலக்கைப் பெருவிரல் விதிப்படி தூண்டப்பட்ட மின்னோட்டம் இடஞ்சுழியாக உள்ளது.",
+  "புயம் A B இடப்புறம் நகர்தல். {0.5}சட்டத்தின் வழியே பாயம் குறைகிறது. தூண்டப்பட்ட மின்னோட்டம் குறைவை எதிர்க்கிறது. எனவே ஏற்கனவே உள்ள புலத்தின் திசையிலேயே, உள்நோக்கிய புலத்தை உருவாக்கும். {7.5}இப்போது தூண்டப்பட்ட மின்னோட்டம் வலஞ்சுழியாக உள்ளது."
+ ],
+ "made": true
+}

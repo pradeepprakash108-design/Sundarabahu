@@ -1,0 +1,21 @@
+{
+ "id": "u03-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Take a small element. {0.5}Y Y dash is an infinitely long straight conductor with current I. P is at a distance A from it. {5.9}Take a small element A B of length D L. By Biot-Savart law, the field at P due to it is, {11.5}D B {11.8}equals {12.1}mew naught by four pie, {12.4}into I D L sine theta by R squared, {12.7}N cap. {13.1}This is equation one.",
+  "Change D L sin theta. {0.5}In triangle A B C, sin theta equals A C by A B. So A C equals D L sin theta. {4.5}D phi is the small angle between A P and B P. So A C equals R D phi. {8.5}D L sine theta, {8.8}equals {9.1}R D phi. {10.8}D B {11.1}equals {11.4}mew naught by four pie, {11.7}into I by R squared, {12}into R D phi, {12.3}N cap, {12.6}equals {12.9}mew naught by four pie, {13.2}into I D phi by R, {13.5}N cap.",
+  "Change R. {0.5}In triangle O P A, {2}cos phi {2.3}equals {2.6}A by R. {2.9}So {3.2}R {3.5}equals {3.8}A by cos phi. {5.5}D B {5.8}equals {6.1}mew naught I by four pie A, {6.4}into cos phi {6.7}D phi {7}N cap.",
+  "Add for the whole conductor. {0.5}B {0.8}equals {1.1}integral from minus phi one to phi two, of {1.4}mew naught I by four pie A, {1.7}into cos phi {2}D phi {2.3}N cap. {4}B {4.3}equals {4.6}mew naught I by four pie A, {4.9}into sine phi one, {5.2}plus {5.5}sine phi two, {5.8}N cap. {7.5}For an infinitely long conductor, phi one equals phi two equals 90 degrees. {10.7}B {11}equals {11.3}mew naught I by four pie A {11.6}into {11.9}two {12.2}N cap. {13.9}B equals mew naught I by two pie A, N cap. {16.1}The field is directly proportional to the current and inversely proportional to the distance."
+ ],
+ "ta": [
+  "சிறு கூறு ஒன்றைக் கருதுதல். {0.5}Y Y டேஷ் என்பது I மின்னோட்டம் பாயும் முடிவிலா நீண்ட நேர்க்கடத்தி. P அதிலிருந்து A தொலைவில் உள்ளது. {5.9}D L நீளமுள்ள A B என்ற சிறு கூற்றைக் கருதுக. பயட், சாவர்ட் விதிப்படி P-இல் காந்தப்புலம், {11.5}D B {11.8}சமம் {12.1}மியூ நாட் பை நான்கு பை, {12.4}இன்டூ I D L சைன் தீட்டா பை R ஸ்கொயர், {12.7}N கேப். {13.1}இது சமன்பாடு ஒன்று.",
+  "D L சைன் தீட்டாவை மாற்றுதல். {0.5}A B C முக்கோணத்தில் சைன் தீட்டா சமம் A C பை A B. எனவே A C சமம் D L சைன் தீட்டா. {4.5}D ஃபை என்பது A P, B P-க்கு இடையே உள்ள சிறு கோணம். எனவே A C சமம் R D ஃபை. {8.5}D L சைன் தீட்டா, {8.8}சமம் {9.1}R D ஃபை. {10.8}D B {11.1}சமம் {11.4}மியூ நாட் பை நான்கு பை, {11.7}இன்டூ I பை R ஸ்கொயர், {12}இன்டூ R D ஃபை, {12.3}N கேப், {12.6}சமம் {12.9}மியூ நாட் பை நான்கு பை, {13.2}இன்டூ I D ஃபை பை R, {13.5}N கேப்.",
+  "R-ஐ மாற்றுதல். {0.5}O P A முக்கோணத்தில், {2}காஸ் ஃபை {2.3}சமம் {2.6}A பை R. {2.9}எனவே {3.2}R {3.5}சமம் {3.8}A பை காஸ் ஃபை. {5.5}D B {5.8}சமம் {6.1}மியூ நாட் I பை நான்கு பை A, {6.4}இன்டூ காஸ் ஃபை {6.7}D ஃபை {7}N கேப்.",
+  "முழுக் கடத்திக்கும் கூட்டுதல். {0.5}B {0.8}சமம் {1.1}இன்டெக்ரல் மைனஸ் ஃபை ஒன்று முதல் ஃபை இரண்டு வரை, {1.4}மியூ நாட் I பை நான்கு பை A, {1.7}இன்டூ காஸ் ஃபை {2}D ஃபை {2.3}N கேப். {4}B {4.3}சமம் {4.6}மியூ நாட் I பை நான்கு பை A, {4.9}இன்டூ சைன் ஃபை ஒன்று, {5.2}பிளஸ் {5.5}சைன் ஃபை இரண்டு, {5.8}N கேப். {7.5}முடிவிலா நீளக் கடத்திக்கு ஃபை ஒன்று சமம் ஃபை இரண்டு சமம் தொண்ணூறு டிகிரி. {10.7}B {11}சமம் {11.3}மியூ நாட் I பை நான்கு பை A {11.6}இன்டூ {11.9}இரண்டு {12.2}N கேப். {13.9}B சமம் மியூ நாட் I பை இரண்டு பை A, N கேப். {16.1}காந்தப்புலம் மின்னோட்டத்துக்கு நேர்த்தகவிலும், தொலைவுக்கு எதிர்த்தகவிலும் இருக்கும்."
+ ],
+ "made": true
+}

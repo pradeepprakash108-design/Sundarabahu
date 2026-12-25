@@ -1,0 +1,22 @@
+{
+ "id": "u10-q10",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Amplification. {0.5}Amplification is the process of increasing the signal strength, increase in the amplitude. A transistor operating in the active region can amplify weak signals.",
+  "Circuit. {0.5}The operating point, Q point, is fixed to get the maximum signal swing. R C is connected in the collector circuit to measure the output voltage. {7.8}R one, R two and R E form the biasing and stabilization circuit. C one allows only the A C signal to pass through. {13.4}C E provides a low reactance path to the amplified A C signal. C C couples one stage of the amplifier with the next stage. {19.8}I C {20.1}equals {20.4}beta I B. {22.1}V C E, {22.4}equals {22.7}V C C {23}minus {23.3}I C R C.",
+  "Positive half cycle. {0.5}The input signal V S increases the forward voltage across the emitter-base. So I B increases and I C increases beta times. {6.1}The voltage drop I C R C increases, so V C E decreases. The positive half cycle of the input produces the negative half cycle at the output.",
+  "Negative half cycle. {0.5}V S decreases the forward voltage. So I B decreases and I C decreases. {4}The drop across R C decreases, so V C E increases. The negative half cycle of the input produces the positive half cycle at the output.",
+  "Result. {0.5}The output is an amplified signal with a phase reversal of 180 degrees between input and output."
+ ],
+ "ta": [
+  "பெருக்கம். {0.5}சைகையின் வலிமையை, வீச்சினை, அதிகரிக்கும் செயல்முறை பெருக்கம் எனப்படும். செயல்படும் பகுதியில் உள்ள டிரான்சிஸ்டர் வலிமை குறைந்த சைகைகளைப் பெருக்கும்.",
+  "மின்சுற்று. {0.5}பெரும சைகை பெறுவதற்கு ஏற்ப செயல்படும் புள்ளி, Q, நிலைநிறுத்தப்படுகிறது. வெளியீட்டை அளவிட R C ஏற்பான் சுற்றில் இணைக்கப்படுகிறது. {7.8}R ஒன்று, R இரண்டு, R E ஆகியவை சார்பளிக்கும் மற்றும் நிலைநிறுத்தும் சுற்றாகும். C ஒன்றானது A C சைகையை மட்டும் அனுமதிக்கும். {13.4}C E பெருக்கப்பட்ட A C சைகைக்குக் குறைந்த மின்மறுப்புப் பாதையை அளிக்கிறது. C C பெருக்கியின் ஒரு நிலையை அடுத்த நிலையுடன் இணைக்கிறது. {19.8}I C {20.1}சமம் {20.4}பீட்டா I B. {22.1}V C E, {22.4}சமம் {22.7}V C C {23}மைனஸ் {23.3}I C R C.",
+  "நேர் அரைச் சுற்று. {0.5}உள்ளீடு சைகை V S, உமிழ்ப்பான், அடிவாய் முன்னோக்கு மின்னழுத்தத்தை அதிகரிக்கிறது. இதனால் I B அதிகரித்து, I C-ஆனது பீட்டா மடங்கு அதிகரிக்கிறது. {6.1}I C R C மின்னழுத்த இறக்கம் அதிகரிப்பதால் V C E குறைகிறது. உள்ளீட்டின் நேர் அரைச்சுற்று, வெளியீட்டில் எதிர் அரைச்சுற்றை உருவாக்குகிறது.",
+  "எதிர் அரைச் சுற்று. {0.5}V S முன்னோக்கு மின்னழுத்தத்தைக் குறைக்கிறது. எனவே I B-உம் I C-உம் குறைகின்றன. {4}R C குறுக்கே இறக்கம் குறைவதால் V C E அதிகரிக்கிறது. உள்ளீட்டின் எதிர் அரைச்சுற்று, வெளியீட்டில் நேர் அரைச்சுற்றை உருவாக்குகிறது.",
+  "முடிவு. {0.5}உள்ளீட்டுக்கும் வெளியீட்டுக்கும் இடையே நூற்று எண்பது டிகிரி கட்ட வேறுபாட்டுடன் பெருக்கப்பட்ட சைகை வெளியீட்டில் கிடைக்கிறது."
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "u07-q16",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Spectrometer. {0.5}It is used to analyse the spectra of different sources of light, to measure the wavelength of different colours and to measure the refractive index of the material of a prism.",
+  "Collimator. {0.5}It has a convex lens and a vertical slit of adjustable width which faces the source. The slit is kept at the focus of the lens. The collimator is rigidly fixed to the base.",
+  "Prism table. {0.5}It is used for mounting the prism, grating etc. It has two circular discs with three levelling screws. It can be rotated and its position is read from two verniers V one and V two.",
+  "Telescope. {0.5}It has an eyepiece with cross wires at one end and an objective at the other end. It is attached to a circular scale and both can be rotated together. {9.1}Radial screws fix the telescope and the prism table. Tangential screws are for fine adjustment.",
+  "Adjustment of eyepiece and telescope. {0.5}, a, Eyepiece: the telescope is turned towards an illuminated surface. The eyepiece is moved to and fro until the cross wires are clearly seen. {7.5}, B, Telescope: it is focused on a distant object to get a clear image on the cross wires. Now it receives parallel rays.",
+  "Adjustment of collimator and prism table. {0.5}, C, Collimator: the telescope is brought in line with the collimator. The distance between the slit and the lens is adjusted until a clear image of the slit is seen at the cross wires. {10.2}, D, Prism table: it is made horizontal by adjusting the levelling screws, using a spirit level."
+ ],
+ "ta": [
+  "நிறமாலைமானி. {0.5}பல்வேறு ஒளிமூலங்களின் நிறமாலைகளை ஆராயவும், வெவ்வேறு வண்ணங்களின் அலைநீளத்தை அளக்கவும், முப்பட்டகப் பொருளின் ஒளிவிலகல் எண்ணைக் காணவும் இது பயன்படுகிறது.",
+  "இணையாக்கி. {0.5}இதில் ஒரு குவிலென்ஸும், ஒளிமூலத்தை நோக்கிய, அகலத்தை மாற்றக்கூடிய செங்குத்துப் பிளவும் உள்ளன. பிளவு லென்ஸின் குவியத்தில் வைக்கப்படுகிறது. இணையாக்கி அடிபாகத்துடன் உறுதியாகப் பொருத்தப்பட்டுள்ளது.",
+  "முப்பட்டக மேடை. {0.5}முப்பட்டகம், கீற்றணி போன்றவற்றைப் பொருத்த இது பயன்படுகிறது. மூன்று சரிசெய்யும் திருகுகளுடன் கூடிய இரு வட்டத் தட்டுகள் உள்ளன. இதைச் சுழற்றலாம்; இதன் நிலையை V ஒன்று, V இரண்டு என்ற இரு வெர்னியர்களால் அறியலாம்.",
+  "தொலைநோக்கி. {0.5}ஒரு முனையில் குறுக்குக் கம்பிகளுடன் கூடிய கண்ணருகு லென்ஸும், மறுமுனையில் பொருளருகு லென்ஸும் உள்ளன. இது வட்ட அளவுகோலுடன் இணைக்கப்பட்டு, இரண்டும் சேர்ந்து சுழலும். {9.1}ஆரத் திருகுகள் தொலைநோக்கியையும் மேடையையும் நிலைநிறுத்தும். தொடுகோட்டுத் திருகுகள் நுட்பமாகச் சரிசெய்ய உதவும்.",
+  "கண்ணருகு லென்ஸ், தொலைநோக்கிச் சீரமைப்பு. {0.5}, அ, கண்ணருகு லென்ஸ்: தொலைநோக்கியை ஒளியூட்டப்பட்ட பரப்பை நோக்கித் திருப்பி, குறுக்குக் கம்பிகள் தெளிவாகத் தெரியும் வரை கண்ணருகு லென்ஸை முன்னும் பின்னும் நகர்த்த வேண்டும். {7.5}, ஆ, தொலைநோக்கி: தொலைவிலுள்ள பொருளின் தெளிவான பிம்பம் குறுக்குக் கம்பியில் விழுமாறு சரிசெய்ய வேண்டும். இப்போது அது இணைக்கதிர்களை ஏற்கும்.",
+  "இணையாக்கி, முப்பட்டக மேடைச் சீரமைப்பு. {0.5}, இ, இணையாக்கி: தொலைநோக்கியை இணையாக்கிக்கு நேராகக் கொண்டுவந்து, பிளவின் தெளிவான பிம்பம் குறுக்குக் கம்பியில் தெரியும் வரை பிளவுக்கும் லென்ஸுக்கும் இடைத்தொலைவைச் சரிசெய்ய வேண்டும். {10.2}, ஈ, முப்பட்டக மேடை: இரசமட்டத்தைப் பயன்படுத்தி, சரிசெய்யும் திருகுகளால் மேடையைக் கிடைமட்டமாக்க வேண்டும்."
+ ]
+}

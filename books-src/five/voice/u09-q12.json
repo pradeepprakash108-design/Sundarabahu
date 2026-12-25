@@ -1,0 +1,22 @@
+{
+ "id": "u09-q12",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What it is. {0.5}Radioactive dating or carbon dating is an important application of beta decay. The age of an ancient object can be found using it.",
+  "Living organism. {0.5}All living organisms absorb carbon dioxide from air. Most of its carbon is six C twelve and a very small fraction is radioactive six C 14. {6.9}The six C 14 in the atmosphere decays, but cosmic rays produce it continuously. So the ratio of six C 14 to six C twelve is constant. {13.1}six C 14 {13.7}six C twelve, {14}equals {14.3}1.3 {14.6}into {14.9}ten to the power minus twelve.",
+  "After death. {0.5}When the organism dies, it stops absorbing C O two. The six C 14 in it goes on decaying, half life 5730 years, so the ratio slowly decreases.",
+  "Finding the age. {0.5}If an ancient tree buried in the ground is dug out and its ratio is measured, the age of the tree can be calculated. {7.5}R {7.8}equals {8.1}R naught E to the power minus lambda T. {8.4}So {8.7}T {9}equals {9.3}one by lambda, into natural log into, R naught by R.",
+  "Example: Keezhadi. {0.5}Charcoal found at Keezhadi in Tamil Nadu was tested by carbon dating. It was found to be about 2500 years old."
+ ],
+ "ta": [
+  "இது என்ன? {0.5}கதிரியக்கக் காலக்கணிப்பு அல்லது கார்பன் காலக்கணிப்பு என்பது பீட்டா சிதைவின் முக்கியப் பயன்பாடு. இதன் மூலம் பழங்காலப் பொருள்களின் வயதைக் கண்டறியலாம்.",
+  "உயிருள்ளவை. {0.5}அனைத்து உயிரினங்களும் காற்றிலிருந்து கார்பன் டையாக்சைடை உட்கவர்கின்றன. அதில் பெரும்பகுதி ஆறு C பன்னிரண்டு; மிகச்சிறிய பகுதி கதிரியக்க ஆறு C பதினான்கு. {6.9}வளிமண்டலத்தில் ஆறு C பதினான்கு சிதைவடைகிறது; ஆனால் காஸ்மிக் கதிர்கள் அதைத் தொடர்ந்து உருவாக்குகின்றன. எனவே ஆறு C பதினான்குக்கும் ஆறு C பன்னிரண்டுக்கும் உள்ள விகிதம் மாறாமல் இருக்கும். {13.1}ஆறு C பதினான்கு {13.7}ஆறு C பன்னிரண்டு, {14}சமம் {14.3}ஒன்று புள்ளி மூன்று {14.6}இன்டூ {14.9}பத்தின் அடுக்கு மைனஸ் பன்னிரண்டு.",
+  "இறந்த பிறகு. {0.5}உயிரினம் இறந்தவுடன் C O இரண்டு உட்கவர்வது நின்றுவிடும். அதிலுள்ள ஆறு C பதினான்கு தொடர்ந்து சிதைவதால், அரை ஆயுட்காலம் ஐயாயிரமத்து எழுநூற்று முப்பது ஆண்டுகள், விகிதம் மெதுவாகக் குறைகிறது.",
+  "வயதைக் காணுதல். {0.5}மண்ணில் புதைந்த பழங்கால மரம் ஒன்றைத் தோண்டி எடுத்து, அதன் விகிதத்தை அளந்தால் மரத்தின் வயதைக் கணக்கிடலாம். {7.5}R {7.8}சமம் {8.1}R நாட் E-இன் அடுக்கு மைனஸ் லாம்டா T. {8.4}எனவே {8.7}T {9}சமம் {9.3}ஒன்று பை லாம்டா, இன்டூ நேச்சுரல் லாக் இன்டூ, R நாட் பை R.",
+  "எடுத்துக்காட்டு: கீழடி. {0.5}தமிழ்நாட்டின் கீழடியில் கிடைத்த கரித்துண்டு கார்பன் காலக்கணிப்பு மூலம் சோதிக்கப்பட்டது. அது சுமார் இரண்டாயிரமத்து ஐந்நூறு ஆண்டுகள் பழமையானது எனக் கண்டறியப்பட்டது."
+ ]
+}

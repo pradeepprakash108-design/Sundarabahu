@@ -1,0 +1,22 @@
+{
+ "id": "u09-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "A question. {0.5}The nucleus contains protons and neutrons. The protons are only a few fermi, ten to the power minus 15 metre, apart. So they repel each other very strongly. {7.2}For two protons ten to the power minus 15 metre apart, {9.3}F {9.6}equals {9.9}K Q squared by R squared, {10.2}equals {10.5}nine {10.8}into {11.1}ten to the power nine {11.4}into {11.7}1.6 into ten to the power minus 19, the whole squared by ten to the power minus 15, the whole squared {12}is nearly equal to {12.3}230 {12.6}newton. {14.3}The acceleration of a proton due to this force is about 1.4 into ten to the power 29 metre per second squared. If this were the only force, the nucleus would fly apart in an instant.",
+  "Strong nuclear force. {0.5}So there must be a strong attractive force between the nucleons which overcomes the repulsive Coulomb force. This is called the strong nuclear force.",
+  "Short range, strongest. {0.5}It is of very short range, acting only up to a distance of a few fermi. {5.3}Inside the nucleus the Coulomb force and the gravitational force are much weaker than the nuclear force. So it is the strongest force in nature.",
+  "Same for all nucleon pairs. {0.5}It is attractive and acts with equal strength between proton-proton, proton-neutron and neutron-neutron.",
+  "No action on electrons. {0.5}It does not act on the electrons. So it does not alter the chemical properties of the atom."
+ ],
+ "ta": [
+  "ஒரு கேள்வி. {0.5}அணுக்கருவில் புரோட்டான்களும் நியூட்ரான்களும் உள்ளன. புரோட்டான்கள் சில ஃபெர்மி, பத்தின் அடுக்கு மைனஸ் பதினைந்து மீட்டர், தொலைவிலேயே உள்ளன. எனவே அவை ஒன்றையொன்று மிக வலிமையாக விலக்குகின்றன. {7.2}பத்தின் அடுக்கு மைனஸ் பதினைந்து மீட்டர் இடைவெளியில் உள்ள இரு புரோட்டான்களுக்கு, {9.3}F {9.6}சமம் {9.9}K Q ஸ்கொயர் பை R ஸ்கொயர், {10.2}சமம் {10.5}ஒன்பது {10.8}இன்டூ {11.1}பத்தின் அடுக்கு ஒன்பது {11.4}இன்டூ {11.7}ஒன்று புள்ளி ஆறு இன்டூ பத்தின் அடுக்கு மைனஸ் பத்தொன்பது, ஹோல் ஸ்கொயர் பை பத்தின் அடுக்கு மைனஸ் பதினைந்து, ஹோல் ஸ்கொயர் {12}தோராயமாக {12.3}இருநூற்று முப்பது {12.6}நியூட்டன். {14.3}இவ்விசையால் புரோட்டானின் முடுக்கம் சுமார் ஒன்று புள்ளி நான்கு இன்டூ பத்தின் அடுக்கு இருபத்து ஒன்பது மீட்டர் பெர் செகண்ட் ஸ்கொயர். இவ்விசை மட்டுமே இருந்தால் அணுக்கரு நொடியில் சிதறிவிடும்.",
+  "வலிமையான அணுக்கரு விசை. {0.5}எனவே கூலூம் விலக்கு விசையை விஞ்சும் வலிமையான கவர்ச்சி விசை நியூக்ளியான்களுக்கு இடையே இருக்க வேண்டும். இது வலிமையான அணுக்கரு விசை எனப்படும்.",
+  "குறுகிய எல்லை, மிக வலிமையானது. {0.5}இது மிகக் குறுகிய எல்லை கொண்டது; சில ஃபெர்மி தொலைவு வரை மட்டுமே செயல்படும். {5.3}அணுக்கருவினுள் கூலூம் விசையும் ஈர்ப்பு விசையும் அணுக்கரு விசையை விட மிகவும் வலிமை குறைந்தவை. எனவே இயற்கையிலேயே மிக வலிமையான விசை இதுவே.",
+  "அனைத்து நியூக்ளியான் இணைகளுக்கும் சமம். {0.5}இது கவர்ச்சி விசை. புரோட்டான், புரோட்டான், புரோட்டான், நியூட்ரான், நியூட்ரான், நியூட்ரான் இடையே சம வலிமையுடன் செயல்படும்.",
+  "எலக்ட்ரான்கள் மீது செயல்படாது. {0.5}இது எலக்ட்ரான்கள் மீது செயல்படாது. எனவே அணுவின் வேதியியல் பண்புகளை மாற்றாது."
+ ]
+}

@@ -7,12 +7,13 @@
  "model": "Eleven v4",
  "en": [
   "Open circuit. {0.5}First measure the emf. Connect a high resistance voltmeter across the cell, with no external resistance R. {5.6}The voltmeter draws very little current. So the circuit is taken as open and the reading gives the emf epsilon.",
-  "Closed circuit. {0.5}Now connect an external resistance R. A current I flows in the circuit. The potential difference across R is, {6.1}V {6.4}equals {6.7}I R. {7.1}This is equation one. {8.4}Because of the internal resistance small R, there is a drop I small R inside the cell. So V is less than epsilon. {14.3}V {14.6}equals {14.9}epsilon {15.2}minus {15.5}I small R. {15.8}. So {16.1}I small R, {16.4}equals {16.7}epsilon {17}minus {17.3}V. {17.7}This is equation two.",
+  "Closed circuit. {0.5}Now connect an external resistance R. A current I flows in the circuit. The potential difference across R is, {6.1}V {6.4}equals {6.7}I R. {7.1}This is equation one. {8.4}Because of the internal resistance small R, there is a drop I small R inside the cell. So V is less than epsilon. {14.3}V {14.6}equals {14.9}epsilon {15.2}minus {15.5}I small R. {15.8}So {16.1}I small R, {16.4}equals {16.7}epsilon {17}minus {17.3}V. {17.7}This is equation two.",
   "Find small R. {0.5}Divide equation two by equation one. {2.1}I small R by I R, {2.4}equals {2.7}epsilon minus V, by V. {5}small R equals epsilon minus V, by V, into R. {7.2}Since epsilon, V and R are known, the internal resistance small R can be found."
  ],
  "ta": [
   "திறந்த சுற்று. {0.5}முதலில் மின்னியக்கு விசையை அளக்க வேண்டும். புற மின்தடை R இல்லாமல், உயர் மின்தடை வோல்ட்மீட்டரை மின்கலத்தின் குறுக்கே இணைக்கவும். {5.6}வோல்ட்மீட்டர் மிகக் குறைந்த மின்னோட்டத்தையே எடுப்பதால், இது திறந்த சுற்றாகக் கருதப்படும். அளவீடு மின்னியக்கு விசை எப்சிலானைத் தரும்.",
-  "மூடிய சுற்று. {0.5}இப்போது புற மின்தடை R-ஐ இணைக்கவும். சுற்றில் I மின்னோட்டம் பாயும். R-இன் குறுக்கே மின்னழுத்த வேறுபாடு, {6.1}V {6.4}சமம் {6.7}I R. {7.1}இது சமன்பாடு ஒன்று. {8.4}அக மின்தடை ஸ்மால் R காரணமாக, மின்கலத்தின் உள்ளே I ஸ்மால் R மின்னழுத்த இறக்கம் ஏற்படும். எனவே V-ஆனது எப்சிலானை விடக் குறைவு. {14.3}V {14.6}சமம் {14.9}எப்சிலான் {15.2}மைனஸ் {15.5}I ஸ்மால் R. {15.8}. எனவே {16.1}I ஸ்மால் R, {16.4}சமம் {16.7}எப்சிலான் {17}மைனஸ் {17.3}V. {17.7}இது சமன்பாடு இரண்டு.",
+  "மூடிய சுற்று. {0.5}இப்போது புற மின்தடை R-ஐ இணைக்கவும். சுற்றில் I மின்னோட்டம் பாயும். R-இன் குறுக்கே மின்னழுத்த வேறுபாடு, {6.1}V {6.4}சமம் {6.7}I R. {7.1}இது சமன்பாடு ஒன்று. {8.4}அக மின்தடை ஸ்மால் R காரணமாக, மின்கலத்தின் உள்ளே I ஸ்மால் R மின்னழுத்த இறக்கம் ஏற்படும். எனவே V-ஆனது எப்சிலானை விடக் குறைவு. {14.3}V {14.6}சமம் {14.9}எப்சிலான் {15.2}மைனஸ் {15.5}I ஸ்மால் R. {15.8}எனவே {16.1}I ஸ்மால் R, {16.4}சமம் {16.7}எப்சிலான் {17}மைனஸ் {17.3}V. {17.7}இது சமன்பாடு இரண்டு.",
   "ஸ்மால் R-ஐக் காணல். {0.5}சமன்பாடு இரண்டைச் சமன்பாடு ஒன்றால் வகுக்க, {2.1}I ஸ்மால் R பை I R, {2.4}சமம் {2.7}எப்சிலான் மைனஸ் V, பை V. {5}ஸ்மால் R சமம் எப்சிலான் மைனஸ் V, பை V, இன்டூ R. {7.2}எப்சிலான், V, R தெரியும் என்பதால் அக மின்தடை ஸ்மால் R-ஐக் கணக்கிடலாம்."
- ]
+ ],
+ "made": true
 }

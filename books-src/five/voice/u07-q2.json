@@ -1,0 +1,24 @@
+{
+ "id": "u07-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Incident wavefront. {0.5}A parallel beam of light falls on a refracting surface X Y. The incident wavefront A B is in the rarer medium equation one. It is perpendicular to the rays L and M.",
+  "Refracted wavefront. {0.5}When B touches the surface at B dash, A would have reached A dash in the denser medium equation two. A dash B dash is the refracted wavefront. {6.9}The speeds are V one and V two, V one is greater than V two. The time taken is the same. {11.5}T {11.8}equals {12.1}B B dash by V one, {12.4}equals {12.7}A A dash by V two. {13}So {13.3}B B dash by A A dash, {13.6}equals {13.9}V one by V two.",
+  "First law. {0.5}The incident rays, the refracted rays and the normal are in the same plane.",
+  "The angles. {0.5}Angle of incidence, {2}I {2.3}equals {2.6}angle N A L, {2.9}equals {3.2}90 degrees {3.5}minus {3.8}angle N A B, {4.1}equals {4.4}angle B A B dash. {6.1}Angle of refraction, {7.6}R {7.9}equals {8.2}angle N dash B dash M dash, {8.5}equals {8.8}90 degrees {9.1}minus {9.4}angle N dash B dash A dash, {9.7}equals {10}angle A dash B dash A.",
+  "Ratio of the sines. {0.5}From the triangles A B B dash and A A dash B dash, {2.6}sine I by sine R, {2.9}equals {3.2}B B dash by A B dash by A A dash by A B dash, {3.5}equals {3.8}B B dash by A A dash, {4.1}equals {4.4}V one by V two.",
+  "Law of refraction. {0.5}C is the speed of light in vacuum. C by V one equals N one and C by V two equals N two. {5.1}sine I by sine R, {5.4}equals {5.7}C by V two by C by V one, {6}equals {6.3}N two by N one. {8}N one sine I equals N two sine R. {10.2}Hence the laws of refraction are proved."
+ ],
+ "ta": [
+  "படும் அலைமுகப்பு. {0.5}இணை ஒளிக்கற்றை, ஒளிவிலகு பரப்பு X Y மீது விழுகிறது. படும் அலைமுகப்பு A B அடர்குறை ஊடகம் சமன்பாடு ஒன்றில் உள்ளது. அது கதிர்கள் L, M-க்குச் செங்குத்து.",
+  "விலகு அலைமுகப்பு. {0.5}B-ஆனது B டேஷில் பரப்பைத் தொடும்போது, A-ஆனது அடர்மிகு ஊடகம் சமன்பாடு இரண்டில் A டேஷை அடைகிறது. A டேஷ் B டேஷ் விலகு அலைமுகப்பு. {6.9}வேகங்கள் V ஒன்று, V இரண்டு, V ஒன்று, V இரண்டை விட அதிகம். எடுத்துக்கொள்ளும் நேரம் சமம். {11.5}T {11.8}சமம் {12.1}B B டேஷ் பை V ஒன்று, {12.4}சமம் {12.7}A A டேஷ் பை V இரண்டு. {13}எனவே {13.3}B B டேஷ் பை A A டேஷ், {13.6}சமம் {13.9}V ஒன்று பை V இரண்டு.",
+  "முதல் விதி. {0.5}படுகதிர்கள், விலகுகதிர்கள், செங்குத்துக்கோடு அனைத்தும் ஒரே தளத்தில் உள்ளன.",
+  "கோணங்கள். {0.5}படுகோணம், {2}I {2.3}சமம் {2.6}கோணம் N A L, {2.9}சமம் {3.2}தொண்ணூறு டிகிரி {3.5}மைனஸ் {3.8}கோணம் N A B, {4.1}சமம் {4.4}கோணம் B A B டேஷ். {6.1}விலகுகோணம், {7.6}R {7.9}சமம் {8.2}கோணம் N டேஷ் B டேஷ் M டேஷ், {8.5}சமம் {8.8}தொண்ணூறு டிகிரி {9.1}மைனஸ் {9.4}கோணம் N டேஷ் B டேஷ் A டேஷ், {9.7}சமம் {10}கோணம் A டேஷ் B டேஷ் A.",
+  "சைன் விகிதம். {0.5}முக்கோணங்கள் A B B டேஷ், A A டேஷ் B டேஷிலிருந்து, {2.6}சைன் I பை சைன் R, {2.9}சமம் {3.2}B B டேஷ் பை A B டேஷ் பை A A டேஷ் பை A B டேஷ், {3.5}சமம் {3.8}B B டேஷ் பை A A டேஷ், {4.1}சமம் {4.4}V ஒன்று பை V இரண்டு.",
+  "ஒளிவிலகல் விதி. {0.5}C வெற்றிடத்தில் ஒளியின் வேகம். C பை V ஒன்று சமம் N ஒன்று, C பை V இரண்டு சமம் N இரண்டு. {5.1}சைன் I பை சைன் R, {5.4}சமம் {5.7}C பை V இரண்டு பை C பை V ஒன்று, {6}சமம் {6.3}N இரண்டு பை N ஒன்று. {8}N ஒன்று சைன் I சமம் N இரண்டு சைன் R. {10.2}எனவே ஒளிவிலகல் விதிகள் நிரூபிக்கப்பட்டன."
+ ]
+}

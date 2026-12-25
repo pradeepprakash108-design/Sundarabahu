@@ -1,0 +1,19 @@
+{
+ "id": "u03-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Forces on the poles. {0.5}A magnet of length two L and pole strength Q M is kept in a uniform magnetic field B at an angle theta. {6.7}Force on the north pole, along the field, {9.3}F N {9.6}equals {9.9}Q M B. {11.6}Force on the south pole, opposite to the field, {14.6}F S {14.9}equals {15.2}minus Q M B. {16.9}F {17.2}equals {17.5}F N {17.8}plus {18.1}F S, {18.4}equals {18.7}zero. {20.4}There is no net force. But the two forces form a couple and turn the magnet.",
+  "Torque about O. {0.5}tau {0.8}equals {1.1}O N {1.4}cross {1.7}Q M B, {2}plus {2.3}O S {2.6}cross {2.9}minus Q M B. {4.6}By the right hand rule, the torque acts into the page. Its magnitude is, {8.9}tau {9.2}equals {9.5}L {9.8}into {10.1}Q M B sine theta, {10.4}plus {10.7}L {11}into {11.3}Q M B sine theta. {13}tau {13.3}equals {13.6}two L {13.9}into {14.2}Q M B sine theta. {15.9}Magnetic dipole moment P M equals Q M into two L. {18.5}tau {18.8}equals {19.1}P M B sine theta. {20.8}tau equals P M cross B.",
+  "Special cases. {0.5}When theta equals 90 degrees, the torque is maximum: tau equals P M B. {4}When theta equals 0 degrees, the torque is zero. The magnet lies along the field."
+ ],
+ "ta": [
+  "முனைகள் மீதான விசைகள். {0.5}இரண்டு L நீளமும் Q M முனைவலிமையும் கொண்ட காந்தம், சீரான காந்தப்புலம் B-உடன் தீட்டா கோணத்தில் வைக்கப்பட்டுள்ளது. {6.7}வடமுனை உணரும் விசை, புலத்தின் திசையில், {9.3}F N {9.6}சமம் {9.9}Q M B. {11.6}தென்முனை உணரும் விசை, புலத்துக்கு எதிர்த்திசையில், {14.6}F S {14.9}சமம் {15.2}மைனஸ் Q M B. {16.9}F {17.2}சமம் {17.5}F N {17.8}பிளஸ் {18.1}F S, {18.4}சமம் {18.7}சுழி. {20.4}நிகர விசை சுழி. ஆனால் இவ்விசைகள் இரட்டையை உருவாக்கிக் காந்தத்தைச் சுழற்றும்.",
+  "O-வைப் பொருத்துத் திருப்பு விசை. {0.5}டௌ {0.8}சமம் {1.1}O N {1.4}கிராஸ் {1.7}Q M B, {2}பிளஸ் {2.3}O S {2.6}கிராஸ் {2.9}மைனஸ் Q M B. {4.6}வலக்கை விதிப்படி திருப்பு விசை தாளின் உள்நோக்கிச் செயல்படும். அதன் எண்மதிப்பு, {8.9}டௌ {9.2}சமம் {9.5}L {9.8}இன்டூ {10.1}Q M B சைன் தீட்டா, {10.4}பிளஸ் {10.7}L {11}இன்டூ {11.3}Q M B சைன் தீட்டா. {13}டௌ {13.3}சமம் {13.6}இரண்டு L {13.9}இன்டூ {14.2}Q M B சைன் தீட்டா. {15.9}காந்த இருமுனை திருப்புத்திறன் P M சமம் Q M இன்டூ இரண்டு L. {18.5}டௌ {18.8}சமம் {19.1}P M B சைன் தீட்டா. {20.8}டௌ சமம் P M கிராஸ் B.",
+  "சிறப்பு நேர்வுகள். {0.5}தீட்டா சமம் தொண்ணூறு டிகிரி எனில் திருப்பு விசை பெருமம்: டௌ சமம் P M B. {4}தீட்டா சமம் சுழி டிகிரி எனில் திருப்பு விசை சுழி. காந்தம் புலத்தின் திசையில் அமையும்."
+ ],
+ "made": true
+}

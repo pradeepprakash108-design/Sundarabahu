@@ -1,0 +1,22 @@
+{
+ "id": "u11-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Why are they harmful? {0.5}The major concern is that nanoparticles have the same dimensions as biological molecules such as proteins.",
+  "They enter the body. {0.5}They may easily get absorbed onto the surface of living organisms. They might enter the tissues and fluids of the body. {6.7}The adsorbing nature depends on the surface of the nanoparticle.",
+  "They cross the cell membrane. {0.5}The interaction with living systems is also affected by the size. Nanoparticles of a few nanometres may reach well inside biomolecules, which is not possible for larger nanoparticles. {8.6}Nanoparticles can also cross cell membranes.",
+  "They reach the organs through blood. {0.5}The inhaled nanoparticles can reach the blood. Then they can reach other sites such as the liver, heart or blood cells.",
+  "Research. {0.5}Researchers are trying to understand the response of living organisms to nanoparticles of varying size, shape, chemical composition and surface characteristics."
+ ],
+ "ta": [
+  "ஏன் தீங்கு விளைவிக்கும்? {0.5}நானோ துகள்கள், புரோட்டீன் போன்ற உயிரி மூலக்கூறுகளுக்குச் சமமான பரிமாணங்களைக் கொண்டுள்ளன என்பதே முக்கியப் பிரச்சனை.",
+  "உடலுக்குள் நுழைகின்றன. {0.5}அவை உயிரினங்களின் மேற்பரப்பில் எளிதாக உறிஞ்சப்படலாம். உடலின் திசுக்களிலும் நீர்மங்களிலும் நுழையலாம். {6.7}உறிஞ்சப்படும் தன்மை நானோ துகளின் மேற்பரப்பைச் சார்ந்தது.",
+  "செல் சவ்வைக் கடக்கின்றன. {0.5}உயிர்வாழ் அமைப்புகளுடனான இடைவினையை அளவும் பாதிக்கிறது. சில நானோமீட்டர் அளவுள்ள துகள்கள் உயிரி மூலக்கூறுகளுக்கு உள்ளே சென்றடையும்; பெரிய துகள்களால் இயலாது. {8.6}நானோ துகள்கள் செல் சவ்வுகளையும் கடக்கும்.",
+  "இரத்தம் வழியே உறுப்புகளை அடைகின்றன. {0.5}உள்ளிழுக்கப்பட்ட நானோ துகள்கள் இரத்தத்தை அடைய இயலும். பின் ஈரல், இதயம் அல்லது இரத்த செல்களையும் அடையலாம்.",
+  "ஆராய்ச்சி. {0.5}பல்வேறு அளவு, வடிவம், வேதி அமைப்பு, மேற்பரப்புப் பண்புகள் கொண்ட நானோ துகள்களுக்கு உயிரினங்களின் எதிர்ச்செயலை ஆராய்ச்சியாளர்கள் அறிய முயல்கின்றனர்."
+ ]
+}

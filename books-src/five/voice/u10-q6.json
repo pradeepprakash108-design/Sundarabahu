@@ -1,0 +1,22 @@
+{
+ "id": "u10-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is a photodiode? {0.5}A P-N junction diode which converts an optical signal into an electric signal is known as a photodiode. {5.9}Its operation is exactly opposite to that of an L E D. It works in reverse bias.",
+  "Construction. {0.5}It has a P-N junction made of photosensitive semiconductor material, kept safely inside a plastic case. A small transparent window allows light to fall on the junction.",
+  "Electron-hole pairs. {0.5}When a photon of sufficient energy, H new, strikes the depletion region, valence band electrons go to the conduction band and leave holes. This creates electron-hole pairs. {8}The number of pairs depends on the intensity of the light.",
+  "Photocurrent. {0.5}Before they recombine, the electric field due to the reverse voltage sweeps the holes towards the P-side and the electrons towards the N-side. {7.2}Electrons flow through the external circuit and constitute the photocurrent. {10.4}The very small reverse current when there is no light is called dark current. It is due to thermally generated minority carriers.",
+  "Applications. {0.5}Alarm systems, counting items on a conveyor belt, photoconductors, compact disc players, smoke detectors. {4.8}Medical applications such as detectors for computed tomography."
+ ],
+ "ta": [
+  "ஒளி டையோடு என்றால் என்ன? {0.5}ஒளியியல் சைகைகளை மின் சைகைகளாக மாற்றும் P, N சந்தி டையோடு, ஒளி டையோடு எனப்படும். {5.9}இதன் செயல்பாடு L E D-இன் செயல்பாட்டுக்கு நேர் எதிரானது. இது பின்னோக்குச் சார்பில் செயல்படும்.",
+  "அமைப்பு. {0.5}ஒளி உணர்வு உள்ள குறைகடத்திப் பொருளால் ஆன P, N சந்தி, ஒரு நெகிழிப் பெட்டியில் பாதுகாப்பாக வைக்கப்பட்டுள்ளது. சிறிய ஒளி ஊடுருவும் சன்னல் வழியே சந்தி மீது ஒளி படும்.",
+  "எலக்ட்ரான், துளை இணைகள். {0.5}போதுமான ஆற்றல், H நியூ, கொண்ட ஃபோட்டான் இயக்கமில்லா பகுதி மீது படும்போது, இணைதிறன் பட்டை எலக்ட்ரான்கள் கடத்து பட்டைக்குச் சென்று துளைகளை உருவாக்கும். இவை எலக்ட்ரான், துளை இணைகள். {8}இணைகளின் எண்ணிக்கை ஒளியின் செறிவைப் பொருத்தது.",
+  "ஒளி மின்னோட்டம். {0.5}மறு இணைப்பு ஏற்படும் முன்பே, பின்னோக்குச் சார்பு மின்புலம் துளைகளை P, பகுதிக்கும் எலக்ட்ரான்களை N, பகுதிக்கும் இழுக்கிறது. {7.2}எலக்ட்ரான்கள் புற மின்சுற்றில் பாய்ந்து ஒளி மின்னோட்டத்தை ஏற்படுத்துகின்றன. {10.4}ஒளி படாதபோது ஏற்படும் மிகச்சிறிய பின்னோக்கு மின்னோட்டம் இருள் மின்னோட்டம் எனப்படும். இது வெப்பத்தால் உருவான சிறுபான்மை ஊர்திகளால் ஏற்படுகிறது.",
+  "பயன்பாடுகள். {0.5}எச்சரிக்கை மணி அமைப்பு, இயங்குபட்டையில் பொருள்களை எண்ணுதல், ஒளி கடத்திகள், குறுந்தகடு இயக்கிகள், புகை உணர்விகள். {4.8}கணினி வழி உடல் வரைபடக் கருவியின் உணர்வி போன்ற மருத்துவப் பயன்பாடுகள்."
+ ]
+}

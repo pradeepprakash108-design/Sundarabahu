@@ -1,0 +1,19 @@
+{
+ "id": "u03-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Field due to each pole. {0.5}N S is a bar magnet of length two L and pole strength Q M. C is a point on its axis, at a distance R from O. A unit north pole is placed at C. {9.9}Field at C due to the north pole, distance R minus L, {13.1}B N {13.4}equals {13.7}mew naught by four pie, {14}into Q M by R minus L, the whole squared, {14.3}I cap. {14.7}This is equation one. {16}Field at C due to the south pole, distance R plus L, {19.2}B S {19.5}equals {19.8}minus mew naught by four pie, {20.1}into Q M by R plus L, the whole squared, {20.4}I cap. {20.8}This is equation two.",
+  "Net field at C. {0.5}B {0.8}equals {1.1}B N {1.4}plus {1.7}B S. {3.4}B {3.7}equals {4}mew naught Q M by four pie, {4.3}into one by R minus L, the whole squared, minus one by R plus L, the whole squared, {4.6}I cap. {6.3}B {6.6}equals {6.9}mew naught by four pie, {7.2}into two R {7.5}into, Q M into, two L by R squared minus L squared, the whole squared, {7.8}I cap. {9.5}Magnetic dipole moment P M equals Q M into, two L. {11.6}B axis {11.9}equals {12.2}mew naught by four pie, {12.5}into two R P M by R squared minus L squared, the whole squared, {12.8}I cap. {13.2}This is equation three.",
+  "For a short magnet. {0.5}If R is much greater than L, then R squared minus L squared, the whole squared is nearly R to the power four. {3.2}B axis equals mew naught by four pie, into two by R cubed, into P M. {5.4}The field is along the direction of P M, from S to N."
+ ],
+ "ta": [
+  "ஒவ்வொரு முனையின் காந்தப்புலம். {0.5}N S என்பது இரண்டு L நீளமும் Q M முனைவலிமையும் கொண்ட சட்டகாந்தம். அச்சுக்கோட்டில் O-இலிருந்து R தொலைவில் உள்ள C-இல் ஓரலகு வடமுனை வைக்கப்படுகிறது. {9.9}வடமுனையால் C-இல் காந்தப்புலம், தொலைவு R மைனஸ் L, {13.1}B N {13.4}சமம் {13.7}மியூ நாட் பை நான்கு பை, {14}இன்டூ Q M பை R மைனஸ் L, ஹோல் ஸ்கொயர், {14.3}I கேப். {14.7}இது சமன்பாடு ஒன்று. {16}தென்முனையால் C-இல் காந்தப்புலம், தொலைவு R பிளஸ் L, {19.2}B S {19.5}சமம் {19.8}மைனஸ் மியூ நாட் பை நான்கு பை, {20.1}இன்டூ Q M பை R பிளஸ் L, ஹோல் ஸ்கொயர், {20.4}I கேப். {20.8}இது சமன்பாடு இரண்டு.",
+  "C-இல் நிகர காந்தப்புலம். {0.5}B {0.8}சமம் {1.1}B N {1.4}பிளஸ் {1.7}B S. {3.4}B {3.7}சமம் {4}மியூ நாட் Q M பை நான்கு பை, {4.3}இன்டூ ஒன்று பை R மைனஸ் L, ஹோல் ஸ்கொயர், மைனஸ் ஒன்று பை R பிளஸ் L, ஹோல் ஸ்கொயர், {4.6}I கேப். {6.3}B {6.6}சமம் {6.9}மியூ நாட் பை நான்கு பை, {7.2}இன்டூ இரண்டு R {7.5}இன்டூ, Q M இன்டூ, இரண்டு L பை R ஸ்கொயர் மைனஸ் L ஸ்கொயர், ஹோல் ஸ்கொயர், {7.8}I கேப். {9.5}காந்த இருமுனை திருப்புத்திறன் P M சமம் Q M இன்டூ, இரண்டு L. {11.6}B ஆக்ஸிஸ் {11.9}சமம் {12.2}மியூ நாட் பை நான்கு பை, {12.5}இன்டூ இரண்டு R P M பை R ஸ்கொயர் மைனஸ் L ஸ்கொயர், ஹோல் ஸ்கொயர், {12.8}I கேப். {13.2}இது சமன்பாடு மூன்று.",
+  "சிறிய காந்தத்துக்கு. {0.5}R, L-ஐ விட மிக அதிகம் எனில் R ஸ்கொயர் மைனஸ் L ஸ்கொயர், ஹோல் ஸ்கொயர், தோராயமாக R-இன் அடுக்கு நான்கு. {3.2}B ஆக்ஸிஸ் சமம் மியூ நாட் பை நான்கு பை, இன்டூ இரண்டு பை R கியூப், இன்டூ P M. {5.4}காந்தப்புலம் P M-இன் திசையில், S-இலிருந்து N நோக்கி, அமையும்."
+ ],
+ "made": true
+}

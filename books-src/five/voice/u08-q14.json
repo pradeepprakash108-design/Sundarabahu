@@ -1,0 +1,22 @@
+{
+ "id": "u08-q14",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Energy. {0.5}Photons are the basic constituents of any radiation. A photon of frequency new and wavelength lambda has energy, {5.9}E equals H new equals H C by lambda.",
+  "Energy and intensity. {0.5}The energy of a photon is determined by the frequency of the radiation and not by its intensity.",
+  "Speed and momentum. {0.5}Photons travel with the speed of light. The momentum of a photon is, {4.5}P equals H by lambda, equals H new by C.",
+  "No charge. {0.5}Photons are electrically neutral. So they are not deflected by electric and magnetic fields.",
+  "Collision with matter. {0.5}When a photon interacts with matter, the total energy, total linear momentum and total angular momentum are conserved. {5.9}But the number of photons may not be conserved, since a photon may be absorbed or a new photon may be produced."
+ ],
+ "ta": [
+  "ஆற்றல். {0.5}ஃபோட்டான்கள் எந்தவொரு கதிர்வீச்சின் அடிப்படைக்கூறு. நியூ அதிர்வெண்ணும் லாம்டா அலைநீளமும் கொண்ட ஃபோட்டானின் ஆற்றல், {5.9}E சமம் H நியூ சமம் H C பை லாம்டா.",
+  "ஆற்றலும் செறிவும். {0.5}ஃபோட்டானின் ஆற்றல் கதிர்வீச்சின் அதிர்வெண்ணால் தீர்மானிக்கப்படுகிறது; அதன் செறிவால் அல்ல.",
+  "வேகமும் உந்தமும். {0.5}ஃபோட்டான்கள் ஒளியின் வேகத்தில் செல்கின்றன. ஃபோட்டானின் உந்தம், {4.5}P சமம் H பை லாம்டா, சமம் H நியூ பை C.",
+  "மின்னூட்டம் இல்லை. {0.5}ஃபோட்டான்கள் மின் நடுநிலைத் தன்மை உடையவை. எனவே மின்புலத்தாலும் காந்தப்புலத்தாலும் விலகல் அடையாது.",
+  "பருப்பொருளுடன் மோதல். {0.5}ஃபோட்டான் பருப்பொருளுடன் வினைபுரியும்போது மொத்த ஆற்றல், மொத்த நேர்க்கோட்டு உந்தம், மொத்தக் கோண உந்தம் ஆகியவை மாறாது. {5.9}ஆனால் ஃபோட்டான் உட்கவரப்படலாம் அல்லது புதிய ஃபோட்டான் உருவாகலாம் என்பதால், ஃபோட்டான்களின் எண்ணிக்கை மாறலாம்."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "u05-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "First equation: Gauss’s law. {0.5}It relates the net electric flux to the net electric charge enclosed in a surface. {5.1}closed integral over S, E dot D A equals Q enclosed by epsilon naught. {7.3}Field lines start from a positive charge and end at a negative charge. So an isolated positive or negative charge can exist.",
+  "Second equation: Gauss’s law for magnetism. {0.5}The surface integral of the magnetic field over a closed surface is zero. {4.5}closed integral over S, B dot D A equals zero. {6.7}Magnetic field lines form continuous closed paths. So an isolated magnetic pole, monopole, does not exist.",
+  "Third equation: Faraday’s law. {0.5}It relates the electric field with the changing magnetic flux. {3.7}closed integral over L, E dot D L equals minus D by D T, into phi B. {5.9}The line integral of the electric field around a closed path is equal to the rate of change of magnetic flux through that path.",
+  "Fourth equation: Ampere, Maxwell law. {0.5}It relates the magnetic field around a closed path to the conduction current and the displacement current through that path. {6.4}closed integral over L, B dot D L equals mew naught I C plus mew naught epsilon naught D by D T, integral over S, E dot D A. {8.6}Both currents produce a magnetic field. These four equations ensure the existence of electromagnetic waves."
+ ],
+ "ta": [
+  "முதல் சமன்பாடு: காஸ் விதி. {0.5}இது நிகர மின்பாயத்தை, மூடப்பட்ட பரப்பிலுள்ள நிகர மின்னூட்டத்தோடு தொடர்புபடுத்துகிறது. {5.1}மூடிய இன்டெக்ரல் S-இன் மீது, E டாட் D A சமம் Q என்க்ளோஸ்டு பை எப்சிலான் நாட். {7.3}மின்புலக் கோடுகள் நேர்மின்துகளில் தொடங்கி எதிர்மின்துகளில் முடியும். எனவே தனித்த நேர் அல்லது எதிர் மின்துகள் இருக்க முடியும்.",
+  "இரண்டாவது சமன்பாடு: காந்தவியலின் காஸ் விதி. {0.5}ஒரு மூடப்பட்ட பரப்பிலுள்ள காந்தப்புலத்தின் பரப்பு தொகையீட்டு மதிப்பு சுழியாகும். {4.5}மூடிய இன்டெக்ரல் S-இன் மீது, B டாட் D A சமம் சுழி. {6.7}காந்தப்புலக் கோடுகள் தொடர்ச்சியான மூடப்பட்ட பாதையை உருவாக்கும். எனவே தனித்த காந்த ஒருமுனை இயற்கையில் இல்லை.",
+  "மூன்றாவது சமன்பாடு: பாரடே விதி. {0.5}இது மின்புலத்தை, மாறும் காந்தப்பாயத்துடன் தொடர்புபடுத்துகிறது. {3.7}மூடிய இன்டெக்ரல் L-இன் மீது, E டாட் D L சமம் மைனஸ் D பை D T, இன்டூ ஃபை B. {5.9}மூடப்பட்ட பாதையைச் சுற்றியுள்ள மின்புலத்தின் கோட்டுவழித் தொகையீட்டு மதிப்பு, அப்பாதை வழியே செல்லும் காந்தப்பாயத்தின் மாறுபாட்டு வீதத்துக்குச் சமம்.",
+  "நான்காவது சமன்பாடு: ஆம்பியர், மேக்ஸ்வெல் விதி. {0.5}இது மூடப்பட்ட பாதையைச் சுற்றியுள்ள காந்தப்புலத்தை, அப்பாதை வழியே பாயும் கடத்து மின்னோட்டம், இடப்பெயர்ச்சி மின்னோட்டம் ஆகியவற்றுடன் தொடர்புபடுத்துகிறது. {6.4}மூடிய இன்டெக்ரல் L-இன் மீது, B டாட் D L சமம் மியூ நாட் I C பிளஸ் மியூ நாட் எப்சிலான் நாட் D பை D T, இன்டெக்ரல் S-இன் மீது, E டாட் D A. {8.6}இரு மின்னோட்டங்களும் காந்தப்புலத்தை உருவாக்கும். இந்த நான்கு சமன்பாடுகளும் மின்காந்த அலைகளின் இருப்பை உறுதி செய்கின்றன."
+ ]
+}

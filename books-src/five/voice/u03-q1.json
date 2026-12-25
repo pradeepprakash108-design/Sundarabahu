@@ -1,0 +1,23 @@
+{
+ "id": "u03-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The Earth is like a magnet. {0.5}A freely suspended magnet always comes to rest along the north-south direction. So the Earth has a magnetic field. {6.1}The north pole of the needle is attracted by the magnetic south pole, which is near the geographic north pole. {12}The branch of physics that deals with the Earth’s magnetic field is geomagnetism. It has three elements.",
+  "Magnetic declination, D. {0.5}The angle between the magnetic meridian and the geographic meridian at a point is the declination.",
+  "Magnetic dip, I. {0.5}The angle between the Earth’s total field and the horizontal direction in the magnetic meridian is the dip or inclination.",
+  "Horizontal component. {0.5}The component of the Earth’s field along the horizontal direction in the magnetic meridian is B H. {5.3}B H {5.6}equals {5.9}B E {6.2}cos I. {6.6}This is equation one. {7.9}B V {8.2}equals {8.5}B E {8.8}sine I. {9.2}This is equation two. {10.5}Divide equation two by equation one, {12.1}tan I equals B V by B H.",
+  "At the equator and at the poles. {0.5}At the magnetic equator, the field is horizontal: I equals 0 degrees. {4}B H {4.3}equals {4.6}B E. {5.2}B V {5.5}equals {5.8}zero. {7.5}At the magnetic poles, the field is vertical: I equals 90 degrees. {10.9}B H {11.2}equals {11.5}zero. {12.1}B V {12.4}equals {12.7}B E."
+ ],
+ "ta": [
+  "புவி ஒரு காந்தம் போன்றது. {0.5}தடையின்றித் தொங்கவிடப்பட்ட காந்தம் எப்போதும் வடக்கு, தெற்குத் திசையில் நிற்கும். எனவே புவிக்குக் காந்தப்புலம் உள்ளது. {6.1}காந்த ஊசியின் வடமுனை, புவி வடமுனைக்கு அருகில் உள்ள காந்தத் தென்முனையால் ஈர்க்கப்படுகிறது. {12}புவியின் காந்தப்புலம் பற்றிய இயற்பியல் பிரிவு புவிகாந்தவியல். இதன் கூறுகள் மூன்று.",
+  "காந்த ஒதுக்கம், D. {0.5}ஒரு புள்ளியில் காந்தத் துருவத்தளத்துக்கும் புவி துருவத்தளத்துக்கும் இடையே உள்ள கோணம் காந்த ஒதுக்கம் ஆகும்.",
+  "காந்தச் சரிவு, I. {0.5}புவியின் மொத்தக் காந்தப்புலம், காந்தத் துருவத்தளத்தின் கிடைத்தளத் திசையுடன் ஏற்படுத்தும் கோணம் காந்தச் சரிவு ஆகும்.",
+  "கிடைத்தளக்கூறு. {0.5}காந்தத் துருவத்தளத்தின் கிடைத்தளத் திசையில் உள்ள புவிகாந்தப்புலக் கூறு B H ஆகும். {5.3}B H {5.6}சமம் {5.9}B E {6.2}காஸ் I. {6.6}இது சமன்பாடு ஒன்று. {7.9}B V {8.2}சமம் {8.5}B E {8.8}சைன் I. {9.2}இது சமன்பாடு இரண்டு. {10.5}சமன்பாடு இரண்டைச் சமன்பாடு ஒன்றால் வகுக்க, {12.1}டேன் I சமம் B V பை B H.",
+  "நடுவரையிலும் துருவங்களிலும். {0.5}காந்த நடுவரையில் புலம் கிடைத்தளத்தில் உள்ளது: I சமம் சுழி டிகிரி. {4}B H {4.3}சமம் {4.6}B E. {5.2}B V {5.5}சமம் {5.8}சுழி. {7.5}காந்தத் துருவங்களில் புலம் செங்குத்தாக உள்ளது: I சமம் தொண்ணூறு டிகிரி. {10.9}B H {11.2}சமம் {11.5}சுழி. {12.1}B V {12.4}சமம் {12.7}B E."
+ ],
+ "made": true
+}

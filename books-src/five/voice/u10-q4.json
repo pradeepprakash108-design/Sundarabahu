@@ -1,0 +1,20 @@
+{
+ "id": "u10-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Construction. {0.5}It has two P-N junction diodes D one and D two, a centre tap transformer and a load resistor R L. {5.9}The centre is taken as the ground or zero voltage reference point. Each diode rectifies one half of the total secondary voltage.",
+  "Positive half cycle. {0.5}M is positive, C is at zero and N is at negative potential. D one is forward biased and D two is reverse biased. {6.9}So D one conducts and current flows along the path M D one A B C.",
+  "Negative half cycle. {0.5}N is positive, C is at zero and M is at negative potential. D two is forward biased and D one is reverse biased. {6.9}So D two conducts and current flows along the path N D two A B C.",
+  "Output and efficiency. {0.5}In both half cycles the current flows through the load in the same direction. The output is still pulsating. {6.1}Efficiency of full wave rectifier equals 81.2 percent. {8.3}It is twice that of a half wave rectifier."
+ ],
+ "ta": [
+  "அமைப்பு. {0.5}இதில் D ஒன்று, D இரண்டு என்ற இரு P, N சந்தி டையோடுகள், ஒரு மையச்சாவி மின்மாற்றி, ஒரு பளு மின்தடை R L உள்ளன. {5.9}மையம் தரையிணைப்பு அல்லது சுழி மின்னழுத்தக் குறிப்புப் புள்ளியாகக் கருதப்படுகிறது. ஒவ்வொரு டையோடும் மொத்தத் துணைச்சுற்று மின்னழுத்தத்தில் ஒரு பாதியைத் திருத்துகிறது.",
+  "நேர் அரைச் சுற்று. {0.5}M நேர்மின் முனையாகவும், C சுழி மின்னழுத்தமாகவும், N எதிர்மின் முனையாகவும் அமைகின்றன. D ஒன்று முன்னோக்குச் சார்பிலும் D இரண்டு பின்னோக்குச் சார்பிலும் உள்ளன. {6.9}எனவே D ஒன்று கடத்துகிறது; மின்னோட்டம் M D ஒன்று A B C பாதையில் பாய்கிறது.",
+  "எதிர் அரைச் சுற்று. {0.5}N நேர்மின் முனையாகவும், C சுழி மின்னழுத்தமாகவும், M எதிர்மின் முனையாகவும் அமைகின்றன. D இரண்டு முன்னோக்குச் சார்பிலும் D ஒன்று பின்னோக்குச் சார்பிலும் உள்ளன. {6.9}எனவே D இரண்டு கடத்துகிறது; மின்னோட்டம் N D இரண்டு A B C பாதையில் பாய்கிறது.",
+  "வெளியீடும் பயனுறுதிறனும். {0.5}இரு அரைச்சுற்றுகளிலும் பளு வழியே மின்னோட்டம் ஒரே திசையில் பாய்கிறது. வெளியீடு இன்னும் துடிப்புத்தன்மையுடனே இருக்கும். {6.1}முழு அலைதிருத்தியின் பயனுறுதிறன் சமம் எண்பத்து ஒன்று புள்ளி இரண்டு சதவீதம். {8.3}இது அரை அலைதிருத்தியைப் போல் இருமடங்கு."
+ ]
+}

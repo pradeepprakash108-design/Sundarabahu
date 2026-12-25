@@ -1,0 +1,22 @@
+{
+ "id": "u07-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Incident wavefront. {0.5}A parallel beam of light falls on a plane mirror X Y. A B is the incident wavefront. It is perpendicular to the incident rays L and M.",
+  "Reflected wavefront. {0.5}When B touches the mirror at B dash, A would have reached A dash. So A dash B dash is the reflected wavefront. {5.9}Reflection happens in the same medium, so the speed is the same. The times taken are also the same. {11.5}A A dash, {11.8}equals {12.1}B B dash.",
+  "First law. {0.5}The incident rays, the reflected rays and the normal are in the same plane.",
+  "The angles. {0.5}Angle of incidence, {2}I {2.3}equals {2.6}angle N A L, {2.9}equals {3.2}90 degrees {3.5}minus {3.8}angle N A B, {4.1}equals {4.4}angle B A B dash. {6.1}Angle of reflection, {7.6}R {7.9}equals {8.2}angle N dash B dash M dash, {8.5}equals {8.8}90 degrees {9.1}minus {9.4}angle N dash B dash A dash, {9.7}equals {10}angle A dash B dash A.",
+  "Two congruent triangles. {0.5}In the right angled triangles A B B dash and B dash A dash A. {3.2}angle B equals angle A dash equals 90 degrees, A A dash equals B B dash and the side A B dash is common. So the triangles are congruent. {8.8}angle B A B dash, {9.1}equals {9.4}angle A dash B dash A. {11.1}I equals R. {13.3}The angle of incidence is equal to the angle of reflection. Hence the laws of reflection are proved."
+ ],
+ "ta": [
+  "படும் அலைமுகப்பு. {0.5}இணை ஒளிக்கற்றை X Y என்ற சமதள ஆடியின் மீது விழுகிறது. A B படும் அலைமுகப்பு. அது படுகதிர்கள் L, M-க்குச் செங்குத்து.",
+  "எதிரொளிப்பு அலைமுகப்பு. {0.5}B-ஆனது B டேஷில் ஆடியைத் தொடும்போது, A-ஆனது A டேஷை அடைகிறது. எனவே A டேஷ் B டேஷ் எதிரொளிப்பு அலைமுகப்பு. {5.9}எதிரொளிப்பு ஒரே ஊடகத்தில் நடைபெறுவதால் வேகம் மாறாது. எடுத்துக்கொள்ளும் நேரமும் சமம். {11.5}A A டேஷ், {11.8}சமம் {12.1}B B டேஷ்.",
+  "முதல் விதி. {0.5}படுகதிர்கள், எதிரொளிப்புக் கதிர்கள், செங்குத்துக்கோடு அனைத்தும் ஒரே தளத்தில் உள்ளன.",
+  "கோணங்கள். {0.5}படுகோணம், {2}I {2.3}சமம் {2.6}கோணம் N A L, {2.9}சமம் {3.2}தொண்ணூறு டிகிரி {3.5}மைனஸ் {3.8}கோணம் N A B, {4.1}சமம் {4.4}கோணம் B A B டேஷ். {6.1}எதிரொளிப்புக் கோணம், {7.6}R {7.9}சமம் {8.2}கோணம் N டேஷ் B டேஷ் M டேஷ், {8.5}சமம் {8.8}தொண்ணூறு டிகிரி {9.1}மைனஸ் {9.4}கோணம் N டேஷ் B டேஷ் A டேஷ், {9.7}சமம் {10}கோணம் A டேஷ் B டேஷ் A.",
+  "இரு சர்வசம முக்கோணங்கள். {0.5}செங்கோண முக்கோணங்கள் A B B டேஷ், B டேஷ் A டேஷ் A-இல். {3.2}கோணம் B சமம் கோணம் A டேஷ் சமம் தொண்ணூறு டிகிரி, A A டேஷ் சமம் B B டேஷ், பக்கம் A B டேஷ் பொதுவானது. எனவே அவை சர்வசம முக்கோணங்கள். {8.8}கோணம் B A B டேஷ், {9.1}சமம் {9.4}கோணம் A டேஷ் B டேஷ் A. {11.1}I சமம் R. {13.3}படுகோணம் எதிரொளிப்புக் கோணத்துக்குச் சமம். எனவே எதிரொளிப்பு விதிகள் நிரூபிக்கப்பட்டன."
+ ]
+}

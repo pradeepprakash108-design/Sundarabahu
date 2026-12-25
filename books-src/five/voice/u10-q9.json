@@ -1,0 +1,20 @@
+{
+ "id": "u10-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Circuit. {0.5}A transistor in the saturation region acts as a closed switch. In the cut-off region it acts as an open switch. {6.7}It works like an electronic switch that turns a circuit O N or O F F by a small control signal. {12}V naught {12.3}equals {12.6}V C C, {12.9}minus {13.2}I C R C.",
+  "When the input is low, 0 volt. {0.5}The base current is zero and the transistor is not properly forward biased. It is in the cut-off region. {6.1}So the collector current is zero and the voltage drop across R C is nearly zero. {10.7}I C {11}equals {11.3}zero. {11.6}So {11.9}V naught {12.2}equals {12.5}V C C. {14.2}No current flows through the transistor. It is switched off and acts as an open switch.",
+  "When the input is high, plus 5 volt. {0.5}The base current increases and it increases the collector current to its maximum. The transistor moves into the saturation region. {6.4}The voltage drop across R C increases. So the output voltage is lowered, close to zero. {11}V naught {11.3}equals {11.6}V C C, {11.9}minus {12.2}I C R C {12.5}is nearly equal to {12.8}zero. {14.5}Maximum current flows through the transistor. It is switched on and acts as a closed switch.",
+  "Conclusion. {0.5}A high input gives a low output and a low input gives a high output. The output voltage is opposite to the input voltage. {7.5}So the transistor can be used as an inverter, N O T gate, in computer logic circuitry."
+ ],
+ "ta": [
+  "மின்சுற்று. {0.5}டிரான்சிஸ்டர் தெவிட்டிய நிலையில் மூடிய சாவியாகவும், வெட்டு நிலையில் திறந்த சாவியாகவும் செயல்படும். {6.7}ஒரு சிறு கட்டுப்படுத்தும் சைகை மூலம் ஒரு மின்சுற்றை மூடும், O N, அல்லது திறக்கும், O F F, எலக்ட்ரானியல் சாவியாக இது செயல்படுகிறது. {12}V நாட் {12.3}சமம் {12.6}V C C, {12.9}மைனஸ் {13.2}I C R C.",
+  "உள்ளீடு சுழியாக உள்ளபோது, சுழி வோல்ட். {0.5}அடிவாய் மின்னோட்டம் சுழி. டிரான்சிஸ்டர் முறையான முன்னோக்குச் சார்பில் அமையாமல் வெட்டு நிலையில் இருக்கும். {6.1}எனவே ஏற்பான் மின்னோட்டம் சுழி; R C குறுக்கே மின்னழுத்த இறக்கமும் ஏறத்தாழ சுழி. {10.7}I C {11}சமம் {11.3}சுழி. {11.6}எனவே {11.9}V நாட் {12.2}சமம் {12.5}V C C. {14.2}டிரான்சிஸ்டர் வழியே மின்னோட்டம் பாயாது. அது இயங்கா, O F F, நிலையில் திறந்த சாவியாகச் செயல்படுகிறது.",
+  "உள்ளீடு அதிகமாக உள்ளபோது, பிளஸ் ஐந்து வோல்ட். {0.5}அடிவாய் மின்னோட்டம் அதிகரித்து, ஏற்பான் மின்னோட்டத்தைப் பெரும மதிப்புக்கு உயர்த்துகிறது. டிரான்சிஸ்டர் தெவிட்டிய நிலைக்குச் செல்கிறது. {6.4}R C குறுக்கே மின்னழுத்த இறக்கம் அதிகரிக்கிறது. எனவே வெளியீடு மின்னழுத்தம் குறைந்து சுழியை நெருங்கும். {11}V நாட் {11.3}சமம் {11.6}V C C, {11.9}மைனஸ் {12.2}I C R C {12.5}தோராயமாக {12.8}சுழி. {14.5}டிரான்சிஸ்டர் வழியே பெரும மின்னோட்டம் பாய்கிறது. அது இயங்கு, O N, நிலையில் மூடிய சாவியாகச் செயல்படுகிறது.",
+  "முடிவு. {0.5}அதிக உள்ளீடு குறைந்த வெளியீட்டையும், குறைந்த உள்ளீடு அதிக வெளியீட்டையும் தருகிறது. வெளியீடு, உள்ளீட்டுக்கு எதிராக அமைகிறது. {7.5}எனவே கணினி லாஜிக் சுற்றுகளில் டிரான்சிஸ்டர் புரட்டியாக, N O T கேட், பயன்படுகிறது."
+ ]
+}

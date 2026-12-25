@@ -1,0 +1,23 @@
+{
+ "id": "u04-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What are eddy currents? {0.5}When the magnetic flux linked with a metal plate changes, currents are induced in it in closed circular paths. These are called eddy currents or Foucault currents.",
+  "Induction stove. {0.5}A coil of insulated wire is below the cooking zone. When the stove is on, a high frequency alternating current in the coil gives a rapidly changing magnetic field. {8.8}It produces strong eddy currents in the pan. They heat the pan by Joule heating and the food is cooked.",
+  "Eddy current brake. {0.5}It is used in high speed trains and roller coasters. Strong electromagnets are fixed just above the rails. {5.9}When they are switched on, eddy currents are induced in the rails. They oppose the motion of the train and stop it.",
+  "Eddy current testing. {0.5}It is used to find defects such as surface cracks and air bubbles in a specimen. A coil with alternating current is brought near the surface. {8}A defect changes the eddy currents, and so changes the current in the coil.",
+  "Electromagnetic damping. {0.5}The coil of a galvanometer is wound on a soft iron cylinder. When it moves, eddy currents are produced in the cylinder. {6.9}They oppose the motion, so the coil comes to rest at once and shows a steady deflection."
+ ],
+ "ta": [
+  "சுழல் மின்னோட்டம் என்றால் என்ன? {0.5}உலோகத் தட்டுடன் தொடர்புடைய காந்தப்பாயம் மாறும்போது, அதில் வட்டப்பாதைகளில் மின்னோட்டங்கள் தூண்டப்படுகின்றன. இவை சுழல் மின்னோட்டங்கள் அல்லது ஃபோகால்ட் மின்னோட்டங்கள் எனப்படும்.",
+  "மின்தூண்டல் அடுப்பு. {0.5}சமையல் பகுதியின் கீழே காப்பிடப்பட்ட கம்பிச்சுருள் உள்ளது. அடுப்பு இயங்கும்போது சுருளில் பாயும் உயர் அதிர்வெண் மாறுதிசை மின்னோட்டம், வேகமாக மாறும் காந்தப்புலத்தை உருவாக்குகிறது. {8.8}இது பாத்திரத்தில் வலிமையான சுழல் மின்னோட்டங்களை உருவாக்குகிறது. ஜூல் வெப்பத்தால் பாத்திரம் சூடாகி உணவு சமைக்கப்படுகிறது.",
+  "சுழல் மின்னோட்டத் தடுப்பி. {0.5}இது அதிவேக ரயில்களிலும் உருளும் வண்டிகளிலும் பயன்படுகிறது. வலிமையான மின்காந்தங்கள் தண்டவாளத்துக்குச் சற்று மேலே பொருத்தப்படுகின்றன. {5.9}அவை இயக்கப்படும்போது தண்டவாளத்தில் சுழல் மின்னோட்டங்கள் தூண்டப்பட்டு, ரயிலின் இயக்கத்தை எதிர்த்து அதை நிறுத்துகின்றன.",
+  "சுழல் மின்னோட்டச் சோதனை. {0.5}மாதிரியில் உள்ள மேற்பரப்பு வெடிப்பு, காற்றுக் குமிழ் போன்ற குறைபாடுகளைக் கண்டறிய இது பயன்படுகிறது. மாறுதிசை மின்னோட்டம் பாயும் சுருள் பரப்பின் அருகே கொண்டுவரப்படுகிறது. {8}குறைபாடு சுழல் மின்னோட்டத்தை மாற்றுவதால், சுருளின் மின்னோட்டமும் மாறுகிறது.",
+  "மின்காந்தத் தடையுறுதல். {0.5}கால்வனோமீட்டரின் சுருள் தேனிரும்பு உருளை மீது சுற்றப்பட்டுள்ளது. அது நகரும்போது உருளையில் சுழல் மின்னோட்டம் உருவாகிறது. {6.9}அது இயக்கத்தை எதிர்ப்பதால் சுருள் உடனடியாக ஓய்வுக்கு வந்து நிலையான விலகலைக் காட்டும்."
+ ],
+ "made": true
+}

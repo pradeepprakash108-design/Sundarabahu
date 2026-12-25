@@ -1,0 +1,24 @@
+{
+ "id": "u06-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The surface. {0.5}A spherical surface separates two transparent media of refractive indices small N one and small N two. C is its centre of curvature and P is its pole. {7.5}Light from a point object O falls on the surface at N. It bends towards the normal N C and meets the axis at I. The image is formed at I.",
+  "Snell’s law at N. {0.5}small N one {0.8}sine {1.1}small I, {1.4}equals {1.7}small N two {2}sine {2.3}small R. {4}As the angles are small, {5.8}small N one small I, {6.1}equals {6.4}small N two small R. {6.8}This is equation one.",
+  "Angles at O, C and I. {0.5}For small angles, tan of the angle is equal to the angle. {4.2}alpha {4.5}equals {4.8}P N by P O. {5.4}beta {5.7}equals {6}P N by P C. {6.6}gamma {6.9}equals {7.2}P N by P I. {7.6}This is equation two.",
+  "Use the triangles. {0.5}In triangle O N C, {2}small I {2.3}equals {2.6}alpha {2.9}plus {3.2}beta. {4.9}In triangle I N C, {6.4}beta {6.7}equals {7}small R {7.3}plus {7.6}gamma. {7.9}So {8.2}small R {8.5}equals {8.8}beta {9.1}minus {9.4}gamma. {11.1}Put these in equation one. {12.7}small N one into, alpha, {13}plus {13.3}beta {13.6}equals {13.9}small N two into, beta, {14.2}minus {14.5}gamma. {16.2}small N one alpha {16.5}plus {16.8}small N two gamma, {17.1}equals {17.4}small N two {17.7}minus {18}small N one, into beta.",
+  "Substitute the angles. {0.5}small N one P N by P O, {0.8}plus {1.1}small N two P N by P I, {1.4}equals {1.7}small N two {2}minus {2.3}small N one, into P N by P C. {4.6}small N one by P O, {4.9}plus {5.2}small N two by P I, {5.5}equals {5.8}small N two minus small N one, by P C. {6.2}This is equation three.",
+  "Apply sign convention. {0.5}P O {0.8}equals {1.1}minus U. {1.7}P I {2}equals {2.3}plus V. {2.9}P C {3.2}equals {3.5}plus R. {5.2}small N two by V, minus small N one by U, equals small N two minus small N one, by R. {7.4}If the first medium is air, small N one equals 1 and small N two equals small N. {11.4}small N by V {11.7}minus {12}one by U, {12.3}equals {12.6}small N minus one by R."
+ ],
+ "ta": [
+  "கோளகப் பரப்பு. {0.5}ஸ்மால் N ஒன்று, ஸ்மால் N இரண்டு ஒளிவிலகல் எண்கள் கொண்ட இரு ஒளிபுகும் ஊடகங்களை ஒரு கோளகப்பரப்பு பிரிக்கிறது. C வளைவு மையம்; P பரப்பின் முனை. {7.5}O என்ற புள்ளிப் பொருளிலிருந்து வரும் ஒளி N-இல் விழுகிறது. அது செங்குத்துக்கோடு N C-ஐ நோக்கி விலகி, அச்சை I-இல் சந்திக்கிறது. I-இல் பிம்பம் ஏற்படுகிறது.",
+  "N-இல் ஸ்னெல் விதி. {0.5}ஸ்மால் N ஒன்று {0.8}சைன் {1.1}ஸ்மால் I, {1.4}சமம் {1.7}ஸ்மால் N இரண்டு {2}சைன் {2.3}ஸ்மால் R. {4}கோணங்கள் மிகச்சிறியவை என்பதால், {5.8}ஸ்மால் N ஒன்று ஸ்மால் I, {6.1}சமம் {6.4}ஸ்மால் N இரண்டு ஸ்மால் R. {6.8}இது சமன்பாடு ஒன்று.",
+  "O, C, I-இல் கோணங்கள். {0.5}சிறிய கோணங்களுக்கு, கோணத்தின் டேன் மதிப்பு கோணத்துக்குச் சமம். {4.2}ஆல்ஃபா {4.5}சமம் {4.8}P N பை P O. {5.4}பீட்டா {5.7}சமம் {6}P N பை P C. {6.6}காமா {6.9}சமம் {7.2}P N பை P I. {7.6}இது சமன்பாடு இரண்டு.",
+  "முக்கோணங்களிலிருந்து. {0.5}முக்கோணம் O N C-இல், {2}ஸ்மால் I {2.3}சமம் {2.6}ஆல்ஃபா {2.9}பிளஸ் {3.2}பீட்டா. {4.9}முக்கோணம் I N C-இல், {6.4}பீட்டா {6.7}சமம் {7}ஸ்மால் R {7.3}பிளஸ் {7.6}காமா. {7.9}எனவே {8.2}ஸ்மால் R {8.5}சமம் {8.8}பீட்டா {9.1}மைனஸ் {9.4}காமா. {11.1}இவற்றைச் சமன்பாடு ஒன்றில் பிரதியிட, {12.7}ஸ்மால் N ஒன்று இன்டூ, ஆல்ஃபா, {13}பிளஸ் {13.3}பீட்டா {13.6}சமம் {13.9}ஸ்மால் N இரண்டு இன்டூ, பீட்டா, {14.2}மைனஸ் {14.5}காமா. {16.2}ஸ்மால் N ஒன்று ஆல்ஃபா {16.5}பிளஸ் {16.8}ஸ்மால் N இரண்டு காமா, {17.1}சமம் {17.4}ஸ்மால் N இரண்டு {17.7}மைனஸ் {18}ஸ்மால் N ஒன்று, இன்டூ பீட்டா.",
+  "கோணங்களைப் பிரதியிடல். {0.5}ஸ்மால் N ஒன்று P N பை P O, {0.8}பிளஸ் {1.1}ஸ்மால் N இரண்டு P N பை P I, {1.4}சமம் {1.7}ஸ்மால் N இரண்டு {2}மைனஸ் {2.3}ஸ்மால் N ஒன்று, இன்டூ P N பை P C. {4.6}ஸ்மால் N ஒன்று பை P O, {4.9}பிளஸ் {5.2}ஸ்மால் N இரண்டு பை P I, {5.5}சமம் {5.8}ஸ்மால் N இரண்டு மைனஸ் ஸ்மால் N ஒன்று, பை P C. {6.2}இது சமன்பாடு மூன்று.",
+  "குறியீட்டு மரபு. {0.5}P O {0.8}சமம் {1.1}மைனஸ் U. {1.7}P I {2}சமம் {2.3}பிளஸ் V. {2.9}P C {3.2}சமம் {3.5}பிளஸ் R. {5.2}ஸ்மால் N இரண்டு பை V, மைனஸ் ஸ்மால் N ஒன்று பை U, சமம் ஸ்மால் N இரண்டு மைனஸ் ஸ்மால் N ஒன்று, பை R. {7.4}முதல் ஊடகம் காற்று எனில் ஸ்மால் N ஒன்று சமம் ஒன்று, ஸ்மால் N இரண்டு சமம் ஸ்மால் N. {11.4}ஸ்மால் N பை V {11.7}மைனஸ் {12}ஒன்று பை U, {12.3}சமம் {12.6}ஸ்மால் N மைனஸ் ஒன்று பை R."
+ ]
+}

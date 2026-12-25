@@ -1,0 +1,23 @@
+{
+ "id": "u04-q14",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Three coils at 120 degrees. {0.5}The armature core has 6 slots cut on its inner side. Each slot is 60 degrees away from the next. {6.1}Conductors 1 and 4 form coil 1. Conductors 3 and 6 form coil 2. Conductors 5 and 2 form coil 3. The coils are 120 degrees apart.",
+  "Emf in coil 1. {0.5}As the field magnet rotates clockwise from the initial position, the emf epsilon one in coil 1 starts its cycle from O.",
+  "Emf in coil 2. {0.5}After the magnet has turned through 120 degrees, the emf epsilon two in coil 2 starts its cycle from A. So the phase difference between epsilon one and epsilon two is 120 degrees.",
+  "Emf in coil 3. {0.5}After 240 degrees, the emf epsilon three in coil 3 starts its cycle from B.",
+  "Three emfs. {0.5}The three emfs are equal in size and are 120 degrees out of phase with one another."
+ ],
+ "ta": [
+  "நூற்று இருபது டிகிரி இடைவெளியில் மூன்று சுருள்கள். {0.5}சுருளி உள்ளகத்தின் உட்புறம் ஆறு வரித்துளைகள் அறுபது டிகிரி இடைவெளியில் வெட்டப்பட்டுள்ளன. {6.1}கடத்திகள் ஒன்று, நான்கு சேர்ந்து சுருள் ஒன்று. கடத்திகள் மூன்று, ஆறு சேர்ந்து சுருள் இரண்டு. கடத்திகள் ஐந்து, இரண்டு சேர்ந்து சுருள் மூன்று. இச்சுருள்கள் நூற்று இருபது டிகிரி இடைவெளியில் உள்ளன.",
+  "சுருள் ஒன்றில் மின்னியக்கு விசை. {0.5}புலக்காந்தம் தொடக்க நிலையிலிருந்து வலஞ்சுழியாகச் சுழலும்போது, சுருள் ஒன்றில் எப்சிலான் ஒன்று தனது சுற்றை O-இல் தொடங்குகிறது.",
+  "சுருள் இரண்டில் மின்னியக்கு விசை. {0.5}காந்தம் நூற்று இருபது டிகிரி சுழன்ற பின், சுருள் இரண்டில் எப்சிலான் இரண்டு தனது சுற்றை A-இல் தொடங்குகிறது. எனவே எப்சிலான் ஒன்று, எப்சிலான் இரண்டு இடையே கட்ட வேறுபாடு நூற்று இருபது டிகிரி.",
+  "சுருள் மூன்றில் மின்னியக்கு விசை. {0.5}இருநூற்று நாற்பது டிகிரி சுழன்ற பின், சுருள் மூன்றில் எப்சிலான் மூன்று தனது சுற்றை B-இல் தொடங்குகிறது.",
+  "மூன்று மின்னியக்கு விசைகள். {0.5}மூன்று மின்னியக்கு விசைகளும் சம அளவுடையவை; ஒன்றுக்கொன்று நூற்று இருபது டிகிரி கட்ட வேறுபாட்டில் உள்ளன."
+ ],
+ "made": true
+}

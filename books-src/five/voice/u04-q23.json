@@ -1,0 +1,21 @@
+{
+ "id": "u04-q23",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Total energy. {0.5}During L C oscillations, energy oscillates between the electric field of the capacitor and the magnetic field of the inductor. {6.1}U {6.4}equals {6.7}U E {7}plus {7.3}U B, {7.6}equals {7.9}small Q squared by two C, {8.2}plus {8.5}one by two, into L small I squared.",
+  "Case 1: small Q equals Q M, small I equals 0. {0.5}U {0.8}equals {1.1}Q M squared by two C, {1.4}plus {1.7}zero {2}equals {2.3}Q M squared by two C. {2.7}This is equation one. {4}The total energy is wholly electrical.",
+  "Case 2: small Q equals 0, small I equals I M. {0.5}U {0.8}equals {1.1}zero {1.4}plus {1.7}one by two, into L I M squared. {3.4}Here I M equals Q M omega equals Q M by root of L C, {5.5}U {5.8}equals {6.1}L by two {6.4}into {6.7}Q M squared by L C, {7}equals {7.3}Q M squared by two C. {7.7}This is equation two. {9}The total energy is wholly magnetic.",
+  "Case 3: charge small Q, current small I. {0.5}Here small Q equals Q M cos omega T and small I equals minus D small Q by D T equals Q M omega sin omega T, {4.2}U {4.5}equals {4.8}Q M squared cos squared omega T by two C, {5.1}plus {5.4}L omega squared Q M squared sine squared omega T by two. {7.1}Since omega squared equals one by L C, {8.7}U {9}equals {9.3}Q M squared by two C, {9.6}into cos squared omega T, {9.9}plus {10.2}sine squared omega T. {11.9}U equals Q M squared by two C. {14.1}In all the three cases, the total energy is the same. So the total energy is conserved."
+ ],
+ "ta": [
+  "மொத்த ஆற்றல். {0.5}L C அலைவுகளின்போது ஆற்றல், மின்தேக்கியின் மின்புலத்துக்கும் மின்தூண்டியின் காந்தப்புலத்துக்கும் இடையே அலைவுறுகிறது. {6.1}U {6.4}சமம் {6.7}U E {7}பிளஸ் {7.3}U B, {7.6}சமம் {7.9}ஸ்மால் Q ஸ்கொயர் பை இரண்டு C, {8.2}பிளஸ் {8.5}ஒன்று பை இரண்டு, இன்டூ L ஸ்மால் I ஸ்கொயர்.",
+  "நேர்வு ஒன்று: ஸ்மால் Q சமம் Q M, ஸ்மால் I சமம் சுழி. {0.5}U {0.8}சமம் {1.1}Q M ஸ்கொயர் பை இரண்டு C, {1.4}பிளஸ் {1.7}சுழி {2}சமம் {2.3}Q M ஸ்கொயர் பை இரண்டு C. {2.7}இது சமன்பாடு ஒன்று. {4}மொத்த ஆற்றல் முழுவதும் மின் ஆற்றலாக உள்ளது.",
+  "நேர்வு இரண்டு: ஸ்மால் Q சமம் சுழி, ஸ்மால் I சமம் I M. {0.5}U {0.8}சமம் {1.1}சுழி {1.4}பிளஸ் {1.7}ஒன்று பை இரண்டு, இன்டூ L I M ஸ்கொயர். {3.4}இங்கு I M சமம் Q M ஒமேகா சமம் Q M பை ரூட் L C, {5.5}U {5.8}சமம் {6.1}L பை இரண்டு {6.4}இன்டூ {6.7}Q M ஸ்கொயர் பை L C, {7}சமம் {7.3}Q M ஸ்கொயர் பை இரண்டு C. {7.7}இது சமன்பாடு இரண்டு. {9}மொத்த ஆற்றல் முழுவதும் காந்த ஆற்றலாக உள்ளது.",
+  "நேர்வு மூன்று: மின்னூட்டம் ஸ்மால் Q, மின்னோட்டம் ஸ்மால் I. {0.5}இங்கு ஸ்மால் Q சமம் Q M காஸ் ஒமேகா T; ஸ்மால் I சமம் மைனஸ் D ஸ்மால் Q பை D T சமம் Q M ஒமேகா சைன் ஒமேகா T, {4.2}U {4.5}சமம் {4.8}Q M ஸ்கொயர் காஸ் ஸ்கொயர் ஒமேகா T பை இரண்டு C, {5.1}பிளஸ் {5.4}L ஒமேகா ஸ்கொயர் Q M ஸ்கொயர் சைன் ஸ்கொயர் ஒமேகா T பை இரண்டு. {7.1}ஒமேகா ஸ்கொயர் சமம் ஒன்று பை L C என்பதால், {8.7}U {9}சமம் {9.3}Q M ஸ்கொயர் பை இரண்டு C, {9.6}இன்டூ காஸ் ஸ்கொயர் ஒமேகா T, {9.9}பிளஸ் {10.2}சைன் ஸ்கொயர் ஒமேகா T. {11.9}U சமம் Q M ஸ்கொயர் பை இரண்டு C. {14.1}மூன்று நேர்வுகளிலும் மொத்த ஆற்றல் சமம். எனவே மொத்த ஆற்றல் மாறாமல் உள்ளது."
+ ],
+ "made": true
+}

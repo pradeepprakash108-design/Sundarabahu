@@ -6,15 +6,16 @@
  },
  "model": "Eleven v4",
  "en": [
-  "Meaning of potential at P. {0.5}A positive charge Q is kept fixed at the origin. P is a point at distance R. {5.6}Potential at P is the work done to bring a unit positive charge from infinity to P. {10.7}V {11}equals {11.3}integral from infinity to R, of {11.6}minus E {11.9}dot {12.2}D R, {12.5}equals {12.8}minus integral from infinity to R, of {13.1}E {13.4}dot {13.7}D R. {14.1}This is equation one.",
+  "Meaning of potential at P. {0.5}A positive charge Q is kept fixed at the origin. P is a point at distance R. {5.6}Potential at P is the work done to bring a unit positive charge from infinity to P. {10.7}V {11}equals {11.3}integral from infinity to R, of {11.6}into, minus E {11.9}dot {12.2}D R, {12.5}equals {12.8}minus integral from infinity to R, of {13.1}E {13.4}dot {13.7}D R. {14.1}This is equation one.",
   "Put the field of the point charge. {0.5}E {0.8}equals {1.1}one by four pie epsilon naught, {1.4}into Q by R squared, {1.7}R cap. {3.4}V {3.7}equals {4}minus one by four pie epsilon naught, {4.3}integral from infinity to R, of {4.6}Q by R squared, {4.9}R cap {5.2}dot {5.5}D R. {7.2}Here vector D R equals D R into R cap, and R cap dot R cap equals one. {10.4}V {10.7}equals {11}minus one by four pie epsilon naught, {11.3}integral from infinity to R, of {11.6}Q by R squared, {11.9}into D R.",
   "Integrate. {0.5}V equals minus Q by four pie epsilon naught, {1.4}into minus one by R, {2.4}between the limits infinity and R. {3.4}V equals one by four pie epsilon naught, into Q by R.",
   "Important points. {0.5}If Q is positive, V is positive. If Q is negative, V is negative. {4.8}Potential due to a positive charge decreases as the distance increases. At infinity, V equals 0."
  ],
  "ta": [
-  "P-இல் மின்னழுத்தம். {0.5}Q என்ற நேர் மின்துகள் ஆதிப்புள்ளியில் நிலையாக உள்ளது. P அதிலிருந்து R தொலைவில் உள்ளது. {5.6}ஓரலகு நேர் மின்துகளை முடிவிலாத் தொலைவிலிருந்து P-க்குக் கொண்டுவரச் செய்யப்படும் வேலையே P-இல் மின்னழுத்தம். {10.7}V {11}சமம் {11.3}இன்டெக்ரல் முடிவிலி முதல் R வரை, {11.6}மைனஸ் E {11.9}டாட் {12.2}D R, {12.5}சமம் {12.8}மைனஸ் இன்டெக்ரல் முடிவிலி முதல் R வரை, {13.1}E {13.4}டாட் {13.7}D R. {14.1}இது சமன்பாடு ஒன்று.",
+  "P-இல் மின்னழுத்தம். {0.5}Q என்ற நேர் மின்துகள் ஆதிப்புள்ளியில் நிலையாக உள்ளது. P அதிலிருந்து R தொலைவில் உள்ளது. {5.6}ஓரலகு நேர் மின்துகளை முடிவிலாத் தொலைவிலிருந்து P-க்குக் கொண்டுவரச் செய்யப்படும் வேலையே P-இல் மின்னழுத்தம். {10.7}V {11}சமம் {11.3}இன்டெக்ரல் முடிவிலி முதல் R வரை, {11.6}இன்டூ, மைனஸ் E {11.9}டாட் {12.2}D R, {12.5}சமம் {12.8}மைனஸ் இன்டெக்ரல் முடிவிலி முதல் R வரை, {13.1}E {13.4}டாட் {13.7}D R. {14.1}இது சமன்பாடு ஒன்று.",
   "புள்ளி மின்துகளின் மின்புலத்தைப் பிரதியிடல். {0.5}E {0.8}சமம் {1.1}ஒன்று பை நான்கு பை எப்சிலான் நாட், {1.4}இன்டூ Q பை R ஸ்கொயர், {1.7}R கேப். {3.4}V {3.7}சமம் {4}மைனஸ் ஒன்று பை நான்கு பை எப்சிலான் நாட், {4.3}இன்டெக்ரல் முடிவிலி முதல் R வரை, {4.6}Q பை R ஸ்கொயர், {4.9}R கேப் {5.2}டாட் {5.5}D R. {7.2}இங்கு வெக்டர் D R சமம், D R இன்டூ R கேப். மேலும் R கேப் டாட் R கேப் சமம் ஒன்று. {10.4}V {10.7}சமம் {11}மைனஸ் ஒன்று பை நான்கு பை எப்சிலான் நாட், {11.3}இன்டெக்ரல் முடிவிலி முதல் R வரை, {11.6}Q பை R ஸ்கொயர், {11.9}இன்டூ D R.",
   "தொகையிடல். {0.5}V சமம் மைனஸ் Q பை நான்கு பை எப்சிலான் நாட், {1.4}இன்டூ மைனஸ் ஒன்று பை R, {2.4}எல்லைகள் முடிவிலி முதல் R வரை. {3.4}V சமம் ஒன்று பை நான்கு பை எப்சிலான் நாட், இன்டூ Q பை R.",
   "முக்கியக் குறிப்புகள். {0.5}Q நேர்க்குறி எனில் V நேர்க்குறி; Q எதிர்க்குறி எனில் V எதிர்க்குறி. {4.8}நேர் மின்துகளின் மின்னழுத்தம் தொலைவு அதிகரிக்கக் குறையும். முடிவிலாத் தொலைவில் V சமம் சுழி."
- ]
+ ],
+ "made": true
 }

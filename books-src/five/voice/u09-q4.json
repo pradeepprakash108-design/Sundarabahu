@@ -1,0 +1,24 @@
+{
+ "id": "u09-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Spectral lines. {0.5}When an electron jumps from a higher orbit M to a lower orbit N, a spectral line is emitted. Lines of hydrogen are grouped in separate series. {8.3}The wave number of the lines is, {10.7}new bar equals one by lambda, equals R into, one by N squared, minus one by M squared. {12.9}R is the Rydberg constant, 1.09737 into ten to the power seven per metre. M is greater than N.",
+  "a, Lyman series. {0.5}N equals 1 and M equals 2, 3, 4. {3.7}new bar {4}equals {4.3}R into, one by one squared, minus one by M squared.",
+  "B, Balmer series. {0.5}N equals 2 and M equals 3, 4, 5. {3.7}new bar {4}equals {4.3}R into, one by two squared, minus one by M squared.",
+  "C, Paschen series. {0.5}N equals 3 and M equals 4, 5, 6. {3.7}new bar {4}equals {4.3}R into, one by three squared, minus one by M squared.",
+  "D, Brackett series. {0.5}N equals 4 and M equals 5, 6, 7. {3.7}new bar {4}equals {4.3}R into, one by four squared, minus one by M squared.",
+  "E, Pfund series. {0.5}N equals 5 and M equals 6, 7, 8. {3.7}new bar {4}equals {4.3}R into, one by five squared, minus one by M squared."
+ ],
+ "ta": [
+  "நிறமாலை வரிகள். {0.5}எலக்ட்ரான் M என்ற உயர் சுற்றுப்பாதையிலிருந்து N என்ற குறைந்த சுற்றுப்பாதைக்குத் தாவும்போது ஒரு நிறமாலை வரி வெளிவருகிறது. ஹைட்ரஜனின் வரிகள் தனித்தனி வரிசைகளாக உள்ளன. {8.3}வரிகளின் அலை எண், {10.7}நியூ பார் சமம் ஒன்று பை லாம்டா, சமம் R இன்டூ, ஒன்று பை N ஸ்கொயர், மைனஸ் ஒன்று பை M ஸ்கொயர். {12.9}R ரிட்பெர்க் மாறிலி, ஒன்று புள்ளி சுழி ஒன்பது ஏழு மூன்று ஏழு இன்டூ பத்தின் அடுக்கு ஏழு பெர் மீட்டர். M, N-ஐ விட அதிகம்.",
+  "அ, லைமன் வரிசை. {0.5}N சமம் ஒன்று, M சமம் இரண்டு, மூன்று, நான்கு. {3.7}நியூ பார் {4}சமம் {4.3}R இன்டூ, ஒன்று பை ஒன்று ஸ்கொயர், மைனஸ் ஒன்று பை M ஸ்கொயர்.",
+  "ஆ, பாமர் வரிசை. {0.5}N சமம் இரண்டு, M சமம் மூன்று, நான்கு, ஐந்து. {3.7}நியூ பார் {4}சமம் {4.3}R இன்டூ, ஒன்று பை இரண்டு ஸ்கொயர், மைனஸ் ஒன்று பை M ஸ்கொயர்.",
+  "இ, பாஷன் வரிசை. {0.5}N சமம் மூன்று, M சமம் நான்கு, ஐந்து, ஆறு. {3.7}நியூ பார் {4}சமம் {4.3}R இன்டூ, ஒன்று பை மூன்று ஸ்கொயர், மைனஸ் ஒன்று பை M ஸ்கொயர்.",
+  "ஈ, பிராக்கெட் வரிசை. {0.5}N சமம் நான்கு, M சமம் ஐந்து, ஆறு, ஏழு. {3.7}நியூ பார் {4}சமம் {4.3}R இன்டூ, ஒன்று பை நான்கு ஸ்கொயர், மைனஸ் ஒன்று பை M ஸ்கொயர்.",
+  "உ, ஃபண்ட் வரிசை. {0.5}N சமம் ஐந்து, M சமம் ஆறு, ஏழு, எட்டு. {3.7}நியூ பார் {4}சமம் {4.3}R இன்டூ, ஒன்று பை ஐந்து ஸ்கொயர், மைனஸ் ஒன்று பை M ஸ்கொயர்."
+ ]
+}

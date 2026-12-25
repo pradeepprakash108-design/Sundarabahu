@@ -1,0 +1,22 @@
+{
+ "id": "u06-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Refraction through a slab. {0.5}A glass slab has thickness T and refractive index small N. It is kept in air. The path of light is A B C D. {6.7}At B the ray bends towards the normal N one. At C it bends away from the normal N two. {12}The emergent ray is parallel to the incident ray, but it is shifted. The perpendicular distance C E equals L is the lateral displacement.",
+  "Triangle B C E. {0.5}sine of I {0.8}minus {1.1}R, {1.4}equals {1.7}L by B C. {2}So {2.3}B C {2.6}equals {2.9}L by sine of I minus R. {3.3}This is equation one.",
+  "Triangle B C F. {0.5}cos {0.8}R {1.1}equals {1.4}T by B C. {1.7}So {2}B C {2.3}equals {2.6}T by cos R. {3}This is equation two.",
+  "Lateral displacement. {0.5}From equation one and equation two, {2.1}L by sine of I minus R, {2.4}equals {2.7}T by cos R. {4.4}L equals T into, sine of I minus R, by cos R.",
+  "It depends on. {0.5}Thickness of the slab: thicker the slab, larger the displacement. {4}Angle of incidence: greater the angle, larger the displacement. {7.2}Refractive index: higher the refractive index, larger the displacement."
+ ],
+ "ta": [
+  "பட்டகத்தின் வழியே ஒளிவிலகல். {0.5}கண்ணாடிப்பட்டகத்தின் தடிமன் T, ஒளிவிலகல் எண் ஸ்மால் N. அது காற்றில் உள்ளது. ஒளியின் பாதை A B C D. {6.7}B-இல் கதிர் செங்குத்துக்கோடு N ஒன்றை நோக்கி விலகும். C-இல் செங்குத்துக்கோடு N இரண்டை விட்டு விலகும். {12}வெளிவரும் கதிர் படுகதிருக்கு இணை; ஆனால் இடம் பெயர்ந்துள்ளது. செங்குத்துத் தொலைவு C E சமம் L பக்கவாட்டு இடப்பெயர்ச்சி ஆகும்.",
+  "முக்கோணம் B C E. {0.5}சைன் I {0.8}மைனஸ் {1.1}R, {1.4}சமம் {1.7}L பை B C. {2}எனவே {2.3}B C {2.6}சமம் {2.9}L பை சைன் I மைனஸ் R. {3.3}இது சமன்பாடு ஒன்று.",
+  "முக்கோணம் B C F. {0.5}காஸ் {0.8}R {1.1}சமம் {1.4}T பை B C. {1.7}எனவே {2}B C {2.3}சமம் {2.6}T பை காஸ் R. {3}இது சமன்பாடு இரண்டு.",
+  "பக்கவாட்டு இடப்பெயர்ச்சி. {0.5}சமன்பாடு ஒன்று, சமன்பாடு இரண்டிலிருந்து, {2.1}L பை சைன் I மைனஸ் R, {2.4}சமம் {2.7}T பை காஸ் R. {4.4}L சமம் T இன்டூ, சைன் I மைனஸ் R, பை காஸ் R.",
+  "சார்ந்துள்ள காரணிகள். {0.5}பட்டகத்தின் தடிமன்: தடிமன் கூடினால் இடப்பெயர்ச்சியும் கூடும். {4}படுகோணம்: கோணம் கூடினால் இடப்பெயர்ச்சியும் கூடும். {7.2}ஒளிவிலகல் எண்: ஒளிவிலகல் எண் கூடினால் இடப்பெயர்ச்சியும் கூடும்."
+ ]
+}

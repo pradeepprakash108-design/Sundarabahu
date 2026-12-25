@@ -1,0 +1,20 @@
+{
+ "id": "u09-q11",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The puzzle. {0.5}At first it was thought that in beta decay a neutron in the parent nucleus emits only an electron. {6.1}Z X A {6.4}to {6.7}Z plus one Y A, {7}plus {7.3}E to the power minus. {9}But the kinetic energy of the electron found in experiments did not match. In alpha decay the alpha particles have only certain discrete energies.",
+  "Continuous energy. {0.5}In beta decay the electrons have a continuous range of energies. This seemed to violate the laws of conservation of energy and momentum.",
+  "Role of the neutrino. {0.5}In 1931 watt. Pauli proposed that a third particle must be present in beta decay to carry away the missing energy and momentum. Fermi named it the neutrino. {8.6}Z X A {8.9}to {9.2}Z plus one Y A, {9.5}plus {9.8}E to the power minus, {10.1}plus {10.4}new bar. {12.1}It was finally detected in 1956 by Frederick Reines and Clyde Cowan.",
+  "Properties of neutrino. {0.5}It has zero charge. {2.4}It has an antiparticle called anti-neutrino. {4.7}Recent experiments showed that it has a very tiny mass. {8.2}It interacts very weakly with matter. So it is very difficult to detect."
+ ],
+ "ta": [
+  "புதிர். {0.5}பீட்டா சிதைவில் தாய் அணுக்கருவிலுள்ள நியூட்ரான், எலக்ட்ரானை மட்டும் வெளிவிடுவதாக முதலில் கருதப்பட்டது. {6.1}Z X A {6.4}டு {6.7}Z பிளஸ் ஒன்று Y A, {7}பிளஸ் {7.3}E-இன் அடுக்கு மைனஸ். {9}ஆனால் ஆய்வில் கிடைத்த எலக்ட்ரானின் இயக்க ஆற்றல் இதனுடன் பொருந்தவில்லை. ஆல்ஃபா சிதைவில் ஆல்ஃபா துகள்கள் குறிப்பிட்ட தனித்தனி ஆற்றல்களை மட்டுமே பெற்றுள்ளன.",
+  "தொடர்ச்சியான ஆற்றல். {0.5}பீட்டா சிதைவில் எலக்ட்ரான்கள் தொடர்ச்சியான ஆற்றல் மதிப்புகளைப் பெற்றுள்ளன. இது ஆற்றல் மாறா விதியையும் உந்த மாறா விதியையும் மீறுவதாகத் தோன்றியது.",
+  "நியூட்ரினோவின் பங்கு. {0.5}விடுபட்ட ஆற்றலையும் உந்தத்தையும் எடுத்துச் செல்ல, பீட்டா சிதைவில் மூன்றாவது துகள் ஒன்று இருக்க வேண்டும் என ஆயிரமத்து தொள்ளாயிரமத்து முப்பத்து ஒன்றில் பவுலி கூறினார். ஃபெர்மி இதற்கு நியூட்ரினோ எனப் பெயரிட்டார். {8.6}Z X A {8.9}டு {9.2}Z பிளஸ் ஒன்று Y A, {9.5}பிளஸ் {9.8}E-இன் அடுக்கு மைனஸ் {10.1}பிளஸ் {10.4}நியூ பார். {12.1}ஆயிரமத்து தொள்ளாயிரமத்து ஐம்பத்து ஆறில் பிரெடரிக் ரெயின்ஸ், கிளைடு கோவன் ஆகியோர் இதைச் சோதனை மூலம் கண்டறிந்தனர்.",
+  "நியூட்ரினோவின் பண்புகள். {0.5}அதன் மின்னூட்டம் சுழி. {2.4}அதற்கு எதிர் நியூட்ரினோ என்ற எதிர்த்துகள் உண்டு. {4.7}அண்மைக்கால ஆய்வுகளின்படி அது மிகச்சிறிய நிறை கொண்டது. {8.2}அது பருப்பொருளுடன் மிகமிகக் குறைந்த அளவே இடைவினை புரிகிறது. எனவே அதைக் கண்டறிவது மிகவும் கடினம்."
+ ]
+}

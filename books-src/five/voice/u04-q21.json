@@ -1,0 +1,25 @@
+{
+ "id": "u04-q21",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Instantaneous power. {0.5}Power of a circuit is the rate at which electric energy is consumed in it. In a series R L C circuit, {6.4}small V {6.7}equals {7}V M {7.3}sine omega T. {7.9}small I {8.2}equals {8.5}I M {8.8}sine of omega T, {9.1}plus {9.4}phi. {11.1}phi is the phase angle between small V and small I. {14}P {14.3}equals {14.6}small V small I, {14.9}equals {15.2}V M I M {15.5}sine omega T {15.8}sine of omega T, {16.1}plus {16.4}phi. {18.1}P {18.4}equals {18.7}V M I M {19}into, cos phi {19.3}sine squared omega T, {19.6}plus {19.9}sine omega T {20.2}cos omega T {20.5}sine phi. {20.9}This is equation one.",
+  "Average over one cycle. {0.5}The average of sine squared omega T over a cycle is one by two. The average of sin omega T cos omega T is zero. {6.1}P average {6.4}equals {6.7}V M I M {7}cos phi {7.3}into {7.6}one by two, {7.9}equals {8.2}V M by root of two, {8.5}into I M by root of two, {8.8}into cos phi. {10.5}P average equals V R M S I R M S cos phi. {12.7}V R M S I R M S is the apparent power and cos phi is the power factor.",
+  "Purely resistive circuit. {0.5}phi equals 0 and cos phi equals 1. So P average equals V R M S I R M S.",
+  "Purely inductive or capacitive circuit. {0.5}phi equals plus or minus pie by two and cos phi equals 0. So P average equals 0.",
+  "Series R L C circuit. {0.5}phi {0.8}equals {1.1}tan inverse of X L minus X C, by R. {2.8}P average {3.1}equals {3.4}V R M S I R M S {3.7}cos phi.",
+  "At resonance. {0.5}At resonance the phase angle is zero and cos phi equals 1. So P average equals V R M S I R M S, the maximum power."
+ ],
+ "ta": [
+  "கணநேரத் திறன். {0.5}சுற்றின் திறன் என்பது அதில் மின் ஆற்றல் நுகரப்படும் வீதம். தொடர் R L C சுற்றில், {6.4}ஸ்மால் V {6.7}சமம் {7}V M {7.3}சைன் ஒமேகா T. {7.9}ஸ்மால் I {8.2}சமம் {8.5}I M {8.8}சைன் ஒமேகா T, {9.1}பிளஸ் {9.4}ஃபை. {11.1}ஃபை என்பது ஸ்மால் V, ஸ்மால் I இடையே உள்ள கட்டக்கோணம். {14}P {14.3}சமம் {14.6}ஸ்மால் V ஸ்மால் I, {14.9}சமம் {15.2}V M I M {15.5}சைன் ஒமேகா T {15.8}சைன் ஒமேகா T, {16.1}பிளஸ் {16.4}ஃபை. {18.1}P {18.4}சமம் {18.7}V M I M {19}இன்டூ, காஸ் ஃபை {19.3}சைன் ஸ்கொயர் ஒமேகா T, {19.6}பிளஸ் {19.9}சைன் ஒமேகா T {20.2}காஸ் ஒமேகா T {20.5}சைன் ஃபை. {20.9}இது சமன்பாடு ஒன்று.",
+  "ஒரு சுற்றுக்குச் சராசரி. {0.5}ஒரு சுற்றுக்கு சைன் ஸ்கொயர் ஒமேகா T-இன் சராசரி ஒன்று பை இரண்டு. சைன் ஒமேகா T காஸ் ஒமேகா T-இன் சராசரி சுழி. {6.1}P ஆவரேஜ் {6.4}சமம் {6.7}V M I M {7}காஸ் ஃபை {7.3}இன்டூ {7.6}ஒன்று பை இரண்டு, {7.9}சமம் {8.2}V M பை ரூட் இரண்டு, {8.5}இன்டூ I M பை ரூட் இரண்டு, {8.8}இன்டூ காஸ் ஃபை. {10.5}P ஆவரேஜ் சமம் V R M S I R M S காஸ் ஃபை. {12.7}V R M S I R M S தோற்றத்திறன்; காஸ் ஃபை திறன் காரணி.",
+  "மின்தடை மட்டும் உள்ள சுற்று. {0.5}ஃபை சமம் சுழி, காஸ் ஃபை சமம் ஒன்று. எனவே P ஆவரேஜ் சமம் V R M S I R M S.",
+  "மின்தூண்டி அல்லது மின்தேக்கி மட்டும் உள்ள சுற்று. {0.5}ஃபை சமம் பிளஸ் ஆர் மைனஸ் பை பை இரண்டு, காஸ் ஃபை சமம் சுழி. எனவே P ஆவரேஜ் சமம் சுழி.",
+  "தொடர் R L C சுற்று. {0.5}ஃபை {0.8}சமம் {1.1}டேன் இன்வர்ஸ் X L மைனஸ் X C, பை R. {2.8}P ஆவரேஜ் {3.1}சமம் {3.4}V R M S I R M S {3.7}காஸ் ஃபை.",
+  "ஒத்ததிர்வில். {0.5}ஒத்ததிர்வில் கட்டக்கோணம் சுழி; காஸ் ஃபை சமம் ஒன்று. எனவே P ஆவரேஜ் சமம் V R M S I R M S; இதுவே பெருமத் திறன்."
+ ],
+ "made": true
+}

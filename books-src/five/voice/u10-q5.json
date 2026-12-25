@@ -1,0 +1,22 @@
+{
+ "id": "u10-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is an L E D? {0.5}L E D is a P-N junction diode which emits visible or invisible light when it is forward biased. {5.6}Electrical energy is converted into light energy. So this process is also called electroluminescence.",
+  "Forward bias. {0.5}When the junction is forward biased, electrons from the N-side and holes from the P-side diffuse across the junction. {6.1}After crossing, they become excess minority carriers, electrons in P-side and holes in N-side.",
+  "Recombination. {0.5}These excess minority carriers recombine with the majority carriers. That is, electrons in the conduction band recombine with holes in the valence band. {7.2}During recombination energy is released as light, radiative, or heat, non-radiative. In radiative recombination a photon of energy H new is emitted. {13.4}H new {13.7}equals {14}E G.",
+  "Colour. {0.5}The colour of the light is determined by the energy band gap of the material. {5.1}Blue, SiC, green, AlGaP, red, GaAsP, and white, GaInN, LEDs are available.",
+  "Applications. {0.5}Indicator lamps on the front panel of laboratory equipment; seven-segment displays. {4}Traffic signals, emergency vehicle lighting; remote control of television, air conditioner etc."
+ ],
+ "ta": [
+  "L E D என்றால் என்ன? {0.5}L E D என்பது முன்னோக்குச் சார்பில் கட்புலனாகும் அல்லது கட்புலனாகாத ஒளியை உமிழும் P, N சந்தி டையோடு ஆகும். {5.6}மின்னாற்றல் ஒளியாற்றலாக மாறுகிறது. எனவே இது மின் ஒளிர்வு எனவும் அழைக்கப்படுகிறது.",
+  "முன்னோக்குச் சார்பு. {0.5}சந்தி முன்னோக்குச் சார்பில் உள்ளபோது, N, பகுதியின் எலக்ட்ரான்களும் P, பகுதியின் துளைகளும் சந்தியின் குறுக்கே விரவுகின்றன. {6.1}சந்தியைக் கடந்தபின் அவை மிகுதியான சிறுபான்மை ஊர்திகளாகின்றன, P, பகுதியில் எலக்ட்ரான்கள், N, பகுதியில் துளைகள்.",
+  "மறு இணைப்பு. {0.5}இவை பெரும்பான்மை ஊர்திகளுடன் மறு இணைப்பில் ஈடுபடுகின்றன. அதாவது கடத்து பட்டை எலக்ட்ரான்கள் இணைதிறன் பட்டைத் துளைகளுடன் இணைகின்றன. {7.2}மறு இணைப்பின்போது ஆற்றல் ஒளியாகவோ, கதிர்வீச்சு, வெப்பமாகவோ, கதிர்வீச்சற்ற, வெளிப்படும். கதிர்வீச்சு மறு இணைப்பில் H நியூ ஆற்றலுள்ள ஃபோட்டான் வெளிவிடப்படுகிறது. {13.4}H நியூ {13.7}சமம் {14}E G.",
+  "நிறம். {0.5}வெளிவிடப்படும் ஒளியின் நிறம் பொருளின் ஆற்றல் பட்டை இடைவெளியைப் பொருத்தது. {5.1}நீலம், SiC, பச்சை, AlGaP, சிவப்பு, GaAsP, வெள்ளை, GaInN, L E D கள் கிடைக்கின்றன.",
+  "பயன்பாடுகள். {0.5}ஆய்வகக் கருவிகளின் முகப்புப் பலகையில் சுட்டு விளக்கு; ஏழு உறுப்புக் காட்சித்திரை. {4}போக்குவரத்துச் சைகை விளக்குகள், அவசரகால ஊர்தி விளக்குகள்; தொலைக்காட்சி, குளிரூட்டி ஆகியவற்றின் தொலை இயக்கி."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "u10-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Principle. {0.5}A solar cell, also known as photovoltaic cell, works on the principle of photovoltaic effect. {5.1}The P-N junction of the solar cell generates emf when solar radiation falls on it.",
+  "Light makes pairs. {0.5}Electron-hole pairs are generated near the junction due to the absorption of light.",
+  "Charges separate. {0.5}The electric field of the depletion region separates them. Electrons move towards the N-type silicon and holes move towards the P-type silicon. {6.9}Electrons are collected by the front contact and holes by the back contact. Thus a potential difference is developed across the cell.",
+  "Current through the load. {0.5}When an external load is connected, photocurrent flows through the load. {4}Many solar cells connected in series or parallel form a solar panel. Many panels connected together form a solar array.",
+  "Applications. {0.5}Calculators, watches, toys, portable power supplies. {2.9}Satellites and space applications. {4.7}Solar panels are used for commercial production of electricity."
+ ],
+ "ta": [
+  "தத்துவம். {0.5}சூரிய மின்கலம் அல்லது ஒளி வோல்டா மின்கலம், ஒளி வோல்டா விளைவு என்ற தத்துவத்தில் செயல்படுகிறது. {5.1}சூரிய மின்கலத்தின் P, N சந்தி மீது சூரிய ஒளி படும்போது மின்னியக்கு விசை உருவாகிறது.",
+  "ஒளியால் இணைகள் உருவாதல். {0.5}சந்திக்கு அருகில் உட்கவரப்படும் ஒளியினால் எலக்ட்ரான், துளை இணைகள் உருவாகின்றன.",
+  "ஊர்திகள் பிரிதல். {0.5}இயக்கமில்லா பகுதியின் மின்புலம் அவற்றைப் பிரிக்கிறது. எலக்ட்ரான்கள் N, வகை சிலிக்கானை நோக்கியும், துளைகள் P, வகை சிலிக்கானை நோக்கியும் நகர்கின்றன. {6.9}எலக்ட்ரான்களை முன்புற மின் இணைப்பும், துளைகளைப் பின்புற மின் இணைப்பும் சேகரிக்கின்றன. இதனால் மின்கலத்தின் குறுக்கே மின்னழுத்த வேறுபாடு உருவாகிறது.",
+  "பளு வழியே மின்னோட்டம். {0.5}வெளிப்புறப் பளு இணைக்கப்படும்போது அதன் வழியே ஒளி மின்னோட்டம் பாயும். {4}பல சூரிய மின்கலங்கள் தொடராகவோ பக்க இணைப்பாகவோ இணைந்து சூரியப் பலகையாகும், solar panel. பல பலகைகள் இணைந்து சூரியத் தகடுகளின் தொகுப்பாகும், solar array.",
+  "பயன்பாடுகள். {0.5}கணிப்பான்கள், கடிகாரங்கள், பொம்மைகள், எடுத்துச்செல்லும் மின்வழங்கிகள். {2.9}செயற்கைக்கோள்கள், விண்வெளிப் பயன்பாடுகள். {4.7}சூரியப் பலகைகள் வணிகரீதியான மின் உற்பத்தியில் பயன்படுகின்றன."
+ ]
+}

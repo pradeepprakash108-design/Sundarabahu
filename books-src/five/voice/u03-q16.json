@@ -1,0 +1,23 @@
+{
+ "id": "u03-q16",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Force on one electron. {0.5}A conductor of area of cross section A carries a current I in a magnetic field B. Take a small segment of length D L. {7.5}The electrons move opposite to the current with drift velocity V D. {11}Force on one electron, {12.5}F {12.8}equals {13.1}minus E into, V D {13.4}cross {13.7}B.",
+  "Force on the segment. {0.5}Volume of the segment is A D L. It has N A D L electrons. {3.7}D F {4}equals {4.3}minus E N A D L into, V D {4.6}cross {4.9}B. {5.3}This is equation one. {6.6}The current is I equals N E A V D. As a vector, I D L equals minus E N A D L V D. {10.3}D F {10.6}equals {10.9}I D L {11.2}cross {11.5}B. {11.9}This is equation two.",
+  "Force on the whole conductor. {0.5}For a straight conductor of length L in a uniform field, {4}F total {4.3}equals {4.6}I L {4.9}cross {5.2}B. {6.9}F total equals B I L sine theta.",
+  "Special cases. {0.5}Conductor along the field, theta equals 0 degrees, the force is zero. {4}Conductor perpendicular to the field, theta equals 90 degrees, the force is maximum, F equals B I L.",
+  "Fleming’s left hand rule. {0.5}Stretch the fore finger, middle finger and thumb of the left hand perpendicular to each other. If the fore finger shows the field and the middle finger shows the current, the thumb shows the force."
+ ],
+ "ta": [
+  "ஓர் எலக்ட்ரான் மீதான விசை. {0.5}A குறுக்குவெட்டுப் பரப்புள்ள கடத்தியில் I மின்னோட்டம் பாய்கிறது. அது காந்தப்புலம் B-இல் உள்ளது. D L நீளச் சிறு பகுதியைக் கருதுக. {7.5}எலக்ட்ரான்கள் மின்னோட்டத்துக்கு எதிர்த்திசையில் V D இழுப்புத் திசைவேகத்தில் இயங்குகின்றன. {11}ஓர் எலக்ட்ரான் மீதான விசை, {12.5}F {12.8}சமம் {13.1}மைனஸ் E இன்டூ, V D {13.4}கிராஸ் {13.7}B.",
+  "சிறு பகுதி மீதான விசை. {0.5}சிறு பகுதியின் பருமன் A D L. அதில் உள்ள எலக்ட்ரான்கள் N A D L. {3.7}D F {4}சமம் {4.3}மைனஸ் E N A D L இன்டூ, V D {4.6}கிராஸ் {4.9}B. {5.3}இது சமன்பாடு ஒன்று. {6.6}மின்னோட்டம் I சமம் N E A V D. வெக்டர் வடிவில் I D L சமம் மைனஸ் E N A D L V D. {10.3}D F {10.6}சமம் {10.9}I D L {11.2}கிராஸ் {11.5}B. {11.9}இது சமன்பாடு இரண்டு.",
+  "முழுக் கடத்தி மீதான விசை. {0.5}சீரான காந்தப்புலத்தில் உள்ள L நீள நேர்க்கடத்திக்கு, {4}F டோட்டல் {4.3}சமம் {4.6}I L {4.9}கிராஸ் {5.2}B. {6.9}F டோட்டல் சமம் B I L சைன் தீட்டா.",
+  "சிறப்பு நேர்வுகள். {0.5}கடத்தி புலத்தின் திசையில், தீட்டா சமம் சுழி டிகிரி, விசை சுழி. {4}கடத்தி புலத்துக்குச் செங்குத்தாக, தீட்டா சமம் தொண்ணூறு டிகிரி, விசை பெருமம், F சமம் B I L.",
+  "பிளெமிங்கின் இடக்கை விதி. {0.5}இடக்கையின் ஆள்காட்டி விரல், நடுவிரல், பெருவிரல் ஆகியவற்றை ஒன்றுக்கொன்று செங்குத்தாக நீட்டுக. ஆள்காட்டி விரல் காந்தப்புலத்தையும், நடுவிரல் மின்னோட்டத்தையும் காட்டினால், பெருவிரல் விசையைக் காட்டும்."
+ ],
+ "made": true
+}

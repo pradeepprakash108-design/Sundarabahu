@@ -1,0 +1,22 @@
+{
+ "id": "u08-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Electron emission. {0.5}The free electrons in a metal cannot leave its surface because of the surface barrier. If enough energy is given, they come out. {7.2}The liberation of electrons from the surface of a substance is called electron emission. The minimum energy needed is the work function of the metal.",
+  "Thermionic emission. {0.5}When a metal is heated to a high temperature, the free electrons get thermal energy and are emitted from the surface. {6.7}Examples: cathode ray tubes, electron microscopes, X-ray tubes.",
+  "Field emission. {0.5}When a very strong electric field is applied across the metal, it pulls the free electrons and helps them to cross the surface barrier. {7.5}Examples: field emission scanning electron microscopes, field emission display.",
+  "Photoelectric emission. {0.5}When electromagnetic radiation of suitable frequency falls on the metal, its energy is transferred to the free electrons. They cross the surface barrier. {7.2}Examples: photo diodes, photoelectric cells.",
+  "Secondary emission. {0.5}When a beam of fast moving electrons strikes the metal, their kinetic energy is transferred to the free electrons on the surface and they are emitted. {8}Examples: image intensifiers, photo multiplier tubes."
+ ],
+ "ta": [
+  "எலக்ட்ரான் உமிழ்வு. {0.5}பரப்பு அரண் காரணமாக உலோகத்தின் கட்டுறா எலக்ட்ரான்கள் பரப்பை விட்டு வெளியேற முடியாது. போதுமான ஆற்றலை அளித்தால் அவை வெளியேறும். {7.2}ஒரு பொருளின் பரப்பிலிருந்து எலக்ட்ரான்கள் வெளிவிடப்படும் நிகழ்வு எலக்ட்ரான் உமிழ்வு எனப்படும். இதற்குத் தேவையான சிறும ஆற்றல் உலோகத்தின் வெளியேற்று ஆற்றல்.",
+  "வெப்ப அயனி உமிழ்வு. {0.5}உலோகத்தை உயர் வெப்பநிலைக்குச் சூடேற்றும்போது, கட்டுறா எலக்ட்ரான்கள் வெப்ப ஆற்றலைப் பெற்றுப் பரப்பிலிருந்து வெளியேறுகின்றன. {6.7}எடுத்துக்காட்டுகள்: கேத்தோடு கதிர் குழாய்கள், எலக்ட்ரான் நுண்ணோக்கிகள், X, கதிர் குழாய்கள்.",
+  "புல உமிழ்வு. {0.5}உலோகத்தின் குறுக்கே மிக வலிமையான மின்புலம் அளிக்கும்போது, அது கட்டுறா எலக்ட்ரான்களைக் கவர்ந்திழுத்துப் பரப்பு அரணைக் கடக்க உதவுகிறது. {7.5}எடுத்துக்காட்டுகள்: புல உமிழ்வு வரிக்கண்ணோட்ட எலக்ட்ரான் நுண்ணோக்கிகள், புல உமிழ்வு காட்சிக் கருவி.",
+  "ஒளிமின் உமிழ்வு. {0.5}தகுந்த அதிர்வெண் கொண்ட மின்காந்தக் கதிர்வீச்சு உலோகத்தின் மீது படும்போது, அதன் ஆற்றல் கட்டுறா எலக்ட்ரான்களுக்கு மாற்றப்படுகிறது. அவை பரப்பு அரணைக் கடக்கின்றன. {7.2}எடுத்துக்காட்டுகள்: ஒளி டையோடுகள், ஒளி மின்கலங்கள்.",
+  "இரண்டாம் நிலை உமிழ்வு. {0.5}வேகமாகச் செல்லும் எலக்ட்ரான் கற்றை உலோகத்தின் மீது மோதும்போது, அதன் இயக்க ஆற்றல் பரப்பிலுள்ள கட்டுறா எலக்ட்ரான்களுக்கு மாற்றப்பட்டு அவை வெளியேறுகின்றன. {8}எடுத்துக்காட்டுகள்: பிம்பச் செறிவாக்கிகள், ஒளி பெருக்கிக் குழாய்கள்."
+ ]
+}

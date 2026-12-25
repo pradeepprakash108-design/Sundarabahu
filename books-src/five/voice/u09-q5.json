@@ -1,0 +1,24 @@
+{
+ "id": "u09-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Average binding energy per nucleon. {0.5}It is the average energy required to separate a single nucleon from the nucleus. {4.8}B E bar, {5.1}equals {5.4}Z small M H plus N small M N minus M A, into C squared, by A. {7.1}A graph is drawn between B E bar and the mass number A for all known nuclei.",
+  "equation one Rise and maximum. {0.5}B E bar rises as the mass number increases. It reaches a maximum of 8.8 million electron volt for A equals 56, iron, and then slowly decreases.",
+  "equation two Stable nuclei. {0.5}For A between 40 and 120, B E bar is about 8.5 million electron volt. These elements are comparatively more stable and not radioactive.",
+  "equation three Heavy nuclei. {0.5}For higher mass numbers the curve drops slowly. For uranium it is about 7.6 million electron volt. Such nuclei are unstable and radioactive.",
+  "equation four Fusion. {0.5}When two light nuclei, A is less than 28, combine to form a nucleus with A is less than 56, B E bar becomes more. A large amount of energy is released. This is the basis of nuclear fusion.",
+  "equation five Fission. {0.5}When a heavy nucleus is split into two or more nuclei of medium A, a large amount of energy is again released. This is the basis of nuclear fission."
+ ],
+ "ta": [
+  "நியூக்ளியானுக்கான சராசரி பிணைப்பாற்றல். {0.5}அணுக்கருவிலிருந்து ஒரு நியூக்ளியானை வெளியேற்றத் தேவைப்படும் சராசரி ஆற்றல். {4.8}B E பார், {5.1}சமம் {5.4}Z ஸ்மால் M H பிளஸ் N ஸ்மால் M N மைனஸ் M A, இன்டூ C ஸ்கொயர், பை A. {7.1}அனைத்து அணுக்கருக்களுக்கும் B E பாருக்கும் நிறை எண் A-க்கும் வரைபடம் வரையப்படுகிறது.",
+  "சமன்பாடு ஒன்று அதிகரிப்பும் பெருமமும். {0.5}நிறை எண் அதிகரிக்கும்போது B E பார் அதிகரிக்கிறது. A சமம் ஐம்பத்து ஆறு, இரும்பு, இல் எட்டு புள்ளி எட்டு மில்லியன் எலக்ட்ரான் வோல்ட் என்ற பெரும மதிப்பை அடைந்து பின் மெதுவாகக் குறைகிறது.",
+  "சமன்பாடு இரண்டு நிலையான அணுக்கருக்கள். {0.5}A சமம் நாற்பது முதல் நூற்று இருபது வரை B E பார் சுமார் எட்டு புள்ளி ஐந்து மில்லியன் எலக்ட்ரான் வோல்ட். இத்தனிமங்கள் அதிக நிலைத்தன்மை உடையவை; கதிரியக்கத்தன்மை அற்றவை.",
+  "சமன்பாடு மூன்று கனமான அணுக்கருக்கள். {0.5}அதிக நிறை எண்களுக்கு வளைகோடு மெதுவாகக் குறைகிறது. யுரேனியத்துக்கு ஏழு புள்ளி ஆறு மில்லியன் எலக்ட்ரான் வோல்ட். இவை நிலைத்தன்மை அற்றவை; கதிரியக்கத் தன்மை உடையவை.",
+  "சமன்பாடு நான்கு அணுக்கரு இணைவு. {0.5}A, இருபத்து எட்டை விடக் குறைவு கொண்ட இரு இலேசான அணுக்கருக்கள் சேர்ந்து A, ஐம்பத்து ஆறை விடக் குறைவு கொண்ட அணுக்கரு உருவாகும்போது B E பார் அதிகரிக்கிறது. ஏராளமான ஆற்றல் வெளிப்படும். இது அணுக்கரு இணைவின் அடிப்படை.",
+  "சமன்பாடு ஐந்து அணுக்கரு பிளவு. {0.5}கனமான அணுக்கரு இடைநிலை A மதிப்புள்ள இரண்டு அல்லது அதற்கு மேற்பட்ட அணுக்கருக்களாகப் பிளவுறும்போதும் ஏராளமான ஆற்றல் வெளிப்படும். இது அணுக்கரு பிளவின் அடிப்படை."
+ ]
+}

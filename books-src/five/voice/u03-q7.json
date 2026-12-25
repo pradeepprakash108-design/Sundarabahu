@@ -1,0 +1,19 @@
+{
+ "id": "u03-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Choose the Amperian loop. {0.5}A long straight wire carries a current I. {3.2}The wire is symmetric about its axis. So we take a circular Amperian loop of radius R around it.",
+  "Ampere’s circuital law. {0.5}closed integral {0.8}B {1.1}dot {1.4}D L, {1.7}equals {2}mew naught I. {3.7}D L is along the tangent. B is also along the tangent, so the angle between them is zero. {9.1}closed integral {9.4}B D L, {9.7}equals {10}mew naught I.",
+  "B is constant on the loop. {0.5}By symmetry, B has the same magnitude everywhere on the loop. So it comes out of the integral. {5.9}B {6.2}closed integral {6.5}D L, {6.8}equals {7.1}mew naught I. {8.8}The circumference of the loop is two pie R. {11.2}B {11.8}two pie R, {12.1}equals {12.3}mew naught I. {14.1}B equals mew naught I by two pie R. {16.2}In vector form, {17.8}B {18.1}equals {18.4}mew naught I by two pie R, {18.6}N cap. {20.3}N cap is the unit vector along the tangent to the loop."
+ ],
+ "ta": [
+  "ஆம்பியரின் வளையத்தைத் தேர்தல். {0.5}நீண்ட நேரான கம்பியில் I மின்னோட்டம் பாய்கிறது. {3.2}கம்பி அதன் அச்சைப் பொருத்துச் சமச்சீரானது. எனவே R ஆரமுள்ள வட்ட ஆம்பியர் வளையத்தைக் கருதுக.",
+  "ஆம்பியரின் சுற்றுவிதி. {0.5}மூடிய இன்டெக்ரல் {0.8}B {1.1}டாட் {1.4}D L, {1.7}சமம் {2}மியூ நாட் I. {3.7}D L தொடுகோட்டின் திசையில் உள்ளது. B-உம் தொடுகோட்டின் திசையில் உள்ளதால் இடைக்கோணம் சுழி. {9.1}மூடிய இன்டெக்ரல் {9.4}B D L, {9.7}சமம் {10}மியூ நாட் I.",
+  "வளையத்தில் B மாறிலி. {0.5}சமச்சீரின் காரணமாக வளையம் முழுவதும் B-இன் எண்மதிப்பு சமம். எனவே அது தொகையீட்டுக்கு வெளியே வரும். {5.9}B {6.2}மூடிய இன்டெக்ரல் {6.5}D L, {6.8}சமம் {7.1}மியூ நாட் I. {8.8}வளையத்தின் சுற்றளவு இரண்டு பை R. {11.2}B {11.8}இரண்டு பை R, {12.1}சமம் {12.3}மியூ நாட் I. {14.1}B சமம் மியூ நாட் I பை இரண்டு பை R. {16.2}வெக்டர் வடிவில், {17.8}B {18.1}சமம் {18.4}மியூ நாட் I பை இரண்டு பை R, {18.6}N கேப். {20.3}N கேப் என்பது வளையத்தின் தொடுகோட்டுத் திசையில் உள்ள ஓரலகு வெக்டர்."
+ ],
+ "made": true
+}

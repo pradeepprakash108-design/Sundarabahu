@@ -1,0 +1,20 @@
+{
+ "id": "u08-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The experiment. {0.5}The intensity of the incident light is kept constant. The variation of photocurrent with the potential of the collecting electrode A is studied for different frequencies.",
+  "Photocurrent and potential. {0.5}The stopping potential is different for different frequencies. The saturation current is the same. {4.8}Greater the frequency, larger is the stopping potential. {7.4}So as the frequency is increased, the photoelectrons are emitted with greater kinetic energy. A greater retarding potential is needed to stop them.",
+  "Stopping potential and frequency. {0.5}A graph is drawn between the frequency and the stopping potential for two metals. The stopping potential varies linearly with frequency.",
+  "Threshold frequency. {0.5}Below a certain frequency called threshold frequency, new naught, no electrons are emitted. So the stopping potential is zero. {5.9}Above it, the stopping potential increases linearly with the frequency."
+ ],
+ "ta": [
+  "சோதனை. {0.5}படுகதிரின் செறிவு மாறாமல் வைக்கப்படுகிறது. வெவ்வேறு அதிர்வெண்களுக்கு, ஏற்பு மின்வாய் A-இன் மின்னழுத்தத்தைப் பொருத்து ஒளிமின்னோட்டத்தின் மாறுபாடு ஆராயப்படுகிறது.",
+  "ஒளிமின்னோட்டமும் மின்னழுத்தமும். {0.5}வெவ்வேறு அதிர்வெண்களுக்கு நிறுத்து மின்னழுத்தம் வெவ்வேறாக உள்ளது. தெவிட்டு மின்னோட்டம் சமமாக உள்ளது. {4.8}அதிர்வெண் அதிகரிக்கும்போது நிறுத்து மின்னழுத்தமும் அதிகரிக்கிறது. {7.4}எனவே அதிர்வெண் அதிகரிக்கும்போது ஒளிஎலக்ட்ரான்களின் இயக்க ஆற்றலும் அதிகரிக்கும். அவற்றை நிறுத்த அதிக எதிர் மின்னழுத்தம் தேவைப்படும்.",
+  "நிறுத்து மின்னழுத்தமும் அதிர்வெண்ணும். {0.5}இரு உலோகங்களுக்கு அதிர்வெண்ணுக்கும் நிறுத்து மின்னழுத்தத்துக்கும் வரைபடம் வரையப்படுகிறது. நிறுத்து மின்னழுத்தம் அதிர்வெண்ணைப் பொருத்து நேர்விகிதத்தில் அதிகரிக்கிறது.",
+  "பயன்தொடக்க அதிர்வெண். {0.5}பயன்தொடக்க அதிர்வெண், நியூ நாட், எனப்படும் குறிப்பிட்ட அதிர்வெண்ணுக்குக் கீழ் எலக்ட்ரான்கள் உமிழப்படுவதில்லை. எனவே நிறுத்து மின்னழுத்தம் சுழி. {5.9}அதற்கு மேல் நிறுத்து மின்னழுத்தம் அதிர்வெண்ணைப் பொருத்து நேர்விகிதத்தில் அதிகரிக்கும்."
+ ]
+}

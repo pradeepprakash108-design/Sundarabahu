@@ -1,0 +1,25 @@
+{
+ "id": "u04-q22",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "L C oscillations. {0.5}When energy is given to a circuit with an inductor L and a capacitor C, the energy oscillates between the magnetic field of the inductor and the electric field of the capacitor. These are L C oscillations.",
+  "Capacitor fully charged. {0.5}The capacitor has the maximum charge Q M. The current is zero. {4}U E {4.3}equals {4.6}Q M squared by two C. {5.2}U B {5.5}equals {5.8}zero.",
+  "Capacitor discharges. {0.5}The capacitor starts to discharge through the inductor. The current small I grows and sets up a magnetic field. {5.9}U E {6.2}equals {6.5}small Q squared by two C. {7.1}U B {7.4}equals {7.7}L small I squared by two.",
+  "Current is maximum. {0.5}When the charges on the capacitor are exhausted, the current is maximum I M. {4.5}U E {4.8}equals {5.1}zero. {5.7}U B {6}equals {6.3}L I M squared by two.",
+  "Capacitor charges the other way. {0.5}The inductor does not let the current stop at once. The current goes on in the same direction and charges the capacitor in the opposite direction. {8}When the current is zero, the capacitor is fully charged again. All the energy is electrical again.",
+  "The cycle repeats. {0.5}The capacitor discharges in the opposite direction and the circuit returns to its first state. So an alternating current flows, again and again. {7.2}In an ideal L C circuit there is no loss of energy, so the oscillations continue for ever."
+ ],
+ "ta": [
+  "L C அலைவுகள். {0.5}மின்தூண்டி L, மின்தேக்கி C உள்ள சுற்றுக்கு ஆற்றல் அளிக்கும்போது, ஆற்றல் மின்தூண்டியின் காந்தப்புலத்துக்கும் மின்தேக்கியின் மின்புலத்துக்கும் இடையே அலைவுறும். இவை L C அலைவுகள்.",
+  "மின்தேக்கி முழு மின்னேற்றம். {0.5}மின்தேக்கியில் பெரும மின்னூட்டம் Q M உள்ளது. மின்னோட்டம் சுழி. {4}U E {4.3}சமம் {4.6}Q M ஸ்கொயர் பை இரண்டு C. {5.2}U B {5.5}சமம் {5.8}சுழி.",
+  "மின்தேக்கி மின்னிறக்கம். {0.5}மின்தேக்கி மின்தூண்டி வழியே மின்னிறக்கம் அடைகிறது. மின்னோட்டம் ஸ்மால் I அதிகரித்துக் காந்தப்புலத்தை உருவாக்குகிறது. {5.9}U E {6.2}சமம் {6.5}ஸ்மால் Q ஸ்கொயர் பை இரண்டு C. {7.1}U B {7.4}சமம் {7.7}L ஸ்மால் I ஸ்கொயர் பை இரண்டு.",
+  "மின்னோட்டம் பெருமம். {0.5}மின்தேக்கியில் மின்னூட்டம் தீர்ந்ததும் மின்னோட்டம் பெருமம் I M ஆகும். {4.5}U E {4.8}சமம் {5.1}சுழி. {5.7}U B {6}சமம் {6.3}L I M ஸ்கொயர் பை இரண்டு.",
+  "எதிர்த்திசையில் மின்னேற்றம். {0.5}மின்தூண்டி, மின்னோட்டத்தை உடனே நிற்க விடாது. மின்னோட்டம் அதே திசையில் தொடர்ந்து, மின்தேக்கியை எதிர்த்திசையில் மின்னேற்றம் செய்கிறது. {8}மின்னோட்டம் சுழியாகும்போது மின்தேக்கி மீண்டும் முழு மின்னேற்றம் பெறும். ஆற்றல் முழுவதும் மீண்டும் மின் ஆற்றலாகும்.",
+  "சுற்று மீண்டும் நிகழ்தல். {0.5}மின்தேக்கி எதிர்த்திசையில் மின்னிறக்கம் அடைந்து, சுற்று தொடக்க நிலைக்குத் திரும்பும். இவ்வாறு மாறுதிசை மின்னோட்டம் தொடர்ந்து பாயும். {7.2}இலட்சிய L C சுற்றில் ஆற்றல் இழப்பு இல்லை; எனவே அலைவுகள் தொடர்ந்து நிகழும்."
+ ],
+ "made": true
+}

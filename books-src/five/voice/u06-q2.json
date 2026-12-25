@@ -1,0 +1,24 @@
+{
+ "id": "u06-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Apparatus. {0.5}Light from a source S falls on a partially silvered glass plate G kept at 45 degrees. {5.3}It then passes through a rotating toothed wheel with N teeth and N cuts of equal widths. {10.4}The light is reflected by a mirror M kept at a long distance D from the wheel.",
+  "Wheel at rest. {0.5}The light passing through one cut comes back through the same cut and reaches the eye of the observer.",
+  "Wheel rotating. {0.5}The angular speed is increased from zero to omega until the light passing through one cut is completely blocked by the adjacent tooth. Now the light disappears.",
+  "Speed of light. {0.5}T is the time taken by light to go from the wheel to the mirror and back. {5.6}V {5.9}equals {6.2}two D by T. {6.6}This is equation one.",
+  "To find T. {0.5}When the light disappears for the first time, {3.2}omega {3.5}equals {3.8}theta by T. {5.5}theta {5.8}equals {6.1}total angle of the circle by teeth plus cuts, {6.4}equals {6.7}two pie by two N, {7}equals {7.3}pie by N. {9}omega {9.3}equals {9.6}pie by N by T, {9.9}equals {10.2}pie by N T. {10.5}So {10.8}T {11.1}equals {11.4}pie by N omega. {11.8}This is equation two.",
+  "Result. {0.5}Put equation two in equation one. {2.1}V {2.4}equals {2.7}two D by pie by N omega. {4.4}V equals two D N omega by pie. {6.6}Fizeau’s value was very close to the actual value. Later, with better instruments, the speed of light in air was found as, {13}V {13.3}equals {13.6}2.99792 {13.9}into {14.2}ten to the power eight {14.5}metre per second."
+ ],
+ "ta": [
+  "ஆய்வுக் கருவிகள். {0.5}ஒளிமூலம் S-இலிருந்து வரும் ஒளி, நாற்பத்து ஐந்து டிகிரியில் சாய்ந்துள்ள பாதி வெள்ளி பூசப்பட்ட கண்ணாடித் தகடு G மீது விழுகிறது. {5.3}பின்னர் N பற்களும் சம அகலமுடைய N வெட்டுகளும் கொண்ட சுழலும் பற்சக்கரத்தின் வழியே செல்கிறது. {10.4}சக்கரத்திலிருந்து D என்ற நீண்ட தொலைவில் உள்ள சமதள ஆடி M ஒளியை எதிரொளிக்கிறது.",
+  "சக்கரம் சுழலாத நிலை. {0.5}ஒரு வெட்டு வழியே சென்ற ஒளி, அதே வெட்டு வழியே திரும்பி உற்றுநோக்குபவரின் கண்ணை அடைகிறது.",
+  "சக்கரம் சுழலும் நிலை. {0.5}ஒரு வெட்டு வழியே சென்ற ஒளி, அடுத்த பல்லினால் முழுவதும் தடுக்கப்படும் வரை கோணவேகம் சுழியிலிருந்து ஒமேகா வரை அதிகரிக்கப்படுகிறது. இப்போது ஒளி மறைகிறது.",
+  "ஒளியின் வேகம். {0.5}சக்கரத்திலிருந்து ஆடிக்குச் சென்று திரும்ப ஒளி எடுக்கும் நேரம் T. {5.6}V {5.9}சமம் {6.2}இரண்டு D பை T. {6.6}இது சமன்பாடு ஒன்று.",
+  "T-ஐக் கணக்கிடல். {0.5}ஒளி முதன்முதலில் மறையும்போது, {3.2}ஒமேகா {3.5}சமம் {3.8}தீட்டா பை T. {5.5}தீட்டா {5.8}சமம் {6.1}வட்டத்தின் மொத்தக் கோணம் பை பற்கள் பிளஸ் வெட்டுகள், {6.4}சமம் {6.7}இரண்டு பை பை இரண்டு N, {7}சமம் {7.3}பை பை N. {9}ஒமேகா {9.3}சமம் {9.6}பை பை N பை T, {9.9}சமம் {10.2}பை பை N T. {10.5}எனவே {10.8}T {11.1}சமம் {11.4}பை பை N ஒமேகா. {11.8}இது சமன்பாடு இரண்டு.",
+  "முடிவு. {0.5}சமன்பாடு இரண்டைச் சமன்பாடு ஒன்றில் பிரதியிட, {2.1}V {2.4}சமம் {2.7}இரண்டு D பை பை பை N ஒமேகா. {4.4}V சமம் இரண்டு D N ஒமேகா பை பை. {6.6}ஃபிஸீயு பெற்ற மதிப்பு உண்மையான மதிப்புக்கு மிக நெருக்கமாக இருந்தது. பின்னர் நுட்பமான கருவிகளால் காற்றில் ஒளியின் வேகம், {13}V {13.3}சமம் {13.6}இரண்டு புள்ளி ஒன்பது ஒன்பது ஏழு ஒன்பது இரண்டு {13.9}இன்டூ {14.2}பத்தின் அடுக்கு எட்டு {14.5}மீட்டர் பெர் செகண்ட்."
+ ]
+}

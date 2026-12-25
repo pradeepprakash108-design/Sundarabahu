@@ -1,0 +1,22 @@
+{
+ "id": "u07-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Bandwidth. {0.5}Bandwidth beta is the distance between any two consecutive bright or dark fringes. {4.5}D is the distance of the screen, small D is the distance between the slits and lambda is the wavelength.",
+  "Position of the fringes. {0.5}Path difference at a distance Y from the centre O, {3.7}delta {4}equals {4.3}D Y by D. {6}Bright fringe, delta equals N lambda, {7.8}Y N {8.2}equals {8.4}N lambda D by small D. {8.8}This is equation one. {10.2}Dark fringe, delta equals two N minus one, into lambda by two, {12}Y N {12.3}equals {12.6}two N minus one by two, into lambda D by small D. {13}This is equation two.",
+  "For bright fringes. {0.5}Distance between the, N plus 1, th and N th bright fringes, {3.7}beta {4}equals {4.3}Y N plus one, {4.6}minus {4.9}Y N, {5.2}equals {5.5}N plus one, into lambda D by small D, {5.8}minus {6.1}N lambda D by small D. {7.8}beta equals lambda D by small D.",
+  "For dark fringes. {0.5}Distance between the, N plus 1, th and N th dark fringes, {3.7}beta {4}equals {4.3}two into, N plus one, minus one by two, into lambda D by small D, {4.6}minus {4.9}two N minus one by two, into lambda D by small D. {6.6}beta equals lambda D by small D. {8.8}So the bright and dark fringes have the same width. They are equally spaced on both sides of the central bright fringe.",
+  "To get clear and broad fringes. {0.5}The distance D of the screen should be as large as possible. {4.5}The wavelength lambda should be as long as possible. {7.7}The distance small D between the slits should be as small as possible."
+ ],
+ "ta": [
+  "பட்டை அகலம். {0.5}இரண்டு அடுத்தடுத்த பொலிவு வரி அல்லது கருமை வரிகளுக்கு இடையே உள்ள தொலைவு பட்டை அகலம் பீட்டா எனப்படும். {4.5}D திரையின் தொலைவு; ஸ்மால் D பிளவுகளின் இடைத்தொலைவு; லாம்டா அலைநீளம்.",
+  "வரிகளின் நிலை. {0.5}மையம் O-இலிருந்து Y தொலைவில் பாதை வேறுபாடு, {3.7}டெல்டா {4}சமம் {4.3}D Y பை D. {6}பொலிவு வரி, டெல்டா சமம் N லாம்டா, {7.8}Y N {8.2}சமம் {8.4}N லாம்டா D பை ஸ்மால் D. {8.8}இது சமன்பாடு ஒன்று. {10.2}கருமை வரி, டெல்டா சமம் இரண்டு N மைனஸ் ஒன்று, இன்டூ லாம்டா பை இரண்டு, {12}Y N {12.3}சமம் {12.6}இரண்டு N மைனஸ் ஒன்று பை இரண்டு, இன்டூ லாம்டா D பை ஸ்மால் D. {13}இது சமன்பாடு இரண்டு.",
+  "பொலிவு வரிகளுக்கு. {0.5}N பிளஸ் ஒன்று, வது, N வது பொலிவு வரிகளுக்கு இடையே உள்ள தொலைவு, {3.7}பீட்டா {4}சமம் {4.3}Y N பிளஸ் ஒன்று, {4.6}மைனஸ் {4.9}Y N, {5.2}சமம் {5.5}N பிளஸ் ஒன்று, இன்டூ லாம்டா D பை ஸ்மால் D, {5.8}மைனஸ் {6.1}N லாம்டா D பை ஸ்மால் D. {7.8}பீட்டா சமம் லாம்டா D பை ஸ்மால் D.",
+  "கருமை வரிகளுக்கு. {0.5}N பிளஸ் ஒன்று, வது, N வது கருமை வரிகளுக்கு இடையே உள்ள தொலைவு, {3.7}பீட்டா {4}சமம் {4.3}இரண்டு இன்டூ, N பிளஸ் ஒன்று, மைனஸ் ஒன்று பை இரண்டு, இன்டூ லாம்டா D பை ஸ்மால் D, {4.6}மைனஸ் {4.9}இரண்டு N மைனஸ் ஒன்று பை இரண்டு, இன்டூ லாம்டா D பை ஸ்மால் D. {6.6}பீட்டா சமம் லாம்டா D பை ஸ்மால் D. {8.8}எனவே பொலிவு, கருமை வரிகள் சம அகலமுடையவை. மையப் பொலிவு வரியின் இருபுறமும் சம இடைவெளியில் உள்ளன.",
+  "தெளிவான, அகலமான வரிகளைப் பெற. {0.5}திரையின் தொலைவு D மிக அதிகமாக இருக்க வேண்டும். {4.5}அலைநீளம் லாம்டா மிக அதிகமாக இருக்க வேண்டும். {7.7}பிளவுகளுக்கு இடைத்தொலைவு ஸ்மால் D மிகக் குறைவாக இருக்க வேண்டும்."
+ ]
+}

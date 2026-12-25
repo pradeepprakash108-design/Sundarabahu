@@ -7,14 +7,15 @@
  "model": "Eleven v4",
  "en": [
   "Field inside is zero. {0.5}The electric field is zero everywhere inside the conductor, solid or hollow. {4.2}In an external field E, free electrons move to one side. They set up an internal field E internal that cancels E. {10.4}E {10.7}plus {11}E internal, {11.3}equals {11.6}zero.",
-  "No net charge inside. {0.5}Draw a Gaussian surface just inside the conductor. E equals 0 on it, so the flux is zero. {5.9}phi E {6.2}equals {6.5}Q enclosed by epsilon naught, {6.8}equals {7.1}zero. {7.4}. So {7.7}Q enclosed, {8}equals {8.3}zero. {10}So charges can stay only on the surface of the conductor.",
+  "No net charge inside. {0.5}Draw a Gaussian surface just inside the conductor. E equals 0 on it, so the flux is zero. {5.9}phi E {6.2}equals {6.5}Q enclosed by epsilon naught, {6.8}equals {7.1}zero. {7.4}So {7.7}Q enclosed {8}equals {8.3}zero. {10}So charges can stay only on the surface of the conductor.",
   "Field just outside. {0.5}The field outside is perpendicular to the surface. If it had a component along the surface, the charges would move. {6.4}For the small cylinder of area A, only the outer flat face gives flux. {10.7}E A {11}equals {11.3}sigma A by epsilon naught. {13.6}E equals sigma by epsilon naught.",
   "Same potential everywhere. {0.5}There is no field along the surface, so no work is done in moving a charge on the surface. {6.1}So the potential is the same on the surface and inside. The conductor is equipotential."
  ],
  "ta": [
   "உட்புறத்தில் மின்புலம் சுழி. {0.5}கடத்தியின் உட்புறத்தில் எல்லா இடங்களிலும் மின்புலம் சுழி. திண்மக் கடத்தி, உள்ளீடற்ற கடத்தி இரண்டுக்கும் இது பொருந்தும். {4.2}புற மின்புலம் E-இல் கட்டுறா எலக்ட்ரான்கள் ஒரு பக்கம் நகர்கின்றன. உருவாகும் அக மின்புலம் E இன்டர்னல், E-ஐச் சமன் செய்கிறது. {10.4}E {10.7}பிளஸ் {11}E இன்டர்னல், {11.3}சமம் {11.6}சுழி.",
-  "உட்புறத்தில் நிகர மின்னூட்டம் இல்லை. {0.5}கடத்தியின் பரப்புக்குச் சற்று உள்ளே காஸியன் பரப்பை வரைக. அங்கு E சமம் சுழி; எனவே மின்பாயம் சுழி. {5.9}ஃபை E {6.2}சமம் {6.5}Q என்க்ளோஸ்டு பை எப்சிலான் நாட், {6.8}சமம் {7.1}சுழி. {7.4}. எனவே {7.7}Q என்க்ளோஸ்டு, {8}சமம் {8.3}சுழி. {10}எனவே மின்துகள்கள் கடத்தியின் புறப்பரப்பில் மட்டுமே இருக்க முடியும்.",
+  "உட்புறத்தில் நிகர மின்னூட்டம் இல்லை. {0.5}கடத்தியின் பரப்புக்குச் சற்று உள்ளே காஸியன் பரப்பை வரைக. அங்கு E சமம் சுழி; எனவே மின்பாயம் சுழி. {5.9}ஃபை E {6.2}சமம் {6.5}Q என்க்ளோஸ்டு பை எப்சிலான் நாட், {6.8}சமம் {7.1}சுழி. {7.4}எனவே {7.7}Q என்க்ளோஸ்டு {8}சமம் {8.3}சுழி. {10}எனவே மின்துகள்கள் கடத்தியின் புறப்பரப்பில் மட்டுமே இருக்க முடியும்.",
   "பரப்புக்குச் சற்று வெளியே மின்புலம். {0.5}வெளியே மின்புலம் பரப்புக்குச் செங்குத்தாக இருக்கும். பரப்புக்கு இணையான கூறு இருந்தால் மின்துகள்கள் நகரும். {6.4}A பரப்புள்ள சிறிய உருளையில் வெளித் தட்டைப் பரப்பு மட்டுமே மின்பாயம் தரும். {10.7}E A {11}சமம் {11.3}சிக்மா A பை எப்சிலான் நாட். {13.6}E சமம் சிக்மா பை எப்சிலான் நாட்.",
   "எங்கும் ஒரே மின்னழுத்தம். {0.5}பரப்பின் வழியே மின்புலம் இல்லாததால், பரப்பில் மின்துகளை நகர்த்த வேலை தேவையில்லை. {6.1}எனவே பரப்பிலும் உட்புறத்திலும் மின்னழுத்தம் ஒன்றே. கடத்தி சம மின்னழுத்தத்தில் இருக்கும்."
- ]
+ ],
+ "made": true
 }

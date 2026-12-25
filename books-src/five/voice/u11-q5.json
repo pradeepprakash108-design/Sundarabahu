@@ -1,0 +1,28 @@
+{
+ "id": "u11-q5",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Virtual reality. {0.5}It is used to stop the brain from processing pain and to cure soreness in hospitalized patients. Surgeons use 3D models to plan operations. {7.5}It helps in the treatment of autism, memory loss and mental illness.",
+  "Precision medicine. {0.5}It treats and prevents disease by taking into account the genes, environment and lifestyle of each person. Treatment is tailored to the individual patient.",
+  "Health wearables. {0.5}A health wearable is a device used for tracking the wearer’s vital signs, health and fitness data, and location. It helps in diagnosis, treatment, patient monitoring and prevention.",
+  "Artificial organs. {0.5}An artificial organ is an engineered device or tissue that is implanted into a human to replace a natural organ. It does the function of the organ, so that the patient may return to a normal life.",
+  "3D printing. {0.5}Advanced 3D printer systems and materials assist physicians in audiology, dentistry, orthopedics and other fields.",
+  "Wireless brain sensors. {0.5}They monitor the pressure and temperature inside the skull and then are absorbed by the body. So there is no need for surgery to remove these devices.",
+  "Robotic surgery. {0.5}It is a surgical procedure done using robotic systems. It helps to overcome the limitations of existing minimally-invasive surgery and enhances the capabilities of surgeons performing open surgery.",
+  "Smart inhalers. {0.5}They use bluetooth technology to detect inhaler use, remind patients when to take their medication and gather data to help guide care."
+ ],
+ "ta": [
+  "மெய்நிகர் உண்மை. {0.5}மூளை வலியை உணர்வதை நிறுத்தவும், மருத்துவமனையில் உள்ள நோயாளிகளின் வேதனையைக் குணப்படுத்தவும் பயன்படுகிறது. அறுவை சிகிச்சை நிபுணர்கள் மூன்றுD மாதிரிகளால் சிகிச்சையைத் திட்டமிடுகின்றனர். {7.5}மன இறுக்கம், நினைவு இழப்பு, மனநோய் ஆகியவற்றின் சிகிச்சையில் உதவுகிறது.",
+  "துல்லிய மருத்துவம். {0.5}ஒவ்வொரு நபரின் மரபணு, சுற்றுச்சூழல், வாழ்க்கை முறையைக் கணக்கில் கொண்டு நோயைத் தடுக்கவும் சிகிச்சை அளிக்கவும் உதவுகிறது. சிகிச்சை அந்தந்த நோயாளிக்கு ஏற்ப வடிவமைக்கப்படுகிறது.",
+  "சுகாதார அணிகலன்கள். {0.5}அணிந்திருப்பவரின் முக்கிய அறிகுறிகள், சுகாதார மற்றும் உடல் தகுதித் தரவு, இருப்பிடம் ஆகியவற்றைக் கண்காணிக்கும் கருவி. நோயறிதல், சிகிச்சை, கண்காணிப்பு, நோய்த்தடுப்பில் உதவுகிறது.",
+  "செயற்கை உறுப்புகள். {0.5}செயற்கை உறுப்பு என்பது இயற்கை உறுப்புக்குப் பதிலாக மனிதனுக்குள் பொருத்தப்படும் வடிவமைக்கப்பட்ட கருவி அல்லது திசு. அது உறுப்பின் செயலைச் செய்வதால் நோயாளி இயல்பு வாழ்க்கைக்குத் திரும்புகிறார்.",
+  "முப்பரிமாண, மூன்றுD, அச்சு. {0.5}நவீன மூன்றுD அச்சு அமைப்புகளும் பொருள்களும் காது மருத்துவம், பல் மருத்துவம், எலும்பு மருத்துவம் போன்ற துறைகளில் மருத்துவர்களுக்கு உதவுகின்றன.",
+  "கம்பியில்லா மூளை உணர்விகள். {0.5}மண்டை ஓட்டினுள் உள்ள அழுத்தத்தையும் வெப்பநிலையையும் கண்காணித்தபின் உடலினால் உறிஞ்சிக்கொள்ளப்படுகின்றன. எனவே இவற்றை நீக்க அறுவை சிகிச்சை தேவையில்லை.",
+  "ரோபோட்டிக் அறுவை சிகிச்சை. {0.5}ரோபோட் அமைப்புகளால் செய்யப்படும் அறுவை சிகிச்சை முறை. ஏற்கனவே உள்ள குறைந்த அளவு துளையிடும் அறுவை சிகிச்சையின் வரம்புகளைக் கடக்க உதவுகிறது; நிபுணர்களின் திறனை மேம்படுத்துகிறது.",
+  "மீத்திறன் உள்இழுப்பான்கள். {0.5}புளூடூத் தொழில்நுட்பத்தால் உள்இழுப்பான் பயன்பாட்டைக் கண்டறிகின்றன; மருந்து எடுக்கும் நேரத்தை நினைவூட்டுகின்றன; சிகிச்சைக்கு உதவும் தரவுகளைச் சேகரிக்கின்றன."
+ ]
+}

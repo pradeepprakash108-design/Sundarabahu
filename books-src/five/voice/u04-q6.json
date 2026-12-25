@@ -1,0 +1,21 @@
+{
+ "id": "u04-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Self-induction. {0.5}A current in a coil produces a magnetic field around it. So the flux of this field is linked with the coil itself. {7.2}If the current is changed, the flux changes and an emf is induced in the same coil. This is self-induction.",
+  "In terms of magnetic flux. {0.5}phi B is the flux linked with each turn. The coil has N turns. The total flux linked is directly proportional to the current. {7.2}N phi B, {7.5}is proportional to {7.8}I. {8.1}So {8.4}N phi B, {8.7}equals {9}L I. {10.7}L equals N phi B by I. {12.9}If I equals 1 ampere, then L equals N phi B. {15.8}Self-inductance of a coil is the flux linkage of the coil when 1 ampere current flows through it.",
+  "In terms of induced emf. {0.5}From Faraday’s law, {2}epsilon {2.3}equals {2.6}minus D of N phi B by D T, {2.9}equals {3.2}minus D of L I by D T, {3.5}equals {3.8}minus L D I by D T. {5.5}L equals minus epsilon, by D I by D T. {7.7}If D I by D T equals 1 ampere per second, then L equals minus epsilon. {10.9}Self-inductance of a coil is the opposing emf induced in it when the rate of change of current through it is 1 ampere per second.",
+  "Unit. {0.5}Inductance is a scalar. Its unit is henry. {3.4}one {3.7}henry {4}equals {4.3}one {4.6}weber per ampere, {4.9}equals {5.2}one {5.5}volt second per ampere."
+ ],
+ "ta": [
+  "தன் மின்தூண்டல். {0.5}சுருளில் பாயும் மின்னோட்டம் அதனைச் சுற்றிக் காந்தப்புலத்தை உருவாக்கும். இப்புலத்தின் பாயம் அதே சுருளுடன் தொடர்பு கொண்டிருக்கும். {7.2}மின்னோட்டம் மாறினால் பாயம் மாறி, அதே சுருளில் மின்னியக்கு விசை தூண்டப்படும். இது தன் மின்தூண்டல்.",
+  "காந்தப்பாயத்தின் படி. {0.5}ஃபை B என்பது ஒவ்வொரு சுற்றுடனும் தொடர்புடைய பாயம். சுருளில் N சுற்றுகள் உள்ளன. மொத்தப் பாயத்தொடர்பு மின்னோட்டத்துக்கு நேர்த்தகவில் இருக்கும். {7.2}N ஃபை B, {7.5}நேர்த்தகவு {7.8}I. {8.1}எனவே {8.4}N ஃபை B, {8.7}சமம் {9}L I. {10.7}L சமம் N ஃபை B பை I. {12.9}I சமம் ஒரு ஆம்பியர் எனில் L சமம் N ஃபை B. {15.8}சுருளின் வழியே ஒரு ஆம்பியர் மின்னோட்டம் பாயும்போது அதில் ஏற்படும் பாயத்தொடர்பே அதன் தன் மின்தூண்டல் எண் ஆகும்.",
+  "தூண்டப்பட்ட மின்னியக்கு விசையின் படி. {0.5}பாரடே விதிப்படி, {2}எப்சிலான் {2.3}சமம் {2.6}மைனஸ் D ஆஃப் N ஃபை B பை D T, {2.9}சமம் {3.2}மைனஸ் D ஆஃப் L I பை D T, {3.5}சமம் {3.8}மைனஸ் L D I பை D T. {5.5}L சமம் மைனஸ் எப்சிலான், பை D I பை D T. {7.7}D I பை D T சமம் ஒரு ஆம்பியர் பெர் செகண்ட் எனில் L சமம் மைனஸ் எப்சிலான். {10.9}சுருளில் மின்னோட்டம் மாறும் வீதம் ஒரு ஆம்பியர் பெர் செகண்டாக இருக்கும்போது அதில் தூண்டப்படும் எதிர் மின்னியக்கு விசையே அதன் தன் மின்தூண்டல் எண் ஆகும்.",
+  "அலகு. {0.5}மின்தூண்டல் எண் ஒரு ஸ்கேலர். இதன் அலகு ஹென்றி. {3.4}ஒன்று {3.7}ஹென்றி {4}சமம் {4.3}ஒன்று {4.6}வெபர் பெர் ஆம்பியர், {4.9}சமம் {5.2}ஒன்று {5.5}வோல்ட் செகண்ட் பெர் ஆம்பியர்."
+ ],
+ "made": true
+}

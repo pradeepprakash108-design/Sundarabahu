@@ -1,0 +1,24 @@
+{
+ "id": "u06-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "A thin lens. {0.5}A thin lens of refractive index N two is kept in a medium of refractive index N one. R one and R two are the radii of curvature of its two surfaces. {8.6}A ray from O is refracted by surface 1 towards I dash. Before that, surface 2 refracts it again. The final image is at I. {15.5}For a single spherical surface, {17.4}N two by V {17.7}minus {18}N one by U, {18.3}equals {18.6}N two minus N one, by R.",
+  "At surface 1. {0.5}Light goes from N one to N two. {2.6}N two by V dash, {2.9}minus {3.2}N one by U, {3.5}equals {3.8}N two minus N one, by R one. {4.2}This is equation one.",
+  "At surface 2. {0.5}Light goes from N two to N one. {2.6}N one by V {2.9}minus {3.2}N two by V dash, {3.5}equals {3.8}N one minus N two, by R two. {4.2}This is equation two.",
+  "Add equation one and equation two. {0.5}N one by V {0.8}minus {1.1}N one by U, {1.4}equals {1.7}N two {2}minus {2.3}N one, into, one by R one, minus one by R two. {4}Divide by N one. {5.5}one by V {5.8}minus {6.1}one by U, {6.4}equals {6.7}N two by N one, minus one, into, one by R one, minus one by R two. {7.1}This is equation three.",
+  "Object at infinity. {0.5}If U equals infinity, then V equals F. {3.2}one by F, {3.5}equals {3.8}N two by N one, minus one, into, one by R one, minus one by R two. {4.2}This is equation four. {5.5}If the lens is in air, N one equals 1 and N two equals N. {9.5}one by F, equals N minus one, into, one by R one, minus one by R two.",
+  "Significance. {0.5}It tells the lens manufacturer what curvature is needed to make a lens of desired focal length from a material of particular refractive index. {7.5}This formula holds good for any type of lens."
+ ],
+ "ta": [
+  "மெல்லிய லென்ஸ். {0.5}N இரண்டு ஒளிவிலகல் எண் கொண்ட மெல்லிய லென்ஸ், N ஒன்று ஒளிவிலகல் எண் கொண்ட ஊடகத்தில் உள்ளது. R ஒன்று, R இரண்டு அதன் இரு பரப்புகளின் வளைவு ஆரங்கள். {8.6}O-இலிருந்து வரும் கதிர், பரப்பு ஒன்றில் விலகி I டேஷை நோக்கிச் செல்கிறது. அதற்கு முன் பரப்பு இரண்டு அதை மீண்டும் விலக்குகிறது. இறுதிப் பிம்பம் I-இல் ஏற்படுகிறது. {15.5}ஒரு கோளகப் பரப்புக்கு, {17.4}N இரண்டு பை V {17.7}மைனஸ் {18}N ஒன்று பை U, {18.3}சமம் {18.6}N இரண்டு மைனஸ் N ஒன்று, பை R.",
+  "பரப்பு ஒன்றில். {0.5}ஒளி N ஒன்றிலிருந்து N இரண்டுக்குச் செல்கிறது. {2.6}N இரண்டு பை V டேஷ், {2.9}மைனஸ் {3.2}N ஒன்று பை U, {3.5}சமம் {3.8}N இரண்டு மைனஸ் N ஒன்று, பை R ஒன்று. {4.2}இது சமன்பாடு ஒன்று.",
+  "பரப்பு இரண்டில். {0.5}ஒளி N இரண்டிலிருந்து N ஒன்றுக்குச் செல்கிறது. {2.6}N ஒன்று பை V {2.9}மைனஸ் {3.2}N இரண்டு பை V டேஷ், {3.5}சமம் {3.8}N ஒன்று மைனஸ் N இரண்டு, பை R இரண்டு. {4.2}இது சமன்பாடு இரண்டு.",
+  "சமன்பாடு ஒன்று, சமன்பாடு இரண்டைக் கூட்ட. {0.5}N ஒன்று பை V {0.8}மைனஸ் {1.1}N ஒன்று பை U, {1.4}சமம் {1.7}N இரண்டு {2}மைனஸ் {2.3}N ஒன்று, இன்டூ, ஒன்று பை R ஒன்று, மைனஸ் ஒன்று பை R இரண்டு. {4}N ஒன்றால் வகுக்க, {5.5}ஒன்று பை V {5.8}மைனஸ் {6.1}ஒன்று பை U, {6.4}சமம் {6.7}N இரண்டு பை N ஒன்று, மைனஸ் ஒன்று, இன்டூ, ஒன்று பை R ஒன்று, மைனஸ் ஒன்று பை R இரண்டு. {7.1}இது சமன்பாடு மூன்று.",
+  "பொருள் ஈறிலாத் தொலைவில். {0.5}U சமம் முடிவிலி எனில் V சமம் F. {3.2}ஒன்று பை F, {3.5}சமம் {3.8}N இரண்டு பை N ஒன்று, மைனஸ் ஒன்று, இன்டூ, ஒன்று பை R ஒன்று, மைனஸ் ஒன்று பை R இரண்டு. {4.2}இது சமன்பாடு நான்கு. {5.5}லென்ஸ் காற்றில் இருந்தால் N ஒன்று சமம் ஒன்று, N இரண்டு சமம் N. {9.5}ஒன்று பை F, சமம் N மைனஸ் ஒன்று, இன்டூ, ஒன்று பை R ஒன்று, மைனஸ் ஒன்று பை R இரண்டு.",
+  "முக்கியத்துவம். {0.5}குறிப்பிட்ட ஒளிவிலகல் எண் கொண்ட பொருளிலிருந்து, விரும்பிய குவியத்தூரம் கொண்ட லென்ஸை உருவாக்க எவ்வளவு வளைவு தேவை என்பதை லென்ஸ் உருவாக்குபவருக்கு இது கூறுகிறது. {7.5}இச்சமன்பாடு அனைத்து வகை லென்ஸ்களுக்கும் பொருந்தும்."
+ ]
+}

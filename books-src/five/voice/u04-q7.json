@@ -1,0 +1,21 @@
+{
+ "id": "u04-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Field inside the solenoid. {0.5}A long solenoid has length small L and area of cross section A. It has small N turns per unit length and carries a current I. {7.5}The magnetic field inside is almost uniform and along the axis, {11}B {11.3}equals {11.6}mew naught small N I.",
+  "Flux linked with one turn. {0.5}phi B {0.8}equals {1.1}integral over A, {1.4}B {1.7}dot {2}D A, {2.3}equals {2.6}B A cos theta, {2.9}equals {3.2}B A, {3.5}theta equals 0 degrees. {5.2}phi B {5.5}equals {5.8}mew naught small N I, into A. {6.2}This is equation one.",
+  "Total flux linkage. {0.5}Total number of turns: N equals small N small L. {2.9}N phi B, {3.2}equals {3.5}small N small L, into, mew naught small N I, into A. {5.2}N phi B, {5.5}equals {5.8}mew naught small N squared A small L, into I. {6.2}This is equation two.",
+  "Inductance. {0.5}We know that N phi B equals L I. Comparing with equation two, {3.4}L equals mew naught small N squared A small L. {5.6}So the inductance depends on the geometry of the solenoid, turn density small N, area A, length small L, and the medium inside it. {12.1}If the solenoid is filled with a medium of relative permeability mew R, {15.8}L {16.1}equals {16.4}mew small N squared A small L, {16.7}equals {17}mew naught mew R small N squared A small L."
+ ],
+ "ta": [
+  "வரிச்சுருளின் உள்ளே காந்தப்புலம். {0.5}நீண்ட வரிச்சுருளின் நீளம் ஸ்மால் L, குறுக்குவெட்டுப் பரப்பு A. ஓரலகு நீளத்தில் ஸ்மால் N சுற்றுகள் உள்ளன. மின்னோட்டம் I பாய்கிறது. {7.5}உள்ளே காந்தப்புலம் சீரானது; அச்சின் திசையில் உள்ளது, {11}B {11.3}சமம் {11.6}மியூ நாட் ஸ்மால் N I.",
+  "ஒரு சுற்றுடன் தொடர்புடைய பாயம். {0.5}ஃபை B {0.8}சமம் {1.1}இன்டெக்ரல் A-இன் மீது, {1.4}B {1.7}டாட் {2}D A, {2.3}சமம் {2.6}B A காஸ் தீட்டா, {2.9}சமம் {3.2}B A, {3.5}தீட்டா சமம் சுழி டிகிரி. {5.2}ஃபை B {5.5}சமம் {5.8}மியூ நாட் ஸ்மால் N I, இன்டூ A. {6.2}இது சமன்பாடு ஒன்று.",
+  "மொத்தப் பாயத்தொடர்பு. {0.5}மொத்தச் சுற்றுகளின் எண்ணிக்கை: N சமம் ஸ்மால் N ஸ்மால் L. {2.9}N ஃபை B, {3.2}சமம் {3.5}ஸ்மால் N ஸ்மால் L, இன்டூ, மியூ நாட் ஸ்மால் N I, இன்டூ A. {5.2}N ஃபை B, {5.5}சமம் {5.8}மியூ நாட் ஸ்மால் N ஸ்கொயர் A ஸ்மால் L, இன்டூ I. {6.2}இது சமன்பாடு இரண்டு.",
+  "மின்தூண்டல் எண். {0.5}N ஃபை B சமம் L I என நமக்குத் தெரியும். சமன்பாடு இரண்டுடன் ஒப்பிட, {3.4}L சமம் மியூ நாட் ஸ்மால் N ஸ்கொயர் A ஸ்மால் L. {5.6}எனவே மின்தூண்டல் எண், வரிச்சுருளின் வடிவத்தையும், சுற்று அடர்த்தி ஸ்மால் N, பரப்பு A, நீளம் ஸ்மால் L, அதன் உள்ளே உள்ள ஊடகத்தையும் பொருத்தது. {12.1}மியூ R ஒப்புமை உட்புகுதிறன் கொண்ட ஊடகத்தால் நிரப்பப்பட்டால், {15.8}L {16.1}சமம் {16.4}மியூ ஸ்மால் N ஸ்கொயர் A ஸ்மால் L, {16.7}சமம் {17}மியூ நாட் மியூ R ஸ்மால் N ஸ்கொயர் A ஸ்மால் L."
+ ],
+ "made": true
+}

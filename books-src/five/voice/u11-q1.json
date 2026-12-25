@@ -1,0 +1,24 @@
+{
+ "id": "u11-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Nanomaterials. {0.5}Nanomaterials have very small particles of nanometre size. Because of this they have special properties and are used in many fields.",
+  "Automotive industry and engineering. {0.5}Automotive: lightweight construction, painting, catalysts, tyres, sensors, coatings for windscreen and car bodies. {4.5}Engineering: wear protection for tools and machines, lubricant-free bearings.",
+  "Electronics and energy. {0.5}Electronic industry: data memory, displays, laser diodes, glass fibres, optical switches. {4}Energy: fuel cells, solar cells, batteries, capacitors.",
+  "Medicine. {0.5}Drug delivery systems, contrast medium, medical rapid tests, prostheses and implants, antimicrobial agents, agents in cancer therapy.",
+  "Construction, chemicals and textiles. {0.5}Construction: thermal insulation, flame retardants, facade coatings. {2.9}Chemical industry: fillers for paints, magnetic fluids. Textiles: surface-processed textiles, smart clothes.",
+  "Daily life. {0.5}Cosmetics: sun protection, lipsticks, skin creams, tooth paste. Food: package materials, storage life sensors, clarification of fruit juices. {5.9}Household: cleaners for glass and floor, coatings for irons. Sports: antifogging of glasses, reinforced tennis rackets and balls."
+ ],
+ "ta": [
+  "நானோ பொருள்கள். {0.5}நானோ பொருள்கள் நானோமீட்டர் அளவுள்ள மிகச்சிறிய துகள்களைக் கொண்டவை. இதனால் சிறப்புப் பண்புகளைப் பெற்றுப் பல துறைகளில் பயன்படுகின்றன.",
+  "வாகனத் தொழிற்சாலையும் பொறியியலும். {0.5}வாகனத் தொழிற்சாலை: குறைந்த எடைக் கட்டமைப்பு, வர்ணப்பூச்சு, வினையூக்கிகள், டயர்கள், உணர்விகள், கார் கண்ணாடி மற்றும் கூண்டுக்கான பூச்சுகள். {4.5}பொறியியல்: கருவிகள், இயந்திரங்களுக்குத் தேய்மானப் பாதுகாப்பு; உயவு எண்ணெய் இல்லாப் பேரிங்குகள்.",
+  "மின்னணுவியலும் ஆற்றலும். {0.5}மின்னணுவியல்: தரவு நினைவகம், காட்சிப்படுத்திகள், லேசர் டையோடுகள், கண்ணாடி இழைகள், ஒளியியல் சுவிட்சுகள். {4}ஆற்றல்: எரிபொருள் கலன்கள், சூரிய மின்கலன்கள், மின்கல அடுக்குகள், மின்தேக்கிகள்.",
+  "மருத்துவம். {0.5}மருந்து விநியோக அமைப்புகள், மாறுபாட்டு ஊடகம், மருத்துவ விரைவுச் சோதனைகள், செயற்கை உறுப்புகள், நுண்ணுயிர் எதிர்ப்புப் பொருள்கள், புற்றுநோய் சிகிச்சைப் பொருள்கள்.",
+  "கட்டுமானம், வேதித் தொழில், ஜவுளி. {0.5}கட்டுமானம்: வெப்பக் காப்பு, தீத் தடுப்பான்கள், கட்டட முகப்புப் பூச்சுகள். {2.9}வேதித் தொழிற்சாலை: வர்ணப்பூச்சு நிரப்பிகள், காந்தப் பாய்மங்கள். ஜவுளி: மேற்பரப்பு பதப்படுத்தப்பட்ட ஜவுளிகள், ஸ்மார்ட் ஆடைகள்.",
+  "அன்றாட வாழ்க்கை. {0.5}அழகு சாதனப் பொருள்கள்: சூரிய ஒளிப் பாதுகாப்பு, உதட்டுச் சாயங்கள், தோல் பூச்சுகள், பற்பசை. உணவு: தொகுப்புப் பொருள்கள், சேமிப்பு வாழ்நாள் உணர்விகள், பழரசத் தெளிவுபடுத்துதல். {5.9}வீட்டு உபயோகம்: கண்ணாடி, தரை சுத்தப்படுத்திகள்; இஸ்திரிப்பெட்டிப் பூச்சுகள். விளையாட்டு: கண்ணாடிகளின் பனித்தடுப்பு, வலுப்படுத்தப்பட்ட டென்னிஸ் மட்டைகள், பந்துகள்."
+ ]
+}

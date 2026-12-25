@@ -1,0 +1,24 @@
+{
+ "id": "u06-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Acceptance angle. {0.5}Inside the fibre, light must fall on the core-cladding boundary at the critical angle or more. {5.3}For this, light should enter the end of the fibre at a certain angle I A. It is called acceptance angle.",
+  "Refraction at A. {0.5}By Snell’s law at A, {2.4}N three {2.6}sine {3}I A, {3.2}equals {3.5}N one {3.9}sine {4.2}R A. {4.6}This is equation one.",
+  "Refraction at B. {0.5}N one {0.8}sine {1.1}I C, {1.4}equals {1.7}N two {2}sine 90 degrees, {2.3}equals {2.6}N two. {2.9}So {3.2}sine {3.5}I C, {3.8}equals {4.1}N two by N one. {4.5}This is equation two. {5.8}From the triangle A B C, I C equals 90 degrees minus R A. {8.7}sine of 90 degrees {9}minus {9.3}R A, {9.6}equals {9.9}N two by N one. {10.2}So {10.5}cos {10.8}R A, {11.1}equals {11.4}N two by N one.",
+  "Find sin R A. {0.5}sine {0.8}R A, {1.1}equals {1.4}root of one minus cos squared R A, {1.7}equals {2}root of one minus N two by N one, the whole squared, {2.3}equals {2.6}root of N one squared minus N two squared, by N one squared. {4.3}Put this in equation one. {5.9}N three {6.2}sine {6.5}I A, {6.8}equals {7.1}N one root of N one squared minus N two squared, by N one squared, {7.4}equals {7.7}root of N one squared minus N two squared. {8.1}This is equation three.",
+  "Acceptance angle: result. {0.5}I A equals sine inverse into, root of N one squared minus N two squared, by N three squared. {2.7}If the outer medium is air, N three equals 1. {5.6}I A {5.9}equals {6.2}sine inverse into, root of N one squared minus N two squared. {7.9}Light can fall at any angle from 0 to I A. These rays form a cone called acceptance cone.",
+  "Numerical aperture. {0.5}The term N three sin I A is called numerical aperture N A. {3.7}N A equals N three sine I A equals root of N one squared minus N two squared. {5.9}If the outer medium is air, {8}N A {8.3}equals {8.6}sine {8.9}I A, {9.2}equals {9.5}root of N one squared minus N two squared."
+ ],
+ "ta": [
+  "ஏற்புக் கோணம். {0.5}இழையினுள் உள்ளகம், உறைப்பூச்சுப் பரப்பில், ஒளி மாறுநிலைக் கோணம் அல்லது அதைவிட அதிகக் கோணத்தில் விழ வேண்டும். {5.3}இதற்கு ஒளி, இழையின் முனையில் I A என்ற குறிப்பிட்ட கோணத்தில் நுழைய வேண்டும். இது ஏற்புக் கோணம் எனப்படும்.",
+  "A-இல் ஒளிவிலகல். {0.5}A-இல் ஸ்னெல் விதிப்படி, {2.4}N மூன்று {2.6}சைன் {3}I A, {3.2}சமம் {3.5}N ஒன்று {3.9}சைன் {4.2}R A. {4.6}இது சமன்பாடு ஒன்று.",
+  "B-இல் ஒளிவிலகல். {0.5}N ஒன்று {0.8}சைன் {1.1}I C, {1.4}சமம் {1.7}N இரண்டு {2}சைன் தொண்ணூறு டிகிரி, {2.3}சமம் {2.6}N இரண்டு. {2.9}எனவே {3.2}சைன் {3.5}I C, {3.8}சமம் {4.1}N இரண்டு பை N ஒன்று. {4.5}இது சமன்பாடு இரண்டு. {5.8}முக்கோணம் A B C-இலிருந்து I C சமம் தொண்ணூறு டிகிரி மைனஸ் R A. {8.7}சைன் தொண்ணூறு டிகிரி {9}மைனஸ் {9.3}R A, {9.6}சமம் {9.9}N இரண்டு பை N ஒன்று. {10.2}எனவே {10.5}காஸ் {10.8}R A, {11.1}சமம் {11.4}N இரண்டு பை N ஒன்று.",
+  "சைன் R A-ஐக் காணல். {0.5}சைன் {0.8}R A, {1.1}சமம் {1.4}ரூட் ஒன்று மைனஸ் காஸ் ஸ்கொயர் R A, {1.7}சமம் {2}ரூட் ஒன்று மைனஸ் N இரண்டு பை N ஒன்று, ஹோல் ஸ்கொயர், {2.3}சமம் {2.6}ரூட் N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர், பை N ஒன்று ஸ்கொயர். {4.3}இதைச் சமன்பாடு ஒன்றில் பிரதியிட, {5.9}N மூன்று {6.2}சைன் {6.5}I A, {6.8}சமம் {7.1}N ஒன்று ரூட் N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர், பை N ஒன்று ஸ்கொயர், {7.4}சமம் {7.7}ரூட் N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர். {8.1}இது சமன்பாடு மூன்று.",
+  "ஏற்புக் கோணம்: முடிவு. {0.5}I A சமம் சைன் இன்வர்ஸ் இன்டூ, ரூட் N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர், பை N மூன்று ஸ்கொயர். {2.7}வெளிப்புற ஊடகம் காற்று எனில் N மூன்று சமம் ஒன்று. {5.6}I A {5.9}சமம் {6.2}சைன் இன்வர்ஸ் இன்டூ, ரூட் N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர். {7.9}ஒளி சுழி முதல் I A வரை எந்தக் கோணத்திலும் விழலாம். இக்கதிர்கள் உருவாக்கும் கூம்பு ஏற்புக் கூம்பு எனப்படும்.",
+  "எண்ணியல் துளை. {0.5}N மூன்று சைன் I A என்பது எண்ணியல் துளை N A எனப்படும். {3.7}N A சமம் N மூன்று சைன் I A சமம் ரூட் N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர். {5.9}வெளிப்புற ஊடகம் காற்று எனில், {8}N A {8.3}சமம் {8.6}சைன் {8.9}I A, {9.2}சமம் {9.5}ரூட் N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர்."
+ ]
+}

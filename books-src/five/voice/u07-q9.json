@@ -1,0 +1,22 @@
+{
+ "id": "u07-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Set the spectrometer. {0.5}The wavelength of a spectral line can be found very accurately with a plane transmission grating and a spectrometer. {6.1}After the preliminary adjustments, the slit of the collimator is illuminated by the monochromatic light whose wavelength is to be found. {12.3}The telescope is brought in line with the collimator to see the image of the slit.",
+  "Mount the grating. {0.5}The grating is mounted on the prism table. Its plane is perpendicular to the light coming from the collimator.",
+  "First order image on one side. {0.5}The telescope is turned to one side until the first order diffraction image of the slit is seen. The reading is noted.",
+  "First order image on the other side. {0.5}Similarly the first order image on the other side is seen and the reading is noted. {5.3}The difference between the two readings gives 2 theta. Half of it gives theta.",
+  "Calculate the wavelength. {0.5}For a grating, sin theta equals N M lambda, {2.9}lambda equals sine theta by N M. {5.1}N is the number of rulings per metre in the grating. M is the order of the diffraction image."
+ ],
+ "ta": [
+  "நிறமாலைமானியை அமைத்தல். {0.5}ஒளிபுகும் கீற்றணியையும் நிறமாலைமானியையும் கொண்டு நிறமாலை வரியின் அலைநீளத்தை மிகத் துல்லியமாகக் காணலாம். {6.1}தொடக்கச் சீரமைப்புகளுக்குப் பின், அலைநீளம் காண வேண்டிய ஒற்றைநிற ஒளியால் இணையாக்கியின் பிளவு ஒளியூட்டப்படுகிறது. {12.3}தொலைநோக்கியை இணையாக்கிக்கு நேராகக் கொண்டுவந்து பிளவின் பிம்பத்தைக் காண வேண்டும்.",
+  "கீற்றணியைப் பொருத்துதல். {0.5}இணையாக்கியிலிருந்து வரும் ஒளிக்குச் செங்குத்தாக, கீற்றணியை முப்பட்டக மேடை மீது பொருத்த வேண்டும்.",
+  "ஒரு பக்கத்தில் முதல் வரிசைப் பிம்பம். {0.5}முதல் வரிசை விளிம்பு விளைவுப் பிம்பம் தெரியும் வரை தொலைநோக்கியை ஒரு பக்கமாகத் திருப்பி, அளவீட்டைக் குறிக்க வேண்டும்.",
+  "மறு பக்கத்தில் முதல் வரிசைப் பிம்பம். {0.5}இதேபோன்று மறு பக்கத்தில் முதல் வரிசைப் பிம்பத்தைக் கண்டு அளவீட்டைக் குறிக்க வேண்டும். {5.3}இரு அளவீடுகளின் வேறுபாடு இரண்டு தீட்டா. இதில் பாதி தீட்டா.",
+  "அலைநீளத்தைக் கணக்கிடல். {0.5}கீற்றணிக்கு சைன் தீட்டா சமம் N M லாம்டா, {2.9}லாம்டா சமம் சைன் தீட்டா பை N M. {5.1}N கீற்றணியில் ஒரு மீட்டரில் உள்ள கோடுகளின் எண்ணிக்கை. M விளிம்பு விளைவுப் பிம்பத்தின் வரிசை."
+ ]
+}

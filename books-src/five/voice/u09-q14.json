@@ -1,0 +1,20 @@
+{
+ "id": "u09-q14",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is fusion? {0.5}When two or more light nuclei, A is less than 20, combine to form a heavier nucleus, it is called nuclear fusion. {6.4}The mass of the new nucleus is less than the sum of the masses of the original nuclei. This mass difference appears as energy.",
+  "Why high temperature? {0.5}When two light nuclei come closer, they are strongly repelled by the Coulomb force. {4.8}To overcome this repulsion the nuclei need enough kinetic energy. This is possible only when the temperature is above ten to the power seven kelvin. So it is called thermonuclear fusion.",
+  "Stars. {0.5}The energy in every star is from thermonuclear fusion. In most stars, including the Sun, hydrogen fuses into helium. {6.1}The Sun’s interior temperature is around 1.5 into ten to the power seven kelvin. It converts six into ten to the power eleven kilogram of hydrogen into helium every second.",
+  "Proton, proton cycle. {0.5}Step 1, {2}one H one {2.3}plus {2.6}one H one {2.9}to {3.2}one H two, {3.5}plus {3.8}E to the power plus, {4.1}plus {4.4}new. {6.1}Step 2, {7.6}one H one {7.9}plus {8.2}one H two {8.5}to {8.8}two H E three, {9.1}plus {9.4}gamma. {11.1}Step 3, {12.6}two H E three {12.9}plus {13.2}two H E three {13.5}to {13.8}two H E four, {14.1}plus {14.4}one H one {14.7}plus {15}one H one. {16.7}The overall energy produced is about 27 million electron volt. The radiation energy we receive from the Sun is due to these fusion reactions."
+ ],
+ "ta": [
+  "இணைவு என்றால் என்ன? {0.5}குறைந்த நிறை கொண்ட, A, இருபதை விடக் குறைவு, இரண்டு அல்லது அதற்கு மேற்பட்ட அணுக்கருக்கள் இணைந்து அதிக நிறை கொண்ட அணுக்கருவை உருவாக்கும் நிகழ்வு அணுக்கரு இணைவு எனப்படும். {6.4}புதிய அணுக்கருவின் நிறை, தொடக்க அணுக்கருக்களின் நிறைகளின் கூடுதலை விடக் குறைவு. இந்த நிறை வேறுபாடு ஆற்றலாக வெளிப்படும்.",
+  "ஏன் உயர் வெப்பநிலை? {0.5}இலேசான அணுக்கருக்கள் நெருங்கும்போது கூலூம் விலக்கு விசையால் வலிமையாக விலக்கப்படுகின்றன. {4.8}இவ்விலக்கத்தை மீற அணுக்கருக்களுக்குப் போதிய இயக்க ஆற்றல் தேவை. வெப்பநிலை பத்தின் அடுக்கு ஏழு கெல்வினுக்கு மேல் இருந்தால் மட்டுமே இது சாத்தியம். எனவே இது வெப்ப அணுக்கரு இணைவு எனப்படுகிறது.",
+  "விண்மீன்கள். {0.5}ஒவ்வொரு விண்மீனிலும் ஆற்றல் வெப்ப அணுக்கரு இணைவால் உருவாகிறது. சூரியன் உட்படப் பெரும்பாலான விண்மீன்களில் ஹைட்ரஜன் இணைந்து ஹீலியமாகிறது. {6.1}சூரியனின் உட்பகுதி வெப்பநிலை சுமார் ஒன்று புள்ளி ஐந்து இன்டூ பத்தின் அடுக்கு ஏழு கெல்வின். ஒவ்வொரு வினாடியும் ஆறு இன்டூ பத்தின் அடுக்கு பதினொன்று கிலோகிராம் ஹைட்ரஜனை ஹீலியமாக மாற்றுகிறது.",
+  "புரோட்டான், புரோட்டான் சுற்று. {0.5}படி ஒன்று, {2}ஒன்று H ஒன்று {2.3}பிளஸ் {2.6}ஒன்று H ஒன்று {2.9}டு {3.2}ஒன்று H இரண்டு, {3.5}பிளஸ் {3.8}E-இன் அடுக்கு பிளஸ் {4.1}பிளஸ் {4.4}நியூ. {6.1}படி இரண்டு, {7.6}ஒன்று H ஒன்று {7.9}பிளஸ் {8.2}ஒன்று H இரண்டு {8.5}டு {8.8}இரண்டு H E மூன்று, {9.1}பிளஸ் {9.4}காமா. {11.1}படி மூன்று, {12.6}இரண்டு H E மூன்று {12.9}பிளஸ் {13.2}இரண்டு H E மூன்று {13.5}டு {13.8}இரண்டு H E நான்கு, {14.1}பிளஸ் {14.4}ஒன்று H ஒன்று {14.7}பிளஸ் {15}ஒன்று H ஒன்று. {16.7}வெளிப்படும் மொத்த ஆற்றல் சுமார் இருபத்து ஏழு மில்லியன் எலக்ட்ரான் வோல்ட். சூரியனிலிருந்து நாம் பெறும் கதிர்வீச்சு ஆற்றல் இவ்விணைவு வினைகளால் உருவாவதே."
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "u10-q11",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "A N D gate. {0.5}Boolean equation, logical multiplication, {2.1}Y {2.4}equals {2.7}A B. {4.4}Logic operation: the output is high equation one only when all the inputs are high. In all other cases the output is low.",
+  "O R gate. {0.5}Boolean equation, logical addition, {2.1}Y {2.4}equals {2.7}A {3}plus {3.3}B. {5}Logic operation: the output is high when either of the inputs or both are high.",
+  "N O T gate. {0.5}Boolean equation, {2}Y {2.3}equals {2.6}A bar. {4.3}Logic operation: the output is the complement of the input. It is also called an inverter.",
+  "N A N D gate. {0.5}Boolean equation, {2}Y {2.3}equals {2.6}A B bar. {4.3}Logic operation: the output is the complement of A N D operation. It is 0 only when all the inputs are high. In all other cases the output is high.",
+  "N O R gate. {0.5}Boolean equation, {2}Y {2.3}equals {2.6}A plus B bar. {4.3}Logic operation: the output is the complement of O R operation. It is high when all the inputs are low. In all other cases the output is low.",
+  "vi, E X-O R gate. {0.5}Boolean equation, {2}Y {2.3}equals {2.6}A B bar, {2.9}plus {3.2}A bar B. {4.9}Y {5.2}equals {5.5}A {5.8}exclusive OR {6.1}B. {7.8}Logic operation: the output is high only when either of the two inputs is high."
+ ],
+ "ta": [
+  "A N D கேட். {0.5}பூலியன் சமன்பாடு, லாஜிக் பெருக்கல், {2.1}Y {2.4}சமம் {2.7}A B. {4.4}லாஜிக் செயல்பாடு: அனைத்து உள்ளீடுகளும் உயர் நிலையில் சமன்பாடு ஒன்று இருந்தால் மட்டுமே வெளியீடு உயர் நிலையில் இருக்கும். பிற நேர்வுகளில் வெளியீடு தாழ்நிலையில் இருக்கும்.",
+  "O R கேட். {0.5}பூலியன் சமன்பாடு, லாஜிக் கூட்டல், {2.1}Y {2.4}சமம் {2.7}A {3}பிளஸ் {3.3}B. {5}லாஜிக் செயல்பாடு: உள்ளீடுகளில் ஏதேனும் ஒன்று அல்லது இரண்டுமே உயர் நிலையில் இருந்தால் வெளியீடு உயர் நிலையில் இருக்கும்.",
+  "N O T கேட். {0.5}பூலியன் சமன்பாடு, {2}Y {2.3}சமம் {2.6}A பார். {4.3}லாஜிக் செயல்பாடு: வெளியீடானது உள்ளீட்டின் நிரப்பி ஆகும். இது புரட்டி எனவும் அழைக்கப்படுகிறது.",
+  "N A N D கேட். {0.5}பூலியன் சமன்பாடு, {2}Y {2.3}சமம் {2.6}A B பார். {4.3}லாஜிக் செயல்பாடு: வெளியீடு A N D செயல்பாட்டின் நிரப்பி. அனைத்து உள்ளீடுகளும் உயர் நிலையில் இருந்தால் மட்டுமே சுழி. பிற நேர்வுகளில் வெளியீடு உயர் நிலையில் இருக்கும்.",
+  "N O R கேட். {0.5}பூலியன் சமன்பாடு, {2}Y {2.3}சமம் {2.6}A பிளஸ் B பார். {4.3}லாஜிக் செயல்பாடு: வெளியீடு O R செயல்பாட்டின் நிரப்பி. அனைத்து உள்ளீடுகளும் தாழ் நிலையில் இருந்தால் வெளியீடு உயர் நிலையில் இருக்கும். பிற நேர்வுகளில் தாழ் நிலையில் இருக்கும்.",
+  "vi, E X-O R கேட். {0.5}பூலியன் சமன்பாடு, {2}Y {2.3}சமம் {2.6}A B பார், {2.9}பிளஸ் {3.2}A பார் B. {4.9}Y {5.2}சமம் {5.5}A {5.8}எக்ஸ் ஆர் {6.1}B. {7.8}லாஜிக் செயல்பாடு: இரு உள்ளீடுகளில் ஏதேனும் ஒன்று மட்டும் உயர் நிலையில் இருக்கும்போது வெளியீடு உயர் நிலையில் இருக்கும்."
+ ]
+}

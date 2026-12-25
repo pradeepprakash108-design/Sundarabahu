@@ -1,0 +1,18 @@
+{
+ "id": "u08-q10",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is it? {0.5}A photo cell converts light energy into electrical energy. It works on the principle of photoelectric effect. {5.6}In a photo emissive cell, electrons are emitted from a metal cathode when light falls on it.",
+  "Construction. {0.5}It has an evacuated glass or quartz bulb with two metallic electrodes, a cathode C and an anode A. {6.1}The cathode is semi-cylindrical in shape and is coated with a photosensitive material. {10.1}The anode is a thin rod or wire kept along the axis of the cathode. {14.7}A potential difference is applied between the anode and the cathode through a galvanometer G.",
+  "Working. {0.5}When suitable radiation falls on the cathode, electrons are emitted from it. They are attracted by the anode. A current is produced and it is measured by the galvanometer. {8.8}For a given cathode, the current depends on. {11.5}the intensity of the incident radiation. {13.9}the potential difference between the anode and the cathode."
+ ],
+ "ta": [
+  "இது என்ன? {0.5}ஒளி மின்கலம் ஒளி ஆற்றலை மின் ஆற்றலாக மாற்றும். இது ஒளிமின் விளைவின் தத்துவத்தில் செயல்படுகிறது. {5.6}ஒளி உமிழ்வு மின்கலத்தில், ஒளி படும்போது உலோகக் கேத்தோடிலிருந்து எலக்ட்ரான்கள் உமிழப்படுகின்றன.",
+  "அமைப்பு. {0.5}வெற்றிடமாக்கப்பட்ட கண்ணாடி அல்லது குவார்ட்ஸ் குமிழில் கேத்தோடு C, ஆனோடு A என்ற இரு உலோக மின்வாய்கள் உள்ளன. {6.1}கேத்தோடு அரை உருளை வடிவில் உள்ளது; ஒளிஉணர் பொருள் பூசப்பட்டுள்ளது. {10.1}ஆனோடு ஒரு மெல்லிய தண்டு அல்லது கம்பி; கேத்தோடின் அச்சில் வைக்கப்பட்டுள்ளது. {14.7}ஆனோடுக்கும் கேத்தோடுக்கும் இடையே கால்வனோமீட்டர் G வழியாக மின்னழுத்த வேறுபாடு அளிக்கப்படுகிறது.",
+  "வேலை செய்யும் விதம். {0.5}கேத்தோடின் மீது தகுந்த ஒளி படும்போது எலக்ட்ரான்கள் உமிழப்படுகின்றன. அவை ஆனோடால் கவரப்படுகின்றன. மின்னோட்டம் உருவாகிறது; அதைக் கால்வனோமீட்டர் அளக்கிறது. {8.8}கொடுக்கப்பட்ட கேத்தோடுக்கு மின்னோட்டம் பின்வருவனவற்றைப் பொருத்தது. {11.5}படுகதிர்வீச்சின் செறிவு. {13.9}ஆனோடுக்கும் கேத்தோடுக்கும் இடையே உள்ள மின்னழுத்த வேறுபாடு."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "u09-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Excited nucleus. {0.5}In alpha and beta decay the daughter nucleus is in the excited state most of the time. The life time of the excited state is about ten to the power minus eleven S.",
+  "Emission of gamma ray. {0.5}The excited nucleus returns to the ground state or a lower energy state by emitting highly energetic photons called gamma -rays. {6.4}When an atom returns to the ground state the photon has energy of the order of a few eV. When a nucleus returns, the photon has energy of the order of MeV. {15.5}Z X A star to Z X A plus gamma, gamma, rays. {17.7}The asterisk, star, means excited nucleus. There is no change in the mass number or atomic number.",
+  "Example: boron, first way. {0.5}Boron five B twelve can beta decay in two ways. equation one It beta decays directly into the ground state of carbon six C twelve by emitting an electron of maximum energy 13.4 million electron volt.",
+  "Example: boron, second way. {0.5}equation two It undergoes beta decay to an excited state of carbon, six C twelve star, by emitting an electron of maximum energy 9.0 million electron volt. Then it comes to the ground state by emitting a photon of energy 4.4 million electron volt. {10.7}five B twelve {11}to {11.3}six C twelve star, {11.6}plus {11.9}E to the power minus, {12.2}plus {12.5}new bar. {14.2}six C twelve star {14.5}to {14.8}six C twelve, {15.1}plus {15.4}gamma."
+ ],
+ "ta": [
+  "கிளர்வு நிலை அணுக்கரு. {0.5}ஆல்ஃபா மற்றும் பீட்டா சிதைவுகளில் சேய் அணுக்கரு பெரும்பாலும் கிளர்வு நிலையில் காணப்படும். கிளர்வு நிலையின் ஆயுட்காலம் சுமார் பத்தின் அடுக்கு மைனஸ் பதினொன்று S.",
+  "காமா கதிர் உமிழ்வு. {0.5}கிளர்வு நிலை அணுக்கரு, காமா, கதிர்கள் எனப்படும் உயர் ஆற்றல் ஃபோட்டான்களை வெளியிட்டு அடி நிலைக்கோ குறைந்த ஆற்றல் நிலைக்கோ திரும்புகிறது. {6.4}அணு அடி நிலைக்குத் திரும்பும்போது வெளிவரும் ஃபோட்டானின் ஆற்றல் சில eV. அணுக்கரு திரும்பும்போது அது MeV அளவில் இருக்கும். {15.5}Z X A ஸ்டார் டு Z X A பிளஸ் காமா, காமா, கதிர்கள். {17.7}உடுக்குறி, ஸ்டார், கிளர்வு நிலை அணுக்கருவைக் குறிக்கும். நிறை எண்ணிலும் அணு எண்ணிலும் மாற்றம் இல்லை.",
+  "எடுத்துக்காட்டு: போரான், முதல் வழி. {0.5}போரான் ஐந்து B பன்னிரண்டு இரு வழிகளில் பீட்டா சிதைவுறும். சமன்பாடு ஒன்று பதின்மூன்று புள்ளி நான்கு மில்லியன் எலக்ட்ரான் வோல்ட் பெரும ஆற்றல் கொண்ட எலக்ட்ரானை வெளியிட்டு நேரடியாகக் கார்பனின், ஆறு C பன்னிரண்டு, அடி நிலையை அடைகிறது.",
+  "எடுத்துக்காட்டு: போரான், இரண்டாம் வழி. {0.5}சமன்பாடு இரண்டு ஒன்பது புள்ளி சுழி மில்லியன் எலக்ட்ரான் வோல்ட் பெரும ஆற்றல் கொண்ட எலக்ட்ரானை வெளியிட்டுக் கிளர்வு நிலைக் கார்பனாக, ஆறு C பன்னிரண்டு ஸ்டார், மாறுகிறது. பின் நான்கு புள்ளி நான்கு மில்லியன் எலக்ட்ரான் வோல்ட் ஆற்றல் கொண்ட ஃபோட்டானை வெளியிட்டு அடி நிலைக்கு வருகிறது. {10.7}ஐந்து B பன்னிரண்டு {11}டு {11.3}ஆறு C பன்னிரண்டு ஸ்டார், {11.6}பிளஸ் {11.9}E-இன் அடுக்கு மைனஸ் {12.2}பிளஸ் {12.5}நியூ பார். {14.2}ஆறு C பன்னிரண்டு ஸ்டார் {14.5}டு {14.8}ஆறு C பன்னிரண்டு, {15.1}பிளஸ் {15.4}காமா."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "u11-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Robot. {0.5}A robot is a mechanical device designed with electronic circuitry and programmed to perform a specific task.",
+  "Human robot. {0.5}Certain robots are made to resemble humans in appearance. They replicate human activities like walking, lifting and sensing.",
+  "Artificial intelligence. {0.5}The aim of artificial intelligence is to bring human like behaviour in robots. {4.5}Examples: face recognition, translating words from one language to another, taking decisions based on previous actions.",
+  "Industrial robot. {0.5}Six main types: Cartesian, SCARA, cylindrical, delta, polar and vertically articulated.",
+  "Uses of industrial robots. {0.5}Six-axis robots are ideal for arc welding, spot welding, material handling and machine tending. {4.8}Example: Unimate, the first digitally operated programmable robot, was used in a car factory in 1961 to move car parts."
+ ],
+ "ta": [
+  "ரோபோ. {0.5}ரோபோ என்பது மின்னணுச் சுற்றினால் வடிவமைக்கப்பட்டு, ஒரு குறிப்பிட்ட பணியைச் செய்யத் திட்டமிடப்பட்ட இயந்திரக் கருவி.",
+  "மனித ரோபோ. {0.5}சில ரோபோக்கள் தோற்றத்தில் மனிதர்களைப் போலவே உருவாக்கப்பட்டுள்ளன. அவை நடத்தல், தூக்குதல், உணர்தல் போன்ற மனிதச் செயல்பாடுகளை அவ்வாறே செய்கின்றன.",
+  "செயற்கை நுண்ணறிவு. {0.5}செயற்கை நுண்ணறிவின் நோக்கம் மனிதனைப் போன்ற பண்புகளை ரோபோக்களில் கொண்டுவருவது. {4.5}எ.கா. முகம் அடையாளம் காணல், ஒரு மொழியிலிருந்து மற்றொன்றுக்கு மொழிபெயர்த்தல், முந்தைய செயல்களின் அடிப்படையில் முடிவெடுத்தல்.",
+  "தொழிற்சாலை ரோபோ. {0.5}ஆறு முக்கிய வகைகள்: கார்டீசியன், SCARA, உருளை வடிவம், டெல்டா, துருவ வகை, செங்குத்து மூட்டு வகை.",
+  "தொழிற்சாலை ரோபோக்களின் பயன்கள். {0.5}ஆறு அச்சு ரோபோக்கள் மின்வில் பற்றவைப்பு, குறிப்பிட்ட இடப் பற்றவைப்பு, பொருள்களைக் கையாளுதல், இயந்திரப் பராமரிப்பு ஆகியவற்றுக்கு ஏற்றவை. {4.8}எ.கா. முதல் இலக்கமுறை நிரல்படுத்தக்கூடிய ரோபோவான யுனிமேட், ஆயிரமத்து தொள்ளாயிரமத்து அறுபத்து ஒன்றில் ஒரு கார் தொழிற்சாலையில் கார் உதிரிபாகங்களை நகர்த்தப் பயன்பட்டது."
+ ]
+}

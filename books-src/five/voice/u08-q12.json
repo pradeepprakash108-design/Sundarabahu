@@ -1,0 +1,20 @@
+{
+ "id": "u08-q12",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Principle. {0.5}It is a direct application of the wave nature of particles. The wave nature of the electron is used in this microscope. {6.9}The resolving power of a microscope is inversely proportional to the wavelength of the radiation used. {11.8}The D E Broglie wavelength of electron is a few thousand times less than that of visible light. So the resolving power is very much higher than that of an optical microscope. {20.6}It gives a magnification of more than 2,00,000 times.",
+  "Lenses for electrons. {0.5}The construction and working are similar to those of an optical microscope. But the electron beam is focused by electrostatic or magnetic lenses.",
+  "Working. {0.5}The electrons emitted from the source are accelerated by high potentials. {4}The magnetic condenser lens makes the beam parallel. {6.6}The beam passes through the sample and carries its image. {9.8}The magnetic objective lens and the magnetic projector lens give the magnified image on the screen.",
+  "Use. {0.5}Electron microscopes are used in almost all branches of science."
+ ],
+ "ta": [
+  "தத்துவம். {0.5}இது துகள்களின் அலை இயல்பின் நேரடிப் பயன்பாடு. இந்த நுண்ணோக்கியில் எலக்ட்ரானின் அலை இயல்பு பயன்படுகிறது. {6.9}நுண்ணோக்கியின் பகுதிறன், பயன்படுத்தப்படும் கதிர்வீச்சின் அலைநீளத்திற்கு எதிர்த்தகவு. {11.8}எலக்ட்ரானின் டி ப்ராய் அலைநீளம் கண்ணுறு ஒளியின் அலைநீளத்தை விடச் சில ஆயிரம் மடங்கு குறைவு. எனவே ஒளியியல் நுண்ணோக்கியை விட இதன் பகுதிறன் மிக அதிகம். {20.6}இது இரண்டு,சுழி,சுழி மடங்குக்கும் அதிகமான உருப்பெருக்கத்தைத் தரும்.",
+  "எலக்ட்ரான்களுக்கான லென்ஸ்கள். {0.5}இதன் அமைப்பும் வேலை செய்யும் விதமும் ஒளியியல் நுண்ணோக்கியைப் போன்றவை. ஆனால் எலக்ட்ரான் கற்றையை நிலைமின்புல அல்லது காந்தப்புல லென்ஸ்கள் குவிக்கின்றன.",
+  "வேலை செய்யும் விதம். {0.5}மூலத்திலிருந்து உமிழப்படும் எலக்ட்ரான்கள் உயர் மின்னழுத்தத்தால் முடுக்கப்படுகின்றன. {4}காந்தப்புல குவிக்கும் லென்ஸ் கற்றையை இணைக்கற்றையாக மாற்றுகிறது. {6.6}கற்றை பொருளின் வழியே சென்று அதன் பிம்பத்தைத் தாங்கிச் செல்கிறது. {9.8}காந்தப்புலப் பொருளருகு லென்ஸும் காந்தப்புல வீழ்த்தும் லென்ஸும் உருப்பெருக்கப்பட்ட பிம்பத்தைத் திரையில் தருகின்றன.",
+  "பயன். {0.5}எலக்ட்ரான் நுண்ணோக்கிகள் பெரும்பாலும் அனைத்து அறிவியல் துறைகளிலும் பயன்படுகின்றன."
+ ]
+}

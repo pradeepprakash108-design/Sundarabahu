@@ -1,0 +1,20 @@
+{
+ "id": "u08-q7",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Planck’s idea. {0.5}Max Planck proposed the quantum concept in 1900 to explain the thermal radiation emitted by a black body and the shape of its radiation curves. {7.8}Matter is composed of a large number of oscillating particles, atoms, which vibrate with different frequencies. {12.6}Each atomic oscillator emits or absorbs electromagnetic radiation of the same frequency as its own.",
+  "Only certain energies. {0.5}If an oscillator vibrates with frequency new, its energy can have only certain discrete values. {5.1}E N equals N H new. {7.3}Here N equals 1, 2, 3. and H is Planck’s constant.",
+  "Energy in small packets. {0.5}The oscillators emit or absorb energy in small packets or quanta. {4}Energy of each quantum, {4.3}equals {4.6}H new.",
+  "Quantization of energy. {0.5}So the energy of the oscillator is quantized. It is not continuous as believed in the wave picture. This is called quantization of energy."
+ ],
+ "ta": [
+  "பிளாங்கின் கருத்து. {0.5}கரும்பொருளிலிருந்து வரும் வெப்பக் கதிர்வீச்சையும் அதன் வரைபட வடிவத்தையும் விளக்க, ஆயிரமத்து தொள்ளாயிரமில் மேக்ஸ் பிளாங்க் குவாண்டம் கொள்கையை முன்மொழிந்தார். {7.8}பொருளானது வெவ்வேறு அதிர்வெண்களில் அதிர்வடையும் ஏராளமான துகள்களால், அணுக்களால், ஆனது. {12.6}ஒவ்வொரு அணு அலையியற்றியும் தனது அதிர்வெண்ணுக்குச் சமமான அதிர்வெண் கொண்ட மின்காந்தக் கதிர்வீச்சை உமிழும் அல்லது உட்கவரும்.",
+  "குறிப்பிட்ட ஆற்றல்கள் மட்டும். {0.5}அலையியற்றி நியூ அதிர்வெண்ணில் அதிர்ந்தால், அதன் ஆற்றல் சில தனித்தனி மதிப்புகளை மட்டுமே பெறும். {5.1}E N சமம் N H நியூ. {7.3}இங்கு N சமம் ஒன்று, இரண்டு, மூன்று.; H பிளாங்க் மாறிலி.",
+  "சிறு சிறு சிப்பங்களாக ஆற்றல். {0.5}அலையியற்றிகள் ஆற்றலைக் குவாண்டா எனும் சிறு சிப்பங்களாக உமிழும் அல்லது உட்கவரும். {4}ஒவ்வொரு குவாண்டத்தின் ஆற்றல், {4.3}சமம் {4.6}H நியூ.",
+  "ஆற்றல் குவாண்டமாக்கல். {0.5}எனவே அலையியற்றியின் ஆற்றல் குவாண்டமாக உள்ளது. அலைக்கொள்கையில் கூறுவது போல் தொடர்ச்சியானதல்ல. இதுவே ஆற்றல் குவாண்டமாக்கல்."
+ ]
+}

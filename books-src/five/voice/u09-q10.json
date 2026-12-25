@@ -1,0 +1,20 @@
+{
+ "id": "u09-q10",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Statement. {0.5}At any instant T, the number of decays per unit time, called the rate of decay D N by D T, is proportional to the number of nuclei, N, at the same instant. {8.8}minus D N by D T, {9.1}is proportional to {9.4}N. {11.1}The negative sign shows that N decreases with time.",
+  "Decay constant. {0.5}D N by D T, {0.8}equals {1.1}minus lambda N. {1.5}This is equation one. {2.8}lambda is the decay constant. It is different for different radioactive samples. {6.5}D N {6.8}equals {7.1}minus lambda N {7.4}D T. {7.8}This is equation two.",
+  "Integration. {0.5}From equation two, {2}D N by N, {2.3}equals {2.6}minus lambda {2.9}D T. {4.6}integral from N naught to N, of {4.9}D N by N, {5.2}equals {5.5}minus integral from zero to T, of {5.8}lambda {6.1}D T. {7.8}natural log into, N by N naught, {8.1}equals {8.4}minus lambda T. {10.1}Taking exponential on both sides, {12}N equals N naught E to the power minus lambda T.",
+  "Meaning. {0.5}This is the law of radioactive decay. N is the number of undecayed nuclei at any time T. {5.9}The number of atoms decreases exponentially with time. So the time taken for all the radioactive nuclei to decay is infinite."
+ ],
+ "ta": [
+  "கூற்று. {0.5}எந்தவொரு கணத்திலும் ஓரலகு நேரத்தில் நடைபெறும் சிதைவுகளின் எண்ணிக்கை, சிதைவு வீதம் D N பை D T, அக்கணத்தில் உள்ள அணுக்கருக்களின் எண்ணிக்கைக்கு, N, நேர்த்தகவில் இருக்கும். {8.8}மைனஸ் D N பை D T, {9.1}நேர்த்தகவு {9.4}N. {11.1}எதிர்க்குறி, நேரம் செல்லச்செல்ல N குறைவதைக் காட்டுகிறது.",
+  "சிதைவு மாறிலி. {0.5}D N பை D T, {0.8}சமம் {1.1}மைனஸ் லாம்டா N. {1.5}இது சமன்பாடு ஒன்று. {2.8}லாம்டா என்பது சிதைவு மாறிலி. இது வெவ்வேறு கதிரியக்கப் பொருள்களுக்கு வெவ்வேறாக இருக்கும். {6.5}D N {6.8}சமம் {7.1}மைனஸ் லாம்டா N {7.4}D T. {7.8}இது சமன்பாடு இரண்டு.",
+  "தொகையிடல். {0.5}சமன்பாடு இரண்டிலிருந்து, {2}D N பை N, {2.3}சமம் {2.6}மைனஸ் லாம்டா {2.9}D T. {4.6}இன்டெக்ரல் N நாட் முதல் N வரை, {4.9}D N பை N, {5.2}சமம் {5.5}மைனஸ் இன்டெக்ரல் சுழி முதல் T வரை, {5.8}லாம்டா {6.1}D T. {7.8}நேச்சுரல் லாக் இன்டூ, N பை N நாட், {8.1}சமம் {8.4}மைனஸ் லாம்டா T. {10.1}இருபுறமும் அடுக்குக்குறி மதிப்பைப் பெற, {12}N சமம் N நாட் E-இன் அடுக்கு மைனஸ் லாம்டா T.",
+  "பொருள். {0.5}இதுவே கதிரியக்கச் சிதைவு விதி. N என்பது T நேரத்தில் சிதைவடையாமல் இருக்கும் அணுக்கருக்களின் எண்ணிக்கை. {5.9}நேரமாக ஆக அணுக்களின் எண்ணிக்கை அடுக்குக்குறி முறைப்படி குறையும். எனவே அனைத்துக் கதிரியக்க அணுக்கருக்களும் சிதைவடைய முடிவிலா காலம் ஆகும்."
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "u03-q17",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Principle. {0.5}When a current-carrying loop is placed in a uniform magnetic field, it experiences a torque.",
+  "Construction. {0.5}A rectangular coil P Q R S of thin insulated copper wire has many turns. It is hung freely between the curved poles of a horse-shoe magnet, with a soft iron cylinder inside it. {9.4}The upper end hangs from a phosphor bronze strip and the lower end is joined to a phosphor bronze hair spring. A small plane mirror, with a lamp and scale, shows the deflection.",
+  "Deflecting torque. {0.5}In the radial field, Q R and S P are always parallel to B, so there is no force on them. P Q and R S are always perpendicular to B. {8.3}tau {8.6}equals {8.9}small B F, {9.2}equals {9.5}small B B I L, {9.8}equals {10.1}L small B, into B I, {10.4}equals {10.7}A B I. {12.4}For a coil of N turns, {14.5}tau {14.8}equals {15.1}N A B I. {15.5}This is equation one.",
+  "Restoring torque. {0.5}The coil twists the strip. The strip gives a restoring torque proportional to the angle of twist theta. {5.9}tau {6.2}equals {6.5}K theta. {6.9}This is equation two. {8.2}K is the restoring couple per unit twist.",
+  "At equilibrium. {0.5}Deflecting torque equals restoring torque, {2.4}N A B I, {2.6}equals {3}K theta. {4.7}I equals K by N A B, into theta equals G theta. {6.9}G equals K by N A B is the galvanometer constant. So the current is directly proportional to the deflection."
+ ],
+ "ta": [
+  "தத்துவம். {0.5}மின்னோட்டம் பாயும் வளையத்தைச் சீரான காந்தப்புலத்தில் வைக்கும்போது அது திருப்புவிசையை உணரும்.",
+  "அமைப்பு. {0.5}மெல்லிய காப்பிடப்பட்ட தாமிரக் கம்பியாலான P Q R S என்ற செவ்வகச் சுருள் பல சுற்றுகளைக் கொண்டது. அது குதிரைலாட காந்தத்தின் வளைந்த முனைகளுக்கு நடுவே தடையின்றித் தொங்கவிடப்பட்டுள்ளது. அதன் உள்ளே தேனிரும்பு உருளை உள்ளது. {9.4}மேல்முனை பாஸ்பர் வெண்கல இழையாலும், கீழ்முனை பாஸ்பர் வெண்கலச் சுருள்வில்லாலும் இணைக்கப்பட்டுள்ளன. சிறிய சமதள ஆடி, விளக்கு, அளவுகோல் அமைப்பால் விலக்கம் அளவிடப்படுகிறது.",
+  "விலக்கு திருப்புவிசை. {0.5}ஆரவகைப் புலத்தில் Q R, S P எப்போதும் B-க்கு இணை; அவற்றின் மீது விசை இல்லை. P Q, R S எப்போதும் B-க்குச் செங்குத்து. {8.3}டௌ {8.6}சமம் {8.9}ஸ்மால் B F, {9.2}சமம் {9.5}ஸ்மால் B B I L, {9.8}சமம் {10.1}L ஸ்மால் B, இன்டூ B I, {10.4}சமம் {10.7}A B I. {12.4}N சுற்றுகள் கொண்ட சுருளுக்கு, {14.5}டௌ {14.8}சமம் {15.1}N A B I. {15.5}இது சமன்பாடு ஒன்று.",
+  "மீட்சி திருப்புவிசை. {0.5}சுருள் இழையை முறுக்குகிறது. இழையில் உருவாகும் மீட்சி திருப்புவிசை, முறுக்குக் கோணம் தீட்டாவுக்கு நேர்த்தகவில் இருக்கும். {5.9}டௌ {6.2}சமம் {6.5}K தீட்டா. {6.9}இது சமன்பாடு இரண்டு. {8.2}K என்பது ஓரலகு முறுக்கத்துக்கான மீட்சி இரட்டை.",
+  "சமநிலையில். {0.5}விலக்கு திருப்புவிசை சமம் மீட்சி திருப்புவிசை, {2.4}N A B I, {2.6}சமம் {3}K தீட்டா. {4.7}I சமம் K பை N A B, இன்டூ தீட்டா சமம் G தீட்டா. {6.9}G சமம் K பை N A B என்பது கால்வனோமீட்டர் மாறிலி. எனவே மின்னோட்டம் விலகலுக்கு நேர்த்தகவில் உள்ளது."
+ ],
+ "made": true
+}

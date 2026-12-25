@@ -1,0 +1,22 @@
+{
+ "id": "u06-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Snell’s window. {0.5}When light entering water from outside is seen from inside the water, the view is restricted to an angle equal to the critical angle I C. {7.8}The illuminated circular area is called Snell’s window. Its radius is R.",
+  "Refraction at B. {0.5}Light is seen from a point A at a depth D. Snell’s law at the point B, {5.6}N one {5.9}sine {6.2}I C, {6.5}equals {6.8}N two {7.1}sine 90 degrees, {7.4}equals {7.7}N two. {9.4}sine {9.7}I C, {10}equals {10.3}N two by N one. {10.7}This is equation one.",
+  "Triangle A B C. {0.5}sine {0.8}I C, {1.1}equals {1.4}C B by A B, {1.7}equals {2}R by root of D squared plus R squared. {2.4}This is equation two.",
+  "Equate equation one and equation two. {0.5}R by root of D squared plus R squared, {0.8}equals {1.1}N two by N one. {2.8}Square both sides and take the reciprocal. {5.2}R squared plus D squared, by R squared, {5.5}equals {5.8}N one by N two, the whole squared. {6.1}So {6.4}one {6.7}plus {7}D squared by R squared, {7.3}equals {7.6}N one squared by N two squared. {9.3}D squared by R squared, {9.6}equals {9.9}N one squared by N two squared, {10.2}minus {10.5}one {10.8}equals {11.1}N one squared minus N two squared, by N two squared. {12.8}Take the reciprocal again. {14.4}R squared {14.7}equals {15}D squared into, N two squared by N one squared minus N two squared.",
+  "Radius of illumination. {0.5}R equals D root of N two squared by N one squared minus N two squared. {2.7}If the medium outside is air, N two equals 1 and N one equals N. {6.7}R equals D by root of N squared minus one."
+ ],
+ "ta": [
+  "ஸ்னெல் சாளரம். {0.5}வெளியிலிருந்து வரும் ஒளியைத் தண்ணீருக்குள் இருந்து பார்க்கும்போது, பார்வை மாறுநிலைக் கோணம் I C-க்குச் சமமான கோணத்திற்குள் கட்டுப்படுத்தப்படுகிறது. {7.8}ஒளியூட்டப்பட்ட இந்த வட்டப்பரப்பு ஸ்னெல் சாளரம் எனப்படும். இதன் ஆரம் R.",
+  "B-இல் ஒளிவிலகல். {0.5}D ஆழத்தில் உள்ள A புள்ளியிலிருந்து ஒளி பார்க்கப்படுகிறது. B-இல் ஸ்னெல் விதி, {5.6}N ஒன்று {5.9}சைன் {6.2}I C, {6.5}சமம் {6.8}N இரண்டு {7.1}சைன் தொண்ணூறு டிகிரி, {7.4}சமம் {7.7}N இரண்டு. {9.4}சைன் {9.7}I C, {10}சமம் {10.3}N இரண்டு பை N ஒன்று. {10.7}இது சமன்பாடு ஒன்று.",
+  "முக்கோணம் A B C. {0.5}சைன் {0.8}I C, {1.1}சமம் {1.4}C B பை A B, {1.7}சமம் {2}R பை ரூட் D ஸ்கொயர் பிளஸ் R ஸ்கொயர். {2.4}இது சமன்பாடு இரண்டு.",
+  "சமன்பாடு ஒன்று, சமன்பாடு இரண்டைச் சமப்படுத்த. {0.5}R பை ரூட் D ஸ்கொயர் பிளஸ் R ஸ்கொயர், {0.8}சமம் {1.1}N இரண்டு பை N ஒன்று. {2.8}இருபுறமும் வர்க்கப்படுத்தித் தலைகீழாக்க, {5.2}R ஸ்கொயர் பிளஸ் D ஸ்கொயர், பை R ஸ்கொயர், {5.5}சமம் {5.8}N ஒன்று பை N இரண்டு, ஹோல் ஸ்கொயர். {6.1}எனவே {6.4}ஒன்று {6.7}பிளஸ் {7}D ஸ்கொயர் பை R ஸ்கொயர், {7.3}சமம் {7.6}N ஒன்று ஸ்கொயர் பை N இரண்டு ஸ்கொயர். {9.3}D ஸ்கொயர் பை R ஸ்கொயர், {9.6}சமம் {9.9}N ஒன்று ஸ்கொயர் பை N இரண்டு ஸ்கொயர், {10.2}மைனஸ் {10.5}ஒன்று {10.8}சமம் {11.1}N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர், பை N இரண்டு ஸ்கொயர். {12.8}மீண்டும் தலைகீழாக்க, {14.4}R ஸ்கொயர் {14.7}சமம் {15}D ஸ்கொயர் இன்டூ, N இரண்டு ஸ்கொயர் பை N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர்.",
+  "ஒளியூட்ட ஆரம். {0.5}R சமம் D ரூட் N இரண்டு ஸ்கொயர் பை N ஒன்று ஸ்கொயர் மைனஸ் N இரண்டு ஸ்கொயர். {2.7}வெளிப்புற ஊடகம் காற்று எனில் N இரண்டு சமம் ஒன்று, N ஒன்று சமம் N. {6.7}R சமம் D பை ரூட் N ஸ்கொயர் மைனஸ் ஒன்று."
+ ]
+}

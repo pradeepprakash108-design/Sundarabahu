@@ -1,0 +1,21 @@
+{
+ "id": "u03-q9",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Tangent law. {0.5}When a magnetic needle is freely suspended in two uniform magnetic fields that are perpendicular to each other, it comes to rest in the direction of the resultant of the two fields. {9.6}B {9.9}equals {10.2}B H tan theta. {10.6}This is equation one.",
+  "Tangent galvanometer. {0.5}A copper coil is wound on a vertical circular frame of brass or wood. A compass box with a pivoted needle is at its centre. {7.8}The base is kept horizontal and all magnetic materials are kept away. The plane of the coil is kept along the magnetic meridian.",
+  "Two fields act on the needle. {0.5}When no current flows, the needle is along the horizontal component of the Earth’s field B H. {5.3}When a current flows, the coil gives a field B perpendicular to its plane. The needle turns through an angle theta. {11.5}From tangent law, {13}B {13.3}equals {13.6}B H tan theta.",
+  "Measure the current. {0.5}Field at the centre of a coil of N turns and radius R, {4.5}B {4.8}equals {5.1}mew naught N I by two R. {5.5}This is equation two. {6.8}From equation one and equation two, {8.4}mew naught N I by two R, {8.7}equals {9}B H tan theta. {10.7}B H equals mew naught N by two R, into I by tan theta."
+ ],
+ "ta": [
+  "டேஞ்சன்ட் விதி. {0.5}ஒன்றுக்கொன்று செங்குத்தான இரு சீரான காந்தப்புலங்களில் தொங்கவிடப்பட்டுள்ள காந்த ஊசி, இவ்விரு புலங்களின் தொகுபயன் புலத்தின் திசையில் நிற்கும். {9.6}B {9.9}சமம் {10.2}B H டேன் தீட்டா. {10.6}இது சமன்பாடு ஒன்று.",
+  "டேஞ்சன்ட் கால்வனோமீட்டர். {0.5}பித்தளை அல்லது மரத்தாலான செங்குத்து வட்டச் சட்டத்தில் தாமிரக் கம்பிச்சுருள் சுற்றப்பட்டுள்ளது. அதன் மையத்தில் காந்த ஊசிப்பெட்டி உள்ளது. {7.8}அடித்தளம் கிடைமட்டமாக வைக்கப்பட்டு, காந்தப் பொருள்கள் அகற்றப்படுகின்றன. சுருளின் தளம் காந்தத் துருவத்தளத்தில் வைக்கப்படுகிறது.",
+  "ஊசி மீது இரு புலங்கள். {0.5}மின்னோட்டம் பாயாதபோது, ஊசி புவிகாந்தப்புலத்தின் கிடைத்தளக்கூறு B H திசையில் இருக்கும். {5.3}மின்னோட்டம் பாயும்போது சுருளின் தளத்துக்குச் செங்குத்தாக B புலம் உருவாகும். ஊசி தீட்டா கோணம் விலகும். {11.5}டேஞ்சன்ட் விதியிலிருந்து, {13}B {13.3}சமம் {13.6}B H டேன் தீட்டா.",
+  "மின்னோட்டத்தைக் கணக்கிடுதல். {0.5}N சுற்றுகளும் R ஆரமும் கொண்ட சுருளின் மையத்தில் காந்தப்புலம், {4.5}B {4.8}சமம் {5.1}மியூ நாட் N I பை இரண்டு R. {5.5}இது சமன்பாடு இரண்டு. {6.8}சமன்பாடு ஒன்று, சமன்பாடு இரண்டிலிருந்து, {8.4}மியூ நாட் N I பை இரண்டு R, {8.7}சமம் {9}B H டேன் தீட்டா. {10.7}B H சமம் மியூ நாட் N பை இரண்டு R, இன்டூ I பை டேன் தீட்டா."
+ ],
+ "made": true
+}

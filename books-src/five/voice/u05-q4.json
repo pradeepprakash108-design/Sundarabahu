@@ -1,0 +1,22 @@
+{
+ "id": "u05-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Charging a capacitor. {0.5}A parallel plate capacitor is charged by a time-dependent current I C. It is called conduction current.",
+  "Surface S one. {0.5}Draw a circular Amperian loop around the wire. It encloses the plane surface S one. {4.8}closed integral over S one, {5.1}B {5.4}dot {5.7}D L, {6}equals {6.3}mew naught I C. {6.7}This is equation one.",
+  "Surface S two. {0.5}The same loop also encloses the balloon shaped surface S two. {3.7}closed integral over S two, {4}B {4.3}dot {4.6}D L, {4.9}equals {5.2}zero. {5.6}This is equation two. {6.9}The same loop should give the same answer. So equation one and equation two are inconsistent.",
+  "Displacement current. {0.5}While charging, the electric field between the plates changes. From Gauss’s law, {4.2}phi E {4.5}equals {4.8}closed integral {5.1}E {5.4}dot {5.7}D A, {6}equals {6.3}E A, {6.6}equals {6.9}Q by epsilon naught. {8.6}D phi E by D T, {8.9}equals {9.2}one by epsilon naught, into D Q by D T. {9.5}So {9.8}D Q by D T, {10.1}equals {10.4}epsilon naught D phi E by D T. {12.1}I D {12.4}equals {12.7}epsilon naught D phi E by D T. {14.4}The current which comes into play in the region where the electric field, or electric flux, changes with time is called displacement current I D.",
+  "Ampere, Maxwell law. {0.5}Maxwell modified Ampere’s law as, {2.4}closed integral over L, {2.6}B {3}dot {3.2}D L, {3.5}equals {3.9}mew naught I, {4.2}equals {4.5}mew naught into, I C, {4.8}plus {5}I D. {6.8}closed integral over L, B dot D L equals mew naught I C plus mew naught epsilon naught D phi E by D T. {8.9}Between the plates I C equals 0, but I D is not zero. So there is a magnetic field between the plates also."
+ ],
+ "ta": [
+  "மின்தேக்கியை மின்னேற்றுதல். {0.5}இணைத்தட்டு மின்தேக்கி, நேரத்தைப் பொறுத்து மாறும் I C மின்னோட்டத்தால் மின்னேற்றப்படுகிறது. இது கடத்து மின்னோட்டம் எனப்படும்.",
+  "பரப்பு S ஒன்று. {0.5}கம்பியைச் சுற்றி ஒரு வட்ட ஆம்பியரின் சுற்று வரைக. அது S ஒன்று என்ற தளப்பரப்பைச் சூழ்ந்துள்ளது. {4.8}மூடிய இன்டெக்ரல் S ஒன்று மீது, {5.1}B {5.4}டாட் {5.7}D L, {6}சமம் {6.3}மியூ நாட் I C. {6.7}இது சமன்பாடு ஒன்று.",
+  "பரப்பு S இரண்டு. {0.5}அதே சுற்று, பலூன் வடிவப் பரப்பு S இரண்டையும் சூழ்ந்துள்ளது. {3.7}மூடிய இன்டெக்ரல் S இரண்டு மீது, {4}B {4.3}டாட் {4.6}D L, {4.9}சமம் {5.2}சுழி. {5.6}இது சமன்பாடு இரண்டு. {6.9}ஒரே சுற்று ஒரே விடையைத் தர வேண்டும். எனவே சமன்பாடு ஒன்று, சமன்பாடு இரண்டு இடையே முரண்பாடு உள்ளது.",
+  "இடப்பெயர்ச்சி மின்னோட்டம். {0.5}மின்னேற்றத்தின்போது தகடுகளுக்கு இடையே மின்புலம் மாறுகிறது. காஸ் விதிப்படி, {4.2}ஃபை E {4.5}சமம் {4.8}மூடிய இன்டெக்ரல் {5.1}E {5.4}டாட் {5.7}D A, {6}சமம் {6.3}E A, {6.6}சமம் {6.9}Q பை எப்சிலான் நாட். {8.6}D ஃபை E பை D T, {8.9}சமம் {9.2}ஒன்று பை எப்சிலான் நாட், இன்டூ D Q பை D T. {9.5}எனவே {9.8}D Q பை D T, {10.1}சமம் {10.4}எப்சிலான் நாட் D ஃபை E பை D T. {12.1}I D {12.4}சமம் {12.7}எப்சிலான் நாட் D ஃபை E பை D T. {14.4}மின்புலம், அல்லது மின்பாயம், நேரத்தைப் பொறுத்து மாறும் பகுதியில் உருவாகும் மின்னோட்டமே இடப்பெயர்ச்சி மின்னோட்டம் I D எனப்படும்.",
+  "ஆம்பியர், மேக்ஸ்வெல் விதி. {0.5}மேக்ஸ்வெல் ஆம்பியர் விதியைப் பின்வருமாறு மாற்றினார், {2.4}மூடிய இன்டெக்ரல் L-இன் மீது, {2.6}B {3}டாட் {3.2}D L, {3.5}சமம் {3.9}மியூ நாட் I, {4.2}சமம் {4.5}மியூ நாட் இன்டூ, I C, {4.8}பிளஸ் {5}I D. {6.8}மூடிய இன்டெக்ரல் L-இன் மீது, B டாட் D L சமம் மியூ நாட் I C பிளஸ் மியூ நாட் எப்சிலான் நாட் D ஃபை E பை D T. {8.9}தகடுகளுக்கு இடையே I C சமம் சுழி; ஆனால் I D சுழி அல்ல. எனவே தகடுகளுக்கு இடையேயும் காந்தப்புலம் உண்டு."
+ ]
+}

@@ -1,6 +1,6 @@
 """The spoken text of the 5-mark animations.   python3 books-src/five_say.py 02 [q1,q3]   (needs node)
 Reads the lesson file and writes books-src/five/voice/<id>.json: one text per step in English and Tamil, equations in words,
-with {seconds} marks that say where the drawing is. Never touches a file that has "hand": true (written by hand).
+with {seconds} marks that say where the drawing is. Never touches a file that has "hand": true (written by hand) or "made": true (its clips exist).
 Better words for one line go into books-src/five/voice/say.json: {"u02-q3":{"en":{"1.2":"..."}}} (step.line; "1.0" is the heading; "" leaves the line out).
 Anything it cannot read is printed as '?? ...'."""
 import sys,json,re,subprocess,os
@@ -14,6 +14,10 @@ FN={'sin':('sine','சைன்'),'cos':('cos','காஸ்'),'tan':('tan','ட
  'axis':('axis','ஆக்ஸிஸ்'),'equ':('equator','ஈக்வேட்டர்'),'osc':('oscillation','ஆஸிலேஷன்'),'curved':('curved','வளைபரப்பு'),'top':('top','மேற்பரப்பு'),'bottom':('bottom','அடிப்பரப்பு'),'Al':('A L','A L'),'Li':('lithium','லித்தியம்'),'He':('helium','ஹீலியம்')}
 OP={'=':('equals','சமம்'),'+':('plus','பிளஸ்'),'-':('minus','மைனஸ்'),'−':('minus','மைனஸ்'),'×':('into','இன்டூ'),'⇒':('So','எனவே'),'∝':('is proportional to','நேர்த்தகவு'),'±':('plus or minus','பிளஸ் ஆர் மைனஸ்'),'≈':('is nearly equal to','தோராயமாக'),
  '>':('is greater than','கிரேட்டர் தேன்'),'<':('is less than','லெஸ் தேன்'),'∞':('infinity','முடிவிலி'),'°':('degrees','டிகிரி'),'′':('dash','டேஷ்'),"'":('dash','டேஷ்'),'″':('double dash','டபுள் டேஷ்'),'·':('dot','டாட்'),'.':('dot','டாட்'),'/':('by','பை'),'∠':('angle','கோணம்'),'→':('to','டு'),'↔':('and','மற்றும்')}
+U1={'T':('tesla','டெஸ்லா'),'N':('newton','நியூட்டன்'),'A':('ampere','ஆம்பியர்'),'m':('metre','மீட்டர்'),'H':('henry','ஹென்றி'),'W':('watt','வாட்'),'V':('volt','வோல்ட்'),'J':('joule','ஜூல்'),'joule':('joule','ஜூல்'),'Å':('angstrom','ஆங்ஸ்ட்ராம்'),
+ 'eV':('electron volt','எலக்ட்ரான் வோல்ட்'),'MeV':('million electron volt','மில்லியன் எலக்ட்ரான் வோல்ட்'),'GeV':('billion electron volt','பில்லியன் எலக்ட்ரான் வோல்ட்'),'kV':('kilo volt','கிலோ வோல்ட்'),'MV':('mega volt','மெகா வோல்ட்'),'kW':('kilo watt','கிலோ வாட்'),'MW':('mega watt','மெகா வாட்'),
+ 'N A^{-1} m^{-1}':('newton per ampere metre','நியூட்டன் பெர் ஆம்பியர் மீட்டர்'),'Wb A⁻¹':('weber per ampere','வெபர் பெர் ஆம்பியர்'),'V s A⁻¹':('volt second per ampere','வோல்ட் செகண்ட் பெர் ஆம்பியர்'),'m s⁻¹':('metre per second','மீட்டர் பெர் செகண்ட்'),'m s⁻²':('metre per second squared','மீட்டர் பெர் செகண்ட் ஸ்கொயர்'),
+ 'C kg⁻¹':('coulomb per kilogram','கூலூம் பெர் கிலோகிராம்'),'A s⁻¹':('ampere per second','ஆம்பியர் பெர் செகண்ட்'),'m⁻¹':('per metre','பெர் மீட்டர்'),'cm':('centimetre','சென்டிமீட்டர்'),'mm':('millimetre','மில்லிமீட்டர்'),'km':('kilometre','கிலோமீட்டர்'),'nm':('nanometre','நானோமீட்டர்'),'kg':('kilogram','கிலோகிராம்'),'Hz':('hertz','ஹெர்ட்ஸ்'),'kHz':('kilo hertz','கிலோ ஹெர்ட்ஸ்'),'MHz':('mega hertz','மெகா ஹெர்ட்ஸ்'),'GHz':('giga hertz','கிகா ஹெர்ட்ஸ்'),'K':('kelvin','கெல்வின்'),'°C':('degree celsius','டிகிரி செல்சியஸ்')}
 UN={'P':('P','P'),"P'":('P dash','P டேஷ்'),'C':('coulomb','கூலூம்'),'N m^2 C^{-2}':('newton metre squared per coulomb squared','நியூட்டன் மீட்டர் ஸ்கொயர், பெர் கூலூம் ஸ்கொயர்'),'C^2 N^{-1} m^{-2}':('coulomb squared, per newton, per metre squared','கூலூம் ஸ்கொயர், பெர் நியூட்டன், பெர் மீட்டர் ஸ்கொயர்')}
 TW='சுழி ஒன்று இரண்டு மூன்று நான்கு ஐந்து ஆறு ஏழு எட்டு ஒன்பது பத்து பதினொன்று பன்னிரண்டு பதின்மூன்று பதினான்கு பதினைந்து பதினாறு பதினேழு பதினெட்டு பத்தொன்பது'.split()
 TT={2:('இருபது','இருபத்து'),3:('முப்பது','முப்பத்து'),4:('நாற்பது','நாற்பத்து'),5:('ஐம்பது','ஐம்பத்து'),6:('அறுபது','அறுபத்து'),7:('எழுபது','எழுபத்து'),8:('எண்பது','எண்பத்து'),9:('தொண்ணூறு','தொண்ணூற்று')}
@@ -21,6 +25,7 @@ EW='zero one two three four five six seven eight nine ten eleven twelve'.split()
 CASE={'இல்':'ஒன்றில் இரண்டில் மூன்றில் நான்கில் ஐந்தில் ஆறில் ஏழில் எட்டில் ஒன்பதில் பத்தில்','ஐ':'ஒன்றை இரண்டை மூன்றை நான்கை ஐந்தை ஆறை ஏழை எட்டை ஒன்பதை பத்தை','ஆல்':'ஒன்றால் இரண்டால் மூன்றால் நான்கால் ஐந்தால் ஆறால் ஏழால் எட்டால் ஒன்பதால் பத்தால்',
  'இன்':'ஒன்றின் இரண்டின் மூன்றின் நான்கின் ஐந்தின் ஆறின் ஏழின் எட்டின் ஒன்பதின் பத்தின்','இலிருந்து':'ஒன்றிலிருந்து இரண்டிலிருந்து மூன்றிலிருந்து நான்கிலிருந்து ஐந்திலிருந்து ஆறிலிருந்து ஏழிலிருந்து எட்டிலிருந்து ஒன்பதிலிருந்து பத்திலிருந்து'}
 UW={'A m⁻²':('ampere per metre squared','ஆம்பியர் பெர் மீட்டர் ஸ்கொயர்')}      # units inside sentences
+UN={**U1,**UN};UW.update({k:v for k,v in U1.items() if '⁻' in k})
 bad=[];TWIN=set();GRP=False;             # TWIN: letters used in both sizes in this question (small r, capital R)
 def let(c,L):return (('small ','ஸ்மால் ')[L] if c.islower() and c in TWIN else '')+c.upper()
 SG={'ஐ':'ை','ஐச்':'ைச்','ஐக்':'ைக்','ஐப்':'ைப்','ஐத்':'ைத்','இன்':'ின்','இல்':'ில்','இலும்':'ிலும்','ஆல்':'ால்','ஆனது':'ானது','உடன்':'ுடன்','உம்':'ும்','இலிருந்து':'ிலிருந்து','க்கு':'ுக்கு','க்குக்':'ுக்குக்','க்கும்':'ுக்கும்','க்குச்':'ுக்குச்','க்குள்':'ுக்குள்','வை':'வை','வைப்':'வைப்','ஐயும்':'ையும்','ஆல்':'ால்','ஐவிட':'ைவிட','ஆக':'ாக','இலுள்ள':'ிலுள்ள','இற்கு':'ிற்கு'}
@@ -82,17 +87,21 @@ def M(s,L,grp=False,prev=''):
             a,b=M(s[i+1:q],L),M(s[q+1:j],L);S=lambda z:re.search(r'(?<=\S)\s*[+\-−±](?=\s*[^}\d ])',re.sub(r'\{[^{}]*\}','',z)) is not None
             if grp:pass
             elif fac and re.search(r'^(one|two|ஒன்று|இரண்டு)\b',a):add((', into',', இன்டூ')[L],False)
-            add(a+(',' if S(s[i+1:q]) else '')+(' by ',' பை ')[L]+b);o.append(',');i=j+1;grp=True;continue
+            add(a+(',' if S(s[i+1:q]) or s[q+1:q+2]=='⟨' or '/' in s[q+1:j] else '')+(' by ',' பை ')[L]+b);o.append(',');i=j+1;grp=True;continue
         if c=='~':g,i=grab(s,i+1);add(M(g,L));continue
         if c=='√':g,i=grab(s,i+1);add(('root of ','ரூட் ')[L]+M(g,L));o.append(',');continue
         if c=='\\':
             e=s[i+1];g,i=grab(s,i+2)
-            if e=='I' and s[i:i+2]=='{}':i+=2;w=M(g,L);w={'curved':'curved surface','வளை':'வளைபரப்பு','மேல்':'மேற்பரப்பு','கீழ்':'அடிப்பரப்பு'}.get(w,w);add(('over the '+w if w=='curved surface' or w in('top','bottom') else 'over '+w,w+(' மீது' if not w[-1].isascii() else '-இன் மீது'))[L]+',',False)
+            if e=='n':m,i=grab(s,i);z=re.match(r'"([^"|]+)"|([A-Z][a-z]?|n)',s[i:]);i+=z.end() if z else 0;el=(z.group(1) or z.group(2)) if z else '';nu=lambda x:M(x.replace('"',''),L);add(tidy(nu(m)+' '+(' '.join(el.upper()) if el!='n' else 'N')+' '+nu(g)),False)
+            elif e=='I' and s[i:i+2]=='{}':i+=2;w=M(g,L);w={'curved':'curved surface','வளை':'வளைபரப்பு','மேல்':'மேற்பரப்பு','கீழ்':'அடிப்பரப்பு'}.get(w,w);add(('over the '+w if w=='curved surface' or w in('top','bottom') else 'over '+w,w+(' மீது' if not w[-1].isascii() else '-இன் மீது'))[L]+',',False)
+            elif e=='I' and not (o and o[-1] in('integral','இன்டெக்ரல்','closed integral','மூடிய இன்டெக்ரல்')):m,i=grab(s,i);add((', between the limits %s and %s'%(M(g,L),M(m,L)),', எல்லைகள் %s முதல் %s வரை'%(M(g,L),M(m,L)))[L],False)
             elif e=='I':m,i=grab(s,i);add(('from %s to %s, of'%(M(g,L),M(m,L)),'%s முதல் %s வரை,'%(M(g,L),M(m,L)))[L],False)
             elif e=='h':add(M(g,L)+(' cap',' கேப்')[L],True,True)
             elif e=='o':add(M(g,L)+(' bar',' பார்')[L])
             elif e in 'pb':
-                if fac:add(('into,','இன்டூ,')[L],False)
+                if o and o[-1] in('minus','மைனஸ்') and g[:1] in '-−':add(('of','இன்டூ')[L],False)
+                elif fac and re.search('(^| )(sine|cos|tan|சைன்|காஸ்|டேன்)( inverse| இன்வர்ஸ்)?$',o[-1]):add(('of','')[L],False)
+                elif fac:add(('into,','இன்டூ,')[L],False)
                 add(M(g,L));o.append(',');grp=True
             elif e=='v':add(M(g,L))
             else:bad.append(s)
@@ -101,14 +110,18 @@ def M(s,L,grp=False,prev=''):
             e=s.index('"',i+1);m=s[i+1:e].split('|');w=m[1] if L and len(m)>1 else m[0]
             if m[0] in UN:w=UN[m[0]][L]
             elif len(m)==1 and re.search('[<>]',w):w=M(w.strip('() '),L)
-            elif len(m)==1:bad.append('unit or word "%s"'%s[i+1:e])
-            elif len(m)>1:w=words(w,L)
+            elif re.fullmatch(r"[∠A-Z′'₁₂₃]+",w):w=words(re.sub(r"(?<=[A-Z′'₁₂₃])(?=[A-Z])",' ',w),L)
+            else:w=words(w,L)
             add(w,False);i=e+1;continue
         if c=='_':g,i=grab(s,i+1);o[-1]+=' '+sub(g,L);continue
         if c=='^':
-            g,i=grab(s,i+1);p=M(g,L)
+            z=re.search(r'\(\d+\)$',s[:i]);g,i=grab(s,i+1);p=M(g,L)
+            if z:o.pop()
             if o[-1]==',':
                 add({'2':('the whole squared','ஹோல் ஸ்கொயர்'),'3':('the whole cubed','ஹோல் கியூப்')}.get(g,('the whole to the power '+p,'ஹோல், அடுக்கு '+p))[L],True,True);o.append(',');grp=True;continue
+            if g in('-1','−1') and o[-1] in('sine','cos','tan','சைன்','காஸ்','டேன்'):o[-1]+=(' inverse',' இன்வர்ஸ்')[L];continue
+            if g=='*':o[-1]+=(' star',' ஸ்டார்')[L];continue
+            if g=='3' and o[-1] in('ten','பத்து'):g='3 '
             if g=='2':o[-1]+=(' squared',' ஸ்கொயர்')[L]
             elif g=='3':o[-1]+=(' cubed',' கியூப்')[L]
             elif g in '°\'′':o[-1]+=' '+p
@@ -128,16 +141,24 @@ def M(s,L,grp=False,prev=''):
         if c in '∫∮':add({'∫':('integral','இன்டெக்ரல்'),'∮':('closed integral','மூடிய இன்டெக்ரல்')}[c][L],False);i+=1;continue
         z=re.match(r"\((θ|t|x)([′']?)\)",s[i:])
         if z and fac and not grp:o[-1]+=(' of ',' ஆஃப் ')[L]+M(z.group(1)+z.group(2),L);i+=z.end();continue
-        if c=='(':
-            if fac:add(('into,','இன்டூ,')[L],False)
+        if c in '([':
+            if fac:
+                l=o[-1]
+                if l in('sine','cos','tan','சைன்','காஸ்','டேன்','D'):add(('of','')[L] if l!='D' else ('of','ஆஃப்')[L],False);grp=False
+                else:add(('into,','இன்டூ,')[L],False)
+            elif o and o[-1] in('minus','மைனஸ்') and s[i+1:i+2] in '-−':add(('of','இன்டூ')[L],False)
             i+=1;fac=False;continue
-        if c==')':o.append(',');i+=1;fac=True;grp=True;continue
+        if c in ')]':o.append(',');i+=1;fac=True;grp=True;continue
         if c==',':o.append(',');i+=1;fac=grp=False;continue
         if c=='.' and not re.search(r'\\[vh]\{',prev+s[:i]):i+=1;continue
         if c=='×' and re.search(r'\\[vh]\{[^{}]*\}(_\w|_\{\w+\})?[)\s]*$',prev+s[:i]):add(('cross','கிராஸ்')[L],False);i+=1;continue
         if c=='⇒':o.append('.')
         if c in OP:add(OP[c][L],c in '∞°′\'″');i+=1;continue
-        if c=='|':i+=1;continue
+        if c in '|*':i+=1;continue
+        if c==':':o.append(',');i+=1;fac=grp=False;continue
+        if c=='%':add(('percent','சதவீதம்')[L],False);i+=1;continue
+        if c=='⊕':add(('exclusive OR','எக்ஸ் ஆர்')[L],False);i+=1;continue
+        if c=='↔':add(('corresponds to','ஒப்பு')[L],False);i+=1;continue
         if '\u0b80'<=c<='\u0bff':
             m=re.match(r'[\u0b80-\u0bff ]+',s[i:]);add(m.group().strip(),False);i+=m.end();continue
         bad.append('sign %r in %s'%(c,s));i+=1
@@ -147,14 +168,23 @@ def tidy(t):
     t=re.sub(r'\s+',' ',t);t=re.sub(r'\s+([,.;:])',r'\1',t);t=re.sub(r'[,;:]+(\s*[,;:])+',',',t);t=re.sub(r',\s*\.','.',t);t=re.sub(r'\.(\s*\.)+','.',t);return t.strip(' ,') if not t.endswith('.') else t.strip()
 def words(s,L):
     """a sentence"""
-    s=re.sub(r'\*\*','',s);s=re.sub(r'(\d)/(?=[\$A-Za-z])',lambda m:num(m.group(1),L)+(' by ',' பை ')[L],s);s=re.sub(r'\$\s*\.\s*\$','·',s);s=re.sub(r'(?<![A-Za-z$])([A-Za-z]) ([<>]) ([A-Za-z\d])(?![A-Za-z$])',r'$\1 \2 \3$',s)
+    s=re.sub(r'\*\*','',s);s=re.sub(r'(\d)/(?=[\$A-Za-z])',lambda m:num(m.group(1),L)+(' by ',' பை ')[L],s);s=re.sub(r'\$\.\$|\$ \. \$','·',s);s=re.sub(r'(?<![A-Za-z$])([A-Za-z]) ([<>]) ([A-Za-z\d])(?![A-Za-z$])',r'$\1 \2 \3$',s)
     for u,w in UW.items():s=s.replace(u,w[L])
     s=re.sub(r'\s*\((?:N C⁻¹|C|A|V|J|F|Ω|N|m|W|K|T|H|Hz|C m|V m⁻¹|C m⁻²|C m⁻¹|N m² C⁻¹|C²)\)','',s)
     s=re.sub(r'\$([^$]+)\$\s*(>>|>|<<|<)\s*(?:\$([^$]+)\$|(\d+))',lambda m:'$%s %s %s$'%(m.group(1),m.group(2),m.group(3) or m.group(4)),s)
-    s=re.sub(r'[₀-₉]+',lambda m:' '+' '.join(num(str('₀₁₂₃₄₅₆₇₈₉'.index(c)),L) for c in m.group())+' ',s)
-    s=s.replace('−',(' minus ',' மைனஸ் ')[L]).replace('±',(' plus or minus ',' பிளஸ் ஆர் மைனஸ் ')[L]).replace('°',(' degrees',' டிகிரி')[L]).replace('′',(' dash',' டேஷ்')[L]).replace('≈',(' is nearly ',', தோராயமாக ')[L]).replace('...','.')
-    s=re.sub(r'\(\s*\+\s*\)','',s);s=re.sub(r'\(\s*(minus|மைனஸ்)\s*\)','',s);s=re.sub(r'\b(Bt|Rh)\b',lambda m:' '.join(m.group().upper()),s)
-    s=re.sub(r'(10\^\{?\d+\}?)\$ V\b',r'\1$ '+('volt','வோல்ட்')[L],s);s=s.replace('HCl','H C L')
+    s=re.sub(r'(\d\}?)\$\s?(%s)(?![A-Za-z⁻])'%'|'.join(sorted((re.escape(k) for k in U1 if re.fullmatch('[A-Za-zÅ°]+',k)),key=len,reverse=True)),lambda m:m.group(1)+'$ '+U1[m.group(2)][L],s)
+    def plain(s):
+        s=re.sub(r'\s*\((?:i{1,3}|iv|v)\)\s*',' ',s).strip()
+        s=re.sub(r'(\d)\s?(%s)(?![A-Za-z⁻])'%'|'.join(sorted((re.escape(k) for k in U1 if re.fullmatch('[A-Za-zÅ°]+',k) and k!='A'),key=len,reverse=True)),lambda m:m.group(1)+' '+U1[m.group(2)][L],s)
+        s=re.sub(r'\b(sin|cos|tan)²',lambda m:FN[m.group(1)][L]+(' squared',' ஸ்கொயர்')[L],s)
+        s=re.sub(r'(?<![A-Za-z])(abcd|ab|bc|cd|da)(?![A-Za-z])',lambda m:' '.join(m.group().upper()),s);s=re.sub(r'(\d) A(?=[\s,.;]|$)',lambda m:m.group(1)+' '+U1['A'][L],s)
+        s=s.replace('ₐ',' A').replace('ₘ',' M').replace('∞',(' infinity',' முடிவிலி')[L]).replace('∝',(' is proportional to ',' நேர்த்தகவு ')[L]).replace('∠',(' angle ',' கோணம் ')[L]).replace('%',(' percent',' சதவீதம்')[L]).replace('⁻',(' minus',' மைனஸ்')[L]).replace('⁺',(' plus',' பிளஸ்')[L]).replace('↔',(' corresponds to ',', ')[L]).replace('→',(' to ',', ')[L]).replace('″',(' double dash ',' டபுள் டேஷ் ')[L]).replace('+',(' plus ',' பிளஸ் ')[L]).replace('*',(' star ',' ஸ்டார் ')[L]).replace('Å',(' angstrom',' ஆங்ஸ்ட்ராம்')[L])
+        s=re.sub(r'[₀-₉]+',lambda m:' '+' '.join(num(str('₀₁₂₃₄₅₆₇₈₉'.index(c)),L) for c in m.group())+' ',s)
+        s=s.replace('−',(' minus ',' மைனஸ் ')[L]).replace('±',(' plus or minus ',' பிளஸ் ஆர் மைனஸ் ')[L]).replace('°',(' degrees',' டிகிரி')[L]).replace('′',(' dash ',' டேஷ் ')[L]).replace('≈',(' is nearly ',', தோராயமாக ')[L]).replace('...','.')
+        s=re.sub(r'\(\s*(plus|பிளஸ்)\s*\)','',s);s=re.sub(r'\(\s*(minus|மைனஸ்)\s*\)','',s);s=re.sub(r'\b(Bt|Rh)\b',lambda m:' '.join(m.group().upper()),s)
+        s=s.replace('HCl','H C L')
+        return s
+    s=''.join(x if x.startswith('$') else plain(x) if x.strip() else x for x in re.split(r'(\$[^$]+\$)',s))
     if L:s=re.sub(r'\b1 (?=மீட்டர்|மீ)','ஒரு ',s)
     else:s=re.sub(r'\b1 m\b','1 metre',s);s=re.sub(r'(\d) m\b',r'\1 metres',s)
     if L:
@@ -172,7 +202,7 @@ def words(s,L):
             out.append(' '+r+' ')
         else:
             p=re.sub(r'(?<![A-Za-z])([A-Z]{2,4})(?![A-Za-z])',lambda m:' '.join(m.group()),p)
-            p=re.sub(r'(?<![A-Za-z’\'])d([a-np-z])(?![A-Za-z])',lambda m:'D '+m.group(1).upper(),p)
+            p=re.sub(r'(?<![A-Za-z’\'])d([a-np-zA-Z])(?![A-Za-z])',lambda m:'D '+m.group(1).upper(),p)
             p=re.sub(r'[α-ωϕΦΔΩ]',lambda m:' '+GR[m.group()][L]+' ' if m.group() in GR else m.group(),p)
             p=re.sub(r'(?<![A-Za-z’\'])([b-z])(?![A-Za-z’\'])' if L==0 else r'(?<![A-Za-z])([a-z])(?![A-Za-z])',lambda m:let(m.group(1),L),p)
             if L:
@@ -207,21 +237,26 @@ def build(q,fix):
                 if x.get('eq'):
                     e='';seg=0;g=False;pv=''
                     for a,s,*_ in x['eq']:
-                        w=M(s,L,g,pv);pv+=s
+                        w=M(s,L,g,pv);lp=pv[-1:];pv+=s
+                        if re.match(r'(\\[pb]\{|\()',s) and lp and lp not in '=+-−×⇒∝±≈><.·,' and w and not re.match('into|இன்டூ',w):w=(('of ','') if re.search(r'(sin|cos|tan)(\^\{[-−]1\})?$',pv[:-len(s)]) else ('into, ','இன்டூ, '))[L]+w
                         if g and w and s[0] not in '=+-−×⇒∝±≈><.·,' and not e.endswith('. '):e=e.rstrip(' ,')+', '
                         g=GRP
-                        if s[0]=='"' and '|' in s:e=e.rstrip(' ,')+(', ' if e else '');seg=0
+                        if s[0]=='"' and ('|' in s or '=' in s):e=e.rstrip(' ,')+(', ' if e else '');seg=0
                         if not w:
                             if s.strip()==',':e=e.rstrip(' ,')+'. ';seg=0
                             continue
                         if e and ((s in('=','∝') and seg>=3) or (s in('+','-','−') and seg>=5)):e=e.rstrip()+', ';seg=0
-                        if s=='⇒':e=e.rstrip(' ,')+'. ';seg=0
+                        if s=='⇒':e=e.rstrip(' ,.')+'. ';w=w.lstrip('. ');seg=-1
                         e+='{%g}'%round(a,1)+w+(', ' if re.search(r'\\I\{[^{}]*\}\{[^{}]*\}$',s) and not w.endswith('of') else ' ');seg+=len(w.split())
                     e=stop(tidy(e))
                     if x.get('no'):e+=' {%g}'%round(x['eq'][-1][0]+.4,1)+(('This is equation %s.'%num(str(x['no']),0)) if L==0 else 'இது சமன்பாடு %s.'%num(str(x['no']),1))
                     t+=' '+e
                 elif x.get('box'):t+=' {%g}'%round(x['at'],1)+stop(M(x['box'],L))
-                else:t+=' {%g}'%round(x['at'],1)+stop(words(x[lg],L),go)
+                else:
+                    y=stop(words(x[lg],L),go);z=re.match(re.escape(h.rstrip('.'))+r'\s*:\s*',y,re.I)
+                    if ln==1 and z:y=y[z.end():];y=y[:1].upper()+y[1:]
+                    t+=' {%g}'%round(x['at'],1)+y
+            if L:t=re.sub(r'(?<!புள்ளி )(?<!\S)ஒன்று (?=(?:%s)(?![\u0b80-\u0bff]))'%'|'.join(sorted({v[1].split()[0] for v in U1.values()},key=len,reverse=True)),'ஒரு ',t);t=re.sub(r'(?<=[A-Z])(?=[\u0b80-\u0bff])','-',t)
             T.append(re.sub(r'\}\s+','}',re.sub(r'\s+',' ',t)))
         R[lg]=T
     return R
@@ -232,7 +267,7 @@ if __name__=='__main__':
     for id in sorted(S,key=lambda x:int(x.split('q')[1])):
         if only and id.split('-')[1] not in only:continue
         f=os.path.join(VD,id+'.json')
-        if os.path.exists(f) and json.load(open(f,encoding='utf8')).get('hand'):continue
+        if os.path.exists(f) and json.load(open(f,encoding='utf8')).keys()&{'hand','made'}:continue
         bad.clear();r=build(S[id],fx.get(id,{}));n=[sum(len(re.sub(r'\{[^}]*\}','',t)) for t in r[l]) for l in('en','ta')];tot+=sum(n)
         json.dump({'id':id,'voice':{'en':'Sudhavalli English','ta':'Sudhavalli'},'model':'Eleven v4','en':r['en'],'ta':r['ta']},open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1)
         print(id,'steps',len(r['en']),'letters',n,*('\n   ?? '+b for b in dict.fromkeys(bad)))

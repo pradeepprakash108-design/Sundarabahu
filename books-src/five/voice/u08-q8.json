@@ -1,0 +1,22 @@
+{
+ "id": "u08-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "One photon, one electron. {0.5}When a photon of energy H new falls on a metal surface, it is completely absorbed by a single electron and the electron is ejected.",
+  "Where does the energy go? {0.5}A part of the energy is used to cross the potential barrier of the metal, work function phi naught. The remaining energy is the kinetic energy of the electron. {8.6}By the law of conservation of energy, {11}H new {11.3}equals {11.6}phi naught, {11.9}plus {12.2}one by two, into M V squared. {12.6}This is equation one.",
+  "Threshold frequency. {0.5}If the frequency is reduced, the kinetic energy is also reduced. At a frequency new naught the electron is just ejected with zero kinetic energy. {7.5}H new naught, {7.8}equals {8.1}phi naught.",
+  "Einstein’s equation. {0.5}Put this in equation one. {2.1}H new equals H new naught plus one by two, into M V squared. {4.3}If the electron loses no energy by internal collisions, it comes out with the maximum kinetic energy. {9.4}K max {9.7}equals {10}one by two, into M V max squared. {11.7}K max {12}equals {12.3}H new, {12.6}minus {12.9}phi naught.",
+  "Graph. {0.5}The graph between K max and new is a straight line. Its slope is H and its Y-intercept is minus phi naught."
+ ],
+ "ta": [
+  "ஒரு ஃபோட்டான், ஒரு எலக்ட்ரான். {0.5}H நியூ ஆற்றல் கொண்ட ஃபோட்டான் உலோகப் பரப்பின் மீது படும்போது, அது முழுவதும் ஒரே எலக்ட்ரானால் உட்கவரப்பட்டு அந்த எலக்ட்ரான் உமிழப்படுகிறது.",
+  "ஆற்றல் எங்கே செல்கிறது? {0.5}ஆற்றலின் ஒரு பகுதி உலோகத்தின் மின்னழுத்த அரணைக் கடக்கப் பயன்படுகிறது, வெளியேற்று ஆற்றல் ஃபை நாட். மீதமுள்ளது எலக்ட்ரானின் இயக்க ஆற்றலாகிறது. {8.6}ஆற்றல் மாறா விதிப்படி, {11}H நியூ {11.3}சமம் {11.6}ஃபை நாட், {11.9}பிளஸ் {12.2}ஒன்று பை இரண்டு, இன்டூ M V ஸ்கொயர். {12.6}இது சமன்பாடு ஒன்று.",
+  "பயன்தொடக்க அதிர்வெண். {0.5}அதிர்வெண்ணைக் குறைத்தால் இயக்க ஆற்றலும் குறையும். நியூ நாட் அதிர்வெண்ணில் எலக்ட்ரான் சுழி இயக்க ஆற்றலுடன் உமிழப்படும். {7.5}H நியூ நாட், {7.8}சமம் {8.1}ஃபை நாட்.",
+  "ஐன்ஸ்டீனின் சமன்பாடு. {0.5}இதைச் சமன்பாடு ஒன்றில் பிரதியிட, {2.1}H நியூ சமம் H நியூ நாட் பிளஸ் ஒன்று பை இரண்டு, இன்டூ M V ஸ்கொயர். {4.3}அக மோதல்களால் ஆற்றல் இழப்பு இல்லை எனில் எலக்ட்ரான் பெரும இயக்க ஆற்றலுடன் வெளிவரும். {9.4}K மேக்ஸ் {9.7}சமம் {10}ஒன்று பை இரண்டு, இன்டூ M V மேக்ஸ் ஸ்கொயர். {11.7}K மேக்ஸ் {12}சமம் {12.3}H நியூ, {12.6}மைனஸ் {12.9}ஃபை நாட்.",
+  "வரைபடம். {0.5}K மேக்ஸுக்கும் நியூவுக்கும் இடையே உள்ள வரைபடம் ஒரு நேர்க்கோடு. அதன் சாய்வு H; Y, அச்சு வெட்டுப்பகுதி மைனஸ் ஃபை நாட்."
+ ]
+}

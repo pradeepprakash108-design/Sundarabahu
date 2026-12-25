@@ -1,0 +1,20 @@
+{
+ "id": "u07-q11",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Image of a point. {0.5}Diffraction spreads the image of every point. For a rectangular slit the first minimum is at A sin theta equals lambda. {6.7}A circular aperture gives a pattern of concentric circles called Airy’s discs. For this, {10.9}A {11.2}sine theta, {11.5}equals {11.8}1.22 lambda.",
+  "Size of the central disc. {0.5}For small angles sin theta is nearly theta. {2.9}theta {3.2}equals {3.5}1.22 lambda by A. {5.2}From the figure, theta equals R naught by F. So, {7.6}R naught {7.9}equals {8.2}1.22 lambda F by A.",
+  "Rayleigh’s criterion. {0.5}Two points close to each other give overlapping patterns. The image is unresolved. {4.5}Two points are just resolved when the central maximum of one pattern coincides with the first minimum of the other. {10.4}Then the distance between the two maxima is R naught. If it is more, they are well resolved. {15.5}R naught is the spatial resolution and theta is the angular resolution.",
+  "Resolving power. {0.5}The ability of an optical instrument to distinguish two closely adjacent objects or points is called its resolving power. {6.1}Resolving power is the reciprocal of resolution. {8.5}Resolving power equals one by R naught, equals A by 1.22 lambda F. {10.7}For better resolution, the wavelength used must be small and the aperture must be large."
+ ],
+ "ta": [
+  "ஒரு புள்ளியின் பிம்பம். {0.5}விளிம்பு விளைவால் ஒவ்வொரு புள்ளியின் பிம்பமும் பரவுகிறது. செவ்வகப் பிளவுக்கு முதல் சிறுமம் A சைன் தீட்டா சமம் லாம்டா. {6.7}வட்டத் துளை, ஏரி தட்டுகள் எனப்படும் பொது மைய வட்ட அமைப்பைத் தரும். இதற்கு, {10.9}A {11.2}சைன் தீட்டா, {11.5}சமம் {11.8}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா.",
+  "மைய வட்டின் அளவு. {0.5}சிறிய கோணங்களுக்கு சைன் தீட்டா, தோராயமாக தீட்டா. {2.9}தீட்டா {3.2}சமம் {3.5}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா பை A. {5.2}படத்திலிருந்து தீட்டா சமம் R நாட் பை F. எனவே, {7.6}R நாட் {7.9}சமம் {8.2}ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா F பை A.",
+  "இராலேயின் நிபந்தனை. {0.5}மிக அருகில் உள்ள இரு புள்ளிகளின் அமைப்புகள் ஒன்றின்மீது ஒன்று பொருந்தும். பிம்பம் பிரிக்கப்படாதது. {4.5}ஒன்றின் மையப் பெருமம் மற்றதன் முதல் சிறுமத்துடன் பொருந்தும்போது இரு புள்ளிகளும் சற்றே பிரிக்கப்பட்டவை. {10.4}அப்போது இரு பெருமங்களுக்கு இடைத்தொலைவு R நாட். இதைவிட அதிகமானால் நன்கு பிரிக்கப்பட்டவை. {15.5}R நாட் இடம்சார் பிரிப்பு; தீட்டா கோணம்சார் பிரிப்பு.",
+  "பிரிதிறன். {0.5}மிக அருகருகே உள்ள இரு பொருள்களை அல்லது புள்ளிகளைப் பிரித்துக்காட்டும் திறமையே ஒளியியல் கருவியின் பிரிதிறன் எனப்படும். {6.1}பிரிதிறன், பிரிப்பின் தலைகீழி ஆகும். {8.5}பிரிதிறன் சமம் ஒன்று பை R நாட், சமம் A பை ஒன்று புள்ளி இரண்டு இரண்டு லாம்டா F. {10.7}நன்கு பிரித்துக்காட்ட, பயன்படுத்தும் ஒளியின் அலைநீளம் குறைவாகவும் துளையின் அளவு அதிகமாகவும் இருக்க வேண்டும்."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "u07-q10",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "White light on a grating. {0.5}The spectrometer is adjusted and the grating is mounted on the prism table. The slit is illuminated by white light.",
+  "Central maximum. {0.5}The central maximum is white. Here all the colours meet with no path difference and interfere constructively.",
+  "Coloured spectrum on both sides. {0.5}As theta increases, the condition for maximum is satisfied for all the colours from violet to red. {5.6}So a spectrum from violet to red is formed on either side of the central maximum, for each order M equals 1, 2.",
+  "Measure the angle. {0.5}The angle theta at which each colour appears is measured with the telescope for various orders. {5.3}The wavelength of each colour is calculated from, {8}lambda equals sine theta by N M. {10.2}N is the number of rulings per metre in the grating. M is the order of the diffraction image."
+ ],
+ "ta": [
+  "கீற்றணி மீது வெள்ளை ஒளி. {0.5}நிறமாலைமானியைச் சீரமைத்து, கீற்றணியை முப்பட்டக மேடை மீது பொருத்தி, பிளவை வெள்ளை ஒளியால் ஒளியூட்ட வேண்டும்.",
+  "மையப் பெருமம். {0.5}மையப் பெருமம் வெண்மையாகத் தெரியும். இங்கு அனைத்து வண்ணங்களும் பாதை வேறுபாடின்றி ஆக்கக் குறுக்கீட்டு விளைவை ஏற்படுத்துகின்றன.",
+  "இருபுறமும் வண்ண நிறமாலை. {0.5}தீட்டா அதிகரிக்கும்போது ஊதா முதல் சிவப்பு வரை அனைத்து வண்ணங்களுக்கும் பெருமத்திற்கான நிபந்தனை நிறைவேறுகிறது. {5.6}எனவே M சமம் ஒன்று, இரண்டு. என்ற ஒவ்வொரு வரிசைக்கும் மையப் பெருமத்தின் இருபுறமும் ஊதா முதல் சிவப்பு வரை நிறமாலை உருவாகிறது.",
+  "கோணத்தை அளத்தல். {0.5}வெவ்வேறு வரிசைகளுக்கு ஒவ்வொரு வண்ணமும் தோன்றும் கோணம் தீட்டா தொலைநோக்கியால் அளக்கப்படுகிறது. {5.3}ஒவ்வொரு வண்ணத்தின் அலைநீளமும் பின்வரும் சமன்பாட்டால் கணக்கிடப்படுகிறது, {8}லாம்டா சமம் சைன் தீட்டா பை N M. {10.2}N கீற்றணியில் ஒரு மீட்டரில் உள்ள கோடுகளின் எண்ணிக்கை. M விளிம்பு விளைவுப் பிம்பத்தின் வரிசை."
+ ]
+}

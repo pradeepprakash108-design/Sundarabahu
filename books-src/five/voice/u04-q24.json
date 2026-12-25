@@ -1,0 +1,21 @@
+{
+ "id": "u04-q24",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Two oscillating systems. {0.5}In L C oscillations there are two forms of energy: electrical energy of the charged capacitor and magnetic energy of the inductor carrying current. {7.2}The spring-mass system also has two: potential energy of the compressed or extended spring and kinetic energy of the mass.",
+  "Compare the energies. {0.5}Capacitor and spring, {2}one by two, into, one by C, into Q squared {2.3}and {2.6}one by two, into K X squared. {4.3}Inductor and mass, {5.8}one by two, into L I squared {6.1}and {6.4}one by two, into M V squared.",
+  "Analogous quantities. {0.5}Charge Q corresponds to displacement X. {2.4}Current I equals D Q by D T corresponds to velocity V equals D X by D T. {5.3}Inductance L corresponds to mass M. {7.1}Reciprocal of capacitance one by C corresponds to force constant K.",
+  "Angular frequency. {0.5}The angular frequency of the spring-mass system is, {3.2}omega {3.5}equals {3.8}root of K by M. {5.5}Replace K by one by C and M by L. {8.1}omega equals one by root of L C."
+ ],
+ "ta": [
+  "அலைவுறும் இரு அமைப்புகள். {0.5}L C அலைவுகளில் இரு வகை ஆற்றல்கள்: மின்னேற்றம் பெற்ற மின்தேக்கியின் மின் ஆற்றல்; மின்னோட்டம் பாயும் மின்தூண்டியின் காந்த ஆற்றல். {7.2}சுருள்வில், நிறை அமைப்பிலும் இரு வகை: அமுக்கப்பட்ட அல்லது நீட்டப்பட்ட சுருள்வில்லின் நிலை ஆற்றல்; நிறையின் இயக்க ஆற்றல்.",
+  "ஆற்றல்களை ஒப்பிடுதல். {0.5}மின்தேக்கியும் சுருள்வில்லும், {2}ஒன்று பை இரண்டு, இன்டூ, ஒன்று பை C, இன்டூ Q ஸ்கொயர் {2.3}மற்றும் {2.6}ஒன்று பை இரண்டு, இன்டூ K X ஸ்கொயர். {4.3}மின்தூண்டியும் நிறையும், {5.8}ஒன்று பை இரண்டு, இன்டூ L I ஸ்கொயர் {6.1}மற்றும் {6.4}ஒன்று பை இரண்டு, இன்டூ M V ஸ்கொயர்.",
+  "ஒப்புமை அளவுகள். {0.5}மின்னூட்டம் Q, இடப்பெயர்ச்சி X. {2.4}மின்னோட்டம் I சமம் D Q பை D T, திசைவேகம் V சமம் D X பை D T. {5.3}மின்தூண்டல் எண் L, நிறை M. {7.1}மின்தேக்குத்திறனின் தலைகீழி ஒன்று பை C, விசை மாறிலி K.",
+  "கோண அதிர்வெண். {0.5}சுருள்வில், நிறை அமைப்பின் கோண அதிர்வெண், {3.2}ஒமேகா {3.5}சமம் {3.8}ரூட் K பை M. {5.5}K க்குப் பதில் ஒன்று பை C, M க்குப் பதில் L எனப் பிரதியிட, {8.1}ஒமேகா சமம் ஒன்று பை ரூட் L C."
+ ],
+ "made": true
+}

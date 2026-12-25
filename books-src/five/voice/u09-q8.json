@@ -1,0 +1,24 @@
+{
+ "id": "u09-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "What is beta decay? {0.5}In beta decay a radioactive nucleus emits either an electron or a positron. {4.5}If an electron, E to the power minus, is emitted it is beta to the power minus decay. If a positron, E to the power plus, is emitted it is beta to the power plus decay.",
+  "beta minus decay. {0.5}The atomic number increases by one. The mass number remains the same. {4.2}Z X A {4.5}to {4.8}Z plus one Y A, {5.1}plus {5.4}E to the power minus, {5.7}plus {6}new bar. {7.7}One neutron in the nucleus converts into a proton by emitting an electron and an antineutrino, new bar. {12.8}N {13.1}to {13.4}P {13.7}plus {14}E to the power minus, {14.3}plus {14.6}new bar.",
+  "Example of beta minus decay. {0.5}six C 14 {0.8}to {1.1}seven N 14, {1.4}plus {1.7}E to the power minus, {2}plus {2.3}new bar.",
+  "beta plus decay. {0.5}The atomic number decreases by one. The mass number remains the same. {4.2}Z X A {4.5}to {4.8}Z minus one Y A, {5.1}plus {5.4}E to the power plus, {5.7}plus {6}new. {7.7}One proton in the nucleus converts into a neutron by emitting a positron and a neutrino, new. {12.8}P {13.1}to {13.4}N {13.7}plus {14}E to the power plus, {14.3}plus {14.6}new.",
+  "Example of beta plus decay. {0.5}eleven N A 22 {0.8}to {1.1}ten N E 22, {1.4}plus {1.7}E to the power plus, {2}plus {2.3}new.",
+  "Important point. {0.5}The electron or positron does not come from inside the nucleus. It is produced only when the neutron changes into a proton or the proton changes into a neutron."
+ ],
+ "ta": [
+  "பீட்டா சிதைவு என்றால் என்ன? {0.5}பீட்டா சிதைவின்போது, கதிரியக்க அணுக்கரு எலக்ட்ரான் அல்லது பாசிட்ரானை வெளிவிடுகிறது. {4.5}எலக்ட்ரான், E-இன் அடுக்கு மைனஸ், வெளியிடப்பட்டால் பீட்டா-இன் அடுக்கு மைனஸ் சிதைவு; பாசிட்ரான், E-இன் அடுக்கு பிளஸ், வெளியிடப்பட்டால் பீட்டா-இன் அடுக்கு பிளஸ் சிதைவு.",
+  "பீட்டா மைனஸ் சிதைவு. {0.5}அணு எண் ஒன்று அதிகரிக்கும். நிறை எண் மாறாது. {4.2}Z X A {4.5}டு {4.8}Z பிளஸ் ஒன்று Y A, {5.1}பிளஸ் {5.4}E-இன் அடுக்கு மைனஸ் {5.7}பிளஸ் {6}நியூ பார். {7.7}அணுக்கருவில் உள்ள ஒரு நியூட்ரான், எலக்ட்ரானையும் எதிர் நியூட்ரினோவையும், நியூ பார், வெளியிட்டுப் புரோட்டானாக மாறுகிறது. {12.8}N {13.1}டு {13.4}P {13.7}பிளஸ் {14}E-இன் அடுக்கு மைனஸ், {14.3}பிளஸ் {14.6}நியூ பார்.",
+  "பீட்டா மைனஸ் சிதைவுக்கு எடுத்துக்காட்டு. {0.5}ஆறு C பதினான்கு {0.8}டு {1.1}ஏழு N பதினான்கு, {1.4}பிளஸ் {1.7}E-இன் அடுக்கு மைனஸ் {2}பிளஸ் {2.3}நியூ பார்.",
+  "பீட்டா பிளஸ் சிதைவு. {0.5}அணு எண் ஒன்று குறையும். நிறை எண் மாறாது. {4.2}Z X A {4.5}டு {4.8}Z மைனஸ் ஒன்று Y A, {5.1}பிளஸ் {5.4}E-இன் அடுக்கு பிளஸ் {5.7}பிளஸ் {6}நியூ. {7.7}அணுக்கருவில் உள்ள ஒரு புரோட்டான், பாசிட்ரானையும் நியூட்ரினோவையும், நியூ, வெளியிட்டு நியூட்ரானாக மாறுகிறது. {12.8}P {13.1}டு {13.4}N {13.7}பிளஸ் {14}E-இன் அடுக்கு பிளஸ், {14.3}பிளஸ் {14.6}நியூ.",
+  "பீட்டா பிளஸ் சிதைவுக்கு எடுத்துக்காட்டு. {0.5}பதினொன்று N A இருபத்து இரண்டு {0.8}டு {1.1}பத்து N E இருபத்து இரண்டு, {1.4}பிளஸ் {1.7}E-இன் அடுக்கு பிளஸ் {2}பிளஸ் {2.3}நியூ.",
+  "முக்கியக் குறிப்பு. {0.5}எலக்ட்ரானோ பாசிட்ரானோ அணுக்கருவினுள் இருந்ததில்லை. நியூட்ரான் புரோட்டானாகவோ, புரோட்டான் நியூட்ரானாகவோ மாறும்போது மட்டுமே அவை உருவாகின்றன."
+ ]
+}

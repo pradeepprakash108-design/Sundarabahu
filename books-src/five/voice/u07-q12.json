@@ -1,0 +1,22 @@
+{
+ "id": "u07-q12",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Simple microscope. {0.5}It is a single convex lens of small focal length F. The object is placed within the focal length. {6.1}The nearest point where the eye can see clearly is the near point. For a healthy eye its distance D is 25 centimetre.",
+  "Near point focusing. {0.5}M {0.8}equals {1.1}V by U, {1.4}equals {1.7}minus D by minus U, {2}equals {2.3}D by U. {4}Using the lens equation, M equals 1 minus V by F. Put V equals minus D. {8}M equals one plus D by F.",
+  "Without the lens. {0.5}In normal focusing the image is at infinity. So we use angular magnification. It is the ratio of the angle subtended by the image with aided eye to the angle subtended by the object with unaided eye. {11}M {11.3}equals {11.6}theta I by theta naught. {12}This is equation one. {13.3}For unaided eye, {14.8}tan theta naught {15.1}is nearly equal to {15.4}theta naught, {15.7}equals {16}H by D.",
+  "Normal focusing. {0.5}For aided eye, {2}tan theta I {2.3}is nearly equal to {2.6}theta I, {2.9}equals {3.2}H by F. {4.9}Put these in equation one. {6.5}M {6.8}equals {7.1}H by F by H by D. {8.8}M equals D by F.",
+  "Compare. {0.5}The magnification for normal focusing is one less than that of near point focusing. But viewing is more comfortable in normal focusing."
+ ],
+ "ta": [
+  "எளிய நுண்ணோக்கி. {0.5}இது குறைந்த குவியத்தூரம் F கொண்ட ஒரு குவிலென்ஸ். பொருள் குவியத்தூரத்திற்குள் வைக்கப்படுகிறது. {6.1}கண்ணால் தெளிவாகக் காணக்கூடிய மிக அருகிலுள்ள புள்ளி அண்மைப்புள்ளி. நலமான கண்ணுக்கு அதன் தொலைவு D சமம் இருபத்து ஐந்து சென்டிமீட்டர்.",
+  "அண்மைப்புள்ளி குவியப்படுத்துதல். {0.5}M {0.8}சமம் {1.1}V பை U, {1.4}சமம் {1.7}மைனஸ் D பை மைனஸ் U, {2}சமம் {2.3}D பை U. {4}லென்ஸ் சமன்பாட்டின்படி M சமம் ஒன்று மைனஸ் V பை F. V சமம் மைனஸ் D எனப் பிரதியிட, {8}M சமம் ஒன்று பிளஸ் D பை F.",
+  "லென்ஸ் இல்லாமல். {0.5}இயல்புநிலைக் குவியப்படுத்துதலில் பிம்பம் ஈறிலாத் தொலைவில் உள்ளது. எனவே கோண உருப்பெருக்கத்தைப் பயன்படுத்துகிறோம்: லென்ஸ் உதவியுடன் பிம்பம் ஏற்படுத்தும் கோணத்திற்கும், வெறும் கண்ணால் பார்க்கும் பொருள் ஏற்படுத்தும் கோணத்திற்கும் உள்ள விகிதம். {11}M {11.3}சமம் {11.6}தீட்டா I பை தீட்டா நாட். {12}இது சமன்பாடு ஒன்று. {13.3}வெறும் கண்ணுக்கு, {14.8}டேன் தீட்டா நாட் {15.1}தோராயமாக {15.4}தீட்டா நாட், {15.7}சமம் {16}H பை D.",
+  "இயல்புநிலைக் குவியப்படுத்துதல். {0.5}லென்ஸ் உதவியுடன், {2}டேன் தீட்டா I {2.3}தோராயமாக {2.6}தீட்டா I, {2.9}சமம் {3.2}H பை F. {4.9}இவற்றைச் சமன்பாடு ஒன்றில் பிரதியிட, {6.5}M {6.8}சமம் {7.1}H பை F பை H பை D. {8.8}M சமம் D பை F.",
+  "ஒப்பீடு. {0.5}இயல்புநிலை உருப்பெருக்கம் அண்மைப்புள்ளி உருப்பெருக்கத்தை விட ஒன்று குறைவு. ஆனால் இயல்புநிலையில் பார்ப்பது கண்ணுக்கு எளிதானது."
+ ]
+}

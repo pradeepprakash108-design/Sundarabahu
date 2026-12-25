@@ -1,0 +1,21 @@
+{
+ "id": "u04-q12",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Two main parts. {0.5}An alternator has two major parts: stator and rotor. The stator is stationary. The rotor rotates inside the stator. {6.1}In commercial alternators, the armature winding is on the stator and the field magnet is on the rotor.",
+  "Stator core. {0.5}The stator core is a hollow cylinder made of iron or steel alloy. {4.5}It is made of insulated thin sheets, laminations, to reduce eddy current loss. Slots are cut on the inner side to hold the armature windings.",
+  "Armature winding. {0.5}The coils wound in the slots of the stator core are the armature windings. The emf is induced in them.",
+  "Rotor. {0.5}The rotor has the magnetic field windings. A D C source magnetises the poles. {4.5}The ends of the field windings are connected to a pair of slip rings fixed on the shaft. They rotate with the rotor. {11.2}Two brushes slide over the slip rings and keep the connection between the D C source and the field windings."
+ ],
+ "ta": [
+  "இரு பெரும் பாகங்கள். {0.5}மின்னியற்றியில் நிலையி, சுழலி என இரு பெரும் பாகங்கள் உள்ளன. நிலையி நிலையானது. சுழலி அதன் உள்ளே சுழலும். {6.1}வணிகரீதியிலான மின்னியற்றிகளில் சுருளிச் சுற்று நிலையியிலும், புலக்காந்தம் சுழலியிலும் இருக்கும்.",
+  "நிலையி உள்ளகம். {0.5}நிலையி உள்ளகம் இரும்பு அல்லது எஃகு உலோகக் கலவையால் ஆன உள்ளீடற்ற உருளை. {4.5}சுழல் மின்னோட்ட இழப்பைக் குறைக்க, காப்பிடப்பட்ட மெல்லிய தகடுகளால் கட்டப்படுகிறது. சுருளிச் சுற்றுகளைப் பொருத்த உட்புறம் வரித்துளைகள் வெட்டப்பட்டுள்ளன.",
+  "சுருளிச் சுற்று. {0.5}நிலையி உள்ளகத்தின் வரித்துளைகளில் அமைந்துள்ள கம்பிச்சுருள்கள் சுருளிச் சுற்றுகள் ஆகும். இவற்றில் மின்னியக்கு விசை தூண்டப்படுகிறது.",
+  "சுழலி. {0.5}சுழலியில் காந்தப்புலக் கம்பிச்சுற்றுகள் உள்ளன. நேர்த்திசை மின்னோட்ட மூலம் துருவங்களைக் காந்தமாக்குகிறது. {4.5}புலச்சுற்றுகளின் முனைகள் தண்டுடன் இணைந்த ஒரு சோடி நழுவு வளையங்களுடன் இணைக்கப்பட்டுள்ளன. இவை சுழலியுடன் சேர்ந்து சுழலும். {11.2}நேர்த்திசை மின்னோட்ட மூலத்துக்கும் புலச்சுற்றுகளுக்கும் இடையே இணைப்பை ஏற்படுத்த, இரு தூரிகைகள் நழுவு வளையங்களின் மீது நழுவிச் செல்லும்."
+ ],
+ "made": true
+}

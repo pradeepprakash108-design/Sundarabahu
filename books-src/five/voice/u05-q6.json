@@ -1,0 +1,22 @@
+{
+ "id": "u05-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "How they are produced and travel. {0.5}equation one They are produced by any accelerated charge. {3.2}equation two They do not require any medium. So they are non-mechanical waves.",
+  "Transverse waves. {0.5}equation three They are transverse waves. The electric field vector, the magnetic field vector and the direction of propagation are mutually perpendicular.",
+  "Speed. {0.5}equation four In vacuum they travel with the speed of light. {3.7}C {4}equals {4.3}one by root of epsilon naught mew naught, {4.6}equals {4.9}three {5.2}into {5.5}ten to the power eight {5.8}metre per second. {7.5}equation five In a medium the speed is less than that in vacuum, V is less than C. Refractive index, {12.6}N {12.9}equals {13.2}C by V, {13.5}equals {13.8}root of epsilon R mew R.",
+  "Behaviour. {0.5}equation six They are not deflected by an electric field or a magnetic field. {4.5}equation seven They show interference, diffraction and polarisation.",
+  "Energy and momentum. {0.5}equation eight They carry energy, linear momentum and angular momentum. {3.4}equation nine If a wave of energy U is completely absorbed by a surface, the momentum given to it is, {9.1}P {9.4}equals {9.7}U by C. {11.4}equation ten If it is totally reflected, the momentum given to the surface is, {15.4}delta P {15.7}equals {16}U by C, {16.3}minus {16.6}minus U by C, {16.9}equals {17.2}two U by C."
+ ],
+ "ta": [
+  "உருவாக்கமும் பரவலும். {0.5}சமன்பாடு ஒன்று முடுக்கிவிடப்பட்ட மின்துகள்கள் மின்காந்த அலைகளை உருவாக்குகின்றன. {3.2}சமன்பாடு இரண்டு இவை பரவ எந்த ஊடகமும் தேவையில்லை. எனவே இவை இயந்திர அலைகள் அல்ல.",
+  "குறுக்கலைகள். {0.5}சமன்பாடு மூன்று இவை குறுக்கலைகள். மின்புல வெக்டர், காந்தப்புல வெக்டர், அலை பரவும் திசை மூன்றும் ஒன்றுக்கொன்று செங்குத்தானவை.",
+  "வேகம். {0.5}சமன்பாடு நான்கு வெற்றிடத்தில் ஒளியின் வேகத்தில் செல்கின்றன. {3.7}C {4}சமம் {4.3}ஒன்று பை ரூட் எப்சிலான் நாட் மியூ நாட், {4.6}சமம் {4.9}மூன்று {5.2}இன்டூ {5.5}பத்தின் அடுக்கு எட்டு {5.8}மீட்டர் பெர் செகண்ட். {7.5}சமன்பாடு ஐந்து ஊடகத்தில் வேகம் வெற்றிடத்தை விடக் குறைவு, V, C-ஐ விடக் குறைவு. ஒளிவிலகல் எண், {12.6}N {12.9}சமம் {13.2}C பை V, {13.5}சமம் {13.8}ரூட் எப்சிலான் R மியூ R.",
+  "இயல்பு. {0.5}சமன்பாடு ஆறு மின்புலத்தாலும் காந்தப்புலத்தாலும் விலகல் அடையாது. {4.5}சமன்பாடு ஏழு குறுக்கீட்டு விளைவு, விளிம்பு விளைவு, தளவிளைவு ஆகியவற்றுக்கு உட்படும்.",
+  "ஆற்றலும் உந்தமும். {0.5}சமன்பாடு எட்டு இவை ஆற்றல், நேர்க்கோட்டு உந்தம், கோண உந்தம் ஆகியவற்றைக் கொண்டுள்ளன. {3.4}சமன்பாடு ஒன்பது U ஆற்றல் கொண்ட அலை ஒரு பரப்பால் முழுவதும் உட்கவரப்பட்டால், பரப்புக்கு அளிக்கப்படும் உந்தம், {9.1}P {9.4}சமம் {9.7}U பை C. {11.4}சமன்பாடு பத்து அலை முழுவதும் எதிரொளிக்கப்பட்டால், பரப்புக்கு அளிக்கப்படும் உந்தம், {15.4}டெல்டா P {15.7}சமம் {16}U பை C, {16.3}மைனஸ் {16.6}மைனஸ் U பை C, {16.9}சமம் {17.2}இரண்டு U பை C."
+ ]
+}

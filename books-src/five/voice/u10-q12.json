@@ -1,0 +1,24 @@
+{
+ "id": "u10-q12",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "First theorem: statement. {0.5}The complement of the sum of two logical inputs is equal to the product of its complements. {5.6}A plus B bar equals A bar B bar.",
+  "Proof of the first theorem. {0.5}The Boolean equation for N O R gate is, {2.9}Y {3.2}equals {3.5}A plus B bar. {5.2}The Boolean equation for a bubbled A N D gate is, {8.1}Y {8.4}equals {8.7}A bar {9.3}B bar. {11}Both generate the same outputs for the same inputs, as seen in the truth table.",
+  "First theorem: circuit. {0.5}Thus the first theorem is proved. A N O R gate is equal to a bubbled A N D gate.",
+  "Second theorem: statement. {0.5}The complement of the product of two inputs is equal to the sum of its complements. {5.3}A B bar equals A bar plus B bar.",
+  "Proof of the second theorem. {0.5}The Boolean equation for N A N D gate is, {2.9}Y {3.2}equals {3.5}A B bar. {5.2}The Boolean equation for a bubbled O R gate is, {8.1}Y {8.4}equals {8.7}A bar {9}plus {9.3}B bar. {11}Both generate the same outputs for the same inputs, as seen in the truth table.",
+  "Second theorem: circuit. {0.5}Thus the second theorem is proved. A N A N D gate is equal to a bubbled O R gate."
+ ],
+ "ta": [
+  "முதல் தேற்றம்: கூற்று. {0.5}இரு லாஜிக் உள்ளீடுகளின் கூடுதலின் நிரப்பியானது அவற்றின் நிரப்பிகளின் பெருக்கல்பலனுக்குச் சமம். {5.6}A பிளஸ் B பார் சமம் A பார் B பார்.",
+  "முதல் தேற்றத்தின் நிரூபணம். {0.5}N O R கேட்டின் பூலியன் சமன்பாடு, {2.9}Y {3.2}சமம் {3.5}A பிளஸ் B பார். {5.2}குமிழ் இணைக்கப்பட்ட A N D கேட்டின் பூலியன் சமன்பாடு, {8.1}Y {8.4}சமம் {8.7}A பார் {9.3}B பார். {11}உண்மை அட்டவணையில் காண்பதுபோல், சமமான உள்ளீடுகளுக்கு இரண்டும் ஒரே வெளியீட்டைத் தருகின்றன.",
+  "முதல் தேற்றம்: சுற்று. {0.5}இவ்வாறு முதல் தேற்றம் நிரூபிக்கப்பட்டது. ஒரு N O R கேட், குமிழ் இணைக்கப்பட்ட A N D கேட்டுக்குச் சமம்.",
+  "இரண்டாம் தேற்றம்: கூற்று. {0.5}இரு உள்ளீடுகளின் பெருக்கல்பலனின் நிரப்பியானது அவற்றின் நிரப்பிகளின் கூடுதலுக்குச் சமம். {5.3}A B பார் சமம் A பார் பிளஸ் B பார்.",
+  "இரண்டாம் தேற்றத்தின் நிரூபணம். {0.5}N A N D கேட்டின் பூலியன் சமன்பாடு, {2.9}Y {3.2}சமம் {3.5}A B பார். {5.2}குமிழ் இணைக்கப்பட்ட O R கேட்டின் பூலியன் சமன்பாடு, {8.1}Y {8.4}சமம் {8.7}A பார் {9}பிளஸ் {9.3}B பார். {11}உண்மை அட்டவணையில் காண்பதுபோல், சமமான உள்ளீடுகளுக்கு இரண்டும் ஒரே வெளியீட்டைத் தருகின்றன.",
+  "இரண்டாம் தேற்றம்: சுற்று. {0.5}இவ்வாறு இரண்டாம் தேற்றம் நிரூபிக்கப்பட்டது. ஒரு N A N D கேட், குமிழ் இணைக்கப்பட்ட O R கேட்டுக்குச் சமம்."
+ ]
+}

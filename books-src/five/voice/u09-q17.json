@@ -1,0 +1,20 @@
+{
+ "id": "u09-q17",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Inside the atom. {0.5}An atom has a nucleus surrounded by electrons. The nucleus is made up of protons and neutrons. {5.6}Till the 1960S it was thought that protons, neutrons and electrons are the fundamental building blocks of matter.",
+  "Quarks. {0.5}In 1964 Murray Gell-Mann and George Zweig proposed that protons and neutrons are not fundamental particles. They are made up of quarks. {6.9}Electrons are fundamental particles, because they are not made up of anything. {10.7}In 1968 quarks were discovered experimentally at the Stanford Linear Accelerator Center, S L A C, U S A.",
+  "Six quarks. {0.5}There are six quarks: up, down, charm, strange, top and bottom, and their antiparticles. {4.8}All quarks have fractional charges. For example, up quark: plus two by three, into E, down quark: minus one by three, into E.",
+  "Proton and neutron. {0.5}According to the quark model, the proton is made up of two up quarks and one down quark. {5.9}proton {6.5}plus two by three, into E, {6.8}plus {7.1}two by three, into E, {7.4}minus {7.7}one by three, into E, {8}equals {8.3}plus E. {10}The neutron is made up of one up quark and two down quarks. {14}neutron {14.6}plus two by three, into E, {14.9}minus {15.2}one by three, into E, {15.5}minus {15.8}one by three, into E, {16.1}equals {16.4}zero. {18.1}The study of elementary particles is called particle physics."
+ ],
+ "ta": [
+  "அணுவினுள். {0.5}ஓர் அணுவில் அணுக்கருவும் அதைச் சுற்றி எலக்ட்ரான்களும் உள்ளன. அணுக்கரு புரோட்டான்களாலும் நியூட்ரான்களாலுமானது. {5.6}ஆயிரமத்து தொள்ளாயிரமத்து அறுபதுகள் வரை புரோட்டான், நியூட்ரான், எலக்ட்ரான் ஆகியவையே பருப்பொருளின் அடிப்படைத் துகள்கள் என நம்பப்பட்டது.",
+  "குவார்க்குகள். {0.5}ஆயிரமத்து தொள்ளாயிரமத்து அறுபத்து நான்கில் முர்ரே கெல்மேன், ஜார்ஜ் ஸ்வேக் ஆகியோர் புரோட்டான்களும் நியூட்ரான்களும் அடிப்படைத் துகள்கள் அல்ல, அவை குவார்க்குகளால் ஆனவை என்றனர். {6.9}எலக்ட்ரான்கள் வேறு எந்தத் துகளாலும் ஆனவை அல்ல; எனவே அவை அடிப்படைத் துகள்களே. {10.7}ஆயிரமத்து தொள்ளாயிரமத்து அறுபத்து எட்டில் அமெரிக்காவின் ஸ்டான்போர்டு துகள் முடுக்கி மையத்தில், S L A C, குவார்க்குகள் கண்டறியப்பட்டன.",
+  "ஆறு குவார்க்குகள். {0.5}ஆறு வகைக் குவார்க்குகள்: மேல், up, கீழ், down, கவர்வு, charm, புதுமை, strange, உச்சி, top, அடி, bottom, மற்றும் அவற்றின் எதிர்த்துகள்கள். {4.8}அனைத்துக் குவார்க்குகளும் பின்ன மின்னூட்டம் கொண்டவை. எ.கா. மேல் குவார்க்: பிளஸ் இரண்டு பை மூன்று, இன்டூ E, கீழ் குவார்க்: மைனஸ் ஒன்று பை மூன்று, இன்டூ E.",
+  "புரோட்டானும் நியூட்ரானும். {0.5}குவார்க் மாதிரியின்படி, புரோட்டான் இரண்டு மேல் குவார்க்குகளாலும் ஒரு கீழ் குவார்க்காலுமானது. {5.9}புரோட்டான் {6.5}பிளஸ் இரண்டு பை மூன்று, இன்டூ E, {6.8}பிளஸ் {7.1}இரண்டு பை மூன்று, இன்டூ E, {7.4}மைனஸ் {7.7}ஒன்று பை மூன்று, இன்டூ E, {8}சமம் {8.3}பிளஸ் E. {10}நியூட்ரான் ஒரு மேல் குவார்க்காலும் இரண்டு கீழ் குவார்க்குகளாலுமானது. {14}நியூட்ரான் {14.6}பிளஸ் இரண்டு பை மூன்று, இன்டூ E, {14.9}மைனஸ் {15.2}ஒன்று பை மூன்று, இன்டூ E, {15.5}மைனஸ் {15.8}ஒன்று பை மூன்று, இன்டூ E, {16.1}சமம் {16.4}சுழி. {18.1}அடிப்படைத் துகள்களை ஆராயும் இயல் ‘துகள் இயற்பியல்’ எனப்படுகிறது."
+ ]
+}

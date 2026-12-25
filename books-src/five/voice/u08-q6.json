@@ -1,0 +1,20 @@
+{
+ "id": "u08-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Kinetic energy and intensity. {0.5}Wave theory: light of greater intensity should give greater kinetic energy to the electrons. {4.8}Experiment: the maximum kinetic energy of the photoelectrons does not depend on the intensity.",
+  "Threshold frequency. {0.5}Wave theory: if the beam is sufficiently intense, electrons should come out, however low the frequency is. {5.6}Experiment: there is no emission below a certain minimum frequency. So wave theory cannot explain the threshold frequency.",
+  "Time lag. {0.5}Wave theory: the energy is spread over the wavefront. Each electron needs a few hours to get enough energy to come out. {6.9}Experiment: the emission is almost instantaneous. The time lag is less than ten to the power minus nine S.",
+  "Conclusion. {0.5}So the experimental observations of photoelectric emission could not be explained on the basis of the wave theory of light."
+ ],
+ "ta": [
+  "இயக்க ஆற்றலும் ஒளிச்செறிவும். {0.5}அலைக்கொள்கை: அதிகச் செறிவுள்ள ஒளி, எலக்ட்ரான்களுக்கு அதிக இயக்க ஆற்றலைத் தர வேண்டும். {4.8}சோதனை: ஒளிஎலக்ட்ரான்களின் பெரும இயக்க ஆற்றல் ஒளிச்செறிவைப் பொருத்ததல்ல.",
+  "பயன்தொடக்க அதிர்வெண். {0.5}அலைக்கொள்கை: போதுமான செறிவு இருந்தால், அதிர்வெண் எவ்வளவு குறைவாக இருந்தாலும் எலக்ட்ரான்கள் வெளிவர வேண்டும். {5.6}சோதனை: குறிப்பிட்ட சிறும அதிர்வெண்ணுக்குக் கீழ் உமிழ்வு இல்லை. எனவே பயன்தொடக்க அதிர்வெண்ணை அலைக்கொள்கையால் விளக்க முடியாது.",
+  "காலதாமதம். {0.5}அலைக்கொள்கை: ஆற்றல் அலைமுகப்பு முழுவதும் பரவியுள்ளது. வெளியேறப் போதுமான ஆற்றலைப் பெற ஒவ்வொரு எலக்ட்ரானுக்கும் சில மணி நேரம் தேவை. {6.9}சோதனை: உமிழ்வு உடனடியாக நிகழ்கிறது. காலதாமதம் பத்தின் அடுக்கு மைனஸ் ஒன்பது S-க்கும் குறைவு.",
+  "முடிவு. {0.5}எனவே ஒளிமின் உமிழ்வின் சோதனை முடிவுகளை ஒளியின் அலைக்கொள்கையின் அடிப்படையில் விளக்க முடியவில்லை."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "u05-q8",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Emission spectrum. {0.5}The spectrum obtained from a self-luminous source is called emission spectrum. Each source has its own characteristic emission spectrum. {6.1}It is of three types: continuous, line and band emission spectrum.",
+  "Continuous emission spectrum. {0.5}When light from an incandescent lamp, filament bulb, passes through a prism, it splits into seven colours. It contains all the visible wavelengths from violet to red. {8.3}Examples: carbon arc, incandescent solids and liquids.",
+  "Line emission spectrum. {0.5}Light from a hot gas gives a line spectrum. It has sharp lines of definite wavelengths. It is also called discontinuous spectrum. {6.9}It arises due to excited atoms. The lines are different for different elements. {10.9}Examples: atomic hydrogen, helium.",
+  "Band emission spectrum. {0.5}A large number of very close spectral lines overlap to form bands. The bands are separated by dark spaces. {6.1}It arises when molecules are excited. The structure of molecules can be studied with it. {10.7}Examples: hydrogen gas, ammonia gas in the discharge tube."
+ ],
+ "ta": [
+  "வெளியிடு நிறமாலை. {0.5}சுய ஒளிர்வு கொண்ட மூலத்திலிருந்து பெறப்படும் நிறமாலை வெளியிடு நிறமாலை எனப்படும். ஒவ்வொரு ஒளிமூலமும் தனிச்சிறப்பான வெளியிடு நிறமாலையைப் பெற்றுள்ளது. {6.1}இது மூன்று வகைப்படும்: தொடர், வரி, பட்டை வெளியிடு நிறமாலை.",
+  "தொடர் வெளியிடு நிறமாலை. {0.5}ஒளிரும் மின்னிழை விளக்கின் ஒளி முப்பட்டகம் வழியே செல்லும்போது ஏழு நிறங்களாகப் பிரிகை அடையும். இதில் ஊதாவிலிருந்து சிவப்பு வரை உள்ள அனைத்து அலைநீளங்களும் உள்ளன. {8.3}எடுத்துக்காட்டுகள்: கார்பன் வில் விளக்கு, ஒளிரும் திட, திரவப் பொருள்கள்.",
+  "வரி வெளியிடு நிறமாலை. {0.5}உயர் வெப்பநிலை வாயுவின் ஒளி வரி நிறமாலையைத் தரும். இதில் வரையறுக்கப்பட்ட அலைநீளங்களைக் கொண்ட கூர்மையான வரிகள் உள்ளன. இது தொடரற்ற நிறமாலை எனவும் அழைக்கப்படும். {6.9}இது கிளர்ச்சியுற்ற அணுக்களால் உருவாகிறது. வெவ்வேறு தனிமங்களுக்கு வெவ்வேறு வரிகள் கிடைக்கும். {10.9}எடுத்துக்காட்டுகள்: அணுநிலையிலுள்ள ஹைட்ரஜன், ஹீலியம்.",
+  "பட்டை வெளியிடு நிறமாலை. {0.5}மிக நெருக்கமான ஏராளமான நிறமாலை வரிகள் ஒன்றின் மீது ஒன்று பொருந்திப் பட்டைகளை உருவாக்குகின்றன. பட்டைகள் கருமையான இடைவெளிகளால் பிரிக்கப்பட்டுள்ளன. {6.1}கிளர்ச்சி நிலையிலுள்ள மூலக்கூறுகள் இதை வெளியிடுகின்றன. மூலக்கூறுகளின் கட்டமைப்பை இதன்மூலம் அறியலாம். {10.7}எடுத்துக்காட்டுகள்: மின்னிறக்கக் குழாயிலுள்ள ஹைட்ரஜன் வாயு, அம்மோனியா வாயு."
+ ]
+}

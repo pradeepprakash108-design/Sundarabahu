@@ -1,0 +1,20 @@
+{
+ "id": "u10-q3",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Circuit. {0.5}The circuit has a transformer, a P-N junction diode and a load resistor R L. {4.8}Only one half of the A C input is passed by the diode; the other half is blocked. So it is called a half wave rectifier.",
+  "Positive half cycle. {0.5}The terminal A becomes positive with respect to B. The diode is forward biased, so it conducts. {5.6}Current flows through R L. The voltage developed across R L is the output voltage V naught.",
+  "Negative half cycle. {0.5}The terminal A is negative with respect to B. The diode is reverse biased and does not conduct. {5.9}No current passes through R L. So the negative half cycle does not appear in the output.",
+  "Output and efficiency. {0.5}The output is not a steady D C voltage; it is a pulsating wave. Filter circuits and voltage regulator circuits are needed to get a steady voltage. {8}Efficiency of half wave rectifier equals 40.6 percent."
+ ],
+ "ta": [
+  "மின்சுற்று. {0.5}இச்சுற்றில் ஒரு மின்மாற்றி, ஒரு P, N சந்தி டையோடு, ஒரு பளு மின்தடை R L உள்ளன. {4.8}A C உள்ளீட்டின் ஒரு பாதியை மட்டும் டையோடு அனுமதிக்கிறது; மறுபாதி தடுக்கப்படுகிறது. எனவே இது அரை அலைதிருத்தி எனப்படும்.",
+  "நேர் அரைச் சுற்று. {0.5}A முனை, B முனையைப் பொருத்து நேர்மின் முனையாகிறது. டையோடு முன்னோக்குச் சார்பில் அமைந்து மின்னோட்டத்தைக் கடத்துகிறது. {5.6}R L வழியே மின்னோட்டம் பாய்கிறது. R L குறுக்கே உருவாகும் மின்னழுத்தமே வெளியீட்டு மின்னழுத்தம் V நாட்.",
+  "எதிர் அரைச் சுற்று. {0.5}A முனை, B முனையைப் பொருத்து எதிர்மின் முனையாகிறது. டையோடு பின்னோக்குச் சார்பில் அமைந்து மின்னோட்டத்தைக் கடத்தாது. {5.9}R L வழியே மின்னோட்டம் பாயாது. எனவே எதிர் அரைச்சுற்று வெளியீட்டில் பெறப்படாது.",
+  "வெளியீடும் பயனுறுதிறனும். {0.5}வெளியீடு மாறாத D C மின்னழுத்தம் அல்ல; துடிப்பு அலை. மாறாத மின்னழுத்தத்தைப் பெற வடிகட்டிச் சுற்றும் மின்னழுத்தக் கட்டுப்படுத்திச் சுற்றும் தேவை. {8}அரை அலைதிருத்தியின் பயனுறுதிறன் சமம் நாற்பது புள்ளி ஆறு சதவீதம்."
+ ]
+}

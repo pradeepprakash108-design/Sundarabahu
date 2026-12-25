@@ -1,0 +1,20 @@
+{
+ "id": "u10-q13",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Why modulation? {0.5}For long distance transmission, the low frequency baseband signal, input signal, is superimposed onto a high frequency radio signal. This process is called modulation. {7.5}The high frequency signal is called the carrier signal. It is usually a sine wave. {12}small E C, {12.3}equals {12.6}E C sine of two pie new C T, {12.9}plus {13.2}phi.",
+  "Amplitude modulation, A M. {0.5}If the amplitude of the carrier signal is modified in proportion to the instantaneous amplitude of the baseband signal, it is called amplitude modulation. {7.5}The frequency and the phase of the carrier signal remain constant. {11}A M is used in radio and T V broadcasting.",
+  "Advantages of A M. {0.5}Easy transmission and reception. {2.4}Lesser bandwidth requirements. {3.9}Low cost.",
+  "Limitations of A M. {0.5}Noise level is high. {2.4}Low efficiency. {3.9}Small operating range."
+ ],
+ "ta": [
+  "பண்பேற்றம் ஏன்? {0.5}நெடுந்தொலைவு பரப்புகைக்குக் குறைந்த அதிர்வெண் கொண்ட அடிக்கற்றை சைகை, உள்ளீடு சைகை, அதிக அதிர்வெண் கொண்ட ரேடியோ சைகையின் மீது மேற்பொருத்தப்படுகிறது. இது பண்பேற்றம் எனப்படும். {7.5}அதிக அதிர்வெண் கொண்ட சைகை ஊர்தி சைகை எனப்படும். வழக்கமாக இது ஒரு சைன் அலை. {12}ஸ்மால் E C, {12.3}சமம் {12.6}E C சைன் இரண்டு பை நியூ C T, {12.9}பிளஸ் {13.2}ஃபை.",
+  "வீச்சுப் பண்பேற்றம், A M. {0.5}அடிக்கற்றை சைகையின் கணநேர வீச்சுக்கு ஏற்ப ஊர்தி அலையின் வீச்சு மாற்றப்பட்டால் அது வீச்சுப் பண்பேற்றம் எனப்படும். {7.5}ஊர்தி அலையின் அதிர்வெண்ணும் கட்டமும் மாறாமல் இருக்கும். {11}வானொலி, தொலைக்காட்சி ஒலிபரப்பில் A M பயன்படுகிறது.",
+  "A M-இன் நன்மைகள். {0.5}எளிதான பரப்புகையும் ஏற்பும். {2.4}குறைவான பட்டை அகலத் தேவை. {3.9}குறைந்த விலை.",
+  "A M-இன் வரம்புகள். {0.5}இரைச்சல் அளவு அதிகம். {2.4}குறைந்த செயல்திறன். {3.9}குறைவான செயல்நெடுக்கம்."
+ ]
+}

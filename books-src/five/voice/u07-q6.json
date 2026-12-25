@@ -1,0 +1,20 @@
+{
+ "id": "u07-q6",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Light on a thin film. {0.5}A parallel beam of light falls on a thin transparent film of refractive index mew and thickness D. {5.9}The wave is divided into reflected and refracted parts again and again. Interference occurs in both the reflected and the transmitted light.",
+  "Transmitted light. {0.5}Consider the waves transmitted from B and D. For nearly normal incidence, the extra path is twice the thickness. {6.1}B C {6.4}plus {6.7}C D, {7}equals {7.3}two D. {7.6}So {7.9}delta {8.2}equals {8.5}two mew D. {10.2}Constructive interference, {11.7}two mew D equals N lambda. {13.9}Destructive interference, {15.4}two mew D equals two N minus one, into lambda by two.",
+  "Reflected light: phase change. {0.5}A wave going in a rarer medium and reflected by a denser medium undergoes a phase change of pie. {6.1}So an additional path difference of lambda by two has to be taken for the light reflected at A.",
+  "Reflected light: conditions. {0.5}Consider the waves coming out from A and C. {3.4}A B {3.7}plus {4}B C, {4.3}equals {4.6}two D. {4.9}So {5.2}delta {5.5}equals {5.8}two mew D. {7.5}Constructive interference, {9}two mew D {9.3}plus {9.6}lambda by two, {9.9}equals {10.2}N lambda. {11.9}two mew D equals two N minus one, into lambda by two. {14.1}Destructive interference, {15.6}two mew D {15.9}plus {16.2}lambda by two, {16.5}equals {16.8}two N {17.1}plus {17.4}one, into lambda by two. {19.1}two mew D equals N lambda."
+ ],
+ "ta": [
+  "மெல்லேட்டின் மீது ஒளி. {0.5}மியூ ஒளிவிலகல் எண்ணும் D தடிமனும் கொண்ட மெல்லேட்டின் மீது இணை ஒளிக்கற்றை விழுகிறது. {5.9}அலை மீண்டும் மீண்டும் எதிரொளித்த, விலகிய பகுதிகளாகப் பிரிகிறது. எதிரொளித்த ஒளி, ஊடுருவிய ஒளி இரண்டிலும் குறுக்கீட்டு விளைவு ஏற்படுகிறது.",
+  "ஊடுருவிய ஒளி. {0.5}B, D-இலிருந்து வெளிவரும் அலைகளைக் கருதுக. கிட்டத்தட்டச் செங்குத்தாக விழும்போது கூடுதல் பாதை தடிமனைப் போல் இரு மடங்கு. {6.1}B C {6.4}பிளஸ் {6.7}C D, {7}சமம் {7.3}இரண்டு D. {7.6}எனவே {7.9}டெல்டா {8.2}சமம் {8.5}இரண்டு மியூ D. {10.2}ஆக்கக் குறுக்கீட்டு விளைவு, {11.7}இரண்டு மியூ D சமம் N லாம்டா. {13.9}அழிவுக் குறுக்கீட்டு விளைவு, {15.4}இரண்டு மியூ D சமம் இரண்டு N மைனஸ் ஒன்று, இன்டூ லாம்டா பை இரண்டு.",
+  "எதிரொளித்த ஒளி: கட்ட மாற்றம். {0.5}அடர்குறை ஊடகத்தில் சென்று அடர்மிகு ஊடகத்தால் எதிரொளிக்கப்படும் அலை பை கட்ட மாற்றம் அடையும். {6.1}எனவே A-இல் எதிரொளிக்கும் ஒளிக்கு லாம்டா பை இரண்டு என்ற கூடுதல் பாதை வேறுபாட்டைக் கருத வேண்டும்.",
+  "எதிரொளித்த ஒளி: நிபந்தனைகள். {0.5}A, C-இலிருந்து வெளிவரும் அலைகளைக் கருதுக. {3.4}A B {3.7}பிளஸ் {4}B C, {4.3}சமம் {4.6}இரண்டு D. {4.9}எனவே {5.2}டெல்டா {5.5}சமம் {5.8}இரண்டு மியூ D. {7.5}ஆக்கக் குறுக்கீட்டு விளைவு, {9}இரண்டு மியூ D {9.3}பிளஸ் {9.6}லாம்டா பை இரண்டு, {9.9}சமம் {10.2}N லாம்டா. {11.9}இரண்டு மியூ D சமம் இரண்டு N மைனஸ் ஒன்று, இன்டூ லாம்டா பை இரண்டு. {14.1}அழிவுக் குறுக்கீட்டு விளைவு, {15.6}இரண்டு மியூ D {15.9}பிளஸ் {16.2}லாம்டா பை இரண்டு, {16.5}சமம் {16.8}இரண்டு N {17.1}பிளஸ் {17.4}ஒன்று, இன்டூ லாம்டா பை இரண்டு. {19.1}இரண்டு மியூ D சமம் N லாம்டா."
+ ]
+}

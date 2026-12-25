@@ -1,0 +1,22 @@
+{
+ "id": "u07-q4",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The set up. {0.5}Thomas Young used an opaque screen with two small openings S one and S two called double slit. They are at equal distance from a source S. {7.8}Each slit is about 0.03 millimetre wide. They are about 0.3 millimetre apart. {11.8}The waves at S one and S two are in phase. So they act as coherent sources.",
+  "Interference fringes. {0.5}A screen is placed about 1 metre away. Equally spaced bright and dark fringes appear on it alternately. {5.9}At the centre O the two waves travel equal distances and arrive in phase. So O is bright. It is the central bright fringe.",
+  "Path difference. {0.5}small D is the distance between the slits and D is the distance of the screen. P is a point at a distance Y from O. {7.8}A perpendicular S one M is drawn to S two P. {10.1}delta {10.4}equals {10.7}S two P, {11}minus {11.3}S one P, {11.6}equals {11.9}S two P {12.2}minus {12.5}M P, {12.8}equals {13.1}S two M. {14.8}The angles O C P and S two S one M are equal to theta. In the triangle S one S two M, {18.9}delta {19.2}equals {19.5}small D {19.8}sine theta. {20.1}This is equation one.",
+  "In terms of Y and D. {0.5}If theta is small, sin theta is nearly tan theta. From the triangle O C P, {4.5}tan theta {4.8}equals {5.1}Y by D. {6.8}delta equals D Y by D.",
+  "Bright and dark fringes. {0.5}For a bright fringe at P, delta equals N lambda, N equals 0, 1, 2. {5.1}Y N {5.4}equals {5.7}N lambda D by small D. {7.4}For a dark fringe at P, delta equals two N minus one, into lambda by two, N equals 1, 2, 3. {11.9}Y N {12.2}equals {12.5}two N minus one by two, into lambda D by small D."
+ ],
+ "ta": [
+  "ஆய்வு அமைப்பு. {0.5}தாமஸ் யங் S ஒன்று, S இரண்டு என்ற இரு சிறு துளைகளைக் கொண்ட ஒளிபுகாத் திரையைப் பயன்படுத்தினார். இது இரட்டைப் பிளவு. இவை S என்ற மூலத்திலிருந்து சம தொலைவில் உள்ளன. {7.8}ஒவ்வொரு பிளவின் அகலம் கிட்டத்தட்ட சுழி புள்ளி சுழி மூன்று மில்லிமீட்டர்; இடைவெளி சுழி புள்ளி மூன்று மில்லிமீட்டர். {11.8}S ஒன்று, S இரண்டில் அலைகள் ஒரே கட்டத்தில் உள்ளன. எனவே அவை ஓரியல் மூலங்களாகச் செயல்படுகின்றன.",
+  "குறுக்கீட்டு வரிகள். {0.5}சுமார் ஒரு மீட்டர் தொலைவில் திரை வைக்கப்படுகிறது. அதில் சம அகலமுடைய பொலிவு, கருமை வரிகள் அடுத்தடுத்துத் தோன்றுகின்றன. {5.9}மையம் O-ஐ இரு அலைகளும் சம தொலைவு கடந்து ஒரே கட்டத்தில் அடைகின்றன. எனவே O பொலிவாக இருக்கும். இது மையப் பொலிவு வரி.",
+  "பாதை வேறுபாடு. {0.5}ஸ்மால் D பிளவுகளுக்கு இடைத்தொலைவு; D திரையின் தொலைவு. O-இலிருந்து Y தொலைவில் உள்ள புள்ளி P. {7.8}S இரண்டு P-க்கு S ஒன்று M என்ற செங்குத்து வரைக. {10.1}டெல்டா {10.4}சமம் {10.7}S இரண்டு P, {11}மைனஸ் {11.3}S ஒன்று P, {11.6}சமம் {11.9}S இரண்டு P {12.2}மைனஸ் {12.5}M P, {12.8}சமம் {13.1}S இரண்டு M. {14.8}கோணங்கள் O C P, S இரண்டு S ஒன்று M இரண்டும் தீட்டா. முக்கோணம் S ஒன்று S இரண்டு M-இல், {18.9}டெல்டா {19.2}சமம் {19.5}ஸ்மால் D {19.8}சைன் தீட்டா. {20.1}இது சமன்பாடு ஒன்று.",
+  "Y, D மூலம். {0.5}தீட்டா சிறியது எனில் சைன் தீட்டா, தோராயமாக டேன் தீட்டா. முக்கோணம் O C P-இலிருந்து, {4.5}டேன் தீட்டா {4.8}சமம் {5.1}Y பை D. {6.8}டெல்டா சமம் D Y பை D.",
+  "பொலிவு, கருமை வரிகள். {0.5}P-இல் பொலிவு வரி தோன்ற டெல்டா சமம் N லாம்டா, N சமம் சுழி, ஒன்று, இரண்டு. {5.1}Y N {5.4}சமம் {5.7}N லாம்டா D பை ஸ்மால் D. {7.4}P-இல் கருமை வரி தோன்ற டெல்டா சமம் இரண்டு N மைனஸ் ஒன்று, இன்டூ லாம்டா பை இரண்டு, N சமம் ஒன்று, இரண்டு, மூன்று. {11.9}Y N {12.2}சமம் {12.5}இரண்டு N மைனஸ் ஒன்று பை இரண்டு, இன்டூ லாம்டா D பை ஸ்மால் D."
+ ]
+}

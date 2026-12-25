@@ -1,0 +1,23 @@
+{
+ "id": "u04-q18",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The circuit. {0.5}A pure inductor of inductance L is connected across an alternating voltage source. {4.5}small V {4.8}equals {5.1}V M {5.4}sine omega T. {5.8}This is equation one. {7.1}The changing current induces a back emf in the inductor, {10.3}epsilon {10.6}equals {10.9}minus L D small I by D T.",
+  "Apply Kirchhoff’s loop rule. {0.5}small V {0.8}plus {1.1}epsilon, {1.4}equals {1.7}zero. {3.4}V M {3.7}sine omega T, {4}equals {4.3}L D small I by D T. {6}D small I, {6.3}equals {6.6}V M by L, {6.9}into sine omega T {7.2}D T.",
+  "Integrate. {0.5}small I {0.8}equals {1.1}V M by L, {1.4}integral {1.7}sine omega T {2}D T, {2.3}equals {2.6}V M by L omega, {2.9}into, minus cos omega T. {4.6}Since minus cos omega T equals sin, omega T minus pie by two, {6.4}small I {6.7}equals {7}V M by omega L, {7.3}into sine of omega T minus pie by two. {9}small I equals I M sine of omega T minus pie by two. {11.2}Here I M equals V M by omega L is the peak value of the current.",
+  "Phase relationship. {0.5}The current lags behind the applied voltage by pie by two or 90 degrees in an inductive circuit.",
+  "Inductive reactance. {0.5}omega L plays the role of resistance. It is called inductive reactance X L. Its unit is ohm. {5.3}X L {5.6}equals {5.9}omega L, {6.2}equals {6.5}two pie F L."
+ ],
+ "ta": [
+  "சுற்று. {0.5}L மின்தூண்டல் எண் கொண்ட தூய மின்தூண்டி, மாறுதிசை மின்னழுத்த மூலத்துடன் இணைக்கப்பட்டுள்ளது. {4.5}ஸ்மால் V {4.8}சமம் {5.1}V M {5.4}சைன் ஒமேகா T. {5.8}இது சமன்பாடு ஒன்று. {7.1}மாறும் மின்னோட்டம் மின்தூண்டியில் பின்னோக்கிய மின்னியக்கு விசையைத் தூண்டும், {10.3}எப்சிலான் {10.6}சமம் {10.9}மைனஸ் L D ஸ்மால் I பை D T.",
+  "கிர்க்காஃப் சுற்று விதி. {0.5}ஸ்மால் V {0.8}பிளஸ் {1.1}எப்சிலான், {1.4}சமம் {1.7}சுழி. {3.4}V M {3.7}சைன் ஒமேகா T, {4}சமம் {4.3}L D ஸ்மால் I பை D T. {6}D ஸ்மால் I, {6.3}சமம் {6.6}V M பை L, {6.9}இன்டூ சைன் ஒமேகா T {7.2}D T.",
+  "தொகையிடல். {0.5}ஸ்மால் I {0.8}சமம் {1.1}V M பை L, {1.4}இன்டெக்ரல் {1.7}சைன் ஒமேகா T {2}D T, {2.3}சமம் {2.6}V M பை L ஒமேகா, {2.9}இன்டூ, மைனஸ் காஸ் ஒமேகா T. {4.6}மைனஸ் காஸ் ஒமேகா T சமம் சைன், ஒமேகா T மைனஸ் பை பை இரண்டு, என்பதால், {6.4}ஸ்மால் I {6.7}சமம் {7}V M பை ஒமேகா L, {7.3}இன்டூ சைன் ஒமேகா T மைனஸ் பை பை இரண்டு. {9}ஸ்மால் I சமம் I M சைன் ஒமேகா T மைனஸ் பை பை இரண்டு. {11.2}இங்கு I M சமம் V M பை ஒமேகா L என்பது மின்னோட்டத்தின் பெரும மதிப்பு.",
+  "கட்டத் தொடர்பு. {0.5}மின்தூண்டிச் சுற்றில் மின்னோட்டம், செலுத்தப்பட்ட மின்னழுத்தத்தை விட பை பை இரண்டு அல்லது தொண்ணூறு டிகிரி பின்தங்கியிருக்கும்.",
+  "மின்தூண்டியின் மின்மறுப்பு. {0.5}ஒமேகா L மின்தடையின் பங்கை வகிக்கிறது. இது மின்தூண்டியின் மின்மறுப்பு X L எனப்படும். அலகு ஓம். {5.3}X L {5.6}சமம் {5.9}ஒமேகா L, {6.2}சமம் {6.5}இரண்டு பை F L."
+ ],
+ "made": true
+}

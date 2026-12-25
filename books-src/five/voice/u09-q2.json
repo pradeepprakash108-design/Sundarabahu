@@ -1,0 +1,22 @@
+{
+ "id": "u09-q2",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Set up. {0.5}There are two horizontal circular metal plates A and B, 1.5 centimetre apart, in a chamber with glass walls. A high potential difference, about 10 kilo volt, gives an electric field acting vertically downward. {9.9}An atomizer sprays fine drops of oil above a small hole in the plate A. Some drops get a negative charge by friction or by X-rays. {17.4}The chamber is illuminated by light and the drops are seen through a microscope.",
+  "Forces on the drop. {0.5}Gravitational force, electric force, buoyant force and viscous force, {3.4}F G {3.7}equals {4}M G, {4.3}equals {4.6}rho into, four by three, into pie R cubed, into G. {6.3}F small E, {6.6}equals {6.9}Q E. {8.6}F B {8.9}equals {9.2}sigma into, four by three, into pie R cubed, into G. {10.9}F V {11.2}equals {11.5}six pie R V eta.",
+  "a, Radius of the drop. {0.5}F G {0.8}equals {1.1}F B, {1.4}plus {1.7}F V. {3.4}four by three, into pie R cubed into, rho, {3.7}minus {4}sigma, into G, {4.3}equals {4.6}six pie R V eta. {6.3}R equals nine eta V by two into, rho minus sigma, into G, the whole to the power one by two.",
+  "B, Charge of the drop. {0.5}F small E {0.8}plus {1.1}F B, {1.4}equals {1.7}F G. {3.4}Q E {3.7}equals {4}four by three, into pie R cubed into, rho, {4.3}minus {4.6}sigma, into G. {6.3}Q {6.6}equals {6.9}four by three E, into pie R cubed into, rho, {7.2}minus {7.5}sigma, into G. {9.2}Put the value of R. {11.1}Q equals 18 pie by E, into, eta cubed V cubed by two into, rho minus sigma, into G, the whole to the power one by two.",
+  "Result. {0.5}Millikan repeated the experiment several times. The charge of any oil drop was an integral multiple of a basic value minus 1.6 into ten to the power minus 19 C. This is the charge of an electron. {8.8}Q {9.1}equals {9.4}N small E. {10}small E {10.3}equals {10.6}minus 1.6 {10.9}into {11.2}ten to the power minus 19 {11.5}coulomb."
+ ],
+ "ta": [
+  "அமைப்பு. {0.5}கண்ணாடிச் சுவர் கொண்ட கலனில் ஒன்று புள்ளி ஐந்து சென்டிமீட்டர் இடைவெளியில் A, B என்ற இரு கிடைத்தள வட்ட உலோகத் தட்டுகள் உள்ளன. உயர் மின்னழுத்த வேறுபாடு, சுமார் பத்து கிலோ வோல்ட், செங்குத்தாகக் கீழ்நோக்கிய மின்புலத்தை உருவாக்குகிறது. {9.9}நுண்தெளிப்பான், தட்டு A-இல் உள்ள சிறு துளைக்கு மேல் நுண்ணிய எண்ணெய்த் துளிகளைத் தெளிக்கிறது. உராய்வாலோ X, கதிர்களாலோ சில துளிகள் எதிர்மின்னூட்டம் பெறுகின்றன. {17.4}கலன் ஒளியூட்டப்பட்டு, நுண்ணோக்கி வழியே துளிகள் காணப்படுகின்றன.",
+  "துளியின் மீதான விசைகள். {0.5}ஈர்ப்பு விசை, மின்விசை, மிதப்பு விசை, பாகியல் விசை, {3.4}F G {3.7}சமம் {4}M G, {4.3}சமம் {4.6}ரோ இன்டூ, நான்கு பை மூன்று, இன்டூ பை R கியூப், இன்டூ G. {6.3}F ஸ்மால் E, {6.6}சமம் {6.9}Q E. {8.6}F B {8.9}சமம் {9.2}சிக்மா இன்டூ, நான்கு பை மூன்று, இன்டூ பை R கியூப், இன்டூ G. {10.9}F V {11.2}சமம் {11.5}ஆறு பை R V ஈட்டா.",
+  "அ, துளியின் ஆரம். {0.5}F G {0.8}சமம் {1.1}F B, {1.4}பிளஸ் {1.7}F V. {3.4}நான்கு பை மூன்று, இன்டூ பை R கியூப் இன்டூ, ரோ, {3.7}மைனஸ் {4}சிக்மா, இன்டூ G, {4.3}சமம் {4.6}ஆறு பை R V ஈட்டா. {6.3}R சமம் ஒன்பது ஈட்டா V பை இரண்டு இன்டூ, ரோ மைனஸ் சிக்மா, இன்டூ G, ஹோல், அடுக்கு ஒன்று பை இரண்டு.",
+  "ஆ, துளியின் மின்னூட்டம். {0.5}F ஸ்மால் E {0.8}பிளஸ் {1.1}F B, {1.4}சமம் {1.7}F G. {3.4}Q E {3.7}சமம் {4}நான்கு பை மூன்று, இன்டூ பை R கியூப் இன்டூ, ரோ, {4.3}மைனஸ் {4.6}சிக்மா, இன்டூ G. {6.3}Q {6.6}சமம் {6.9}நான்கு பை மூன்று E, இன்டூ பை R கியூப் இன்டூ, ரோ, {7.2}மைனஸ் {7.5}சிக்மா, இன்டூ G. {9.2}R-இன் மதிப்பைப் பிரதியிட, {11.1}Q சமம் பதினெட்டு பை பை E, இன்டூ, ஈட்டா கியூப் V கியூப் பை இரண்டு இன்டூ, ரோ மைனஸ் சிக்மா, இன்டூ G, ஹோல், அடுக்கு ஒன்று பை இரண்டு.",
+  "முடிவு. {0.5}மில்லிகன் ஆய்வைப் பலமுறை செய்தார். எந்த எண்ணெய்த் துளியின் மின்னூட்டமும் மைனஸ் ஒன்று புள்ளி ஆறு இன்டூ பத்தின் அடுக்கு மைனஸ் பத்தொன்பது C என்ற அடிப்படை மதிப்பின் முழு மடங்காக இருந்தது. இதுவே எலக்ட்ரானின் மின்னூட்ட மதிப்பு. {8.8}Q {9.1}சமம் {9.4}N ஸ்மால் E. {10}ஸ்மால் E {10.3}சமம் {10.6}மைனஸ் ஒன்று புள்ளி ஆறு {10.9}இன்டூ {11.2}பத்தின் அடுக்கு மைனஸ் பத்தொன்பது {11.5}கூலூம்."
+ ]
+}

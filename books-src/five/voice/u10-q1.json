@@ -1,0 +1,22 @@
+{
+ "id": "u10-q1",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "Doping. {0.5}The process of adding impurities to the intrinsic semiconductor is called doping. It increases the number of charge carriers and so the electrical conductivity.",
+  "Adding a pentavalent atom. {0.5}An N-type semiconductor is obtained by doping a pure silicon or germanium crystal with pentavalent impurity atoms such as phosphorus, arsenic and antimony.",
+  "The fifth electron. {0.5}Four of the five valence electrons of the impurity atom form covalent bonds with four silicon atoms. {5.6}The fifth electron is not used in the bond. It is only loosely attached to the nucleus.",
+  "Donor energy level. {0.5}The energy level of the fifth electron is just below the conduction band edge. It is called the donor energy level. {6.7}At room temperature these electrons easily move to the conduction band by absorbing thermal energy. {11.2}The pentavalent atoms donate electrons to the conduction band. So they are called donor impurities.",
+  "Charge carriers. {0.5}Each impurity atom gives one extra electron, in addition to the thermally generated electrons. The thermally generated electrons leave holes in the valence band. {7.5}So electrons are the majority carriers and holes are the minority carriers."
+ ],
+ "ta": [
+  "மாசூட்டுதல். {0.5}உள்ளார்ந்த குறைகடத்தியுடன் மாசுகளைச் சேர்க்கும் நிகழ்வு மாசூட்டுதல் எனப்படும். இது மின்னூட்ட ஊர்திகளின் செறிவையும் மின்கடத்துதிறனையும் அதிகரிக்கிறது.",
+  "ஐந்து இணைதிறன் அணுவைச் சேர்த்தல். {0.5}தூய சிலிக்கான் அல்லது ஜெர்மானியம் படிகத்துடன் பாஸ்பரஸ், ஆர்சனிக், ஆண்டிமனி போன்ற ஐந்து இணைதிறன் மாசு அணுக்களை மாசூட்டும்போது N, வகை குறைகடத்தி பெறப்படுகிறது.",
+  "ஐந்தாவது எலக்ட்ரான். {0.5}மாசு அணுவின் ஐந்து இணைதிறன் எலக்ட்ரான்களில் நான்கு, அருகிலுள்ள நான்கு சிலிக்கான் அணுக்களுடன் சகப்பிணைப்பை ஏற்படுத்துகின்றன. {5.6}ஐந்தாவது எலக்ட்ரான் பிணைப்பில் பயன்படுவதில்லை. அது அணுக்கருவுடன் தளர்வாகவே பிணைக்கப்பட்டுள்ளது.",
+  "கொடையாளி ஆற்றல் நிலை. {0.5}ஐந்தாவது எலக்ட்ரானின் ஆற்றல் நிலை, கடத்து பட்டையின் விளிம்புக்குச் சற்று கீழே உள்ளது. இது கொடையாளி ஆற்றல் நிலை எனப்படும். {6.7}அறை வெப்பநிலையில் இந்த எலக்ட்ரான்கள் வெப்ப ஆற்றலை உட்கவர்ந்து எளிதில் கடத்து பட்டையை அடைகின்றன. {11.2}ஐந்து இணைதிறன் மாசு அணுக்கள் கடத்து பட்டைக்கு எலக்ட்ரானை அளிப்பதால் கொடையாளி மாசுகள் எனப்படும்.",
+  "மின்னூட்ட ஊர்திகள். {0.5}வெப்பத்தால் உருவான எலக்ட்ரான்களுடன் கூடுதலாக ஒவ்வொரு மாசு அணுவும் ஓர் எலக்ட்ரானை அளிக்கிறது. வெப்பத்தால் உருவான எலக்ட்ரான்கள் இணைதிறன் பட்டையில் துளைகளை உண்டாக்கும். {7.5}எனவே எலக்ட்ரான்கள் பெரும்பான்மை ஊர்திகள்; துளைகள் சிறுபான்மை ஊர்திகள்."
+ ]
+}

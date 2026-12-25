@@ -1,0 +1,21 @@
+{
+ "id": "u03-q10",
+ "voice": {
+  "en": "Sudhavalli English",
+  "ta": "Sudhavalli"
+ },
+ "model": "Eleven v4",
+ "en": [
+  "The coil in the field. {0.5}P Q R S is a rectangular coil of length small A and breadth small B, carrying a current I. It is in a uniform magnetic field B. {7.2}The unit vector small N cap makes an angle theta with the field.",
+  "Forces on the four sides. {0.5}Force on P Q is upward and force on R S is downward. {4}F P Q, {4.3}equals {4.6}I small A B sine 90 degrees, {4.9}equals {5.2}I small A B. {6.9}F R S, {7.2}equals {7.5}I small A B sine 90 degrees, {7.8}equals {8.1}I small A B. {9.8}Forces on Q R and S P are equal and opposite along the axis of the coil. They cancel each other. {15.4}F P Q and F R S are equal and opposite but not in the same line. They form a couple.",
+  "Torque about the axis. {0.5}The distance of each force from the axis is small B by two sin theta. {4}tau {4.3}equals {4.6}small B by two, into sine theta, into F P Q, {4.9}plus {5.2}small B by two, into sine theta, into F R S. {6.9}tau {7.2}equals {7.5}small B by two, into sine theta, into I small A B, {7.8}plus {8.1}small B by two, into sine theta, into I small A B. {9.8}tau {10.1}equals {10.4}I small A into, small B sine theta, into B. {12.1}Area of the coil A equals small A small B. {14.5}tau equals I A B sine theta. {16.7}In vector form, with P M equals I A, {19.1}tau {19.4}equals {19.7}I A {20}cross {20.3}B, {20.6}equals {20.9}P M {21.2}cross {21.5}B. {23.2}For a coil of N turns, {25.3}tau {25.6}equals {25.9}N I A B sine theta.",
+  "Special cases. {0.5}When theta equals 90 degrees, plane of the coil parallel to the field, the torque is maximum: tau max equals I A B. {6.1}When theta equals 0 degrees or 180 degrees, plane perpendicular to the field, the torque is zero."
+ ],
+ "ta": [
+  "காந்தப்புலத்தில் சுருள். {0.5}P Q R S என்பது ஸ்மால் A நீளம், ஸ்மால் B அகலம் கொண்ட செவ்வகச் சுருள். அதில் I மின்னோட்டம் பாய்கிறது. அது சீரான காந்தப்புலம் B-இல் உள்ளது. {7.2}ஓரலகு வெக்டர் ஸ்மால் N கேப் காந்தப்புலத்துடன் தீட்டா கோணத்தில் உள்ளது.",
+  "நான்கு பக்கங்கள் மீதான விசைகள். {0.5}P Q மீதான விசை மேல்நோக்கியும், R S மீதான விசை கீழ்நோக்கியும் செயல்படும். {4}F P Q, {4.3}சமம் {4.6}I ஸ்மால் A B சைன் தொண்ணூறு டிகிரி, {4.9}சமம் {5.2}I ஸ்மால் A B. {6.9}F R S, {7.2}சமம் {7.5}I ஸ்மால் A B சைன் தொண்ணூறு டிகிரி, {7.8}சமம் {8.1}I ஸ்மால் A B. {9.8}Q R, S P மீதான விசைகள் சமமாகவும் எதிரெதிராகவும் சுருளின் அச்சின் வழியே அமைவதால் சமன் செய்யப்படும். {15.4}F P Q, F R S சமம், எதிரெதிர்; ஆனால் ஒரே கோட்டில் இல்லை. எனவே அவை இரட்டையை உருவாக்கும்.",
+  "அச்சைப் பொருத்துத் திருப்பு விசை. {0.5}ஒவ்வொரு விசைக்கும் அச்சிலிருந்து தொலைவு ஸ்மால் B பை இரண்டு சைன் தீட்டா. {4}டௌ {4.3}சமம் {4.6}ஸ்மால் B பை இரண்டு, இன்டூ சைன் தீட்டா, இன்டூ F P Q, {4.9}பிளஸ் {5.2}ஸ்மால் B பை இரண்டு, இன்டூ சைன் தீட்டா, இன்டூ F R S. {6.9}டௌ {7.2}சமம் {7.5}ஸ்மால் B பை இரண்டு, இன்டூ சைன் தீட்டா, இன்டூ I ஸ்மால் A B, {7.8}பிளஸ் {8.1}ஸ்மால் B பை இரண்டு, இன்டூ சைன் தீட்டா, இன்டூ I ஸ்மால் A B. {9.8}டௌ {10.1}சமம் {10.4}I ஸ்மால் A இன்டூ, ஸ்மால் B சைன் தீட்டா, இன்டூ B. {12.1}சுருளின் பரப்பு A சமம் ஸ்மால் A ஸ்மால் B. {14.5}டௌ சமம் I A B சைன் தீட்டா. {16.7}வெக்டர் வடிவில், P M சமம் I A, {19.1}டௌ {19.4}சமம் {19.7}I A {20}கிராஸ் {20.3}B, {20.6}சமம் {20.9}P M {21.2}கிராஸ் {21.5}B. {23.2}N சுற்றுகள் கொண்ட சுருளுக்கு, {25.3}டௌ {25.6}சமம் {25.9}N I A B சைன் தீட்டா.",
+  "சிறப்பு நேர்வுகள். {0.5}தீட்டா சமம் தொண்ணூறு டிகிரி, சுருளின் தளம் புலத்துக்கு இணை, எனில் திருப்பு விசை பெருமம்: டௌ மேக்ஸ் சமம் I A B. {6.1}தீட்டா சமம் சுழி டிகிரி அல்லது நூற்று எண்பது டிகிரி, சுருளின் தளம் புலத்துக்குச் செங்குத்து, எனில் திருப்பு விசை சுழி."
+ ],
+ "made": true
+}

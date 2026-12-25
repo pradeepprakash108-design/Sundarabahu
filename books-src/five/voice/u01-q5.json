@@ -7,14 +7,15 @@
  "model": "Eleven v4",
  "en": [
   "Forces on the two charges. {0.5}A dipole of moment P is placed in a uniform electric field E, at an angle theta to the field. {6.4}Force on plus Q is Q E, along the field. {9.1}Force on minus Q is minus Q E, opposite to the field. {12}The total force is zero. But the two forces act at different points, so they form a couple and give a torque.",
-  "Torque about O. {0.5}tau {0.8}equals {1.1}O A {1.4}cross {1.7}minus Q E, {2}plus {2.3}O B {2.6}cross {2.9}Q E. {4.6}By the right hand rule, the torque is perpendicular to the plane of the paper and into it. {10}Magnitude of the torque, {11.5}tau {11.8}equals {12.1}O A {12.4}Q E, into sine theta, {12.7}plus {13}O B {13.3}Q E, into sine theta. {15}tau {15.3}equals {15.6}Q E {16.2}two small A sine theta.",
+  "Torque about O. {0.5}tau {0.8}equals {1.1}O A {1.4}cross {1.7}minus Q E, {2}plus {2.3}O B {2.6}cross {2.9}Q E. {4.6}By the right hand rule, the torque is perpendicular to the plane of the paper and into it. {10}Magnitude of the torque, {11.5}tau {11.8}equals {12.1}O A {12.4}into, Q E, into sine theta, {12.7}plus {13}O B {13.3}into, Q E, into sine theta. {15}tau {15.3}equals {15.6}Q E {16.2}two small A sine theta.",
   "In terms of dipole moment. {0.5}Since P equals two small A Q, {2.1}tau {2.4}equals {2.7}P E sine theta. {4.4}In vector form, {5.9}tau equals P cross E.",
   "Special cases. {0.5}Torque is maximum when theta equals 90 degrees. {2.9}When the dipole is along the field, theta equals 0 degrees, the torque is zero. {7.2}If the field is not uniform, there will be a net force also, in addition to the torque."
  ],
  "ta": [
   "இரு மின்துகள்கள் மீதான விசைகள். {0.5}P திருப்புத்திறன் கொண்ட மின் இருமுனை, சீரான மின்புலம் E-உடன் தீட்டா கோணத்தில் வைக்கப்படுகிறது. {6.4}பிளஸ் Q மீதான விசை Q E, மின்புலத்தின் திசையில். {9.1}மைனஸ் Q மீதான விசை மைனஸ் Q E, மின்புலத்துக்கு எதிர்த்திசையில். {12}மொத்த விசை சுழி. ஆனால் இவை வெவ்வேறு புள்ளிகளில் செயல்படுவதால் இரட்டை உருவாகி, திருப்பு விசை ஏற்படுகிறது.",
-  "O-வைப் பொருத்துத் திருப்பு விசை. {0.5}டௌ {0.8}சமம் {1.1}O A {1.4}கிராஸ் {1.7}மைனஸ் Q E, {2}பிளஸ் {2.3}O B {2.6}கிராஸ் {2.9}Q E. {4.6}வலக்கை விதிப்படி, திருப்பு விசை தாளின் தளத்துக்குச் செங்குத்தாக உள்நோக்கி அமையும். {10}திருப்பு விசையின் எண்மதிப்பு, {11.5}டௌ {11.8}சமம் {12.1}O A {12.4}Q E, இன்டூ சைன் தீட்டா, {12.7}பிளஸ் {13}O B {13.3}Q E, இன்டூ சைன் தீட்டா. {15}டௌ {15.3}சமம் {15.6}Q E {16.2}இரண்டு ஸ்மால் A சைன் தீட்டா.",
+  "O-வைப் பொருத்துத் திருப்பு விசை. {0.5}டௌ {0.8}சமம் {1.1}O A {1.4}கிராஸ் {1.7}மைனஸ் Q E, {2}பிளஸ் {2.3}O B {2.6}கிராஸ் {2.9}Q E. {4.6}வலக்கை விதிப்படி, திருப்பு விசை தாளின் தளத்துக்குச் செங்குத்தாக உள்நோக்கி அமையும். {10}திருப்பு விசையின் எண்மதிப்பு, {11.5}டௌ {11.8}சமம் {12.1}O A {12.4}இன்டூ, Q E, இன்டூ சைன் தீட்டா, {12.7}பிளஸ் {13}O B {13.3}இன்டூ, Q E, இன்டூ சைன் தீட்டா. {15}டௌ {15.3}சமம் {15.6}Q E {16.2}இரண்டு ஸ்மால் A சைன் தீட்டா.",
   "இருமுனை திருப்புத்திறன் வடிவில். {0.5}P சமம் இரண்டு ஸ்மால் A Q என்பதால், {2.1}டௌ {2.4}சமம் {2.7}P E சைன் தீட்டா. {4.4}வெக்டர் வடிவில், {5.9}டௌ சமம் P கிராஸ் E.",
   "சிறப்பு நேர்வுகள். {0.5}தீட்டா சமம் தொண்ணூறு டிகிரி ஆகும்போது திருப்பு விசை பெருமம். {2.9}இருமுனை மின்புலத்தின் திசையில், தீட்டா சமம் சுழி டிகிரி, அமையும்போது திருப்பு விசை சுழி. {7.2}மின்புலம் சீரற்றதாக இருந்தால், திருப்பு விசையுடன் நிகர விசையும் செயல்படும்."
- ]
+ ],
+ "made": true
 }
