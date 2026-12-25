@@ -286,3 +286,56 @@ def nuc(x,y,r=4,n=9,seed=1,cs=('#f0a08e','#c9c4bb')):
     pts=pts[:n][::-1]
     for i,(a,b) in enumerate(pts):o+=cr(round(x+a*r*.8,2),round(y+b*r*.8,2),round(r*.36,2),cs[i%2],INK,.25)
     return o
+def dio(x1,y1,x2,y2,k='',l='',lx=0,ly=-5,z=4):
+    """diode between two points; the arrow points from 1 (p) to 2 (n). k: '' z (zener) l (LED) p (photodiode)"""
+    L_=math.hypot(x2-x1,y2-y1);ux,uy=(x2-x1)/L_,(y2-y1)/L_;mx_,my_=(x1+x2)/2,(y1+y2)/2
+    P=lambda a,b:(round(mx_+a*ux-b*uy,2),round(my_+a*uy+b*ux,2))
+    a,b,c=P(-2.6,-3),P(-2.6,3),P(2.6,0);d,e=P(2.6,-3),P(2.6,3)
+    s=ln(x1,y1,*P(-2.6,0))+ln(*c,x2,y2)+pt(f'M{a[0]},{a[1]} L{b[0]},{b[1]} L{c[0]},{c[1]} Z',INK,.5,'#f2a65a')+ln(*d,*e,INK,.9)
+    if k=='z':s+=ln(*d,*P(1.2,-4.2),INK,.7)+ln(*e,*P(4,4.2),INK,.7)
+    if k in('l','p'):
+        for q in(-1,1.6):
+            u,v=P(q,-4.4),P(q+2.6,-8);s+=ar(*(u if k=='l' else v),*(v if k=='l' else u),RED,.45)
+    return s+(tx(mx_+lx,my_+ly,l,z=z) if l else '')
+def bjt(x,y,p=0,up=0,lab=1,c=INK):
+    """transistor: base lead ends at (x,y); collector at (x+12,y-9), emitter at (x+12,y+9). p=1: PNP. up=1: emitter on top"""
+    q=-1 if up else 1
+    s=cr(x+8,y,8.2,'rgba(255,255,255,.5)',INK,.35)+ln(x,y,x+5,y,c)+ln(x+5,y-5.5,x+5,y+5.5,c,1.2)+ln(x+5,y-3*q,x+12,y-9*q,c,.6)+ln(x+5,y+3*q,x+12,y+9*q,c,.6)
+    a=(x+5,y+3*q);b=(x+12,y+9*q);dx,dy=b[0]-a[0],b[1]-a[1]
+    s+=ar(a[0]+dx*.1,a[1]+dy*.1,a[0]+dx*.75,a[1]+dy*.75,RED,.7) if not p else ar(b[0]-dx*.1,b[1]-dy*.1,a[0]+dx*.22,a[1]+dy*.22,RED,.7)
+    return s+((tx(x-1.5,y-1.6,'B',z=3.6)+tx(x+15,y-7.6*q+(1 if q>0 else 2),'C',z=3.6)+tx(x+15,y+8.6*q+(1.6 if q>0 else 1),'E',z=3.6)) if lab else '')
+def gnd(x,y):return ln(x-3,y,x+3,y,INK,.6)+ln(x-1.9,y+1.3,x+1.9,y+1.3,INK,.6)+ln(x-.8,y+2.6,x+.8,y+2.6,INK,.6)
+GO={'and':11,'nand':13,'or':12,'nor':14,'xor':12,'not':11}
+def gate(k,x,y,l='',f='#fbe3b4'):
+    if k in('and','nand'):s=pt(f'M{x},{y-5} L{x+6},{y-5} A5,5 0 0 1 {x+6},{y+5} L{x},{y+5} Z',INK,.55,f);e=x+11
+    elif k=='not':s=pt(f'M{x},{y-4.5} L{x+9},{y} L{x},{y+4.5} Z',INK,.55,f);e=x+9
+    else:
+        s=pt(f'M{x},{y-5} Q{x+4},{y} {x},{y+5} Q{x+8},{y+5} {x+12},{y} Q{x+8},{y-5} {x},{y-5} Z',INK,.55,f);e=x+12
+        if k=='xor':s+=pt(f'M{x-1.9},{y-5} Q{x+2.1},{y} {x-1.9},{y+5}',INK,.55)
+    if k in('nand','nor','not'):s+=cr(e+1,y,1,'#fff',INK,.45)
+    return s+(tx(x+5.6,y+1.3,l,z=3.3) if l else '')
+def gin(k,x,y,A='A',B='B',w=9,z=3.8):
+    """two input leads with names"""
+    o=1.5 if k in('or','nor','xor') else 0
+    return ''.join(ln(x-w,y+d,x+o,y+d,INK,.45)+cr(x-w,y+d,.6,'#fff',INK,.35)+(tx(x-w-1.6,y+d+1.3,n,a='end',z=z) if n else '') for d,n in((-2.6,A),(2.6,B)))
+def gout(k,x,y,l='Y',w=8,z=3.8):
+    e=x+GO[k];return ln(e,y,e+w,y,INK,.45)+cr(e+w,y,.6,'#fff',INK,.35)+(tx(e+w+1.6,y+1.3,l,a='start',z=z) if l else '')
+def blk(x,y,w,h,l,f='#cfe3f7',z=3.5):
+    """block with one or two lines of text (split by |)"""
+    t=l.split('|');return rc(x,y,w,h,f,INK,.5,'',1.2)+''.join(tx(x+w/2,y+h/2+1.2+(i-(len(t)-1)/2)*4,q,z=z) for i,q in enumerate(t))
+def latt(x0,y0,mid='Si',col='#e9b872',d=14):
+    """3 x 3 silicon lattice with paired electrons"""
+    s=''
+    for i in range(3):
+        for j in range(3):
+            x,y=x0+i*d,y0+j*d
+            if i<2:s+=pt(f'M{x+3},{y-1.5} Q{x+d/2},{y-3} {x+d-3},{y-1.5}',INK,.25)+pt(f'M{x+3},{y+1.5} Q{x+d/2},{y+3} {x+d-3},{y+1.5}',INK,.25)
+            if j<2:s+=pt(f'M{x-1.5},{y+3} Q{x-3},{y+d/2} {x-1.5},{y+d-3}',INK,.25)+pt(f'M{x+1.5},{y+3} Q{x+3},{y+d/2} {x+1.5},{y+d-3}',INK,.25)
+    for i in range(3):
+        for j in range(3):
+            x,y=x0+i*d,y0+j*d;m=i==1 and j==1
+            if i<2 and not(mid=='B' and j==1 and i==0):s+=dot(x+d/2-1.3,y,.75).replace(INK,GRN)+dot(x+d/2+1.3,y,.75).replace(INK,GRN)
+            if i==0 and j==1 and mid=='B':s+=dot(x+d/2-1.3,y,.75).replace(INK,GRN)+cr(x+d/2+1.3,y,.9,'#fff',RED,.4)
+            if j<2:s+=dot(x,y+d/2-1.3,.75).replace(INK,GRN)+dot(x,y+d/2+1.3,.75).replace(INK,GRN)
+            s+=cr(x,y,3,col if m and mid!='Si' else '#d9dde8',INK,.4)+tx(x,y+1.2,mid if m else 'Si',z=3.2)
+    return s
