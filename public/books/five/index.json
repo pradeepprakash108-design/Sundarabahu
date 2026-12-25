@@ -69,5 +69,14 @@
 {"id":"u04-q21","u":4,"en":"Obtain an expression for average power of AC over a cycle. Discuss its special cases.","ta":"ஒரு முழுச்சுற்றில் AC யின் சராசரித் திறனுக்கான கோவையைப் பெறுக. அதன் சிறப்பு நேர்வுகளை விவாதி."},
 {"id":"u04-q22","u":4,"en":"Explain the generation of LC oscillations in a circuit containing an inductor of inductance L and a capacitor of capacitance C.","ta":"L மின்தூண்டல் எண் கொண்ட மின்தூண்டியும் C மின்தேக்குத்திறன் கொண்ட மின்தேக்கியும் உள்ள சுற்றில் LC அலைவுகள் உருவாவதை விளக்குக."},
 {"id":"u04-q23","u":4,"en":"Prove that the total energy is conserved during LC oscillations.","ta":"LC அலைவுகளின்போது மொத்த ஆற்றல் மாறாமல் உள்ளது என நிறுவுக."},
-{"id":"u04-q24","u":4,"en":"Compare the electromagnetic oscillations of LC circuit with the mechanical oscillations of block-spring system qualitatively to find the expression for angular frequency of LC oscillator.","ta":"LC சுற்றின் மின்காந்த அலைவுகளைச் சுருள்வில் – நிறை அமைப்பின் இயந்திர அலைவுகளுடன் ஒப்பிட்டு, LC அலையியற்றியின் கோண அதிர்வெண்ணிற்கான கோவையைப் பண்புசார் முறைப்படி தருவி."}
+{"id":"u04-q24","u":4,"en":"Compare the electromagnetic oscillations of LC circuit with the mechanical oscillations of block-spring system qualitatively to find the expression for angular frequency of LC oscillator.","ta":"LC சுற்றின் மின்காந்த அலைவுகளைச் சுருள்வில் – நிறை அமைப்பின் இயந்திர அலைவுகளுடன் ஒப்பிட்டு, LC அலையியற்றியின் கோண அதிர்வெண்ணிற்கான கோவையைப் பண்புசார் முறைப்படி தருவி."},
+{"id":"u05-q1","u":5,"en":"Write down Maxwell equations in integral form.","ta":"மேக்ஸ்வெல் சமன்பாடுகளை தொகை நுண்கணித வடிவில் எழுதுக."},
+{"id":"u05-q2","u":5,"en":"Write short notes on (a) microwave (b) X-ray (c) radio waves (d) visible spectrum","ta":"சிறு குறிப்பு வரைக (அ) மைக்ரோ அலை (ஆ) X–கதிர் (இ) ரேடியோ அலைகள் (ஈ) கண்ணுறு நிறமாலை"},
+{"id":"u05-q3","u":5,"en":"Discuss the Hertz experiment.","ta":"ஹெர்ட்ஸ் ஆய்வை விளக்கவும்."},
+{"id":"u05-q4","u":5,"en":"Explain the Maxwell’s modification of Ampere’s circuital law.","ta":"ஆம்பியரின் சுற்று விதியில் மேக்ஸ்வெல் செய்த மாற்றத்தை விளக்கவும்."},
+{"id":"u05-q5","u":5,"en":"Explain the importance of Maxwell’s correction.","ta":"மேக்ஸ்வெல் செய்த திருத்தத்தின் முக்கியத்துவத்தை விளக்குக."},
+{"id":"u05-q6","u":5,"en":"Write down the properties of electromagnetic waves.","ta":"மின்காந்த அலைகளின் பண்புகளைக் கூறுக."},
+{"id":"u05-q7","u":5,"en":"Discuss the source of electromagnetic waves.","ta":"மின்காந்த அலைகளின் மூலங்களைப் பற்றி விளக்கவும்."},
+{"id":"u05-q8","u":5,"en":"Explain the types of emission spectrum.","ta":"வெளியிடு நிறமாலையின் வகைகளை விளக்கவும்."},
+{"id":"u05-q9","u":5,"en":"Explain the types of absorption spectrum.","ta":"உட்கவர் நிறமாலையின் வகைகளை விளக்கவும்."}
 ]
