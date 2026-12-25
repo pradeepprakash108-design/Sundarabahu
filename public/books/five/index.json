@@ -155,5 +155,10 @@
 {"id":"u10-q14","u":10,"en":"Explain the basic elements of communication system with the necessary block diagram.","ta":"தகவல்தொடர்பு அமைப்பின் அடிப்படை உறுப்புகளைத் தேவையான கட்டப்படத்துடன் விவரி."},
 {"id":"u10-q15","u":10,"en":"Explain the ground wave propagation and space wave propagation of electromagnetic waves through space.","ta":"வெளியின் வழியாக மின்காந்த அலை பரவுதலில் தரை அலை பரவல் மற்றும் வெளி அலை பரவல் ஆகியவற்றை விவரி."},
 {"id":"u10-q16","u":10,"en":"List out the advantages and limitations of frequency modulation.","ta":"அதிர்வெண் பண்பேற்றத்தின் நன்மை மற்றும் தீமைகளை வரிசைப்படுத்து."},
-{"id":"u10-q17","u":10,"en":"What is meant by satellite communication? Give its applications.","ta":"செயற்கைக்கோள் தகவல்தொடர்பு என்பதன் பொருள் என்ன? அதன் பயன்பாடுகள் யாவை?"}
+{"id":"u10-q17","u":10,"en":"What is meant by satellite communication? Give its applications.","ta":"செயற்கைக்கோள் தகவல்தொடர்பு என்பதன் பொருள் என்ன? அதன் பயன்பாடுகள் யாவை?"},
+{"id":"u11-q1","u":11,"en":"Discuss the applications of nanomaterials in various fields.","ta":"பல்வேறு துறைகளில் நானோ பொருள்களின் பயன்பாடுகளை விவரி."},
+{"id":"u11-q2","u":11,"en":"What are the possible harmful effects of usage of nanoparticles? Why?","ta":"நானோ பயன்படுத்துவதால் ஏற்படக்கூடிய தீய விளைவுகள் யாவை? ஏன்?"},
+{"id":"u11-q3","u":11,"en":"Discuss the functions of key components in robots.","ta":"ரோபோக்களின் முக்கிய பாகங்களின் செயல்பாடுகளை விவரி."},
+{"id":"u11-q4","u":11,"en":"Elaborate any two types of robots with relevant examples.","ta":"ஏதேனும் இரு வகையான ரோபோக்களைப் பொருத்தமான எடுத்துக்காட்டுகளுடன் விரிவாக விளக்குக."},
+{"id":"u11-q5","u":11,"en":"Comment on the recent advancement in medical diagnosis and therapy.","ta":"மருத்துவ நோயறிதல் மற்றும் சிகிச்சையின் சமீபத்திய வளர்ச்சியைப் பற்றிய கருத்தைக் கூறுக."}
 ]

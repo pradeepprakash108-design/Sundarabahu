@@ -21,10 +21,13 @@ Not served to users. Only `public/` is served.
 - Tamil letters: Kavivanar (`ta/font`, SIL Open Font License). To use another font, replace that file and `public/books/fonts/tamil-400.woff2`, then rebuild.
 
 ## 5-mark animations
-- Player (one for all questions): `public/books/five/player.js`. One file per question, `public/books/five/uNN-qN.js` (N = the question's number in the lesson's long-answer list), plus one line in `public/books/five/index.json`. The question list on screen appears by itself when there is more than one.
-- A question file holds: title, question, colours, 5 to 8 steps (`n` name, `dur` seconds, `tip` line under the figure, `a` answer lines with the moment each one appears, English and Tamil) and `draw(K, f)`, which draws the figure for any step and time.
+All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown in the teacher app (Teach) and the student app (Learn).
+- Player (one for all questions): `public/books/five/player.js`. One file per lesson, `public/books/five/uNN.js`; the list is `public/books/five/index.json`.
+- **Edit the parts, not the joined file:** `books-src/five/uNN-1.js`, `uNN-2.js`, ... Then `bash books-src/five_join.sh NN` joins them, checks the code and rebuilds the list.
+- A question: `FM.q('u01-q4',{t:[en,ta],q:[en,ta],c:{symbol:colour},s:String.raw`script`,d:function(d,f){figure}})`.
+- Script lines: `# heading | தலைப்பு` (starts a step), `~ tip | tip` (line under the figure), `= equation #number`, `! boxed result`, `+2` wait, anything else `sentence | வாக்கியம்`.
+- Maths: `_ ^ ⟨a¦b⟩ √{} \v{E} arrow, \h{r} hat, \o{A} bar on top, \n{238}{92} in front of a nuclide, ∫\I{lo}{hi} \p{} \b{} ~{struck out} "word|சொல்"`; `$..$` inside sentences; `**bold**`.
+- Timing is automatic; in the figure `d.a(2,1)` means "from line 1 of step 2". The drawing tools are listed in player.js. `d.hd(x,y,deg)` uses screen degrees (90 = down), `d.arc` uses maths degrees.
 - Follow the book's own answer, order, symbols and Tamil terms. No page numbers or source text on screen.
-- `python3 books-src/integ_five.py public/index.html` adds the section to the teacher app. Student app: only after the teacher approves.
 - `python3 books-src/five_page.py u02-q6 out.html` makes one page that opens anywhere.
-- Short way to write a question: `FM.q('u01-q4',{t:[en,ta],q:[en,ta],c:{symbol:colour},s:String.raw\`script\`,d:function(d,f){figure}})`. Script lines: `# heading | தலைப்பு`, `~ tip | tip`, `= equation #number`, `! boxed result`, `+2` wait, anything else `sentence | வாக்கியம்`. Maths: `_ ^ ⟨a¦b⟩ √{} \v{E} \h{r} ∫\I{lo}{hi} \p{} \b{} ~{struck out} "word|சொல்"`, `$..$` inside sentences. Timing is automatic; in the figure `d.a(2,1)` means "from line 1 of step 2". The drawing tools are listed in player.js.
-- `node books-src/five_index.js` rebuilds the list; `bash books-src/five_ship.sh "message"` publishes.
+- `bash books-src/five_ship.sh "message"` publishes (list, check, commit, push, waits for the build).
