@@ -1580,7 +1580,7 @@ export default {
     if (p === '/review') return html(pwaHtml(s ? userReviewPage() : LOGIN_HTML));
     if (p.startsWith('/books/')) {   /* story books: data, fonts and PDFs for any signed-in user, teacher or student */
       if (!s) return json({ error: 'Please sign in again.' }, 401);
-      if (!/^\/books\/[\w\/-]+\.(json|pdf|woff2)$/.test(p) || (req.method !== 'GET' && req.method !== 'HEAD')) return new Response('Not found', { status: 404 });
+      if (!/^\/books\/[\w\/-]+\.(json|pdf|woff2|js)$/.test(p) || (req.method !== 'GET' && req.method !== 'HEAD')) return new Response('Not found', { status: 404 });
       const br = await env.ASSETS.fetch(req);
       if (!br.ok && br.status !== 304) return new Response('Not found', { status: 404 });
       const bh = new Headers(br.headers); bh.set('cache-control', p.endsWith('.woff2') ? 'private, max-age=604800' : 'private, no-cache');

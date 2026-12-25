@@ -19,3 +19,10 @@ Not served to users. Only `public/` is served.
 - `python3 ta_make.py NN a` makes `tNNa.py` and compares every number and symbol with the English book. `python3 ta_chk.py tNNa` lists Latin words still left.
 - `mNNt.json` holds the concept names. `python3 all.py NNt` builds the PDFs and the app data (`uNN-ta-*`, lesson key `tN` in `lessons.json`).
 - Tamil letters: Kavivanar (`ta/font`, SIL Open Font License). To use another font, replace that file and `public/books/fonts/tamil-400.woff2`, then rebuild.
+
+## 5-mark animations
+- Player (one for all questions): `public/books/five/player.js`. One file per question, `public/books/five/uNN-qN.js` (N = the question's number in the lesson's long-answer list), plus one line in `public/books/five/index.json`. The question list on screen appears by itself when there is more than one.
+- A question file holds: title, question, colours, 5 to 8 steps (`n` name, `dur` seconds, `tip` line under the figure, `a` answer lines with the moment each one appears, English and Tamil) and `draw(K, f)`, which draws the figure for any step and time.
+- Follow the book's own answer, order, symbols and Tamil terms. No page numbers or source text on screen.
+- `python3 books-src/integ_five.py public/index.html` adds the section to the teacher app. Student app: only after the teacher approves.
+- `python3 books-src/five_page.py u02-q6 out.html` makes one page that opens anywhere.
