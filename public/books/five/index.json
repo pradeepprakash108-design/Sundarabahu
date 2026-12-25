@@ -121,5 +121,22 @@
 {"id":"u08-q13","u":8,"en":"Describe briefly Davisson – Germer experiment which demonstrated the wave nature of electrons.","ta":"எலக்ட்ரானின் அலை இயல்பினை விவரிக்கும் டேவிசன் – ஜெர்மர் சோதனையைச் சுருக்கமாக விவரி."},
 {"id":"u08-q14","u":8,"en":"List out the characteristics of photons.","ta":"ஃபோட்டான்களின் சிறப்பியல்புகளைப் பட்டியலிடுக."},
 {"id":"u08-q15","u":8,"en":"Give the applications photocell.","ta":"ஒளி மின்கலத்தின் பயன்களைத் தருக."},
-{"id":"u08-q16","u":8,"en":"How do we obtain characteristic x-ray spectra?","ta":"சிறப்பு X–கதிர் நிறமாலையை எவ்வாறு நாம் பெறுகிறோம்?"}
+{"id":"u08-q16","u":8,"en":"How do we obtain characteristic x-ray spectra?","ta":"சிறப்பு X–கதிர் நிறமாலையை எவ்வாறு நாம் பெறுகிறோம்?"},
+{"id":"u09-q1","u":9,"en":"Explain the J.J. Thomson experiment to determine the specific charge of electron.","ta":"எலக்ட்ரானின் மின்னூட்ட எண்ணைக் கண்டறிய உதவும் ஜே.ஜே. தாம்சன் ஆய்வினை விவரிக்கவும்."},
+{"id":"u09-q2","u":9,"en":"Discuss the Millikan’s oil drop experiment to determine the charge of an electron.","ta":"எலக்ட்ரானின் மின்னூட்ட மதிப்பைக் கண்டறிய உதவும் மில்லிகன் எண்ணெய்த் துளி ஆய்வினை விவரிக்கவும்."},
+{"id":"u09-q3","u":9,"en":"Derive the energy expression for an electron in the hydrogen atom using Bohr atom model.","ta":"போர் அணு மாதிரியைப் பயன்படுத்தி ஹைட்ரஜன் அணுவின் ஆற்றலுக்கான கோவையைத் தருவிக்கவும்."},
+{"id":"u09-q4","u":9,"en":"Discuss the spectral series of hydrogen atom.","ta":"ஹைட்ரஜன் அணுவின் நிறமாலை தொடர்களை விளக்குக."},
+{"id":"u09-q5","u":9,"en":"Explain the variation of average binding energy with the mass number using graph and discuss about its features.","ta":"நிறை எண்ணைப் பொருத்துச் சராசரி பிணைப்பாற்றலின் மாறுபாட்டை வரைபடத்துடன் விளக்கி அதன் இயல்புகளை விளக்குக."},
+{"id":"u09-q6","u":9,"en":"Explain in detail the nuclear force.","ta":"அணுக்கரு விசையைப் பற்றி விளக்குக."},
+{"id":"u09-q7","u":9,"en":"Discuss the alpha decay process with example.","ta":"ஆல்பா சிதைவு நிகழ்வினை எடுத்துக்காட்டுடன் விளக்குக."},
+{"id":"u09-q8","u":9,"en":"Discuss the beta decay process with examples.","ta":"பீட்டா சிதைவு நிகழ்வினை எடுத்துக்காட்டுடன் விளக்குக."},
+{"id":"u09-q9","u":9,"en":"Discuss the gamma emission process with example.","ta":"காமா உமிழ்வு நிகழ்வினை எடுத்துக்காட்டுடன் விளக்குக."},
+{"id":"u09-q10","u":9,"en":"Obtain the law of radioactivity.","ta":"கதிரியக்க சிதைவு விதியினைத் தருவிக்க."},
+{"id":"u09-q11","u":9,"en":"Discuss the properties of neutrino and its role in beta decay.","ta":"நியூட்ரினோவின் பண்புகளை விளக்கி பீட்டா சிதைவில் அதன் பங்கினை எடுத்துரைக்க."},
+{"id":"u09-q12","u":9,"en":"Explain the idea of carbon dating.","ta":"கார்பன் காலக்கணிப்பை விளக்கவும்."},
+{"id":"u09-q13","u":9,"en":"Discuss the process of nuclear fission and its properties.","ta":"அணுக்கரு பிளவு நிகழ்வினையும் அதன் பண்புகளையும் எடுத்துரைக்க."},
+{"id":"u09-q14","u":9,"en":"Discuss the process of nuclear fusion and how energy is generated in stars?","ta":"அணுக்கரு இணைவினை விளக்கி விண்மீன்களில் ஆற்றல் உருவாதலை விரிவாக எழுதுக."},
+{"id":"u09-q15","u":9,"en":"Describe the working of nuclear reactor with a block diagram.","ta":"படத்தின் உதவியுடன் அணுக்கரு உலை வேலை செய்யும் விதத்தை விளக்கவும்."},
+{"id":"u09-q16","u":9,"en":"Discuss in detail the four fundamental forces.","ta":"நான்கு அடிப்படை விசைகளைப் பற்றி விரிவாக எழுதவும்."},
+{"id":"u09-q17","u":9,"en":"Briefly explain the elementary particles of nature.","ta":"இயற்கையில் உள்ள அடிப்படைத் துகள்களைப் பற்றி விளக்குக."}
 ]
