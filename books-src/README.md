@@ -36,5 +36,5 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - ElevenLabs voices: **Sudhavalli** for Tamil, **Sudhavalli English** for English. One clip for each step and language.
 - What she says: `books-src/five/voice/<id>.json`. `{4.2}` means "this phrase belongs at 4.2 s of the step's drawing"; take the `{..}` out before pasting into ElevenLabs.
 - Save the clips as `en1.mp3 … ta7.mp3` in one folder, then `python3 books-src/five_voice.py u02-q6 FOLDER -v`. It evens the loudness, makes small MP3 files in `public/books/five/voice/` and writes the time table `voice/uNN.json`, so the drawing follows the voice.
-- `node books-src/five_index.js` marks the question as having a voice (`"v":1`); the player then shows the Voice button and speaks by itself.
+- `node books-src/five_index.js` marks the question as having a voice (`"v":"…"`, a mark that changes when the clips change); the player then shows 🔊 in the question list and the Voice button, and speaks by itself. On a slow computer the button says "Getting the voice…", the drawing begins, and the step starts again with the voice when the clip arrives.
 - To turn the voice on for students: in `public/student.html` change `FM.mount(h,{voice:false})` to `FM.mount(h)`.

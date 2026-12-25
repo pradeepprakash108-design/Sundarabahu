@@ -26,7 +26,7 @@
 {"id":"u02-q3","u":2,"en":"Explain the equivalent resistance of a series and parallel resistor network.","ta":"மின்தடையாக்கிகள் தொடர் இணைப்பு மற்றும் பக்க இணைப்புகளில் இணைக்கப்படும்போது அதன் தொகுபயன் மின்தடை மதிப்புகளைத் தருவி."},
 {"id":"u02-q4","u":2,"en":"Explain the determination of the internal resistance of a cell using voltmeter.","ta":"வோல்ட்மீட்டரைப் பயன்படுத்தி மின்கலத்தின் அக மின்தடையைக் காண்பதை விளக்குக."},
 {"id":"u02-q5","u":2,"en":"State and explain Kirchhoff’s rules.","ta":"கிர்க்காஃப் விதிகளைக் கூறி விளக்குக."},
-{"id":"u02-q6","u":2,"en":"Obtain the condition for bridge balance in Wheatstone’s bridge.","ta":"வீட்ஸ்டோன் சமனச்சுற்றில் சமன்செய் நிலைக்கான நிபந்தனையைப் பெறுக.","v":1},
+{"id":"u02-q6","u":2,"en":"Obtain the condition for bridge balance in Wheatstone’s bridge.","ta":"வீட்ஸ்டோன் சமனச்சுற்றில் சமன்செய் நிலைக்கான நிபந்தனையைப் பெறுக.","v":"1abdc4ee"},
 {"id":"u02-q7","u":2,"en":"Explain the determination of unknown resistance using meter bridge.","ta":"மீட்டர் சமனச்சுற்றைப் பயன்படுத்தித் தெரியாத மின்தடையைக் காண்பதை விளக்குக."},
 {"id":"u02-q8","u":2,"en":"How the emf of two cells are compared using potentiometer?","ta":"மின்னழுத்தமானியைப் பயன்படுத்தி இரு மின்கலங்களின் மின்னியக்கு விசைகள் எவ்வாறு ஒப்பிடப்படுகின்றன?"},
 {"id":"u03-q1","u":3,"en":"Discuss Earth’s magnetic field in detail.","ta":"புவி காந்தப்புலத்தைப் பற்றி விரிவாக விளக்கவும்."},

@@ -1583,7 +1583,7 @@ export default {
       if (!/^\/books\/[\w\/-]+\.(json|pdf|woff2|js|mp3)$/.test(p) || (req.method !== 'GET' && req.method !== 'HEAD')) return new Response('Not found', { status: 404 });
       const br = await env.ASSETS.fetch(req);
       if (!br.ok && br.status !== 304) return new Response('Not found', { status: 404 });
-      const bh = new Headers(br.headers); bh.set('cache-control', p.endsWith('.woff2') ? 'private, max-age=604800' : 'private, no-cache');
+      const bh = new Headers(br.headers); bh.set('cache-control', /\.(woff2|mp3)$/.test(p) ? 'private, max-age=604800' : 'private, no-cache');
       return new Response(br.body, { status: br.status, headers: bh });
     }
     if (!s) return html(pwaHtml(LOGIN_HTML));
