@@ -182,3 +182,13 @@ def key(x,y):return cr(x-2.2,y,.8,'#fff')+cr(x+2.2,y,.8,'#fff')+cr(x,y,.9,INK)
 def bulb(x,y,l='',on=1,r=3.4):return cr(x,y,r,'#ffe27a' if on else '#e6e6ee',ORG,.5)+ln(x-r*.7,y-r*.7,x+r*.7,y+r*.7,ORG,.4)+ln(x-r*.7,y+r*.7,x+r*.7,y-r*.7,ORG,.4)+(tx(x,y-r-1.6,l) if l else '')
 def wr(*p,c=INK,w=.45):return pt('M'+' L'.join(f'{x},{y}' for x,y in p),c,w)
 def grid(x0,y0,w,h,nx,ny):return ''.join(ln(x0+w*i/nx,y0,x0+w*i/nx,y0-h,'#b5b5c4',.2) for i in range(nx+1))+''.join(ln(x0,y0-h*i/ny,x0+w,y0-h*i/ny,'#b5b5c4',.2) for i in range(ny+1))
+def mg(x,y,w,h=8,n=1,lab=1):
+    """bar magnet; n=1: S on the left, N on the right"""
+    a,b=(('#a9c0ee','S'),('#f3a59b','N'));a,b=(a,b) if n>0 else (b,a)
+    return rc(x,y,w/2,h,a[0])+rc(x+w/2,y,w/2,h,b[0])+((tx(x+w*.12,y+h/2+1.5,a[1])+tx(x+w*.88,y+h/2+1.5,b[1])) if lab else '')
+def xs(x0,y0,nx,ny,dx,dy,c='#7d93b8',r=1.1):
+    return ''.join(ln(x0+i*dx-r,y0+j*dy-r,x0+i*dx+r,y0+j*dy+r,c,.35)+ln(x0+i*dx-r,y0+j*dy+r,x0+i*dx+r,y0+j*dy-r,c,.35) for i in range(nx) for j in range(ny))
+def ds(x0,y0,nx,ny,dx,dy,c='#7d93b8',r=1.4):
+    return ''.join(cr(x0+i*dx,y0+j*dy,r,'none',c,.3)+cr(x0+i*dx,y0+j*dy,.45,c,c,.1) for i in range(nx) for j in range(ny))
+def inn(x,y,r=1.8,c=BLU):return cr(x,y,r,'#fff',c,.45)+ln(x-r*.6,y-r*.6,x+r*.6,y+r*.6,c,.45)+ln(x-r*.6,y+r*.6,x+r*.6,y-r*.6,c,.45)
+def outt(x,y,r=1.8,c=RED):return cr(x,y,r,'#fff',c,.45)+cr(x,y,.6,c,c,.1)
