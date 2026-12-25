@@ -105,5 +105,21 @@
 {"id":"u07-q14","u":7,"en":"Obtain the equation for resolving power of microscope.","ta":"நுண்ணோக்கி ஒன்றின் பிரிதிறனுக்கான கோவையைப் பெறுக."},
 {"id":"u07-q15","u":7,"en":"Discuss about astronomical telescope.","ta":"வானியல் தொலைநோக்கி ஒன்றினைப் பற்றி விளக்குக."},
 {"id":"u07-q16","u":7,"en":"Mention different parts of spectrometer and explain the preliminary adjustments.","ta":"நிறமாலைமானி ஒன்றின் வெவ்வேறு பாகங்களைக் கூறி, நிறமாலைமானியின் தொடக்கச் சீரமைவுகளைப் பற்றி விளக்குக."},
-{"id":"u07-q17","u":7,"en":"Explain the experimental determination of refractive index of the material of the prism using spectrometer.","ta":"நிறமாலைமானியைக் கொண்டு, முப்பட்டகப் பொருளின் ஒளிவிலகல் எண்ணைக் காணும் சோதனையை விவரி."}
+{"id":"u07-q17","u":7,"en":"Explain the experimental determination of refractive index of the material of the prism using spectrometer.","ta":"நிறமாலைமானியைக் கொண்டு, முப்பட்டகப் பொருளின் ஒளிவிலகல் எண்ணைக் காணும் சோதனையை விவரி."},
+{"id":"u08-q1","u":8,"en":"What do you mean by electron emission? Explain briefly various methods of electron emission.","ta":"எலக்ட்ரான் உமிழ்வு என்பதன் பொருள் என்ன? பல்வேறு வகை எலக்ட்ரான் உமிழ்வுகளைச் சுருக்கமாக விவரி."},
+{"id":"u08-q2","u":8,"en":"Briefly discuss the observations of Hertz, Hallwachs and Lenard.","ta":"ஹெர்ட்ஸ், ஹால்வாக்ஸ் மற்றும் லெனார்டு ஆகியோரின் சோதனைகளைச் சுருக்கமாக விவாதி."},
+{"id":"u08-q3","u":8,"en":"Explain the effect of potential difference on photoelectric current.","ta":"ஒளிமின்னோட்டத்தின் மீதான மின்னழுத்த வேறுபாட்டின் விளைவை விளக்குக."},
+{"id":"u08-q4","u":8,"en":"Explain how frequency of incident light varies with stopping potential.","ta":"படுஒளியின் அதிர்வெண்ணைப் பொருத்து நிறுத்து மின்னழுத்தம் எவ்வாறு மாற்றமடைகிறது என்பதை விவரி."},
+{"id":"u08-q5","u":8,"en":"List out the laws of photoelectric effect.","ta":"ஒளிமின் விளைவு விதிகளை வரிசைப்படுத்துக."},
+{"id":"u08-q6","u":8,"en":"Explain why photoelectric effect cannot be explained on the basis of wave nature of light.","ta":"அலை இயல்பின் அடிப்படையில் ஒளிமின் விளைவினை ஏன் விளக்க முடியாது என்பதை விளக்குக."},
+{"id":"u08-q7","u":8,"en":"Give the quantum concept of energy proposed by Max Planck.","ta":"மேக்ஸ் பிளாங்க் முன்மொழிந்த ஆற்றல் குவாண்டமாக்கல் பற்றிய கருத்தினைத் தருக."},
+{"id":"u08-q8","u":8,"en":"Obtain Einstein’s photoelectric equation with necessary explanation.","ta":"தகுந்த விளக்கங்களுடன் ஐன்ஸ்டீனின் ஒளிமின் சமன்பாட்டைப் பெறுக."},
+{"id":"u08-q9","u":8,"en":"Explain experimentally observed facts of photoelectric effect with the help of Einstein’s explanation.","ta":"ஐன்ஸ்டீன் விளக்கத்தின் உதவியுடன் சோதனை அடிப்படையில் கண்டறியப்பட்ட ஒளிமின் விளைவின் கருத்துகளை விளக்குக."},
+{"id":"u08-q10","u":8,"en":"Give the construction and working of photo emissive cell.","ta":"ஒளி உமிழ்வு மின்கலத்தின் அமைப்பு மற்றும் வேலை செய்யும் விதத்தை விளக்குக."},
+{"id":"u08-q11","u":8,"en":"Derive an expression for de Broglie wavelength of electrons.","ta":"எலக்ட்ரானின் டி ப்ராய் அலைநீளத்திற்கான சமன்பாட்டினைப் பெறுக."},
+{"id":"u08-q12","u":8,"en":"Briefly explain the principle and working of electron microscope.","ta":"எலக்ட்ரான் நுண்ணோக்கியின் தத்துவம் மற்றும் வேலை செய்யும் விதத்தைச் சுருக்கமாக விளக்குக."},
+{"id":"u08-q13","u":8,"en":"Describe briefly Davisson – Germer experiment which demonstrated the wave nature of electrons.","ta":"எலக்ட்ரானின் அலை இயல்பினை விவரிக்கும் டேவிசன் – ஜெர்மர் சோதனையைச் சுருக்கமாக விவரி."},
+{"id":"u08-q14","u":8,"en":"List out the characteristics of photons.","ta":"ஃபோட்டான்களின் சிறப்பியல்புகளைப் பட்டியலிடுக."},
+{"id":"u08-q15","u":8,"en":"Give the applications photocell.","ta":"ஒளி மின்கலத்தின் பயன்களைத் தருக."},
+{"id":"u08-q16","u":8,"en":"How do we obtain characteristic x-ray spectra?","ta":"சிறப்பு X–கதிர் நிறமாலையை எவ்வாறு நாம் பெறுகிறோம்?"}
 ]
