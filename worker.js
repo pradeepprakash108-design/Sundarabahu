@@ -344,6 +344,17 @@ async function api(req, env, url, p) {
     return json({ items: all.filter((e) => e.c === c && !e.x).map((e) => ({ q: e.q, a: e.a, m: e.m, o: e.o, k: e.k, g: e.g, ref: e.ref })) });
   }
 
+  if (p === '/api/c9/score' && isPost) {            // Class 9: one line for each student, kept in the key's metadata so that the report needs only a list
+    const s = await getSession(req, env);
+    if (!s) return json({ error: 'Please sign in again.' }, 401);
+    if (s.r !== 'student') return json({ error: 'Only the students\u2019 scores are saved.' }, 403);
+    const l = String(body.l || ''), n = String(body.n || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 40), sec = String(body.s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 2), r = parseInt(body.r, 10), m = parseInt(body.m, 10);
+    if (!/^u\d\d$/.test(l) || !n || !sec || !(r >= 1 && r <= 99) || !(m >= 0 && m <= 10)) return json({ error: 'Please check the name, section and roll number.' }, 400);
+    const k = 'c9:' + l + ':' + sec + ':' + r, old = (await env.DB.getWithMetadata(k)).metadata || {};
+    const w = [...new Set((Array.isArray(body.w) ? body.w : []).slice(0, 10).map(Number).filter((x) => x >= 0 && x < 20 && x % 1 === 0))];
+    await env.DB.put(k, '1', { metadata: { n, m, b: Math.max(m, old.b || 0), c: Math.min(999, (old.c || 0) + 1), w, t: Date.now() } });
+    return json({ ok: true });
+  }
   if (p.startsWith('/api/my/')) return myApi(req, env, p, body, url);
 
   /* ----- admin only ----- */
@@ -353,6 +364,22 @@ async function api(req, env, url, p) {
     if (p === '/api/admin/qa' || p === '/api/admin/qa-publish' || p === '/api/admin/qa-delete' || p === '/api/admin/qa-update') return adminQaApi(req, env, p, body);
     if (p === '/api/admin/ocr-status' || p === '/api/admin/ocr-page') return ocrApi(req, env, p, body);
     if (p.startsWith('/api/admin/stu-')) return studentApi(req, env, p, body, url);
+    if (p === '/api/admin/c9-scores') {
+      const l = String(url.searchParams.get('l') || ''), list = []; let cursor;
+      if (!/^u\d\d$/.test(l)) return json({ list });
+      do {
+        const q = await env.DB.list({ prefix: 'c9:' + l + ':', cursor });
+        for (const k of q.keys) { const a = k.name.split(':'); list.push({ ...(k.metadata || {}), s: a[2], r: Number(a[3]) }); }
+        cursor = q.list_complete ? undefined : q.cursor;
+      } while (cursor);
+      return json({ list });
+    }
+    if (p === '/api/admin/c9-del' && isPost) {
+      const l = String(body.l || ''), k = String(body.k || '');
+      if (!/^u\d\d$/.test(l) || !/^[A-Z0-9]{1,2}:\d{1,2}$/.test(k)) return json({ error: 'not found' }, 404);
+      await env.DB.delete('c9:' + l + ':' + k);
+      return json({ ok: true });
+    }
     if (p === '/api/admin/uploads' || p === '/api/admin/drive-status' || p === '/api/admin/upload-status' || p === '/api/admin/upload-file') return adminUploadsApi(req, env, url, p, body);
 
     if (p === '/api/admin/users') {
@@ -1588,7 +1615,7 @@ export default {
     }
     if (!s) return html(pwaHtml(LOGIN_HTML));
     let areq = req;
-    if (s.r === 'student') areq = new Request(url.origin + '/student', req);
+    if (s.r === 'student') areq = p === '/class9' ? req : new Request(url.origin + '/student', req);   /* students see their own page, and Class 9 */
     else if (p === '/student' || p === '/student.html') areq = new Request(url.origin + '/', req);
     const res = await env.ASSETS.fetch(areq);
     const ct = res.headers.get('content-type') || '';
