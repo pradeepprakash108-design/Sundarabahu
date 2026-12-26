@@ -1607,6 +1607,28 @@ export default {
     if (p === '/review') return html(pwaHtml(s ? userReviewPage() : LOGIN_HTML));
     if (p.startsWith('/books/')) {   /* story books: data, fonts and PDFs for any signed-in user, teacher or student */
       if (!s) return json({ error: 'Please sign in again.' }, 401);
+      /* TEMP-TEST */ const zz = /^\/books\/zz(\d+)$/.exec(p); if (zz) {
+        const n = +zz[1], raw = await env.ASSETS.fetch(new Request(url.origin + '/bank.json')), G = '/books/app/index-main-5de423b134.js.gz', gz = n >= 20 ? await env.ASSETS.fetch(new Request(url.origin + G)) : null;
+        const J = 'application/json', X = 'text/javascript; charset=utf-8', I = 'private, max-age=31536000, immutable', P = 'public, max-age=0, must-revalidate';
+        if (n === 1) return raw;
+        if (n === 2) return new Response(raw.body, raw);
+        if (n === 3) return new Response(raw.body, { headers: { 'content-type': J } });
+        if (n === 4) return new Response(raw.body, { headers: { 'content-type': J, 'cache-control': P } });
+        if (n === 5) return new Response(raw.body, { headers: { 'content-type': J, 'cache-control': I } });
+        if (n === 6) return new Response(raw.body, { headers: { 'content-type': X, 'cache-control': P } });
+        if (n === 7) { const r = new Response(raw.body, raw); r.headers.set('cache-control', I); return r; }
+        if (n === 8) { const r = new Response(raw.body, raw); r.headers.set('content-type', X); return r; }
+        if (n === 9) return new Response(raw.body, { headers: { 'content-type': J, 'cache-control': 'private, no-store' } });
+        if (n === 10) return new Response(await raw.arrayBuffer(), { headers: { 'content-type': J, 'cache-control': P } });
+        if (n === 11) return new Response(raw.body, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': P } });
+        if (n === 20) return new Response(gz.body, { headers: { 'content-type': X, 'content-encoding': 'gzip', 'cache-control': P }, encodeBody: 'manual' });
+        if (n === 21) return new Response(gz.body, { headers: { 'content-type': X, 'content-encoding': 'gzip', 'cache-control': I, 'vary': 'Accept-Encoding' }, encodeBody: 'manual' });
+        if (n === 22) return new Response(await gz.arrayBuffer(), { headers: { 'content-type': X, 'content-encoding': 'gzip', 'cache-control': I }, encodeBody: 'manual' });
+        if (n === 23) return new Response(gz.body, { headers: { 'content-type': 'application/octet-stream', 'cache-control': I } });
+        if (n === 24) return new Response(gz.body, { headers: { 'content-type': J, 'content-encoding': 'gzip', 'cache-control': P }, encodeBody: 'manual' });
+        if (n === 30) return json({ ae: req.headers.get('accept-encoding'), cf: (req.cf || {}).clientAcceptEncoding || null, gzlen: gz.headers.get('content-length'), gzct: gz.headers.get('content-type'), gzce: gz.headers.get('content-encoding'), rawce: raw.headers.get('content-encoding') });
+        return new Response('no', { status: 404 });
+      }
       const big = req.method === 'GET' && /^\/books\/(app\/[a-z]+(-main)?-[0-9a-f]{10}\.js|img\/[0-9a-f]{12}\.webp)$/.exec(p);
       if (big) {     /* big scripts (stored compressed) and pictures: the name changes when the file changes, so the browser may keep them */
         const js = p.endsWith('.js'), fr = await env.ASSETS.fetch(new Request(url.origin + p + (js ? '.gz' : '')));
