@@ -9,7 +9,7 @@
 | `public/books/c9/u06d.js` | Questions, short answers, sums, class plan |
 | `public/books/c9/u06w.js` | Long answers, played by `public/books/five/player.js` |
 | `public/books/c9/voice/` | One sound file for each part, and the start time of every sentence |
-| `books-src/c9/voice.py`, `say.txt` | Makes the voice on a computer with a free voice (Kokoro, Apache 2.0). Run again after a sentence changes |
+| `books-src/c9/voice.py` | Makes the voice on a computer: an Indian woman's voice in Indian English (AI4Bharat Indic-TTS, MIT licence). Run again after a sentence changes |
 
 A new lesson: add `uNN.js`, `uNNd.js`, `uNNw.js`, its labs and voice, then add it to `OPEN` and `PART` in `class9.html`.
 
