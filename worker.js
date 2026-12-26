@@ -1607,6 +1607,13 @@ export default {
     if (p === '/review') return html(pwaHtml(s ? userReviewPage() : LOGIN_HTML));
     if (p.startsWith('/books/')) {   /* story books: data, fonts and PDFs for any signed-in user, teacher or student */
       if (!s) return json({ error: 'Please sign in again.' }, 401);
+      const big = req.method === 'GET' && /^\/books\/(app\/[a-z]+(-main)?-[0-9a-f]{10}\.js|img\/[0-9a-f]{12}\.webp)$/.exec(p);
+      if (big) {     /* big scripts (stored compressed) and pictures: the name changes when the file changes, so the browser may keep them */
+        const js = p.endsWith('.js'), fr = await env.ASSETS.fetch(new Request(url.origin + p + (js ? '.gz' : '')));
+        if (!fr.ok) return new Response('Not found', { status: 404 });
+        const fh = { 'content-type': js ? 'text/javascript; charset=utf-8' : 'image/webp', 'cache-control': 'private, max-age=31536000, immutable' };
+        return js ? new Response(fr.body, { headers: { ...fh, 'content-encoding': 'gzip' }, encodeBody: 'manual' }) : new Response(fr.body, { headers: fh });
+      }
       if (!/^\/books\/[\w\/-]+\.(json|pdf|woff2|js|mp3)$/.test(p) || (req.method !== 'GET' && req.method !== 'HEAD')) return new Response('Not found', { status: 404 });
       const br = await env.ASSETS.fetch(req);
       if (!br.ok && br.status !== 304) return new Response('Not found', { status: 404 });

@@ -16,4 +16,4 @@ A new lesson: add `uNN.js`, `uNNd.js`, `uNNw.js`, its labs and voice, then add i
 Test scores: `POST /api/c9/score` (student sign-in only) keeps one line for each student in KV under `c9:<lesson>:<section>:<roll>`.
 Only the admin can read or remove them (`/api/admin/c9-scores`, `/api/admin/c9-del`).
 
-Publish: `bash books-src/c9_ship.sh "message"`
+Publish: `bash books-src/ship.sh "message"`
