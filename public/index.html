@@ -570,7 +570,7 @@ header.top .brandrow{position:relative;z-index:1}
     </div>
     <div class="hm-sel">
       <h3>Choose class and subject</h3>
-      <div class="mut" style="color:var(--muted);font-size:.88rem">Class 12 Physics is ready. The others are being prepared and will open one by one.</div>
+      <div class="mut" style="color:var(--muted);font-size:.88rem">Class 12 Physics is ready. Tap Class 9 for Science, which has its first lesson, Light. The others will open one by one.</div>
       <div class="lab2">Class</div>
       <div class="hm-chips" id="hmCls"></div>
       <div class="lab2">Subject</div>
@@ -16975,7 +16975,7 @@ ready.then(renderSaved);
 <script>
 (function(){
   function $(i){return document.getElementById(i)}
-  var CL=[['12','Class 12',1],['11','Class 11',0],['10','Class 10',0],['9','Class 9',0],['8','Class 8',0],['7','Class 7',0],['6','Class 6',0]];
+  var CL=[['12','Class 12',1],['11','Class 11',0],['10','Class 10',0],['9','Class 9',1],['8','Class 8',0],['7','Class 7',0],['6','Class 6',0]];
   var SB=[['phy','Physics',1,'\u269B\uFE0F'],['che','Chemistry',0,'\uD83E\uDDEA'],['mat','Mathematics',0,'\u2795'],['bio','Biology',0,'\uD83E\uDDEC'],['tam','Tamil',0,'\uD83D\uDCDC'],['eng','English',0,'\uD83D\uDD24'],['sci','Science',0,'\uD83D\uDD2D'],['soc','Social Science',0,'\uD83C\uDF0D']];
   var sel={c:'12',s:'phy'};
   var PH=[['ask','#2F7A78','\uD83D\uDCAC'],['english','#0B6E8E','\uD83D\uDDE3\uFE0F'],['teach','#7A1F2B','\uD83C\uDF93'],['passage','#C0841A','\uD83D\uDCD6'],['spark','#B8641C','\u2728'],['tour','#3E7B4F','\uD83C\uDF0D'],['neet','#6B4A8A','\uD83C\uDFAF'],['saved','#A63446','\uD83D\uDD16']];
@@ -16986,7 +16986,8 @@ ready.then(renderSaved);
       var b=document.createElement('button');b.type='button';b.className='hm-chip'+(sel[key]===x[0]?' on':'')+(x[2]?'':' soon');
       b.innerHTML=(x[3]?'<span class="e">'+x[3]+'</span>':'')+x[1]+'<small>'+(x[2]?'Ready':'In progress')+'</small>';
       b.onclick=function(){
-        if(!x[2]){tt(x[1]+' is in progress. Class 12 Physics is open now.');return}
+        if(key==='c'&&x[0]==='9'){location.href='/class9';return}
+        if(!x[2]){tt(x[1]+' is in progress. Class 12 Physics and Class 9 Science are open now.');return}
         sel[key]=x[0];draw();
       };
       host.appendChild(b);
