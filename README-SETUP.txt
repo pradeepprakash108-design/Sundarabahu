@@ -53,3 +53,11 @@ Good to know
   - To update the app later, replace public/index.html in GitHub.
   - Because the admin password was typed in a chat, consider changing it in
     Variables and Secrets once everything works.
+
+
+THE TWO APP PAGES ARE NOW SMALL (26 December 2026)
+public/index.html (teachers) and public/student.html (students) hold only the page and its small scripts.
+The big scripts are in app-src/: index-main.js, student-main.js, vr.js, taj.js, pptx.js. Edit them there.
+Then run:  python3 books-src/app_build.py   (packs them into public/books/app/ and writes the new names into the two pages)
+Or do everything in one step:  bash books-src/ship.sh "what changed"
+Pictures of questions and lessons are in public/books/img/ and load only when they are shown.
