@@ -7,7 +7,7 @@ import numpy as np
 H=os.path.dirname(os.path.abspath(__file__));F=os.path.abspath(sys.argv[1]);P=json.load(open(os.path.join(F,'pack.json')));SR=16000;bad=0;Q={}
 BY=json.load(open(F+'/byhand.json')) if os.path.exists(F+'/byhand.json') else {}   # {"clip":{"u02-q8:2":[from,to]}} seconds found by listening (five_hear.py)
 from five_align import pcm,pauses,weight,align
-for n in sys.argv[2:] or sorted(P):
+for n in sys.argv[2:] or sorted(P,key=lambda n:(n.startswith("again"),n)):   # steps made again come last and replace the first ones
     f=os.path.join(F,n+'.mp3')
     if not os.path.exists(f):continue
     X=pcm(f);g,T=pauses(X);S=P[n]['steps'];need=len(S)-1;a=g[0][1] if g and g[0][0]<.05 else 0;z=g[-1][0] if g and g[-1][1]>T-.05 else T
