@@ -1,6 +1,6 @@
 [
 {"id":"u01-q1","u":1,"en":"Discuss the basic properties of electric charges.","ta":"மின்துகள்களின் அடிப்படைப் பண்புகள் குறித்து விவாதிக்க.","v":"782f17f3","d":[770206,901851,"c9f776fa"]},
-{"id":"u01-q2","u":1,"en":"Explain in detail Coulomb’s law and its various aspects.","ta":"கூலூம் விதி மற்றும் அதன் பல்வேறு தன்மைகள் குறித்து விரிவாகக் கூறுக.","v":"6426afc3","d":[1164754,1312172,"58c6afca"]},
+{"id":"u01-q2","u":1,"en":"Explain in detail Coulomb’s law and its various aspects.","ta":"கூலூம் விதி மற்றும் அதன் பல்வேறு தன்மைகள் குறித்து விரிவாகக் கூறுக.","v":"6426afc3","d":[1173528,1327215,"696c90a8"]},
 {"id":"u01-q3","u":1,"en":"Define ‘electric field’ and discuss its various aspects.","ta":"மின்புலத்தை வரையறுத்து அதன் பல்வேறு தன்மைகளை விவாதிக்க.","v":"b05098e8","d":[912718,1056272,"0d02ade5"]},
 {"id":"u01-q4","u":1,"en":"Calculate the electric field due to a dipole on its axial line and equatorial plane.","ta":"மின் இருமுனை ஒன்றினால் அதன் அச்சுக்கோடு மற்றும் நடுவரைக் கோட்டில் ஏற்படும் மின்புலத்தைக் கணக்கிடுக.","v":"056aa51f","d":[1610180,1962957,"942b148d"]},
 {"id":"u01-q5","u":1,"en":"Derive an expression for the torque experienced by a dipole due to a uniform electric field.","ta":"சீரான மின்புலத்தில் வைக்கப்படும் மின் இருமுனை மீது செயல்படும் திருப்பு விசையின் கோவையைப் பெறுக.","v":"30123e13","d":[953466,1124142,"6d57b3fc"]},
@@ -42,7 +42,7 @@
 {"id":"u03-q11","u":3,"en":"Discuss the conversion of galvanometer into an ammeter and also a voltmeter.","ta":"கால்வனோமீட்டர் ஒன்றை அம்மீட்டர் மற்றும் வோல்ட்மீட்டராக எவ்வாறு மாற்றுவது என்பதை விவரிக்கவும்.","v":"85e0874e","d":[1410002,1706093,"602fb7ef"]},
 {"id":"u03-q12","u":3,"en":"Calculate the magnetic field inside and outside of the long solenoid using Ampere’s circuital law.","ta":"ஆம்பியரின் சுற்று விதியின் உதவியுடன் நீண்ட வரிச்சுருளின் உட்புறம் மற்றும் வெளிப்புறத்தில் ஏற்படும் காந்தப்புலத்தைக் கணக்கிடுக.","v":"add84668","d":[1227157,1468141,"edff59b3"]},
 {"id":"u03-q13","u":3,"en":"Derive the expression for the force between two parallel, current-carrying conductors.","ta":"மின்னோட்டம் பாயும் இரு இணைக் கடத்திகளுக்கு இடையே உருவாகும் விசைக்கான கோவையைத் தருவி.","v":"c830a47b","d":[1330765,1578375,"39c4da98"]},
-{"id":"u03-q14","u":3,"en":"Give an account of magnetic Lorentz force.","ta":"காந்தவியல் லாரன்ஸ் விசையைப் பற்றிக் குறிப்பு வரைக.","v":"fde99305","d":[1347621,1472606,"3c562d7a"]},
+{"id":"u03-q14","u":3,"en":"Give an account of magnetic Lorentz force.","ta":"காந்தவியல் லாரன்ஸ் விசையைப் பற்றிக் குறிப்பு வரைக.","v":"fde99305","d":[1346744,1471928,"19827a01"]},
 {"id":"u03-q15","u":3,"en":"Compare the properties of soft and hard ferromagnetic materials.","ta":"மென் மற்றும் வன் ஃபெர்ரோ காந்தப் பொருள்களின் பண்புகளை ஒப்பிடுக.","v":"15ca9bda","d":[743443,910678,"feb026eb"]},
 {"id":"u03-q16","u":3,"en":"Derive the expression for the force on a current-carrying conductor in a magnetic field.","ta":"காந்தப்புலத்தில் வைக்கப்பட்டுள்ள மின்னோட்டம் பாயும் கடத்தியின் மீது செயல்படும் விசைக்கான கோவையை வருவி.","v":"7ddca9af","d":[1284568,1490461,"5d3186a9"]},
 {"id":"u03-q17","u":3,"en":"Explain the principle and working of a moving coil galvanometer.","ta":"இயங்கு சுருள் கால்வனோமீட்டர் ஒன்றின் தத்துவம் மற்றும் இயங்கும் முறையை விளக்கவும்.","v":"96640768","d":[1155135,1404668,"0f2bec71"]},
