@@ -37,7 +37,7 @@ def main():
     J=[k for k in ALL if 'all' in want or 'missing' in want or k in want or k[:3] in want or k[:-3] in want]
     part,of=map(int,os.environ.get('PART','0/1').split('/'));J=J[part::of];limit=float(os.environ.get('LIMIT','1e9'));t0=time.time()
     with sync_playwright() as p:
-        b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);pg=b.new_page(viewport={'width':1280,'height':720});cdp=pg.context.new_cdp_session(pg);pg.on('pageerror',lambda e:print('ERROR',e,flush=True))
+        b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--disable-frame-rate-limit','--disable-gpu-vsync']);pg=b.new_page(viewport={'width':1280,'height':720});cdp=pg.context.new_cdp_session(pg);pg.on('pageerror',lambda e:print('ERROR',e,flush=True))
         for k in J:
             f=out+k+'.mp4'
             if 'all' not in want and k in want or not os.path.exists(f):
