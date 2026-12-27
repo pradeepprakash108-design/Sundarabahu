@@ -186,7 +186,7 @@ d:function(d,f){var i=f.i,k,pk=function(x,y,c,wl,s){s=s||1;d.r(x-40*s,y-24*s,80*
  if(i===3){d.r(170,60,250,26,'#f3b1aa','K',3).r(170,330,250,26,'#b9cdf0','K',3).t(295,50,'+   +   +   +|+   +   +   +',R,24).t(295,384,'−   −   −   −|−   −   −   −',B,24);var p=(f.c*.4)%1;d.l([30,190,560,190],Y,2,{d:1});pk(40+p*500,190,P,10);var x=40+p*500,dy=x>170?Math.pow((Math.min(x,420)-170)/250,2)*70+(x>420?(x-420)*.56:0):0,y=240-dy;var q=[],j;for(j=0;j<=40;j++){var X=40+j/40*500,Dy=X>170?Math.pow((Math.min(X,420)-170)/250,2)*70+(X>420?(X-420)*.56:0):0;q.push(X,240-Dy)}d.l(q,'#9db8ee',2.6,{d:1});e1(d,x,y,10);d.t(490,214,'photon|ஃபோட்டான்',P,18).t(500,84,'electron|எலக்ட்ரான்',B,18)}
  if(i===4){var T=3.2,p=(f.c%T)/T,c=[290,230];if(p<.45){var u=p/.45;pk(50+u*220,230,P,10);e1(d,c[0],c[1],15)}else{u=(p-.45)/.55;d.x('<g transform="rotate(-38 290 230)">');pk(290+u*230,230,O,14);d.x('</g>');e1(d,290+u*170,230+u*110,15);d.l([290,230,290+u*170,230+u*110],'#9db8ee',3)}d.t(290,420,'energy before = energy after|முன் ஆற்றல் = பின் ஆற்றல்',G,21)}}});
 
-FM.q('u08-q15',{t:['Applications of photo cell','ஒளி மின்கலத்தின் பயன்கள்'],q:['Give the applications photocell.','ஒளி மின்கலத்தின் பயன்களைத் தருக.'],c:{},
+FM.q('u08-q15',{t:['Applications of photo cell','ஒளி மின்கலத்தின் பயன்கள்'],q:['Give the applications of photocell.','ஒளி மின்கலத்தின் பயன்களைத் தருக.'],c:{},
 s:r`# Switches and sensors | இயக்கிகளும் உணர்விகளும்
 ~ Dark: light on. Bright: light off. | இருள்: விளக்கு எரியும். வெளிச்சம்: அணையும்.
 Photo cells have many applications, especially as switches and sensors. | ஒளி மின்கலங்கள் குறிப்பாக மின் இயக்கிகளாகவும் மின் உணர்விகளாகவும் பயன்படுகின்றன.
