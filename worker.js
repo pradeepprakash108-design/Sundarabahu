@@ -1614,10 +1614,11 @@ export default {
         const fh = { 'content-type': js ? 'text/javascript; charset=utf-8' : 'image/webp', 'cache-control': 'private, max-age=31536000, immutable' };
         return js ? new Response(fr.body, { headers: { ...fh, 'content-encoding': 'gzip' }, encodeBody: 'manual' }) : new Response(fr.body, { headers: fh });
       }
-      if (!/^\/books\/[\w\/-]+\.(json|pdf|woff2|js|mp3)$/.test(p) || (req.method !== 'GET' && req.method !== 'HEAD')) return new Response('Not found', { status: 404 });
+      if (!/^\/books\/[\w\/-]+\.(json|pdf|woff2|js|mp3|mp4)$/.test(p) || (req.method !== 'GET' && req.method !== 'HEAD')) return new Response('Not found', { status: 404 });
       const br = await env.ASSETS.fetch(req);
       if (!br.ok && br.status !== 304) return new Response('Not found', { status: 404 });
-      const bh = new Headers(br.headers); bh.set('cache-control', /\.(woff2|mp3)$/.test(p) ? 'private, max-age=604800' : 'private, no-cache');
+      const bh = new Headers(br.headers); bh.set('cache-control', /\.(woff2|mp3|mp4)$/.test(p) ? 'private, max-age=604800' : 'private, no-cache');
+      if (p.endsWith('.mp4')) { bh.set('content-type', 'video/mp4'); bh.set('content-disposition', 'attachment'); }   /* videos are for saving */
       return new Response(br.body, { status: br.status, headers: bh });
     }
     if (!s) return html(pwaHtml(LOGIN_HTML));

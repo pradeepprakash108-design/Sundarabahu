@@ -52,3 +52,8 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 ### The ruled page
 - The answer side uses the handwriting of the story books (Kalam, Kavivanar, Mynerve) on a ruled page. Signs these fonts do not have (→ ⇒ ∝ ∫ ₂ ...) are drawn by `python3 books-src/pen_font.py` (`public/books/fonts/pen-400.woff2`).
 - `snap()` in player.js gives every sentence and equation a whole number of ruled lines, and writes an equation smaller when it is too long for a phone.
+
+## 5-mark animations as videos (Download button)
+- `python3 books-src/five_film.py FOLDER u03` makes MP4 videos (1280 x 720, English and Tamil, with the voice when there is one) of a lesson; also `all`, `missing`, `u03-q2`, `u03-q2-ta`. Two at a time: `PART=0/2` and `PART=1/2`.
+- `python3 books-src/five_videos.py FOLDER` puts them into `public/books/five/video/` and writes their sizes into `index.json`. Then publish with `ship.sh`.
+- **When an answer, a figure or a voice clip changes, make its two videos again.**
