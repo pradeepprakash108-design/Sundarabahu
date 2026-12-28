@@ -1,8 +1,8 @@
 """Measure every drawing with the real fonts and trim its empty edges, so it is larger on a phone."""
-import sys,json,re
+import sys,json,re,os
 from playwright.sync_api import sync_playwright
-FS='/home/claude/nb/node_modules/@fontsource/'
-css=f"@font-face{{font-family:Kalam;src:url(file://{FS}kalam/files/kalam-latin-400-normal.woff2)}}@font-face{{font-family:Myn;src:url(file://{FS}mynerve/files/mynerve-greek-400-normal.woff2)}}@font-face{{font-family:Kalam;src:url(file:///home/claude/nb/build/clear-400.woff2);unicode-range:U+31,U+49,U+5A,U+6C}}@font-face{{font-family:Tam;src:url(file:///home/claude/nb/build/ta/font/kavivanar-tamil-400-normal.woff2);unicode-range:U+B80-BFF}}svg{{font-family:Kalam,Tam,Myn,'DejaVu Sans'}}"
+FS=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public','books','fonts','')
+css=f"@font-face{{font-family:Kalam;src:url(file://{FS}kalam-400.woff2)}}@font-face{{font-family:Myn;src:url(file://{FS}greek-400.woff2)}}@font-face{{font-family:Kalam;src:url(file://{FS}clear-400.woff2);unicode-range:U+31,U+49,U+5A,U+6C}}@font-face{{font-family:Tam;src:url(file://{FS}tamil-hand.woff2);unicode-range:U+B80-BFF}}svg{{font-family:Kalam,Tam,Myn,'DejaVu Sans'}}"
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome');g=b.new_page()
     for f in sys.argv[1:]:

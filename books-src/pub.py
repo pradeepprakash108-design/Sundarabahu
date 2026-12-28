@@ -9,7 +9,7 @@ for l,t,h in zip('abc',T,(('சரிபார்த்துக்கொள்�
     d=json.load(open(j));k=len(d['secs']);assert k==len(m[l]),(l,k,len(m[l]),[s['t'] for s in d['secs']])
     s=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('Every answer waits at the end.','Every answer is one tap away.').replace('All the answers wait on the last page.','Every answer is one tap away.').replace('எல்லா விடைகளும் கடைசிப் பக்கத்தில் காத்திருக்கின்றன.','எல்லா விடைகளும் ஒரே தொடுதலில் கிடைக்கும்.');open(j,'w').write(s)
 na={l:len(m[l]) for l in 'abc'}
-V={x[0] for x in json.load(open('../src/vl.json'))}
+V=set(re.findall(r'"id":"(V\d-U\d\d-T\d\d)"',open('../app-src/index-main.js',encoding='utf8').read()))
 for l in 'abc':
     for r in m[l]:
         for t in (r[1] if len(r)>1 else []):assert m['v']+t in V,t

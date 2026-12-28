@@ -564,7 +564,7 @@ function hndMd(md){
 function hndFaces(base){
   function f(n,u,w,r){return '@font-face{font-family:'+n+';src:url("'+base+'/books/fonts/'+u+'.woff2") format("woff2");font-weight:'+w+(r?';unicode-range:'+r:'')+'}'}
   var c='U+31,U+49,U+5A,U+6C';
-  return f('Kalam','kalam-400','400')+f('Kalam','kalam-700','700')+f('Kalam','clear-400','400',c)+f('Kalam','clear-700','700',c)+f('SbTam','tamil-400','400','U+B80-BFF,U+200C,U+200D')+f('SbMyn','greek-400','400')+f('SbPen','pen-400','400');
+  return f('Kalam','kalam-400','400')+f('Kalam','kalam-700','700')+f('Kalam','clear-400','400',c)+f('Kalam','clear-700','700',c)+f('SbTam','tamil-hand','400','U+B80-BFF,U+200C,U+200D')+f('SbMyn','greek-400','400')+f('SbPen','pen-400','400');
 }
 /* paper: [css size, height of the page in px, blank at the top, blank at the bottom]; the written part is a whole number of 34 px lines */
 function hndPdf(title,body,ta,paper){

@@ -2,7 +2,7 @@
 Not served to users. Only `public/` is served.
 
 - `u01a.py` the lesson, `u01b.py` play with it, `u01c.py` NEET and JEE (Lesson 1, English). `lib.py` is the shared writing kit.
-- PDF: `python3 page.py u01a A "Electrostatics" "Check yourself"` (needs Chrome, Playwright and the @fontsource fonts; adjust the paths at the top).
+- PDF: `python3 page.py u01a A "Electrostatics" "Check yourself"` (needs Chrome and Playwright; the fonts are those of the app).
 - App data: `python3 export.py u01a u01-en-a.json`, then `python3 crop.py u01-en-a.json`. Put the JSON and PDF in `public/books/`.
 - App reader: `reader.js`. After any change run `python3 integ_books.py public/index.html public/student.html`.
 - `worker.js` serves `/books/*` to signed-in users only.
@@ -18,7 +18,7 @@ Not served to users. Only `public/` is served.
 - `python3 tr_get.py uNNa 1` lists every worded line of an English book with its number.
 - `python3 ta_make.py NN a` makes `tNNa.py` and compares every number and symbol with the English book. `python3 ta_chk.py tNNa` lists Latin words still left.
 - `mNNt.json` holds the concept names. `python3 all.py NNt` builds the PDFs and the app data (`uNN-ta-*`, lesson key `tN` in `lessons.json`).
-- Tamil letters: Kavivanar (`ta/font`, SIL Open Font License). To use another font, replace that file and `public/books/fonts/tamil-400.woff2`, then rebuild.
+- Tamil letters: Ila Sundaram 10, chosen on 2026-12-28 (SIL Open Font License; the app carries a smaller version with the name "Sundarabahu Tamil Hand"). `python3 books-src/tamil_font.py FONT.ttf` makes `public/books/fonts/tamil-hand.woff2`. Browsers keep a font for 7 days: for another font use another file name in the pages, `reader.js`, `player.js` and `hndFaces`. Then build the Tamil story-book PDF and the Tamil 5-mark videos again.
 
 ## 5-mark animations
 All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown in the teacher app (Teach) and the student app (Learn).
@@ -50,7 +50,7 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - The voice is on in both apps (approved 2026-12-25). `FM.mount(h,{voice:false})` would turn it off.
 
 ### The ruled page
-- The answer side uses the handwriting of the story books (Kalam, Kavivanar, Mynerve) on a ruled page. Signs these fonts do not have (→ ⇒ ∝ ∫ ₂ ...) are drawn by `python3 books-src/pen_font.py` (`public/books/fonts/pen-400.woff2`).
+- The answer side uses the handwriting of the story books (Kalam, Ila Sundaram, Mynerve) on a ruled page. Signs these fonts do not have (→ ⇒ ∝ ∫ ₂ ...) are drawn by `python3 books-src/pen_font.py` (`public/books/fonts/pen-400.woff2`).
 - `snap()` in player.js gives every sentence and equation a whole number of ruled lines, and writes an equation smaller when it is too long for a phone.
 
 ## 5-mark animations as videos (Download button)
@@ -63,5 +63,5 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - `KT.log([])` collects the slides whose text does not fit. After a change of the slides, make every deck once and look at this list.
 - `app-src/pptx.js` (PptxGenJS 4.0.1) has one repaired line: a paragraph of several runs gets its `<a:pPr>` only once.
 - The lesson plan and the weekly plan stand on a ruled page, class `.sbhw` (CSS in `<style id="hndcss">` of both pages). `hndSnap` gives every block a whole number of ruled lines. New blocks need `margin: 0` or `var(--L)`.
-- Fonts of the ruled page: Kalam (English), `public/books/fonts/tamil-400.woff2` (Tamil). The same Tamil file is used by the Tamil story books and the 5-mark animations, so changing this one file changes all of them.
+- Fonts of the ruled page: Kalam (English), `public/books/fonts/tamil-hand.woff2` (Tamil). The same Tamil file is used by the Tamil story books and the 5-mark animations, so changing this one file changes all of them.
 - No "textbook", volume, page or State Board wording on screen or in the files that are downloaded. "Book-back" stays as the name of that group of questions.

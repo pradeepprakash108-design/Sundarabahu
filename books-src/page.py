@@ -3,9 +3,10 @@ from lib import *
 import importlib
 MOD,OUT,TITLE,ANSH=sys.argv[1:5]
 importlib.import_module(MOD)
-FS='/home/claude/nb/node_modules/@fontsource/'
+import os
+FS=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public','books','fonts','')
 def ff(n,f,w,u=''):return f"@font-face{{font-family:'{n}';src:url('file://{FS}{f}');font-weight:{w};{u}}}"
-css=ff('Kalam','kalam/files/kalam-latin-400-normal.woff2',400)+ff('Kalam','kalam/files/kalam-latin-700-normal.woff2',700)+''.join("@font-face{font-family:'Kalam';src:url('file:///home/claude/nb/build/clear-%d.woff2');font-weight:%d;unicode-range:U+31,U+49,U+5A,U+6C}"%(w,w) for w in(400,700))+ff('Myn','mynerve/files/mynerve-greek-400-normal.woff2',400)+("@font-face{font-family:'Tam';src:url('file:///home/claude/nb/build/ta/font/kavivanar-tamil-400-normal.woff2');unicode-range:U+0B80-0BFF,U+200C,U+200D}" if LANG[0]=='ta' else '')+'''
+css=ff('Kalam','kalam-400.woff2',400)+ff('Kalam','kalam-700.woff2',700)+''.join("@font-face{font-family:'Kalam';src:url('file://%sclear-%d.woff2');font-weight:%d;unicode-range:U+31,U+49,U+5A,U+6C}"%(FS,w,w) for w in(400,700))+ff('Myn','greek-400.woff2',400)+("@font-face{font-family:'Tam';src:url('file://"+FS+"tamil-hand.woff2');unicode-range:U+0B80-0BFF,U+200C,U+200D}" if LANG[0]=='ta' else '')+'''
 @page{size:A4;margin:0}*{box-sizing:border-box}html,body{margin:0}
 body{font-family:Kalam,Tam,Myn,'DejaVu Sans';font-size:12.6pt;line-height:7.6mm;color:#1f1f3a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pg{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
@@ -81,6 +82,6 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome');g=b.new_page()
     g.on('pageerror',lambda e:print('ERR',e))
-    g.goto('file:///home/claude/nb/build/'+OUT+'.html');g.wait_for_function('window.DONE',timeout=60000)
+    g.goto('file://'+os.path.abspath(OUT+'.html'));g.wait_for_function('window.DONE',timeout=60000)
     print(g.evaluate('window.DONE'),'pages');print('\n'.join(map(str,sorted(set(g.evaluate('window.LOG'))))))
     g.pdf(path=OUT+'.pdf',prefer_css_page_size=True,print_background=True);b.close()
