@@ -13273,7 +13273,7 @@ var st=document.createElement('style');st.textContent=
 '.sbw{display:flex;align-items:center;gap:8px;flex:none}'+
 '.sbav{width:42px;height:42px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:#A63446 center/cover no-repeat;color:#fff;font:700 18px system-ui,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.25)}'+
 '.sbav:focus-visible{outline:3px solid #F8E9C9;outline-offset:2px}'+
-'.sbm{position:absolute;right:0;top:50px;z-index:2147483000;width:250px;background:var(--card,#FFFBF4);color:var(--ink,#2B1A17);border:1px solid var(--line,#E2D3BF);border-radius:16px;box-shadow:0 14px 40px rgba(60,30,20,.30);padding:16px;font:15px system-ui,sans-serif;display:none}'+
+'.sbm{position:fixed;right:8px;top:60px;z-index:2147483000;width:250px;max-width:calc(100vw - 16px);box-sizing:border-box;overflow:auto;background:var(--card,#FFFBF4);color:var(--ink,#2B1A17);border:1px solid var(--line,#E2D3BF);border-radius:16px;box-shadow:0 14px 40px rgba(60,30,20,.30);padding:16px;font:15px system-ui,sans-serif;display:none}'+
 '.sbm.open{display:block}.sbm .big{width:84px;height:84px;border-radius:50%;margin:0 auto 8px;background:#A63446 center/cover no-repeat;color:#fff;font:700 34px system-ui;display:grid;place-items:center;border:3px solid var(--line,#E2D3BF)}'+
 '.sbm .nm{text-align:center;font-weight:700;font-size:16px;word-break:break-all}.sbm .rl{text-align:center;color:var(--muted,#6B5650);font-size:12px;margin-bottom:12px}'+
 '.sbm button,.sbm a{display:block;width:100%;text-align:center;box-sizing:border-box;margin-top:8px;padding:10px;border-radius:10px;border:1px solid var(--line,#E2D3BF);background:transparent;color:var(--ink,#2B1A17);font:600 14px system-ui;cursor:pointer;text-decoration:none}'+
@@ -13304,11 +13304,14 @@ file.onchange=function(){var f=file.files[0];file.value='';if(!f)return;
  im.onerror=function(){msg.textContent='That image could not be read.'};im.src=u};
 rm.onclick=function(){post('').then(function(){D.img='';paint();msg.textContent='Photo removed.'})};
 out.onclick=function(){out.disabled=true;fetch('/api/logout',{method:'POST',headers:{'content-type':'application/json'},body:'{}'}).then(function(){location.href='/'}).catch(function(){location.href='/'})};
-function tog(o){var v=o==null?!menu.classList.contains('open'):o;menu.classList.toggle('open',v);btn.setAttribute('aria-expanded',v?'true':'false');if(v)msg.textContent=''}
+function tog(o){var v=o==null?!menu.classList.contains('open'):o;menu.classList.toggle('open',v);btn.setAttribute('aria-expanded',v?'true':'false');if(v){msg.textContent='';place()}}
+/* the menu hangs on the page itself, not in the header: the header is cut off at its edge and lies under the Home cards */
+function place(){var r=btn.getBoundingClientRect(),t=Math.max(8,Math.min(r.bottom+8,innerHeight-260));menu.style.top=t+'px';menu.style.right=Math.max(8,document.documentElement.clientWidth-r.right)+'px';menu.style.maxHeight=(innerHeight-t-12)+'px'}
+['scroll','resize'].forEach(function(n){addEventListener(n,function(){if(menu.classList.contains('open'))place()},{passive:true})});
 btn.onclick=function(e){e.stopPropagation();tog()};
-document.addEventListener('click',function(e){if(!wrap.contains(e.target))tog(false)});
+document.addEventListener('click',function(e){if(!wrap.contains(e.target)){if(!menu.contains(e.target))tog(false)}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')tog(false)});
-wrap.append(btn,menu);wrap.style.position='relative';paint();
+wrap.append(btn);document.body.appendChild(menu);wrap.style.position='relative';paint();
 var sk=document.getElementById('streak');
 if(sk&&sk.parentNode){sk.parentNode.insertBefore(wrap,sk);wrap.insertBefore(sk,btn);sk.style.whiteSpace='nowrap'}
 else{wrap.style.cssText+='position:fixed;top:10px;right:10px;z-index:2147483000';document.body.appendChild(wrap)}
