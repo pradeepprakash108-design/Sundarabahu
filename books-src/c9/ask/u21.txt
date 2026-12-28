@@ -73,7 +73,7 @@ a2 C3|What is the difference between macrominerals and microminerals?
 / Calcium, sodium, potassium | Iron, iodine, zinc
 a2 C3|A girl has anaemia. The doctor asks her to eat greens and dates. Why?
 - Greens and dates have a lot of **iron**.
-- Iron is needed to make **haemoglobin**, which carries oxygen. So the anaemia is cured.
+- Iron is needed to make **haemoglobin**, which carries oxygen. So these foods help to cure the anaemia.
 a3 N1|Differentiate kwashiorkor and marasmus.
 / Kwashiorkor | Marasmus
 / Lack of protein only | Lack of carbohydrates, fats and proteins
