@@ -47,6 +47,8 @@ h1,h2,h3{font-family:var(--h);line-height:1.12;margin:0;letter-spacing:-.01em;te
 .cf-w{margin:0;font-size:1.12rem}.cf-go{justify-self:start;min-height:50px;padding:.4rem 1.5rem;border-radius:12px;border:0;background:var(--sun);color:#2b1a17;font-weight:800;font-size:1.1rem}
 .cf-full{position:fixed;inset:0;z-index:99;border-radius:0;padding:max(8px,env(safe-area-inset-top,0px)) max(8px,env(safe-area-inset-right,0px)) max(8px,env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;justify-content:center}
 .cf-full .cf-stage{align-self:center;width:min(100%,calc((100vh - 232px)*16/9))}.cf-full .cf-bar{width:100%}.cf-full .cf-q{width:min(1300px,92%);font-size:clamp(1rem,2.1vw,2.3rem)}.cf-full .cf-q h3{font-size:1.5em}.cf-full .cf-q small,.cf-full .cf-w,.cf-full .cf-go,.cf-full .cf-o button{font-size:1em}.cf-tip{display:none}.cf-full .cf-cap{font-size:clamp(1.2rem,2.5vw,2.3rem);min-height:2.8em}
+/* the words of a short film */
+.rd{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:18px;padding:0 18px}.rd summary{cursor:pointer;font-weight:700;font-size:1.15rem;padding:14px 0;color:var(--accent)}.rd h3{font-size:1.2rem;color:var(--accent);margin:18px 0 6px}.rd button{display:block;width:100%;max-width:75ch;text-align:left;border:0;background:none;padding:9px 12px;margin:0 -12px;border-radius:10px;font-size:1.12rem;line-height:1.5}.rd button:hover{background:var(--tint)}.rd button.on{background:#ffe9a8}.rd[open]{padding-bottom:18px}
 /* experiments */
 .lb-in{margin:0 0 12px;font-size:1.15rem;font-weight:600}.lb-g{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}
 .lb-l{background:var(--night);border-radius:20px;padding:12px;color:#f4f8ff}.lb-cv{display:block;margin-inline:auto;width:min(100%,max(300px,calc((100vh - 455px)*16/9)));aspect-ratio:16/9;border-radius:12px;touch-action:none;cursor:grab;background:var(--night2)}.lb-cv:active{cursor:grabbing}
@@ -86,7 +88,9 @@ table{border-collapse:collapse;width:100%;max-width:760px}th,td{border:1px solid
 (function(){'use strict';
 var C9=window.C9,M=document.getElementById('m'),ME={},role='',film=null,cur='',V=0;
 /* the 25 lessons; open: the ones that are ready */
-var GR=[['Physics',1,['Measurement','Motion','Fluids','Electric Charge and Electric Current','Magnetism and Electromagnetism','Light','Heat','Sound','Universe']],['Chemistry',10,['Matter Around Us','Atomic Structure','Periodic Classification of Elements','Chemical Bonding','Acids, Bases and Salts','Carbon and its Compounds','Applied Chemistry']],['Biology',17,['Animal Kingdom','Organisation of Tissues','Plant Physiology','Organ Systems in Animals','Nutrition and Health','World of Microbes','Economic Biology','Environmental Science']],['Computer Science',25,['LibreOffice Impress']]],OPEN={6:'u06'};
+var GR=[['Physics',1,['Measurement','Motion','Fluids','Electric Charge and Electric Current','Magnetism and Electromagnetism','Light','Heat','Sound','Universe']],['Chemistry',10,['Matter Around Us','Atomic Structure','Periodic Classification of Elements','Chemical Bonding','Acids, Bases and Salts','Carbon and its Compounds','Applied Chemistry']],['Biology',17,['Animal Kingdom','Organisation of Tissues','Plant Physiology','Organ Systems in Animals','Nutrition and Health','World of Microbes','Economic Biology','Environmental Science']],['Computer Science',25,['LibreOffice Impress']]],OPEN={};
+for(var oi=1;oi<26;oi++)OPEN[oi]='u'+(oi<10?'0':'')+oi;
+var FULL='u06';   /* the lesson that also has experiments, written answers, practice, a test and a class plan */
 var PART={u06:[1,3,6,7,10,11]};   /* topic -> part of the film to watch again */
 var st={};try{st=JSON.parse(localStorage.getItem('c9p')||'{}')||{}}catch(e){}
 function save(){try{localStorage.setItem('c9p',JSON.stringify(st))}catch(e){}}
@@ -99,28 +103,29 @@ function mix(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.
 function eq(rows){return (rows||[]).map(function(r){return '<div class="eq">'+r.map(function(x){var p=x.split('¦');return p.length>1?'<span class="fr"><span>'+esc(p[0])+'</span><span>'+esc(p[1])+'</span></span>':'<span>'+esc(x)+'</span>'}).join('')+'</div>'}).join('')}
 function tb(t){return '<div class="tw"><table><tr>'+t[0].map(function(x){return '<th>'+esc(x)+'</th>'}).join('')+'</tr>'+t.slice(1).map(function(r){return '<tr>'+r.map(function(x){return '<td>'+esc(x)+'</td>'}).join('')+'</tr>'}).join('')+'</table></div>'}
 var got={};function js(u){return got[u]||(got[u]=new Promise(function(ok,no){var s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=function(){delete got[u];s.remove();no()};document.head.appendChild(s)}))}
-function need(id){return js('/books/c9/'+id+'.js').then(function(){return Promise.all([js('/books/c9/'+id+'d.js'),js('/books/c9/labs.js'),js('/books/c9/voice/'+id+'.js').catch(function(){})])})}
+function need(id){if(id!==FULL)return js('/books/c9/kit.js').then(function(){return Promise.all([js('/books/c9/'+id+'.js'),js('/books/c9/voice/'+id+'.js').catch(function(){})])}).then(function(){C9.warm(id)});
+  return js('/books/c9/'+id+'.js').then(function(){return Promise.all([js('/books/c9/'+id+'d.js'),js('/books/c9/labs.js'),js('/books/c9/voice/'+id+'.js').catch(function(){})])})}
 function lost(e){M.innerHTML='<div class="qz"><h3>This could not be opened.</h3><p>Please check the internet connection and try again.</p><button type="button" class="b p" onclick="location.reload()">Try again</button></div>'}
 function still(cv,id,p){var go=function(){C9.still(cv,id,p[0],p[1],.95)};go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)}
 
 /* ---------- list of lessons ---------- */
 function top1(t,n){var L=document.getElementById('lh');L.hidden=!t;L.firstChild.textContent=t;L.lastChild.textContent=n;document.getElementById('back').textContent=t?'\u2190 All lessons':'\u2190 Home'}
 function home(){cur='';film=null;top1('','');document.title='Class 9 Science - Sundarabahu';
-  M.innerHTML='<div class="hero"><h1>Class 9 Science</h1><p>Watch the lesson as a film, do the experiment, write the answer, and test yourself.</p></div><button type="button" class="open" data-les="6"><canvas aria-hidden="true"></canvas><span><small>Lesson 6 is open</small><strong>Light</strong><i>'+'Film in 13 parts, 4 experiments, answers and a test</i><span class="b p" style="display:inline-flex;align-items:center">Open lesson</span></span></button><div class="les">'
-  +GR.map(function(g){return '<section><h2>'+g[0]+'</h2><ol>'+g[2].map(function(n,i){var k=g[1]+i;return '<li class="'+(OPEN[k]?'on':'')+'"><b>'+k+'</b>'+(OPEN[k]?'<button type="button" data-les="'+k+'">'+n+'</button>':'<span>'+n+'</span>')+'</li>'}).join('')+'</ol></section>'}).join('')+'</div><p class="note">The other lessons open one by one.</p>';
+  M.innerHTML='<div class="hero"><h1>Class 9 Science</h1><p>25 lessons. Watch each one as a film, with voice and moving drawings.</p></div><button type="button" class="open" data-les="6"><canvas aria-hidden="true"></canvas><span><small>Lesson 6, the full lesson</small><strong>Light</strong><i>'+'Film in 13 parts, 4 experiments, answers and a test</i><span class="b p" style="display:inline-flex;align-items:center">Open lesson</span></span></button><div class="les">'
+  +GR.map(function(g){return '<section><h2>'+g[0]+'</h2><ol>'+g[2].map(function(n,i){var k=g[1]+i;return '<li class="'+(OPEN[k]?'on':'')+'"><b>'+k+'</b>'+(OPEN[k]?'<button type="button" data-les="'+k+'">'+n+'</button>':'<span>'+n+'</span>')+'</li>'}).join('')+'</ol></section>'}).join('')+'</div><p class="note">Lesson 6 has experiments, written answers, practice and a test too. The other lessons have a short film of about 3 minutes, with questions.</p>';
   js('/books/c9/u06.js').then(function(){var c=el('.open canvas');if(c)still(c,'u06',[1,7])}).catch(function(){})}
 
 /* ---------- one lesson ---------- */
 var TABS=[['watch','Watch','the film'],['do','Experiment','try it'],['write','Write','long answers'],['practise','Practise','and test'],['plan','Class plan','for the teacher'],['report','Report','test scores']];
-function lesson(id,tab){var D=C9.data[id],T=TABS.filter(function(t){return t[0]==='plan'?role!=='student':t[0]==='report'?role==='admin':true});if(!T.some(function(t){return t[0]===tab}))tab='watch';
-  if(cur!==id){cur=id;film=null;document.title=D.t+' - Class 9 Science';top1(D.t,'Class 9 Science, Lesson '+D.no);M.innerHTML='<div class="tabs"><div role="tablist" aria-label="Lesson">'+T.map(function(t){return '<button type="button" role="tab" id="t-'+t[0]+'" aria-controls="p-'+t[0]+'" data-tab="'+t[0]+'">'+t[1]+'<small></small></button>'}).join('')+'</div></div>'+T.map(function(t){return '<section class="pan" role="tabpanel" id="p-'+t[0]+'" aria-labelledby="t-'+t[0]+'" hidden></section>'}).join('');M.dataset.id=id}
+function lesson(id,tab){var D=C9.data[id],T=TABS.filter(function(t){return D.short?t[0]==='watch':t[0]==='plan'?role!=='student':t[0]==='report'?role==='admin':true});if(!T.some(function(t){return t[0]===tab}))tab='watch';
+  if(cur!==id){cur=id;film=null;document.title=D.t+' - Class 9 Science';top1(D.t,'Class 9 Science, Lesson '+D.no);M.innerHTML='<div class="tabs"'+(D.short?' hidden':'')+'><div role="tablist" aria-label="Lesson">'+T.map(function(t){return '<button type="button" role="tab" id="t-'+t[0]+'" aria-controls="p-'+t[0]+'" data-tab="'+t[0]+'">'+t[1]+'<small></small></button>'}).join('')+'</div></div>'+T.map(function(t){return '<section class="pan" role="tabpanel" id="p-'+t[0]+'" aria-labelledby="t-'+t[0]+'" hidden></section>'}).join('');M.dataset.id=id}
   M.querySelectorAll('[data-tab]').forEach(function(b){var on=b.dataset.tab===tab;b.setAttribute('aria-selected',String(on));if(on){var r=b.parentNode;r.scrollLeft=b.offsetLeft-r.offsetLeft-20}});M.querySelectorAll('.pan').forEach(function(p){p.hidden=p.id!=='p-'+tab});
   if(film&&tab!=='watch')film.pause();var P=el('#p-'+tab);if(!P.firstChild||tab==='report')PAN[tab](P,id,D);marks(id)}
-function marks(id){var s=my(id),D=C9.data[id],F=C9.films[id].ch.length,L=C9.labs[id],n=function(o){return Object.keys(o||{}).length},g=0,h=0;L.forEach(function(l){g+=l.goals.length;h+=n(s.l[l.id])});
-  var x={watch:n(s.f)+' of '+F+' parts','do':h+' of '+g+' done',write:'long answers',practise:s.b===undefined?'and test':'best '+s.b+' of 10',plan:'for the teacher',report:'test scores'};M.querySelectorAll('[data-tab]').forEach(function(b){b.lastChild.textContent=x[b.dataset.tab]})}
+function marks(id){var s=my(id),D=C9.data[id],F=C9.films[id].ch.length,L=(C9.labs||{})[id]||[],n=function(o){return Object.keys(o||{}).length},g=0,h=0;L.forEach(function(l){g+=l.goals.length;h+=n(s.l[l.id])});
+  if(C9.data[id].short)return;var x={watch:n(s.f)+' of '+F+' parts','do':h+' of '+g+' done',write:'long answers',practise:s.b===undefined?'and test':'best '+s.b+' of 10',plan:'for the teacher',report:'test scores'};M.querySelectorAll('[data-tab]').forEach(function(b){b.lastChild.textContent=x[b.dataset.tab]})}
 function next(P,id,tab,t){var d=document.createElement('div');d.className='nx';d.innerHTML='<button type="button" class="b p" data-to="'+id+'/'+tab+'">'+t+' &rarr;</button>';P.appendChild(d)}
 var PAN={
-watch:function(P,id){var h=document.createElement('div');P.appendChild(h);film=C9.mountFilm(h,id,{seen:my(id).f,onseen:function(){save();marks(id)},ondone:function(){location.hash=id+'/do'}});next(P,id,'do','Do the experiments')},
+watch:function(P,id,D){var h=document.createElement('div');P.appendChild(h);if(D.short)return shortFilm(P,h,id,D);film=C9.mountFilm(h,id,{seen:my(id).f,onseen:function(){save();marks(id)},ondone:function(){location.hash=id+'/do'}});next(P,id,'do','Do the experiments')},
 'do':function(P,id){var L=C9.labs[id],s=my(id),k=0;P.innerHTML='<div class="seg" role="group" aria-label="Experiments"></div><div></div>';var G=P.firstChild,H=P.lastChild;
   function bar(){G.innerHTML=L.map(function(l,i){var d=s.l[l.id]=s.l[l.id]||{};return '<button type="button" data-n="'+i+'" aria-pressed="'+(i===k)+'">'+esc(l.t)+' <small>'+Object.keys(d).length+'/'+l.goals.length+'</small></button>'}).join('')}
   function open(i){k=i;bar();H.innerHTML='';C9.mountLab(H,L[i],{done:s.l[L[i].id],onwin:function(){save();bar();marks(id)}})}
@@ -132,6 +137,13 @@ practise:function(P,id,D){var md0='q';P.innerHTML='<div class="seg" role="group"
 plan:function(P,id,D){P.innerHTML='<div class="row" style="margin:0 0 16px"><button type="button" class="b p" data-tv>Show on the smart TV</button><span class="note">Big pages, one at a time. Use the arrow keys to turn the page.</span></div><div class="pl">'+D.plan.map(function(x,i){return '<article class="pp">'+(x.pic?'<canvas data-i="'+i+'" aria-hidden="true"></canvas>':'')+page(x,true)+'</article>'}).join('')+'</div>';
   P.querySelectorAll('canvas').forEach(function(c){still(c,id,D.plan[+c.dataset.i].pic)});P.addEventListener('click',function(e){if(e.target.closest('[data-tv]'))tv(id,D)})},
 report:report};
+
+/* a short film: the film, the words to read along, and the next lesson */
+function shortFilm(P,h,id,D){var F=C9.films[id],R=document.createElement('details'),seen=my(id).f,no=D.no+1;
+  film=C9.mountFilm(h,id,{seen:seen,onseen:save});R.className='rd';R.innerHTML='<summary>Read the words</summary><p class="note">Tap a line to hear it.</p>'+F.ch.map(function(c,i){return '<h3>'+(i+1)+'. '+esc(c.t)+'</h3>'+c.say.map(function(t,k){return '<button type="button" data-p="'+i+'" data-k="'+k+'">'+esc(C9.shown(t))+'</button>'}).join('')}).join('');P.appendChild(R);
+  R.addEventListener('click',function(e){var b=e.target.closest('[data-p]');if(!b)return;var c=+b.dataset.p,t=C9.times(id,c);film.go(c,true);film.seek(c,t[+b.dataset.k])});
+  var iv=setInterval(function(){if(!R.isConnected)return clearInterval(iv);if(!film||!R.open)return;var z=film.state(),t=C9.times(id,z.c),k=0;while(k+1<t.length-1&&z.t>=t[k+1])k++;R.querySelectorAll('[data-p]').forEach(function(b){b.classList.toggle('on',z.on&&+b.dataset.p===z.c&&+b.dataset.k===k)})},300);
+  if(OPEN[no]){var nm='';GR.forEach(function(g){if(no>=g[1]&&no<g[1]+g[2].length)nm=g[2][no-g[1]]});var d=document.createElement('div');d.className='nx';d.innerHTML='<button type="button" class="b p" data-to="'+OPEN[no]+'/watch">Next lesson: '+esc(nm)+' &rarr;</button>';P.appendChild(d)}}
 
 /* ---------- practice ---------- */
 function opts(q){return q.tf!==undefined?[['True',q.tf],['False',!q.tf]]:mix(q.o.map(function(o,i){return [o,i===0]}))}
@@ -185,7 +197,7 @@ function report(P,id,D){P.innerHTML='<p>Opening...</p>';fetch('/api/admin/c9-sco
 
 /* ---------- which page ---------- */
 function route(){var h=location.hash.slice(1).split('/'),id=h[0];if(!/^u\d\d$/.test(id)||!Object.keys(OPEN).some(function(k){return OPEN[k]===id})){home();return}
-  if(C9.data&&C9.data[id]&&C9.labs)return lesson(id,h[1]);M.innerHTML='<p>Opening...</p>';need(id).then(function(){lesson(id,h[1])}).catch(lost)}
+  if(C9.data&&C9.data[id]&&(C9.data[id].short||C9.labs))return lesson(id,h[1]);M.innerHTML='<p>Opening...</p>';need(id).then(function(){lesson(id,h[1])}).catch(lost)}
 M.addEventListener('click',function(e){var b=e.target.closest('[data-les],[data-tab],[data-to]');if(!b)return;if(b.dataset.les){location.hash=OPEN[b.dataset.les];window.scrollTo(0,0)}else if(b.dataset.tab)location.hash=cur+'/'+b.dataset.tab;else{location.hash=b.dataset.to;window.scrollTo(0,0)}});
 document.getElementById('back').addEventListener('click',function(e){if(cur){e.preventDefault();location.hash='';window.scrollTo(0,0)}});
 window.addEventListener('hashchange',route);
