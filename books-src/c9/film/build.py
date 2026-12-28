@@ -10,6 +10,7 @@ def pic(n,u):
     if n.startswith('h:'):_,k,c=n.split(':');S=HI;b=S['icons'][k]['body'].replace('currentColor',c);v=S['icons'][k].get('width',S.get('width',48))
     else:
         S=FL;k=S.get('aliases',{}).get(n,{}).get('parent',n);b=S['icons'][k]['body'];v=S['icons'][k].get('width',S.get('width',32))
+    if n=='bird':b=b.replace('#ca0b4a','#8a5a36').replace('#CA0B4A','#8a5a36')
     q=re.sub(r'\W','',n);return [v,re.sub(r'(id="|url\(#|href="#)',lambda m:m[1]+u+q,b)]
 for u in (sys.argv[1:] or sorted(M)):
     f=H+'/'+u+'.js';src=open(f,encoding='utf8').read() if os.path.exists(f) else "C9.short('%s');\n"%u
