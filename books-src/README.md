@@ -65,3 +65,8 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - The lesson plan and the weekly plan stand on a ruled page, class `.sbhw` (CSS in `<style id="hndcss">` of both pages). `hndSnap` gives every block a whole number of ruled lines. New blocks need `margin: 0` or `var(--L)`.
 - Fonts of the ruled page: Kalam (English), `public/books/fonts/tamil-hand.woff2` (Tamil). The same Tamil file is used by the Tamil story books and the 5-mark animations, so changing this one file changes all of them.
 - No "textbook", volume, page or State Board wording on screen or in the files that are downloaded. "Book-back" stays as the name of that group of questions.
+
+## Figures of the exam questions
+- `books-src/figs/` draws them: `lib.py` is the drawing kit (resistor, cell, diode, gate, plates …), `draw.py` has one small function for each question number, `make.py [folder]` makes the pictures (English and Tamil; one picture if there are no words) and tells when a label is cut or hits another, `put.py [folder]` puts them into the app (`ZIMG` and `dg` of the question in both main scripts).
+- `dg` with `"q":1` is a figure of the question itself; it is printed in the PDF and Word papers too (`exQF`). The other `dg` pictures belong to the answer and are only on the screen.
+- A Word file with figures is one MHTML file (`wordPics`), because Word shows only pictures that are packed inside.
