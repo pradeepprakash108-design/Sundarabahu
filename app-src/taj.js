@@ -90,7 +90,7 @@ function Player(){
   var io=null;
   if('IntersectionObserver' in window){io=new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)kick()},{threshold:0.05});io.observe(el)}else vis=true;
   return {el:el,load:function(s,id,title,topic){sc=s;a.cache={};t=0;hold=0;playing=true;sc.starts=sc.caps.map(function(x){return x[0]});
-      Hh.textContent=L('Animation','அசைவூட்டம்')+' · '+title;Fg.textContent=L('Follows the textbook: ','பாடநூலைப் பின்பற்றுகிறது: ')+(s.fig||'')+(s.note?' · '+s.note:'');
+      Hh.textContent=L('Animation','அசைவூட்டம்')+' · '+title;Fg.textContent=s.note||'';Fg.hidden=!s.note;
       dots.replaceChildren();sc.caps.forEach(function(x,i){var d=document.createElement('i');d.onclick=function(){jump(sc.starts[i]);playing=true;labels();kick()};dots.appendChild(d)});
       labels();W=0;draw();vis=true;kick()},seek:function(tt){playing=false;labels();jump(tt)},relabel:function(){labels();if(sc){var f=Fg.textContent;draw()}},stop:function(){vis=false}};
 }

@@ -57,3 +57,11 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - `python3 books-src/five_film.py FOLDER u03` makes MP4 videos (1280 x 720, English and Tamil, with the voice when there is one) of a lesson; also `all`, `missing`, `u03-q2`, `u03-q2-ta`. Two at a time: `PART=0/2` and `PART=1/2`.
 - `python3 books-src/five_videos.py FOLDER` puts them into `public/books/five/video/` and writes their sizes into `index.json`. Then publish with `ship.sh`.
 - **When an answer, a figure or a voice clip changes, make its two videos again.**
+
+## Formulas, PowerPoint files and the handwritten lesson plan
+- `app-src/fm.js` reads a formula from plain text (`V = kq/r`, `10⁻¹⁹`, `K_max`, `√(L/C)`) and writes it with sub/superscripts, stacked fractions, roots and tall brackets. `SBM.walk(element)` does it on a page; `KT.makeDeck` / `KT.buildDeck` do it in the PowerPoint files (each formula is real text and lines on the slide, so it can be edited).
+- `KT.log([])` collects the slides whose text does not fit. After a change of the slides, make every deck once and look at this list.
+- `app-src/pptx.js` (PptxGenJS 4.0.1) has one repaired line: a paragraph of several runs gets its `<a:pPr>` only once.
+- The lesson plan and the weekly plan stand on a ruled page, class `.sbhw` (CSS in `<style id="hndcss">` of both pages). `hndSnap` gives every block a whole number of ruled lines. New blocks need `margin: 0` or `var(--L)`.
+- Fonts of the ruled page: Kalam (English), `public/books/fonts/tamil-400.woff2` (Tamil). The same Tamil file is used by the Tamil story books and the 5-mark animations, so changing this one file changes all of them.
+- No "textbook", volume, page or State Board wording on screen or in the files that are downloaded. "Book-back" stays as the name of that group of questions.
