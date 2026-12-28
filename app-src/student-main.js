@@ -516,7 +516,7 @@ function hndSnap(R){   /* every block takes whole lines, so that the writing sta
   if(!R||!R.isConnected)return;
   var L=parseFloat(getComputedStyle(R).lineHeight);if(!(L>8))return;
   var by=[];
-  R.querySelectorAll('h1,h2,h3,h4,p,li,summary,figure,ol,ul,.lpsol,.lpopts,.lpdots,.lphw,.lpdet,.hfigs').forEach(function(e){e.style.paddingBottom='';var d=0,p=e;while(p!==R){d++;p=p.parentNode}(by[d]=by[d]||[]).push(e)});
+  R.querySelectorAll('h1,h2,h3,h4,p,li,summary,figure,ol,ul,.lpsol,.lpopts,.lpdots,.lphw,.lpdet,.hfigs').forEach(function(e){e.style.paddingBottom='';if(/^(P|LI)$/.test(e.tagName)&&e.textContent.length>70&&e.querySelector('.fmf')&&!e.querySelector('ul,ol,p,details'))e.classList.add('hrun');var d=0,p=e;while(p!==R){d++;p=p.parentNode}(by[d]=by[d]||[]).push(e)});
   for(var k=by.length-1;k>=0;k--){if(!by[k])continue;
     var a=by[k].map(function(e){return e.getBoundingClientRect().height});
     by[k].forEach(function(e,i){if(!a[i])return;var r=Math.ceil(a[i]/L-0.03)*L-a[i];if(r>0.5)e.style.paddingBottom=(r+(parseFloat(getComputedStyle(e).paddingBottom)||0)).toFixed(2)+'px'})}
@@ -1828,7 +1828,9 @@ var WK={days:180,cur:1,weeks:null};
 var WH_EN=['Teaching objectives','Learning objectives','Teaching materials','Motivation','Concept map','Content','Individual practice','Guided practice','Learning assessment','Learning outcomes','Remedial measures','Homework'];
 var WH_TA=['கற்பித்தல் நோக்கங்கள்','கற்றல் நோக்கங்கள்','கற்பித்தல் துணைக்கருவிகள்','ஊக்குவித்தல்','கருத்து வரைபடம்','பாடப்பொருள்','தனிநபர் பயிற்சி','வழிகாட்டும் பயிற்சி','கற்றல் மதிப்பீடு','கற்றல் விளைவுகள்','நிவர்த்திக் கற்பித்தல்','வீட்டுப்பாடம்'];
 var DAYS_EN=['Mon','Tue','Wed','Thu','Fri'],DAYS_TA=['திங்கள்','செவ்வாய்','புதன்','வியாழன்','வெள்ளி'];
-function shorten(t,n){t=String(t||'').replace(/\s+/g,' ').trim();return t.length>n?t.slice(0,n-1).replace(/\s+\S*$/,'')+'…':t}
+function shorten(t,n){t=String(t||'').replace(/\s+/g,' ').trim();if(n>=t.length)return t;
+  if(n>=90){var m=/^[^]*[^\s.][.?!;](?=\s)/.exec(t.slice(0,n+60));if(m&&m[0].length>=n*0.4)return m[0].replace(/;$/,'.');if(n*2.5>=t.length)return t}   /* stop at the end of a sentence, or keep all of it */
+  return t.slice(0,n-1).replace(/\s+\S*$/,'')+'…'}
 function firstSent(t,n){var m=/^(.*?[.?!])(\s|$)/.exec(String(t||'').trim());return shorten(m?m[1]:t,n||170)}
 function wkItems(){
   var L=[];

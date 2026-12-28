@@ -485,8 +485,8 @@ header.top .brandrow{position:relative;z-index:1}
 --fmpc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 100' preserveAspectRatio='none'%3E%3Cpath d='M4 1Q28 22 28 50Q28 78 4 99' fill='none' stroke='%23000' vector-effect='non-scaling-stroke' style='stroke-width:1.5px'/%3E%3C/svg%3E");
 --fmso:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 100' preserveAspectRatio='none'%3E%3Cpath d='M30 1H10V99H30' fill='none' stroke='%23000' vector-effect='non-scaling-stroke' style='stroke-width:1.5px'/%3E%3C/svg%3E");
 --fmsc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 100' preserveAspectRatio='none'%3E%3Cpath d='M4 1H24V99H4' fill='none' stroke='%23000' vector-effect='non-scaling-stroke' style='stroke-width:1.5px'/%3E%3C/svg%3E")}
-.sbhw{--L:36px;--hd:#a01626;box-sizing:border-box;font-family:Kalam,SbTam,SbMyn,SbPen,"Noto Sans Tamil","Nirmala UI",cursive;font-size:20.5px;font-weight:400;line-height:var(--L);color:#1f1f3a;overflow-wrap:break-word;padding:var(--L) 28px var(--L) 74px;border-radius:14px;background-color:#fffdf6;box-shadow:0 1px 2px rgba(60,30,20,.12),0 10px 26px rgba(80,40,20,.12);
-background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 57.4px,transparent 57.4px),repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--L) - 1px),rgba(90,125,175,.36) calc(var(--L) - 1px),rgba(90,125,175,.36) var(--L));background-position:0 0,0 -.26em}
+.sbhw{--L:36px;--hd:#a01626;color-scheme:light;--bg:#F5EDDF;--card:#FFFBF4;--ink:#1f1f3a;--muted:#5a4a55;--line:#E2D3BF;--accent:#7A1F2B;--accent2:#A63446;--accent-ink:#FFFFFF;--tint:#F1E4D1;--warm:#8A5A12;--warm-bg:#F8E9C9;--good:#2F6B3F;--good-bg:#E3F0E2;--bad:#A32222;--bad-bg:#F8E1DC;box-sizing:border-box;font-family:Kalam,SbTam,SbMyn,SbPen,"Noto Sans Tamil","Nirmala UI",cursive;font-size:20.5px;font-weight:400;line-height:var(--L);color:#1f1f3a;overflow-wrap:break-word;padding:var(--L) 28px var(--L) 74px;border-radius:14px;background-color:#fffdf6;box-shadow:0 1px 2px rgba(60,30,20,.12),0 10px 26px rgba(80,40,20,.12);
+background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 57.4px,transparent 57.4px),linear-gradient(to bottom,transparent calc(var(--L) - 1px),rgba(90,125,175,.36) calc(var(--L) - 1px));background-size:100% 100%,100% var(--L);background-repeat:no-repeat,repeat;background-position:0 0,0 -.26em}
 .sbhw *{box-sizing:border-box}
 .sbhw h1,.sbhw h2,.sbhw h3,.sbhw h4,.sbhw p,.sbhw ul,.sbhw ol,.sbhw figure{font-family:inherit;margin:0;line-height:inherit;font-size:1em;letter-spacing:0;color:inherit;max-width:none}
 .sbhw h1{font-size:1.7em;font-weight:700;color:var(--hd);text-align:center;line-height:var(--L);text-wrap:balance}
@@ -499,7 +499,8 @@ background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 
 .sbhw .hdot{padding-left:1.1em;position:relative}.sbhw .hdot::before{content:"\2022";position:absolute;left:.2em;color:var(--hd)}
 .sbhw .harr{padding-left:1.5em;position:relative}.sbhw .harr::before{content:"\2192";position:absolute;left:0;color:var(--hd)}
 .sbhw .hsub{font-weight:700;color:#1d4a8f}.sbhw .hans{color:#1b6b3a}.sbhw .hopt{margin-left:1.6em;display:flex;flex-wrap:wrap;gap:0 2.2em}.sbhw .hno{color:var(--hd);margin-right:.35em}
-.sbhw .hfigs{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.sbhw figure{text-align:center}.sbhw figure img{max-width:100%;max-height:calc(var(--L)*6);background:#fff;border:1px solid rgba(90,70,60,.3);border-radius:6px;display:block;margin:0 auto}.sbhw figcaption{font-size:.85em;line-height:var(--L);color:#5a4a55}
+.sbhw .hfigs{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.sbhw .hrun .fmf{font-size:.76em;line-height:1.05;margin-top:-4px;margin-bottom:-4px}.sbhw .hrun .fmf .fmf{font-size:.92em;margin-top:0;margin-bottom:0}
+.sbhw figure{text-align:center}.sbhw figure img{max-width:100%;max-height:calc(var(--L)*6);background:#fff;border:1px solid rgba(90,70,60,.3);border-radius:6px;display:block;margin:0 auto}.sbhw figcaption{font-size:.85em;line-height:var(--L);color:#5a4a55}
 /* the parts of the lesson plan */
 .sbhw.sbhw .panel,.sbhw.sbhw .lpcard{background:none;border:0;box-shadow:none;border-radius:0;padding:0;margin:0 0 var(--L);gap:0;display:block}
 .sbhw .lphead{margin-bottom:var(--L)}.sbhw .lpgrid2,.sbhw .lpegrid{display:grid;gap:0 36px}.sbhw .lpengage{display:block}.sbhw.sbhw .lpengage h2{margin:0;line-height:var(--L)}
@@ -539,11 +540,11 @@ background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 
   <details class="panel">
     <summary>Settings: syllabus and answer language</summary>
     <div class="grid2">
-      <label class="f">Syllabus<select id="prefBoard"><option>Tamil Nadu State Board</option><option>CBSE</option></select></label>
+      <label class="f">Syllabus<select id="prefBoard"><option value="Tamil Nadu State Board">State syllabus</option><option>CBSE</option></select></label>
       <label class="f">Answer language<select id="prefLang"><option value="en">English only</option><option value="ta">English with Tamil summary</option></select></label>
     </div>
   </details>
-  <p class="foot">Answers are written by Claude and can contain mistakes. Check numbers, derivations and facts against your textbook before you teach them.</p>
+  <p class="foot">Answers are written by Claude and can contain mistakes. Check numbers, derivations and facts before you teach them.</p>
 </section>
 
 <section class="tab" id="tab-ask" hidden>
@@ -737,9 +738,9 @@ background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 
-<script src="/books/app/fm-0a962696bf.js"></script>
+<script src="/books/app/fm-6e383546f3.js"></script>
 <script src="/books/app/vr-14cffe639b.js"></script>
-<script src="/books/app/student-main-2930509ec5.js"></script>
+<script src="/books/app/student-main-ab982e1758.js"></script>
 
 <script>
 /* subscripts and superscripts: typed X_y, X^2, and unicode ₀₁ₙ ⁻¹² are shown as real subscripts and superscripts on screen and in exports */

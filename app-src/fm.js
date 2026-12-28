@@ -43,6 +43,9 @@ function frac(s,i,lo,ctx){            /* the fraction around the slash at i, or 
   m=/^[.×·∙'′]+/.exec(num);if(m){st+=m[0].length;num=num.slice(m[0].length)}
   m=/[.×·∙]+$/.exec(den);if(m){en-=m[0].length;den=den.slice(0,-m[0].length)}
   if(!num||!den)return null;
+  /* a number with its power of ten is one number: 50 × 10⁻³/3.1 × 10⁻¹⁹ */
+  if(/^\d+(?:\.\d+)?$/.test(den)){m=/^\s?×\s?10[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/.exec(s.slice(en));if(m){en+=m[0].length;den=s.slice(b,en)}}
+  if(!sp&&/^10[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+$/.test(num)){m=/(?:^|[^\d.])(\d+(?:\.\d+)?\s×\s)$/.exec(s.slice(lo,st));if(m){st-=m[1].length;num=s.slice(st,a)}}
   pre=s.slice(lo,st).replace(/\s+$/,'');
   if(sp){                         /* "a b × c / d": the whole product is on top; "speed = distance / time": the words */
     var q=st,w;
