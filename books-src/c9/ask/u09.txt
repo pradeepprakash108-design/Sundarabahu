@@ -1,0 +1,154 @@
+T Big Bang and galaxies:1|Stars and the Sun:1|Planets:2|Asteroids, comets, meteors:2|Kepler’s laws:3|Satellites and orbits:4|Space station:4
+G Tell how the universe began.|Name the eight planets in order, with one fact about each.|Tell asteroids, comets and meteors apart.|State Kepler’s three laws.|Explain orbital velocity and the time period of a satellite.
+p1 The universe began with the Big Bang and is still expanding.|A galaxy is a huge group of stars, gas and dust. Our galaxy is the Milky Way.|A constellation is a pattern of stars.
+p2 Inner, rocky planets: Mercury, Venus, Earth, Mars.|Outer, gas planets: Jupiter, Saturn, Uranus, Neptune.|Asteroids: rocks between Mars and Jupiter. Comets: ice and dust with a tail.
+p3 First law: the orbit is an ellipse, with the Sun at one focus.|Second law: equal areas in equal times.|Third law: T² is proportional to R³.
+p4 Natural satellite: the Moon. Artificial satellite: made by man.|T = distance around the orbit ÷ orbital velocity|The space station is a science laboratory in orbit.
+W Look at the sky tonight. Find a group of stars that makes a pattern and draw it.|Make a chart of the planets with their order, size and one special fact.|Make a list of Indian satellites and their uses.
+H Learn the names of the eight planets in order.|Draw an elliptical orbit and mark the Sun, the nearest point and the farthest point.|State Kepler’s three laws.
+q0 C1|What is the start of the universe called?|The Big Bang|The solar system|The Milky Way|All the matter was in one hot, dense point. Then it began to spread out.
+q0 N1|About how old is the universe?|13.7 billion years|4.6 billion years|2000 years|4.6 billion years is the age of the Sun.
+q0 C2|To which galaxy does our Sun belong?|Milky Way|Andromeda|Orion|Andromeda is our nearest large neighbour galaxy. Orion is a constellation.
+q0 N2|What is the shape of the Milky Way?|Spiral|Elliptical|Irregular|Galaxies can be spiral, elliptical or irregular.
+q0 N2|Which of these is not a type of galaxy?|Square|Spiral|Irregular|The three types are spiral, elliptical and irregular.
+q1 C3|What makes the energy of a star?|Nuclear fusion|Burning of coal|Friction|Hydrogen atoms join to form helium. A very large amount of energy is given out.
+q1 C3|Some stars look blue and some look red. Which stars are hotter?|The blue ones|The red ones|Both are equally hot|Hot stars are white or blue. Cooler stars are orange or red.
+q1 C3|What is a group of stars that makes a pattern called?|Constellation|Galaxy|Comet|Leo, Orion and Scorpius are constellations.
+q1 N3|From what was the Sun formed?|A spinning cloud of hydrogen, helium and dust|A piece of the Earth|A broken planet|Gravity pressed the cloud together.
+q1 C4|Who said that the Sun is at the centre and the planets go around it?|Copernicus|Ptolemy|Archimedes|This is called the heliocentric model.
+q2 C4|How many planets are there in the solar system?|8|9|7|Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+q2 N4|Which planet is called the red planet?|Mars|Venus|Neptune|It looks slightly red. It has two small moons.
+q2 N4|Which is the largest planet?|Jupiter|Saturn|Earth|It is about 11 times as wide as the Earth.
+q2 N4|Which is the hottest planet?|Venus|Mercury|Mars|Its thick air holds the heat. It also spins in the opposite direction.
+q2 N4|Which planet has the brightest rings?|Saturn|Mars|Earth|All four outer planets have rings, but those of Saturn are the brightest.
+q2 C4|Which of these is not an outer planet?|Mercury|Saturn|Uranus|Mercury, Venus, Earth and Mars are the inner planets.
+q3 C5|Where are most of the asteroids?|Between Mars and Jupiter|Between the Earth and the Moon|Beyond Neptune|Ceres is the biggest body in this belt.
+q3 C5|When does a comet form a tail?|When it comes near the Sun|When it is far from the Sun|When it hits a planet|The ice becomes vapour.
+q3 C5|After how many years does Halley’s Comet come back?|About 76 years|About 7 years|About 250 years|It was last seen in 1986. The next time is about 2062.
+q3 N5|A big meteor does not burn fully and falls on the Earth. What is it called?|Meteorite|Comet|Asteroid|Most meteors burn up in the air because of friction.
+q4 C8|According to Kepler’s first law, what is the shape of the orbit of a planet?|Ellipse|Circle|Square|The Sun is at one focus of the ellipse.
+q4 C8|Kepler’s third law is also called the law of...|harmonies|ellipses|equal areas|T² is proportional to R³.
+q4 C8|Planet A takes 8 times as long as planet B to go around the Sun. How many times farther is it?|4 times|8 times|2 times|T² = 8² = 64. R³ = 64, so R = 4.
+q5 C6|What was the first Indian satellite?|Aryabhatta|Sputnik|Chandrayaan|It was launched on 19 April 1975.
+q5 S1|A satellite is nearer to the Earth. Its orbital velocity must be...|greater|smaller|zero|The pull of gravity is stronger near the Earth.
+q5 S1|What is orbital velocity?|The horizontal velocity that keeps a satellite in its orbit|The velocity of a falling stone|The velocity of light|With this velocity the satellite goes around in a nearly circular path.
+q5 C7|What is the time period of a satellite?|The time for one full round|The time to reach the orbit|The life of the satellite|T = distance around the orbit ÷ orbital velocity.
+q5 C7|A satellite stays above the same place on the Earth all the time. How long does it take for one round?|24 hours|12 hours|90 minutes|The Earth also turns once in 24 hours. It is called a geostationary satellite.
+q6 C9|What is the ISS?|A large spacecraft where astronauts live and work|A planet|A telescope on the ground|ISS means International Space Station. It is about 400 km above the Earth.
+q6 S2|Which invention for the ISS helps villages with little clean water?|The water purifying system|The robotic arm|The eye tracking device|It has already helped a village in Iraq.
+q6 N6|How many countries work together on the ISS?|16|2|100|Five space agencies: NASA, Roscosmos, ESA, JAXA and CSA.
+t6 N6|The ISS is a good example of countries working together.|T|USA, Russia, Japan, Canada and countries of Europe built it.
+a0 C1,N1|What is the Big Bang theory? How old is the universe?
+- About **13.7 billion years** ago, all the matter of the universe was in a **single, very hot and dense point**.
+- It suddenly began to **expand** and spread in all directions. This is the Big Bang.
+- Galaxies and stars were formed from this matter. The universe is still expanding.
+a0 C2,N2|What is a galaxy? What are its types?
+- A galaxy is a **huge group of stars, gas and dust** held together by gravity.
+- Types: **spiral, elliptical and irregular**.
+- Our galaxy is the **Milky Way**. It is a spiral galaxy.
+a1 C3|What is a constellation? Give examples.
+- It is a **group of stars** that seems to make a pattern in the sky.
+- Examples: Aries, Leo, Orion, Scorpius. There are **88** constellations.
+a1 C3|Why do some stars look blue and some look red?
+- The colour of a star depends on its **temperature**.
+- **Hot** stars are white or blue. **Cooler** stars are orange or red.
+a1 N3|How was the Sun formed?
+- After the Big Bang, some **hydrogen gas** was floating in our galaxy.
+- It gathered into a slowly spinning **cloud of hydrogen, helium and dust**.
+- **Gravity** pressed the cloud. It spun faster and became a flat disc. The centre became the Sun, and the planets formed around it.
+a2 C3|A man who weighs 60 kg on the Earth would weigh about 1680 kg on the Sun. Why?
+- The Sun is very heavy. Its **gravity is about 28 times** that of the Earth.
+- So the weight would be 60 × 28 = 1680. But his **mass** would still be 60 kg.
+a2 C4|What is the solar system?
+- It is the **Sun and all the bodies that go around it**: planets, moons, asteroids, comets and meteors.
+- The **gravity** of the Sun keeps them in their orbits.
+a2 C4|Write a note on the inner planets.
+- They are **Mercury, Venus, Earth and Mars**. They are near the Sun.
+- They have a hard surface of rock. So they are called **rocky** or **terrestrial** planets.
+- They have **no rings**.
+a2 N4|What makes life possible on the Earth?
+- It is at the **right distance** from the Sun, so it has the **right temperature**.
+- It has **water** and a suitable **atmosphere**.
+- The **ozone layer** protects us from harmful rays.
+a3 C5|Write about comets.
+- Comets are lumps of **ice and dust** that go around the Sun in long, elliptical orbits.
+- Near the Sun the ice becomes vapour. The comet gets a **head and a tail**.
+- **Halley’s Comet** comes back after about every 76 years. It will be seen again in 2062.
+a3 C5|What are asteroids?
+- They are **pieces of rock** that go around the Sun **between Mars and Jupiter**.
+- They were left over when the planets were formed. The biggest one is **Ceres**.
+a3 N5|What is the difference between a meteor and a meteorite?
+/ Meteor | Meteorite
+/ A small piece of rock that enters the air and burns up | A bigger piece that does not burn fully and falls on the ground
+/ We see a bright streak in the sky | We can find it on the ground
+a4 C8|State Kepler’s laws.
+- **First law (law of ellipses)**: every planet moves around the Sun in an elliptical orbit, with the Sun at one focus.
+- **Second law (law of equal areas)**: the line joining the planet and the Sun covers equal areas in equal times.
+- **Third law (law of harmonies)**: the square of the time period is directly proportional to the cube of the distance between the planet and the Sun.
+= T² ∝ R³
+a5 C6|What is a satellite? What are its two types?
+- A body that moves **around a planet** is called a satellite.
+- **Natural satellite**: a moon. The Moon is the natural satellite of the Earth.
+- **Artificial satellite**: made by man. Example: Aryabhatta.
+a5 S1|Define orbital velocity. How does a satellite stay in its orbit?
+- It is the **horizontal velocity** that must be given to a satellite so that it goes around the planet in a circular orbit.
+- **Gravity** pulls the satellite towards the Earth and gives the **centripetal force**. So it does not fly away.
+a5 C7|Define the time period of a satellite.
+- It is the **time taken for one complete round** of the Earth.
+= T = ~ 2π(R + h)¦v
+- R is the radius of the Earth, h is the height of the satellite and v is its orbital velocity.
+a5 C7|Why are some satellites called geostationary?
+- They take **24 hours** for one round. The Earth also turns once in 24 hours.
+- So they always seem to **stay above the same place**. They are about 36,000 km high.
+a6 C9|What is the International Space Station?
+- It is a **large spacecraft** in orbit, about **400 km** above the Earth. Astronauts live and work in it.
+- It is a **science laboratory**. Its first part was sent up in 1998.
+a6 N6|Which countries work together on the space station?
+- Five space agencies run it: **NASA** (USA), **Roscosmos** (Russia), **ESA** (Europe), **JAXA** (Japan) and **CSA** (Canada).
+- In all, **16 countries** take part. It shows how countries can work together.
+l2 N4|Give an account of all the planets in the solar system.
+/ Planet | What is special
+/ Mercury | Nearest to the Sun, smallest. Very hot by day and very cold at night.
+/ Venus | Almost as big as the Earth. The hottest planet. It spins in the opposite direction, so the Sun rises in the west.
+/ Earth | The only planet with life. It looks blue-green from space.
+/ Mars | The red planet. It has two small moons, Phobos and Deimos.
+/ Jupiter | The biggest planet. Its moon Ganymede is the largest moon.
+/ Saturn | Bright rings. It has the least density. Its largest moon is Titan.
+/ Uranus | A cold planet that is tilted so much that it seems to roll on its side.
+/ Neptune | The eighth planet and the windiest. Its largest moon is Triton.
+l5 S1|Write a note on orbital velocity.
+- A rocket carries the satellite to the height that is needed. There it is released **horizontally with a high velocity**.
+- This horizontal velocity, which keeps the satellite in a circular orbit, is the **orbital velocity**.
+= v = √( ~ GM¦R + h ~ )
+- G is the gravitational constant, M is the mass of the Earth, R is its radius and h is the height of the satellite.
+- A satellite **nearer** to the Earth needs a **greater** velocity.
+l6 S2|Discuss the benefits of the International Space Station.
+- **Clean water**: the water purifying system made for the ISS is used in places where water is scarce.
+- **Eye tracking**: a device made for the ISS is used in laser surgery of the eye. It also helps people who cannot move or speak.
+- **Robotic arms**: they help surgeons to remove tumours in the brain with great care.
+- It also helps to make better **vaccines**, to find **breast cancer** early, and to use ultrasound in far-off places.
+- It brings many **countries together** in science.
+s5 S1|Find the orbital velocity of a satellite at a height of 500 km. (G = 6.673 × 10⁻¹¹, M = 5.972 × 10²⁴ kg, R = 6371 km)
+g R + h = 6371 + 500 = 6871 km = 6.871 × 10⁶ m|GM = 6.673 × 10⁻¹¹ × 5.972 × 10²⁴ = 3.985 × 10¹⁴
+f v = √( ~ GM¦R + h ~ )
+e v = √( ~ 3.985 × 10¹⁴¦6.871 × 10⁶ ~ )
+e = √(5.8 × 10⁷) = 7616 m/s
+r The orbital velocity is about 7.6 km/s.
+s5 C7|Find the time period of the satellite at a height of 500 km. (v = 7616 m/s, R = 6371 km)
+g R + h = 6871 km = 6.871 × 10⁶ m|v = 7616 m/s
+f T = ~ 2π(R + h)¦v
+e T = ~ 2 × 3.14 × 6.871 × 10⁶¦7616
+e = 5666 s
+r The time period is about 5666 s, which is about 94 to 95 minutes.
+s5 C7|A satellite is 36,000 km above the Earth and takes 24 hours for one round. Find its speed. (R = 6370 km)
+g R + h = 6370 + 36000 = 42370 km|T = 24 × 60 × 60 = 86400 s
+f v = ~ 2π(R + h)¦T
+e v = ~ 2 × 3.14 × 42370¦86400
+e = ~ 266084¦86400 ~ = 3.08 km/s
+r Its speed is about 3.08 km/s.
+s5 C7|Find the time period of a satellite at a height of 400 km. (orbital velocity 7672 m/s, R = 6371 km)
+g R + h = 6771 km = 6.771 × 10⁶ m|v = 7672 m/s
+f T = ~ 2π(R + h)¦v
+e T = ~ 2 × 3.14 × 6.771 × 10⁶¦7672
+e = 5542 s
+r The time period is about 5542 s, which is about 92 minutes.

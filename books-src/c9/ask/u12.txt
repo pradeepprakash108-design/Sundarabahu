@@ -1,0 +1,125 @@
+T Early tables:1|Modern periodic table:2|Blocks and families:3|Hydrogen and noble gases:3|Metals, non-metals, alloys:4
+G Tell how the elements were arranged by Dobereiner, Newlands and Mendeleev.|State the modern periodic law.|Name the four blocks of elements.|Explain why hydrogen has a special place.|Write the advantages of alloys.
+p1 Dobereiner: groups of three (triads).|Newlands: every eighth element is alike (octaves).|Mendeleev: arranged by atomic mass and left gaps.
+p2 Modern periodic law: properties depend on the atomic number.|7 periods (rows) and 18 groups (columns)|Number of shells = period
+p3 Same number of valence electrons: same group, similar properties.|Group 1: alkali metals. Group 17: halogens. Group 18: noble gases.|Hydrogen behaves like group 1 and like group 17.
+p4 Metals: shining, can be beaten and drawn, conduct well.|Metalloids: in between. Example: silicon.|Alloy: a mixture of metals. Brass = copper + zinc
+W Make cards for the first 20 elements and arrange them in the periodic table.|Find the triads: Li, Na, K and Cl, Br, I. Check the average of the atomic masses.|List five alloys that you see at home and their uses.
+H State the modern periodic law.|Write five features of the modern periodic table.|An element is 2, 8, 3. Find its period and group.
+q0 C1|How many elements are there in a Dobereiner triad?|Three|Eight|Two|“Tri” means three. Example: lithium, sodium, potassium.
+q0 C1|In a triad, the atomic masses are Li = 6.9 and K = 39.1. What is the atomic mass of the middle element, Na?|23|46|33|(6.9 + 39.1) ÷ 2 = 23.
+q0 C2|Who gave the law of octaves?|Newlands|Dobereiner|Moseley|Every eighth element is like the first, as in the notes of music.
+q0 C3|How did Mendeleev arrange the elements?|By increasing atomic mass|By increasing atomic number|By colour|He also placed elements with similar properties in the same group.
+q0 C3|Mendeleev left gaps in his table. For what?|Elements that were not yet known|Noble gases|Compounds|He even told their properties. Germanium was found later and matched.
+q0 N1|Why could Newlands’ law not be used for all elements?|It did not work for elements heavier than calcium|It was written in German|It had too many gaps|New elements also had no place in his table.
+q0 N1|What was a limitation of Mendeleev’s table?|There was no proper place for hydrogen and for isotopes|It had only three elements|It had no groups|Some elements with very different properties were also in the same group.
+q1 C4|On what are the properties of elements based, in the modern periodic law?|Atomic number|Atomic mass|Number of neutrons|Henry Moseley showed this in 1913.
+q1 C5|How many groups and periods are there in the modern periodic table?|18 groups, 7 periods|7 groups, 18 periods|8 groups, 7 periods|Groups are the columns and periods are the rows.
+q1 C5|The electronic configuration of an element is 2, 8, 2. In which period is it?|Period 3|Period 2|Period 8|It has three shells, so it is in the third period.
+q1 N3|Why do all isotopes of an element have one place in the modern table?|They have the same atomic number|They have the same mass|They have no electrons|The modern table is based on the atomic number.
+t1 N3|In the modern table, the place of an element is linked to its electronic configuration.|T|This is one of its advantages over the older tables.
+q2 C5|What is the family name of group 17?|Halogens|Alkali metals|Noble gases|Fluorine, chlorine, bromine and iodine are halogens.
+q2 N2|Which groups make the s-block?|Groups 1 and 2|Groups 13 to 18|Groups 3 to 12|They are the alkali metals and the alkaline earth metals.
+q2 N2|What are the d-block elements also called?|Transition elements|Noble gases|Halogens|They are groups 3 to 12, in the middle of the table.
+q2 N2|Which block has metals, non-metals and metalloids?|p-block|s-block|f-block|It has groups 13 to 18.
+q2 N2|Where are the f-block elements placed?|At the bottom of the table|At the top left|In group 18|They are the lanthanides and the actinides.
+q3 C6|Why is hydrogen placed near the alkali metals?|It has one valence electron and can lose it|It is a hard metal|It is a solid|It forms H⁺, like Na⁺. But it can also gain one electron, like the halogens.
+q3 C6|How is hydrogen different from the alkali metals?|It is a gas|It has three shells|It has no electron|The alkali metals are solids.
+q3 C7|Why do the noble gases not react easily?|Their outermost shell is completely filled|They are very heavy|They have no protons|They do not need to gain, lose or share electrons.
+q3 C7|Which of these is a noble gas?|Argon|Oxygen|Chlorine|Helium, neon, argon, krypton, xenon and radon are noble gases.
+q4 C8|Which metal is a liquid at room temperature?|Mercury|Iron|Gold|Most other metals are solids.
+q4 C8|A metal can be drawn into a wire. What is this property called?|Ductility|Malleability|Hardness|Malleability means that it can be beaten into a sheet.
+q4 C8|Which one is a metalloid?|Boron|Copper|Oxygen|Metalloids have some properties of metals and some of non-metals. Silicon and arsenic are others.
+q4 C9|Brass is an alloy of...|copper and zinc|copper and tin|iron and carbon|Copper and tin make bronze.
+q4 N4|Why is copper mixed with gold to make jewels?|To make it harder|To make it lighter in colour|To make it a gas|Pure gold is too soft.
+q4 N4|Solder is an alloy of lead and tin. Why is it useful for joining wires?|It melts at a lower temperature than lead or tin|It does not conduct|It is a liquid|Some alloys have a lower melting point than the pure metals.
+q4 N4|What is an alloy of mercury with another metal called?|Amalgam|Solder|Steel|Dentists used it to fill teeth.
+a0 C1|State Dobereiner’s law of triads.
+- When three similar elements are arranged in the order of their atomic masses, the **atomic mass of the middle element is nearly the average** of the other two.
+- Example: Li (6.9), Na (23), K (39.1).
+= ~ 6.9 + 39.1¦2 ~ = 23
+a0 C2|State Newlands’ law of octaves.
+- When elements are arranged by increasing atomic mass, **every eighth element is similar to the first**, like the notes of music (sa, re, ga, ma, pa, da, ni, sa).
+- Example: lithium and sodium.
+a0 C3|State Mendeleev’s periodic law.
+- The physical and chemical properties of elements are the **periodic functions of their atomic masses**.
+a0 C3|Give a pair of examples to show that Mendeleev’s guesses were correct.
+- He left gaps for unknown elements and called them **eka-aluminium** and **eka-silicon**.
+- Later, **gallium** and **germanium** were found. For germanium he had guessed an atomic mass of about 72. The real value is 72.59.
+a1 C4|State the modern periodic law.
+- The physical and chemical properties of elements are the **periodic functions of their atomic numbers**.
+a1 C5|What are groups and periods in the modern periodic table?
+- **Groups**: the **vertical columns**. There are **18**. Elements of a group have similar properties.
+- **Periods**: the **horizontal rows**. There are **7**. The number of shells gives the period.
+a1 N3|Write the advantages of the modern periodic table.
+- It is based on the **atomic number**, which is a basic property of an atom.
+- The place of an element shows its **electronic configuration**.
+- All **isotopes** of an element have **one place**.
+- There are **no subgroups**. The transition elements are in the middle.
+- It is **easy to remember** and to draw.
+a2 C5|Name the families of the groups.
+/ Group | Family
+/ 1 | Alkali metals
+/ 2 | Alkaline earth metals
+/ 3 to 12 | Transition metals
+/ 13 | Boron family
+/ 14 | Carbon family
+/ 15 | Nitrogen family
+/ 16 | Oxygen family (chalcogens)
+/ 17 | Halogens
+/ 18 | Noble gases
+a2 N2|Write a short note on the four blocks of elements.
+/ Block | Groups | What they are
+/ s-block | 1 and 2 | Alkali metals and alkaline earth metals
+/ p-block | 13 to 18 | Metals, non-metals and metalloids
+/ d-block | 3 to 12 | Transition elements
+/ f-block | At the bottom | Lanthanides and actinides
+a2 N2|Why are the lanthanides and actinides kept at the bottom of the table?
+- They are like **one another**, but not like the elements of any other group.
+- If they were placed inside, the table would become **too wide**.
+a3 C6|Why is the position of hydrogen special?
+- Like the **alkali metals**, it has one valence electron and can **lose** it to form H⁺.
+- Like the **halogens**, it can **gain** one electron to form H⁻.
+- But alkali metals are solids, and hydrogen is a **gas**. So its place is still discussed.
+a3 C7|Why are the elements of group 18 called noble gases or inert gases?
+- Their **outermost shell is completely filled**. So they do not react easily.
+- They are also called **rare gases**, because they are found only in very small amounts.
+a4 C8|What are the differences between metals and non-metals?
+/ Metals | Non-metals
+/ Hard and shining | Not shining
+/ Malleable and ductile | Brittle
+/ Good conductors of heat and electricity | Poor conductors
+/ Mostly solids (mercury is a liquid) | Solids, liquids or gases
+/ Iron, copper, gold | Carbon, oxygen, sulphur
+a4 C8|What are metalloids?
+- They are elements with the properties of **both metals and non-metals**.
+- Examples: boron, silicon, arsenic.
+a4 C9|What is an alloy? Give two examples.
+- It is a **mixture of two or more metals**. Sometimes a non-metal is added.
+- **Brass**: copper and zinc. **Bronze**: copper and tin. **Steel**: iron and carbon.
+l0 N1|What are the limitations of the early tables of elements?
+> Dobereiner’s triads
+- He could find only **three triads**. The other elements did not fit.
+- It did not work for elements with very low or very high atomic mass.
+> Newlands’ octaves
+- It worked only **up to calcium**.
+- Two elements were put in one place (cobalt and nickel).
+- There was **no place for new elements**. The noble gases also did not fit.
+> Mendeleev’s table
+- Elements with **very different properties** were in one group: copper and silver with sodium and potassium.
+- **Hydrogen** had no proper place.
+- The order of atomic mass was not followed everywhere: cobalt and nickel, tellurium and iodine.
+- There was **no place for isotopes**.
+l1 C5|State any five features of the modern periodic table.
+- Elements are arranged in the increasing order of their **atomic numbers**.
+- There are **7 horizontal rows** called periods.
+- An element is placed in a period by the **number of shells** in its atom.
+- There are **18 vertical columns** called groups.
+- Elements in a group have **similar properties** and form a family.
+- They are divided into **four blocks**: s, p, d and f.
+l4 N4|What are the advantages of alloys?
+- They **do not corrode** easily. Example: stainless steel.
+- They are **harder and stronger** than pure metals. Example: gold with copper.
+- They **conduct less** than pure metals. Brass is a poorer conductor than copper.
+- Some have a **lower melting point**. Example: solder (lead and tin) is used to join wires.
+- With mercury, metals form **amalgams**.

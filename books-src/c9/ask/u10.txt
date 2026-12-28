@@ -1,0 +1,156 @@
+T Elements, compounds, mixtures:1|Kinds of mixtures:1|Solution, colloid, suspension:2|Emulsions and kinds of colloids:2|Separating mixtures:3
+G Tell elements, compounds and mixtures apart.|Tell a true solution, a colloid and a suspension apart.|Explain the Tyndall effect and the Brownian movement.|Choose the right method to separate a mixture.
+p1 Element: only one kind of atom. Compound: elements joined chemically in a fixed ratio.|Mixture: substances put together in any ratio.|Homogeneous: same everywhere. Heterogeneous: not the same everywhere.
+p2 True solution: very small particles, clear, never settles.|Colloid: medium particles, scatters light (Tyndall effect).|Suspension: big particles, settles down.
+p3 Distillation: solid dissolved in a liquid.|Fractional distillation: liquids with different boiling points.|Chromatography: colours in an ink. Centrifuge: cream from milk.
+W Put sugar, starch and wheat flour in three glasses of water. Stir and wait for 10 minutes. Which one is a solution, a colloid, a suspension?|Shine a torch through salt water and through water with a drop of milk. In which one do you see the path of light?|Put a dot of black ink on a filter paper and add a drop of water in the middle. How many colours do you see?
+H Write three differences between a compound and a mixture.|Give two examples each of an element, a compound and a mixture.|How will you separate sand, salt and iron filings?
+q0 C1|Which one is an element?|Copper|Water|Air|Copper has only copper atoms. Water is a compound and air is a mixture.
+q0 C1|Which one is a compound?|Common salt|Oxygen|Lemonade|Common salt (sodium chloride) is made of sodium and chlorine joined chemically.
+q0 C1|Which one is a mixture?|Juice|Carbon dioxide|Pure silver|Juice has water, sugar and other things in any ratio.
+q0 S1|How can the parts of a compound be separated?|Only by a chemical reaction|By filtering|By hand picking|In a mixture, the parts can be separated by physical methods.
+q0 S1|Iron powder and sulphur are heated together. The new black solid is not attracted by a magnet. Why?|A new compound, iron sulphide, is formed|The iron has melted away|The magnet has become weak|A compound does not show the properties of its elements.
+t0 S1|A mixture shows the properties of the substances in it.|T|In a mixture of iron and sulphur, the iron is still attracted by a magnet.
+q1 C2|What is a homogeneous mixture?|A mixture that is the same in every part|A mixture with parts that we can see separately|A pure substance|Salt solution is an example.
+q1 C2|Which one is a heterogeneous mixture?|Sand and sugar|Salt solution|Sugar syrup|We can see the two parts separately.
+q1 C2|What kind of mixture is brass?|Homogeneous mixture of metals|Heterogeneous mixture|It is a compound|It is an alloy of copper and zinc.
+q2 C7|Which mixture settles down when it is kept for some time?|Suspension|True solution|Colloid|The particles of a suspension are big and heavy. Example: flour in water.
+q2 C7|Which one has the smallest particles?|True solution|Colloid|Suspension|They are smaller than 1 nm. We cannot see them even with a microscope.
+q2 C7|In salt water, what is the salt called?|Solute|Solvent|Solution|The substance in the smaller amount is the solute. Water is the solvent.
+q2 C8|A beam of light can be seen when it passes through a colloid. What is this called?|Tyndall effect|Brownian movement|Sublimation|The particles of the colloid scatter the light.
+q2 N2|What is the Brownian movement?|Zig-zag movement of the particles in a colloid|Movement of a liquid up a paper|Settling of big particles|The molecules of the medium hit the particles from all sides.
+q3 C9|What is an emulsion?|A colloid of two liquids that do not mix|A solid dissolved in a liquid|A mixture of two gases|Milk is an example: tiny drops of fat in water.
+q3 C9|Butter is an emulsion of...|water in oil|oil in water|air in water|Cream is an emulsion of oil in water.
+q3 N3|Smoke is a colloid of a solid in a gas. What is it called?|Aerosol|Gel|Foam|Fog and mist are aerosols of a liquid in a gas.
+q3 N3|Cheese and jelly are examples of a...|gel|foam|sol|In a gel, a liquid is spread in a solid.
+q3 N3|Soap lather is a colloid of a gas in a liquid. What is it called?|Foam|Emulsion|Gel|Bread and cake are solid foams.
+q4 C3|Which machine separates cream from milk?|Centrifuge|Separating funnel|Magnet|It spins very fast. The lighter cream separates from the heavier part.
+q4 C4|What are the two steps in distillation?|Evaporation and condensation|Melting and freezing|Filtering and drying|The liquid becomes vapour and then becomes pure liquid again.
+q4 C5|Which method separates petrol, kerosene and diesel from petroleum?|Fractional distillation|Filtration|Sublimation|They have different boiling points.
+q4 C6|Which method separates the colours in black ink?|Paper chromatography|Centrifugation|Distillation|The colours move up the paper to different heights.
+q4 S2|Which mixture can be separated by sublimation?|Ammonium chloride and sand|Sand and iron|Oil and water|Ammonium chloride becomes vapour when it is heated. Sand stays behind.
+q4 S3|Which apparatus separates oil from water?|Separating funnel|Filter paper|Distillation flask|Oil floats on water. The lower layer is let out through the tap.
+q4 N1|When a chalk is dipped in ink, the colour stays only on its surface. What is this?|Adsorption|Absorption|Evaporation|In absorption, the substance goes into the whole body.
+t4 N1|A sponge that soaks up water is an example of absorption.|T|The water spreads through the whole sponge.
+a0 C1|What are elements, compounds and mixtures? Give examples.
+- **Element**: has only **one kind of atom**. Example: gold, oxygen.
+- **Compound**: two or more elements joined **chemically in a fixed ratio**. Example: water, common salt.
+- **Mixture**: two or more substances put together **in any ratio**, without a chemical reaction. Example: air, tea.
+a0 S1|What is the difference between a mixture and a compound?
+/ Mixture | Compound
+/ It has two or more substances | It is a single substance
+/ The parts are in any proportion | The parts are in a fixed proportion
+/ It shows the properties of its parts | It does not show the properties of its elements
+/ It is separated by physical methods | It is separated only by chemical reactions
+a0 C1|Which of these are pure substances: ice, milk, iron, hydrochloric acid, mercury, brick, water?
+- **Pure**: ice, iron, mercury and water. (Ice and water are compounds, iron and mercury are elements.)
+- **Not pure (mixtures)**: milk, hydrochloric acid (hydrogen chloride in water) and brick.
+a0 C1|Is oxygen an element or a compound? Is a 22-carat gold medal a pure substance?
+- **Oxygen** is an **element**. It has only oxygen atoms.
+- A **22-carat gold** medal is **not pure**. It is a mixture of gold with a little copper or silver.
+a0 C1|Name the parts of these mixtures: ice cream, lemonade, air, soil.
+/ Mixture | Parts
+/ Ice cream | Milk, sugar, flavour
+/ Lemonade | Lemon juice, sugar, water
+/ Air | Nitrogen, oxygen, carbon dioxide, water vapour
+/ Soil | Clay, sand, salts
+a1 C2|What is the difference between a homogeneous and a heterogeneous mixture?
+/ Homogeneous mixture | Heterogeneous mixture
+/ The parts cannot be seen separately | The parts can be seen separately
+/ It is the same everywhere | It is not the same everywhere
+/ Salt solution, brass | Sand and sugar, oil and water
+a2 C7|What are a solute, a solvent and a solution?
+- **Solute**: the substance that is dissolved. It is in the **smaller** amount.
+- **Solvent**: the substance that dissolves it. It is in the **larger** amount.
+- **Solution** = solute + solvent. Example: salt + water.
+a2 C7|What is the difference between a true solution, a colloid and a suspension?
+/ Property | True solution | Colloid | Suspension
+/ Size of particles | Less than 1 nm | 1 to 100 nm | More than 100 nm
+/ Look | Clear | Cloudy | Muddy
+/ Does it settle? | No | No | Yes
+/ Does it scatter light? | No | Yes | It blocks the light
+/ Example | Sugar in water | Milk | Flour in water
+a3 C9|What is an emulsion? What are its two types?
+- An emulsion is a **colloid of two liquids that do not mix**. One is spread as tiny drops in the other.
+- **Oil in water**: milk, cream.
+- **Water in oil**: butter.
+a3 C9|A few drops of Dettol make water cloudy. Why?
+- The oil in Dettol does not dissolve in water. It spreads as **tiny drops** and forms an **emulsion**.
+- The drops **scatter the light**, so the water looks white and cloudy.
+a3 N3|Name the kinds of colloids with examples.
+/ Kind | What is spread in what | Example
+/ Solid sol | Solid in solid | Coloured glass, gems
+/ Sol | Solid in liquid | Paint, ink
+/ Aerosol | Solid or liquid in gas | Smoke, fog
+/ Gel | Liquid in solid | Cheese, jelly
+/ Emulsion | Liquid in liquid | Milk, butter
+/ Solid foam | Gas in solid | Bread, cake
+/ Foam | Gas in liquid | Soap lather
+a4 N1|What is the difference between adsorption and absorption?
+/ Adsorption | Absorption
+/ The particles stay only on the surface | The particles spread through the whole substance
+/ Ink colour on the surface of a chalk | Water in a sponge
+a4 S2|Define sublimation. Give an example of its use.
+- Some solids change **directly into vapour** when heated, without becoming liquid. This is sublimation.
+- Examples: iodine, camphor, ammonium chloride.
+- Use: to separate **ammonium chloride from sand**.
+a4 S3|What is solvent extraction?
+- It separates substances that have **different solubility** in a solvent, or two liquids that do not mix.
+- A **separating funnel** is used for oil and water. The heavier water is let out first.
+- It is used to make perfumes and medicines.
+a4 C3|How does a centrifuge work? Give two uses.
+- It **spins the mixture very fast**. The heavier particles move outwards and down. The lighter part stays on top.
+- Uses: to separate **cream from milk**, and **blood cells from blood**.
+a4 C4,C5|What is the difference between simple and fractional distillation?
+/ Simple distillation | Fractional distillation
+/ For a solid dissolved in a liquid, or liquids whose boiling points differ by more than 25 K | For liquids whose boiling points differ by less than 25 K
+/ No fractionating column | Uses a fractionating column
+/ Pure water from sea water | Alcohol from water, petrol from petroleum
+a4 C3|How will you separate a mixture of sawdust, naphthalene and iron filings?
+- Pass a **magnet** over it. It takes out the iron filings.
+- **Heat** the rest gently. The naphthalene **sublimes** and is collected on a cool funnel.
+- The **sawdust** stays behind.
+l0 C1|Write the differences between elements and compounds, with examples.
+/ Element | Compound
+/ Made of only one kind of atom | Made of two or more kinds of atoms
+/ Its smallest particle is the atom | Its smallest particle is the molecule
+/ It cannot be broken into simpler substances | It can be broken into elements by chemical methods
+/ 118 elements are known | Crores of compounds are known
+/ Copper, hydrogen, oxygen | Water, common salt, sugar
+l2 C8,N2|Explain the Tyndall effect and the Brownian movement.
+> Tyndall effect
+- When a strong beam of light passes through a **colloid**, the **path of the light can be seen**. The particles **scatter** the light.
+- A true solution does not show it, because its particles are too small.
+- Example: the beam of a headlight in fog.
+> Brownian movement
+- Under a powerful microscope, the particles of a colloid move all the time in a **zig-zag** way.
+- The molecules of the medium **hit them unequally** from all sides.
+l4 C4,S3|How will you separate a mixture of common salt, oil and water?
+- Pour the mixture into a **separating funnel** and wait. The **oil floats** on the salt water.
+- Open the tap and collect the **salt water**. Close the tap before the oil comes. The **oil** is now separate.
+- Put the salt water in a distillation flask and **heat** it. The water becomes vapour.
+- The vapour is cooled in the condenser and becomes **pure water**.
+- The **salt** stays in the flask.
+l4 C6|Explain paper chromatography.
+> It separates substances that have different solubility in the same solvent.
+- Draw a pencil line near the bottom of a strip of chromatography paper. Put a small **spot of black ink** on it.
+- Hang the strip so that its lower end **touches the water**. The spot must be above the water.
+- The water moves up the paper and **carries the colours** with it.
+- The colour that dissolves more moves **farther**. The colours are separated.
+- Uses: to find the dyes in an ink, and in the tests of a crime laboratory.
+x2 |To measure 20 ml of a liquid with a pipette
+> Aim: to measure the volume of the given liquids
+> Things needed: 20 ml pipette with a pipette filler (rubber bulb), beakers, liquids with and without colour
+> Steps
+- Wash the pipette with water and then with the given liquid.
+- Put the lower end into the liquid. Draw the liquid up with the **pipette filler** until it is above the round mark.
+- Lift the pipette. Keep the round mark at the **level of your eyes**.
+- Let the liquid out slowly, until its curved surface (**meniscus**) touches the mark.
+- For a liquid without colour, read the **lower** meniscus. For a coloured liquid, read the **upper** meniscus.
+- Let the liquid flow into the beaker.
+> Table
+/ No. | Liquid | Colour | Meniscus | Volume
+/ 1 | Water | No colour | Lower | 20 ml
+/ 2 | Copper sulphate solution | Blue | Upper | 20 ml
+> Result: exactly 20 ml of each liquid is measured.
+> Safety: never suck a liquid with the mouth.

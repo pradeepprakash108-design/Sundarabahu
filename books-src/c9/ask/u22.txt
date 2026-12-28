@@ -1,0 +1,205 @@
+T Bacteria, viruses, fungi:1|Useful microbes:2|How diseases spread:3|Diseases by air and water:3|Mosquitoes and malaria:3|Diseases from animals and blood:0|Vaccines:4
+G Compare bacteria, viruses, fungi and prions.|Name the uses of microbes in farms, factories and medicine.|Tell how the common diseases spread and how to stop them.|Explain how a vaccine works and why we follow the timetable.
+p1 Bacteria: one cell, no true nucleus. Round, rod or spiral.|Virus: grows only inside a living cell.|Fungi: yeast, mould, mushroom. Prion: only a protein.
+p2 Lactobacillus makes curd. Yeast makes bread rise.|Rhizobium in the root nodules gives nitrogen to the plant.|Penicillin comes from a mould.
+p3 Air: common cold, influenza, tuberculosis. Water: cholera, typhoid.|Mosquito: malaria, dengue.|A vector carries the germ from one person to another.
+p4 A vaccine has weak or dead germs.|The body makes antibodies and remembers the germ.
+W Look at a piece of old bread with a hand lens. Draw what you see.|Walk around the school and find places where water stands. How can we stop mosquitoes there?|Make a poster about washing hands.
+H Make a table of any five diseases: the germ, how it spreads and how to prevent it.|Write the uses of microbes in farming and in industry.|Ask at home about the vaccines you had as a baby.
+q0 C1|What are round bacteria called?|Cocci|Bacilli|Spirilla|Bacilli are like rods. Spirilla are like spirals.
+q0 N1|What helps many bacteria to move?|Flagella|Capsule|Ribosomes|They are like thin tails.
+q0 N1|What is the small ring of extra DNA in a bacterial cell called?|Plasmid|Nucleus|Capsule|A bacterium has no true nucleus.
+q0 C2|Where can a virus multiply?|Only inside a living cell|In dry soil|In boiled water|Outside a living cell it is like a dead thing.
+q0 N2|What is a virus that attacks bacteria called?|Bacteriophage|Plant virus|Prion|T4 is an example.
+q0 C4|What is a prion made of?|Only protein|Only DNA|Cellulose|It has no DNA or RNA. It harms the nerves.
+q0 C3|Which one is a single-celled fungus?|Yeast|Mushroom|Bacterium|Most other fungi are made of thin threads called hyphae.
+q1 C5|Which bacteria change milk into curd?|Lactobacillus|Rhizobium|Salmonella|They change the sugar of the milk into lactic acid.
+q1 C6|Rhizobium lives in the root nodules of pea plants. What does it do?|Changes nitrogen of the air into a form that plants can use|Eats the roots|Gives water to the plant|So it is a biofertiliser.
+q1 N3|Bacillus thuringiensis (Bt) is used in farms to...|kill insect larvae|make curd|give nitrogen|It makes a protein that is poisonous to the larvae. It is a biocontrol agent.
+q1 N4|Which fungus is used to make citric acid?|Aspergillus niger|Yeast|Penicillium|It also makes oxalic acid.
+q1 C7|Who discovered penicillin?|Alexander Fleming|Louis Pasteur|Edward Jenner|He found it in a mould called Penicillium.
+q2 N5|A disease spreads all over the world. What is it called?|Pandemic|Endemic|Sporadic|An epidemic affects many people in one region at the same time.
+q2 N5|Goitre is found all the time in some hilly places. What kind of disease is it there?|Endemic|Pandemic|Epidemic|An endemic disease stays in one area.
+q2 N6|What is the incubation period?|Time between infection and the first signs of the disease|Time to take a medicine|Time to make a vaccine|It can be a few hours or many days.
+q2 N5|Which one is a non-communicable disease?|Diabetes|Cholera|Malaria|It does not spread from one person to another.
+q3 S1|How does tuberculosis spread?|Through the air, by droplets|Through drinking water|By mosquito bite|It mainly affects the lungs.
+q3 S1|Which part of the body does diphtheria affect?|Throat|Liver|Skin|It is caused by bacteria and spreads through droplets.
+q3 S2|Which disease spreads through dirty water and food?|Typhoid|Common cold|Malaria|Cholera, polio and hepatitis A also spread in this way.
+q3 S2|What is given to a person with cholera to stop the loss of water?|ORS|Aspirin|BCG|ORS means Oral Rehydration Solution: water with salt and sugar.
+q4 C8|What causes malaria?|Plasmodium, a tiny parasite|A virus|A bacterium|The female Anopheles mosquito only carries it.
+q4 S3|Which mosquito spreads dengue and chikungunya?|Aedes aegypti|Anopheles|Culex|It bites in the daytime.
+q4 N7|Which disease makes the legs swell very much (elephantiasis)?|Filaria|Dengue|Malaria|It is caused by a worm, Wuchereria. The Culex mosquito carries it.
+q4 N7|Which sign is typical of chikungunya?|Severe joint pain for a long time|Yellow eyes|Swollen gums|It is caused by a virus.
+q4 N8|What is the best way to stop mosquitoes from breeding?|Do not let water stand in pots and tyres|Keep the lights on|Open all the windows|Mosquitoes lay their eggs in still water.
+q5 N9|Which virus causes swine flu?|H1N1|H5N1|HIV|H5N1 causes bird flu.
+q5 N9|How can bird flu reach a man?|By close contact with infected birds|By mosquito bite|By cold weather|We must cook chicken and eggs well.
+q5 N10|What does HIV attack?|White blood cells|Bones|Teeth|The body becomes weak and cannot fight other diseases.
+q5 N10|Which one does not spread HIV?|Shaking hands|Using an infected needle|Infected blood|It also does not spread by eating together or sitting together.
+q5 S4|Which organ is harmed by hepatitis B?|Liver|Lungs|Brain|A vaccine gives very good protection.
+q6 C9|What does a vaccine do?|It makes the body ready to fight a germ|It kills a germ in the food|It gives energy|The body makes antibodies and remembers the germ.
+q6 N11|Which one is a live vaccine?|BCG|Typhoid vaccine|Cholera vaccine|Live vaccines have weakened germs. The other two have killed germs.
+q6 N12|Which vaccine is given to a new-born baby against tuberculosis?|BCG|DPT|MMR|DPT is for diphtheria, whooping cough and tetanus.
+q6 N12|From which diseases does the MMR vaccine protect?|Mumps, measles, rubella|Malaria, measles, rabies|Mumps, malaria, rickets|All three are caused by viruses.
+q6 C9|Who started vaccination?|Edward Jenner|Robert Koch|Ronald Ross|His vaccine was against smallpox. This disease has now gone from the world.
+a0 C1|Classify bacteria based on their shape.
+- **Cocci**: round
+- **Bacilli**: like a rod
+- **Spirilla**: like a spiral
+a0 N1|What are the parts of a bacterial cell?
+- **Cell wall and cell membrane**. Some have a slimy **capsule** outside.
+- **Nucleoid**: the DNA, without a membrane. There is no true nucleus.
+- **Plasmid**: a small extra ring of DNA
+- **Ribosomes**: make proteins
+- **Flagella**: for movement
+a0 C2|Write the living and non-living characters of viruses.
+/ Like living things | Like non-living things
+/ They have DNA or RNA | They are inactive outside a living cell
+/ They multiply inside a living cell | They have no cell wall, membrane or ribosomes
+/ They attack only certain hosts | They can be made into crystals
+a0 N2|Explain the types of viruses with examples.
+/ Type | It attacks | Example
+/ Plant virus | Plants | Tobacco mosaic virus
+/ Animal virus | Animals and man | Polio virus, influenza virus, HIV
+/ Bacteriophage | Bacteria | T4 phage
+a0 C4|What are a virion, a viroid and a prion?
+- **Virion**: a complete virus particle, with nucleic acid and a protein coat
+- **Viroid**: only RNA, **without protein**. It causes diseases in plants.
+- **Prion**: only **protein**, without DNA or RNA. It harms the nerves.
+a0 C3|What are fungi? How do they get food?
+- They have a true nucleus but **no chlorophyll**. So they cannot make food.
+- **Parasites** take food from living things. **Saprophytes** take it from dead matter.
+- Examples: yeast, Penicillium, mushroom.
+a1 C6,N3|How are microbes useful in agriculture?
+- **As biofertilisers**: Rhizobium, Azotobacter and Nostoc give nitrogen to the soil.
+- **As biocontrol agents**: Bacillus thuringiensis (Bt) makes a protein that kills insect larvae. It is sprayed on plants.
+- They also **decompose** dead matter and give the nutrients back to the soil.
+a1 C5,N4|How are microbes useful in industries?
+- **Curd**: Lactobacillus. **Bread and wine**: yeast.
+- **Coffee, tea and cocoa**: Bacillus megaterium gives the special smell.
+- **Acids**: Aspergillus niger makes citric acid and oxalic acid.
+- **Enzymes**: lipase, protease and invertase are made with microbes.
+- **Vitamins**: yeast is rich in vitamin B complex.
+a1 C7|What are antibiotics? Do they act on viruses?
+- They are substances made by some microbes that **kill or stop other microbes**, mainly bacteria. Examples: penicillin, streptomycin.
+- They **do not act on viruses**. So dengue and the common cold cannot be cured with antibiotics.
+a2 N5|Differentiate endemic, epidemic, pandemic and sporadic diseases.
+/ Kind | Meaning | Example
+/ Endemic | Always found in one area | Goitre in the hills
+/ Epidemic | Many people in one region at the same time | Influenza
+/ Pandemic | All over the world | AIDS
+/ Sporadic | Only now and then | Malaria, cholera
+a2 N6|What are infection, incubation period and reservoir of infection?
+- **Infection**: a germ enters the body and multiplies.
+- **Incubation period**: the time between the infection and the first signs of the disease.
+- **Reservoir**: the place where the germ lives, such as water, soil or animals.
+a2 C8|What is a pathogen? In what two ways does it harm the body?
+- A pathogen is a **living agent that causes a disease**.
+- **Tissue damage**: tuberculosis bacteria harm the lungs.
+- **Poisons (toxins)**: many germs give out poisons that harm the body.
+a3 S1|Name some airborne diseases, with the germ that causes them.
+/ Disease | Germ
+/ Common cold | Rhino virus
+/ Influenza | Myxovirus
+/ Measles | Rubeola virus
+/ Chicken pox | Varicella zoster virus
+/ Tuberculosis | Mycobacterium tuberculosis
+/ Diphtheria | Corynebacterium diphtheriae
+/ Whooping cough | Bordetella pertussis
+- They spread by droplets when we **cough or sneeze**.
+a3 S1|Tejas had typhoid and Sachin had tuberculosis. Which disease can do more damage? Why?
+- **Tuberculosis.** It damages the **lungs** slowly for a long time, and the treatment takes at least six months. It also spreads through the air to others.
+- Typhoid harms the intestine. With the right antibiotics it is cured in a few weeks. But it must be treated early.
+a3 S2|Name some waterborne diseases and how to prevent them.
+/ Disease | Germ
+/ Cholera | Vibrio cholerae
+/ Typhoid | Salmonella typhi
+/ Polio | Polio virus
+/ Hepatitis A | Hepatitis A virus
+- Drink **boiled water**, cover food, wash hands and keep the toilets clean.
+a4 C8|How does malaria spread? What are its signs?
+- It is caused by **Plasmodium**. The **female Anopheles mosquito** carries it. The most dangerous kind is **Plasmodium falciparum**.
+- Signs: headache, chills and shivering, then high fever, and then sweating.
+- **Ronald Ross** proved that the mosquito carries it. **Quinine** is a medicine for it.
+a4 S3|Write about dengue.
+- It is caused by a **virus**. The **Aedes aegypti** mosquito spreads it. It bites in the daytime.
+- Signs: high fever, severe **joint and muscle pain** (break bone fever), rashes. The number of **platelets** falls.
+- The patient needs **rest, plenty of fluids** and a doctor’s care.
+a4 N7|Write about chikungunya and filaria.
+/ | Chikungunya | Filaria
+/ Cause | Virus | Worm: Wuchereria bancrofti
+/ Mosquito | Aedes aegypti | Culex
+/ Signs | Fever, severe joint pain | Fever, swelling of the legs (elephantiasis)
+/ Incubation | 2 to 12 days | 8 to 16 months
+a4 N8|How can we prevent and control mosquitoes?
+- Use **mosquito nets**, screens and creams.
+- Do not let **water stand** in pots, tanks and old tyres. Cover all water tanks.
+- Pour a little **oil** on still water, or keep fish that eat the larvae.
+- **Spray insecticide** to kill the grown mosquitoes.
+a5 N9|Compare swine flu and bird flu.
+/ | Swine flu | Bird flu (avian influenza)
+/ Virus | H1N1 | H5N1
+/ Comes from | Pigs | Birds, such as chickens and ducks
+/ Spreads by | Cough and sneeze, from person to person | Close contact with infected birds
+/ Prevention | Vaccine, washing hands, keeping away from the sick | Keep away from sick birds, cook the meat well
+- Signs of both: fever, cough, sore throat, body pain.
+a5 N10|What is AIDS? How does it spread and how can it be prevented?
+- AIDS is caused by **HIV**. The virus destroys the **white blood cells**, so the body cannot fight diseases.
+- It spreads through **infected blood, used needles, unsafe sexual contact**, and from an infected mother to her baby.
+- It does **not** spread by shaking hands, by food or by sitting together.
+- Prevention: use **new needles**, **test the blood** before giving it to a patient, do not share blades, and teach people about it.
+a5 S4|Write about hepatitis B.
+- It is caused by the **hepatitis B virus**. It harms the **liver**.
+- It spreads through **infected blood** and other body fluids, and from mother to baby.
+- Signs: fever, no appetite, vomiting, **yellow eyes and skin**.
+- The **hepatitis B vaccine** gives very good protection.
+a6 C9|What is a vaccine? What is immunisation?
+- A **vaccine** has **weakened or dead germs**, or parts of them.
+- When it is given, the body makes **antibodies** against the germ and remembers it. This is **immunisation**.
+a6 N11|Differentiate live vaccines and killed vaccines.
+/ Live vaccine | Killed vaccine
+/ The germs are alive but weak | The germs are killed by heat or chemicals
+/ BCG, oral polio vaccine, MMR | Typhoid, cholera, whooping cough vaccines
+/ Usually gives long protection | Needs a booster dose
+a6 N12|What is a triple vaccine? Expand BCG, DPT, MMR and ORS.
+- **DPT** is the triple vaccine. It protects from **diphtheria, pertussis (whooping cough) and tetanus**.
+- **BCG**: Bacillus Calmette Guerin, against tuberculosis
+- **MMR**: Mumps, Measles, Rubella
+- **ORS**: Oral Rehydration Solution
+l6 N12|Write the vaccines for a baby up to 12 months. Why must we follow the timetable?
+/ Age | Vaccine
+/ New born | BCG
+/ 15 days | Oral polio
+/ 6th week | DPT and polio
+/ 10th week | DPT and polio
+/ 14th week | DPT and polio
+/ 9 to 12 months | Measles
+- A small baby is **weak** and can get diseases easily. The vaccine gives protection **before** the germ comes.
+- Some vaccines need **more than one dose**. If a dose is missed, the protection is not complete.
+- When most children are vaccinated, the disease **cannot spread**.
+- The doctor or the health centre tells the latest timetable.
+l1 C6,N3,N4|Describe the role of microbes in agriculture and industries.
+> In agriculture
+- **Biofertilisers**: Rhizobium lives in root nodules and gives nitrogen. Azotobacter and Nostoc live freely in the soil and do the same.
+- **Biocontrol agents**: Bt kills insect larvae without harming other animals.
+- Microbes break down dead matter and make the soil **fertile**.
+> In industries
+- **Food**: curd (Lactobacillus), bread (yeast)
+- **Drinks**: fermented by yeast. Coffee, tea and cocoa get their smell from Bacillus megaterium.
+- **Acids and enzymes**: citric acid (Aspergillus niger), lipase, protease
+- **Medicine**: antibiotics such as penicillin, and vaccines
+l3 S1,S2|Suggest steps to reduce infectious diseases in your school.
+- **Wash hands** with soap before food and after using the toilet.
+- **Cover** the mouth and nose when you cough or sneeze.
+- Drink **boiled or filtered water**. Do not share water bottles.
+- Keep the **classrooms and toilets clean**.
+- Do not let **water stand** in the school. It stops mosquitoes.
+- Students with fever must **stay at home** and see a doctor.
+- Take all the **vaccines** at the right time.
+x0 |To identify microbes
+> Aim: to look at slides, models or charts and to identify the microbes
+/ Microbe | Shape | Structure | Importance
+/ Escherichia coli | Rod | Flagella and tiny hairs (pili) | Lives in our intestine. Some kinds cause diarrhoea.
+/ Vibrio cholerae | Like a comma | One flagellum | Causes cholera
+/ Lactobacillus | Rod | No flagellum | Changes milk into curd
+/ Retrovirus (HIV) | Round | RNA inside a protein coat, with an outer cover | Causes AIDS
+> Draw a neat sketch of each one and name its parts.

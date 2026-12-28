@@ -34,3 +34,16 @@ Prakash sent one recording of about 3 minutes for each lesson, with captions and
 
 Lesson 10: the recording left out half of its first line and spoke the next sentence too early. `FIX` in `voice_srt.py` repairs it; remove those entries when a new recording comes.
 Pictures: Fluent Emoji (Microsoft) and Healthicons, both MIT licence.
+
+## Questions and answers of the short-film lessons (`ask/`)
+
+Every topic of the book has at least one quick question and one answer, also the topics that are not in the film.
+
+| File | What it holds |
+| --- | --- |
+| `books-src/c9/ask/uNN.txt` | The text: goals, key points, quick questions, short answers, long answers, sums, practicals, class plan |
+| `books-src/c9/ask/topics.py` | The 402 topics of the book. C = in the film, S = only a little in the film, N = not in the film |
+| `books-src/c9/ask/build.py` | Checks the text and writes `public/books/c9/uNNd.js` (never edit those files). The line format is at the top of the file |
+
+Change a question: edit `uNN.txt`, run `python3 books-src/c9/ask/build.py`, then publish.
+The topic numbers of a lesson are used by the saved scores. Do not change the order of the `T` line after a class has taken the test.

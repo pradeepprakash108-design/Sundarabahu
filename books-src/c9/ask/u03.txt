@@ -1,0 +1,165 @@
+T Thrust and pressure:1|Pressure in liquids:2|Air pressure:2|Pascal’s law:3|Density:4|Floating and Archimedes:4
+G Find pressure from force and area.|Say what the pressure in a liquid depends on.|Explain how a barometer and a hydraulic lift work.|Explain why things float or sink.
+p1 Thrust: force perpendicular to a surface. Unit: newton.|Pressure = thrust ÷ area. Unit: pascal (Pa).|A small area gives a large pressure.
+p2 Pressure in a liquid: P = hρg|It increases with depth and with density.|Absolute pressure = atmospheric pressure + gauge pressure
+p3 Pressure applied to an enclosed liquid is passed on equally in all directions.|Hydraulic lift: a small force on a small piston lifts a heavy load on a large piston.
+p4 Buoyant force = weight of the liquid displaced.|Less dense than water: floats. More dense: sinks.|Relative density = density of the substance ÷ density of water.
+W Make three holes at different heights in a plastic bottle and fill it with water. Which hole throws the water farthest?|Press a pencil between two fingers, one on the point and one on the flat end. Where does it hurt more? Why?|Drop an egg in plain water and then in very salty water. What do you see?
+H Why are school bags made with broad straps?|A force of 100 N acts on an area of 5 m². Find the pressure.|Draw a mercury barometer and name its parts.
+q0 C1|What is the SI unit of pressure?|Pascal|Newton|Joule|1 pascal = 1 newton on 1 square metre.
+q0 C1|The same force acts on a smaller area. What happens to the pressure?|It increases|It decreases|It stays the same|Pressure = thrust ÷ area. A smaller area gives a larger pressure.
+q0 C1|Why do tall buildings have wide foundations?|To reduce the pressure on the ground|To increase the pressure on the ground|To reduce the weight of the building|The weight is spread over a larger area.
+q0 C1|A man can lie on a bed of nails without getting hurt. Why?|His weight is spread over many nails|The nails are not sharp|His weight becomes zero|The area of contact is large, so the pressure is small.
+q1 C2|On which of these does the pressure in a liquid not depend?|The area of the container|The depth|The density of the liquid|P = hρg. There is no area in the formula.
+q1 C2|Why does an air bubble become bigger when it rises in water?|The pressure becomes less|The pressure becomes more|The water becomes hotter|Less depth means less pressure on the bubble.
+t1 C2|At the same depth, water gives more pressure than kerosene.|T|Water is denser than kerosene. Pressure depends on density.
+q2 S1|Which instrument measures atmospheric pressure?|Barometer|Lactometer|Hydrometer|Torricelli made the first mercury barometer.
+q2 S1|What is the height of the mercury column in a barometer at sea level?|760 mm|76 mm|100 mm|This height gives a pressure of 1.013 × 10⁵ Pa, which is 1 atm.
+q2 S1|The air pressure becomes less. What happens in a mercury barometer?|The mercury level falls|The mercury level rises|The mercury boils|There is less push on the mercury in the trough, so some mercury comes down.
+q2 C3|What happens to the atmospheric pressure when we climb a mountain?|It decreases|It increases|It stays the same|There is less air above us.
+q2 C4|What does a tyre gauge show?|Pressure above the atmospheric pressure|Total pressure|Only the atmospheric pressure|This is the gauge pressure. Add the atmospheric pressure to get the absolute pressure.
+q2 C3|A drinking straw works because of...|atmospheric pressure|the weight of the straw|the taste of the juice|When we suck, the pressure in the straw becomes less. The air outside pushes the juice up.
+q3 C5|Which law is used in a hydraulic lift?|Pascal’s law|Ohm’s law|Archimedes’ principle|The pressure is passed on equally to the large piston.
+q3 C5|In a hydraulic press, the large piston has 5 times the area. A force of 10 N acts on the small piston. What is the force on the large piston?|50 N|10 N|2 N|The pressure is the same, so 5 times the area gives 5 times the force.
+q4 C6|What is density?|Mass per unit volume|Volume per unit mass|Weight per unit area|Density = mass ÷ volume.
+q4 C6|What is the unit of relative density?|It has no unit|kg/m³|Pa|It is a ratio of two densities, so the units cancel.
+q4 N1|Which instrument tests the purity of milk?|Lactometer|Barometer|Thermometer|It is a kind of hydrometer that is made for milk.
+q4 N1|A hydrometer floats upright in a liquid. What makes this possible?|Lead shots or mercury in its bulb|Air in its bulb|Its long narrow tube|The heavy bottom keeps it straight.
+q5 C8|What is buoyancy?|The upward push of a fluid on a body|The downward pull of the Earth|The pressure of air|The pressure at the bottom of a body is more than at its top. So it is pushed up.
+q5 C9|The buoyant force on a body is equal to...|the weight of the fluid displaced|the weight of the body in air|the volume of the body|This is Archimedes’ principle. It is true for gases too.
+q5 C7|A block has a density of 2.5 g/cm³. What does it do in water?|It sinks|It floats|It stays in the middle|It is denser than water (1 g/cm³).
+q5 C9|We float more easily in sea water than in river water. Why?|Salt water is denser and pushes up more|Sea water is warmer|Sea water is less dense|Buoyant force depends on the density of the liquid.
+q5 N2|In the Cartesian diver, what happens when we press the bottle?|Water enters the diver and it sinks|Air enters the diver and it rises|Nothing happens|Its average density becomes more than that of water.
+q5 C10|A boat floats on a river. The weight of water it displaces is...|equal to the weight of the boat|less than the weight of the boat|zero|This is the law of flotation.
+a0 C1|What are thrust and pressure? Write their units.
+- **Thrust** is the force that acts **perpendicular** to a surface. Unit: **newton (N)**.
+- **Pressure** is the thrust acting on **unit area**. Unit: **pascal (Pa)**. 1 Pa = 1 N/m².
+= Pressure = ~ thrust¦area
+a1 C2|On what does the pressure in a liquid depend?
+- The **depth** in the liquid (h)
+- The **density** of the liquid (ρ)
+- The **acceleration due to gravity** (g)
+= P = hρg
+a2 C3|What is atmospheric pressure?
+- Air has weight. The layer of air around the Earth presses on everything.
+- This pressure is called **atmospheric pressure**. At sea level it is **1.013 × 10⁵ Pa** (1 atm).
+- It becomes less when we go up a mountain.
+a2 C4|What are gauge pressure and absolute pressure?
+- **Gauge pressure**: the pressure above the atmospheric pressure. A tyre gauge shows this.
+- **Absolute pressure**: the pressure measured from a perfect vacuum (zero).
+= Absolute pressure = atmospheric pressure + gauge pressure
+a3 C5|State Pascal’s law.
+- The pressure applied on an enclosed liquid is passed on **equally to all parts of the liquid, in all directions**.
+- It is used in the hydraulic lift, the hydraulic press and the brakes of vehicles.
+a4 C6|What is relative density? Why does it have no unit?
+= Relative density = ~ density of the substance¦density of water at 4 °C
+- It is the ratio of **two densities**. The units cancel, so it is only a number.
+a4 N1|What is a lactometer?
+- It is a kind of **hydrometer** used to check the **purity of milk**.
+- It has a long tube with marks from 15 to 45, and a bulb filled with mercury.
+- For normal milk the reading is about **32**. It is used in dairies.
+a5 C8|What is buoyancy? Why does it happen?
+- When a body is in a fluid, it feels an **upward force**. This is called buoyancy.
+- The pressure at the **bottom** of the body is more than at the **top**. This difference pushes the body up.
+a5 C9|State Archimedes’ principle.
+- When a body is partly or fully in a fluid, the upward **buoyant force is equal to the weight of the fluid displaced** by the body.
+= Apparent weight = true weight − upthrust
+a5 C10|State the laws of flotation.
+- The **weight of a floating body** is equal to the **weight of the fluid displaced** by it.
+- The **centre of gravity** of the body and the **centre of buoyancy** are in the same vertical line.
+a5 C8|Why does a helium balloon float in air?
+- Helium is much **less dense** than air.
+- The weight of the air displaced is more than the weight of the balloon. So the **buoyant force** pushes it up.
+a5 C9|Why is it easier to swim in sea water than in river water?
+- Sea water has salt, so its **density is more**.
+- It gives a **larger buoyant force**. So we float more easily.
+a5 N2|What is a Cartesian diver?
+- It is a small experiment that shows **buoyancy**. A pen cap with a little clay floats inside a bottle of water. There is some air in the cap.
+- When we **press** the bottle, water enters the cap. Its average density becomes more, so it **sinks**.
+- When we **let go**, the water comes out and the cap **rises**.
+a5 C7|How does a fish move up and down in water?
+- Many fish have an **air bladder** inside the body.
+- More air in the bladder makes the fish less dense, so it **rises**. Less air makes it denser, so it **goes down**.
+a5 C7|One ice cube is put in water and another in alcohol. What do you see?
+- In **water** the ice **floats**, because ice is less dense than water.
+- In **alcohol** the ice **sinks**, because ice is denser than alcohol.
+a0 C1|Why is food cooked faster in a pressure cooker?
+- The steam cannot escape, so the **pressure increases**.
+- At a higher pressure, water **boils at a higher temperature** (about 120 °C). So the food is cooked faster.
+a5 C10|Why does a boat with a hole in the bottom sink?
+- Water enters through the hole, so the boat becomes **heavier**.
+- When its weight is more than the weight of the water it can displace, the boat **sinks**.
+l0 C1|Show with an example that the same force on a smaller area gives a greater pressure.
+- Take a brick. It has a weight of 30 N.
+- **Lying flat** on sand: area 0.02 m². It sinks only a little.
+= P = ~ 30¦0.02 ~ = 1500 Pa
+- **Standing on its small side**: area 0.005 m². It sinks deeper.
+= P = ~ 30¦0.005 ~ = 6000 Pa
+- The force is the same, but the smaller area gives a **greater pressure**. This is why knives and nails are sharp.
+l2 S1|Describe the construction and working of a mercury barometer.
+> Construction
+- Take a long glass tube that is closed at one end. Fill it with **mercury**.
+- Close the open end with the thumb, turn the tube upside down and open it inside a **trough of mercury**.
+- The mercury falls a little and stops. The space above it is a **vacuum**.
+> Working
+- The air presses on the mercury in the trough and holds up the column in the tube.
+- When the air pressure **increases**, the column **rises**. When it **decreases**, the column **falls**.
+- At sea level the height is **760 mm**. This is one atmospheric pressure.
+= P = hρg = 0.76 × 13600 × 9.8 = 1.013 × 10⁵ Pa
+l4 N1|Explain the construction and working of a hydrometer.
+> A hydrometer measures the density or the relative density of a liquid.
+> Construction
+- It has a glass **stem** with a **bulb** at the lower end and a **narrow tube** at the top.
+- The bulb has **lead shots or mercury**, so that it floats upright.
+- The narrow tube has marks. We read the relative density directly.
+> Working
+- It works by the **law of flotation**: weight of the liquid displaced = weight of the hydrometer.
+- Pour the liquid into a tall jar and lower the hydrometer gently until it **floats freely**.
+- Read the mark at the level of the liquid. In a **denser** liquid it floats **higher**.
+- Other kinds: **lactometer** for milk, **saccharometer** for sugar, **alcoholometer** for alcohol.
+l5 C7|How does the density of an object decide whether it floats or sinks?
+- Compare the density of the object with the density of the liquid.
+- **Less dense than the liquid**: it displaces enough liquid to balance its weight, so it **floats**. Example: wood in water.
+- **Denser than the liquid**: its weight is more than the buoyant force, so it **sinks**. Example: a stone in water.
+- A **ship** is made of steel, but it is hollow. Its average density is less than that of water, so it floats.
+s0 C1|A man of mass 90 kg stands on the floor. The area of his two feet is 0.036 m². Find the pressure on the floor. (g = 10 m/s²)
+g m = 90 kg|g = 10 m/s²|Area = 0.036 m²
+f Thrust = m × g
+f Pressure = ~ thrust¦area
+e Thrust = 90 × 10 = 900 N
+e Pressure = ~ 900¦0.036 ~ = 25000 Pa
+r The pressure on the floor is 25,000 Pa.
+s1 C2|Find the pressure of a water column of height 0.85 m. (density of water = 1000 kg/m³, g = 10 m/s²)
+g h = 0.85 m|ρ = 1000 kg/m³|g = 10 m/s²
+f P = hρg
+e = 0.85 × 1000 × 10 = 8500 Pa
+r The pressure is 8500 Pa.
+s2 S1|How high is the mercury in a barometer when the atmospheric pressure is 98.6 kPa? (density of mercury = 13600 kg/m³, g = 9.8 m/s²)
+g P = 98.6 kPa = 98600 Pa|ρ = 13600 kg/m³|g = 9.8 m/s²
+f P = hρg, so ~ h = ~ P¦ρg
+e h = ~ 98600¦13600 × 9.8
+e = ~ 98600¦133280 ~ = 0.74 m
+r The mercury column is 0.74 m (740 mm) high.
+s3 C5|A 2000 kg vehicle sits on a piston of area 0.5 m². What force on a piston of area 0.03 m² will lift it? (g = 9.8 m/s²)
+g F₁ = 2000 × 9.8 = 19600 N|A₁ = 0.5 m²|A₂ = 0.03 m²
+f F₁¦A₁ ~ = ~ F₂¦A₂
+e F₂ = ~ F₁ × A₂¦A₁ ~ = ~ 19600 × 0.03¦0.5
+e = 1176 N
+r A force of 1176 N is enough.
+s4 C6|The density of mercury is 13600 kg/m³. Find its relative density.
+g Density of mercury = 13600 kg/m³|Density of water = 1000 kg/m³
+f Relative density = ~ density of the substance¦density of water
+e = ~ 13600¦1000 ~ = 13.6
+r The relative density of mercury is 13.6. It has no unit.
+s4 C6|The density of water is 1 g/cm³. What is it in SI units?
+g 1 g = 10⁻³ kg|1 cm³ = 10⁻⁶ m³
+f Density = ~ mass¦volume
+e = ~ 10⁻³¦10⁻⁶ ~ = 10³ kg/m³
+r The density of water is 1000 kg/m³.
+s5 C10|A block of wood weighs 200 g. Its volume is 300 cm³ and it floats on water. Find the upthrust and the apparent weight.
+g Weight of the block in air = 200 g|The block floats
+f Upthrust on a floating body = weight of the body
+f Apparent weight = true weight − upthrust
+e Upthrust = 200 g weight
+e Apparent weight = 200 − 200 = 0
+r The upthrust is equal to the weight of 200 g. The apparent weight is zero.

@@ -1,0 +1,157 @@
+T Gold foil and the models:1|Protons, neutrons, electrons:2|Shells and valency:2|Isotopes, isobars, isotones:3|Laws of combination:4|Quantum numbers:3
+G Explain what the gold foil experiment showed.|Find the protons, neutrons and electrons of an atom.|Write the electronic configuration and the valency.|Tell isotopes, isobars and isotones apart.|State the laws of chemical combination.
+p1 Most alpha particles passed through: the atom is mostly empty space.|A very few came back: a small, heavy, positive nucleus.|Bohr: electrons move in fixed energy levels.
+p2 Atomic number = number of protons|Mass number = protons + neutrons|Sodium: 2, 8, 1. Valency 1.
+p3 Isotopes: same atomic number.|Isobars: same mass number.|Isotones: same number of neutrons.
+p4 Multiple proportions: CO and CO₂, oxygen in the ratio 1 : 2.|Volumes of gases combine in simple whole number ratios.
+W Make a model of a carbon atom with beads of three colours.|Write the atomic number, mass number and neutrons of any five elements.|Draw the shells of oxygen and sulphur. What is the same in both?
+H Write the electronic configuration of K and Cl.|An element has atomic number 17 and mass number 35. Find its protons, neutrons and electrons.|State Gay-Lussac’s law of combining volumes.
+q0 C1|In the gold foil experiment, most of the alpha particles went straight through. What does this show?|Most of the atom is empty space|The atom is solid|The atom has no charge|Nothing stopped them on their way.
+q0 C1|Who did the gold foil experiment?|Rutherford|Bohr|Chadwick|He found the nucleus of the atom.
+q0 C2|What could Rutherford’s model not explain?|Why the atom is stable|Why gold is yellow|Why the nucleus is positive|A moving electron should lose energy and fall into the nucleus. But this does not happen.
+q0 C3|In Bohr’s model, when does an electron go to a higher shell?|When it absorbs energy|When it releases energy|When it loses its charge|It releases energy when it comes to a lower shell.
+q0 N1|For which atom does Bohr’s model work well?|Hydrogen|Gold|Uranium|It works only for hydrogen and for ions with one electron, such as He⁺.
+q1 C4|Who discovered the neutron?|James Chadwick|Rutherford|Dalton|He found it in 1932, with beryllium and alpha rays.
+q1 C5|Which particle has no charge?|Neutron|Proton|Electron|The proton is positive and the electron is negative.
+q1 C5|What are nucleons?|Protons and neutrons|Protons and electrons|Only neutrons|They are the particles in the nucleus.
+q1 C6|What is the atomic number of an atom?|Number of protons|Number of neutrons|Number of protons and neutrons|In a neutral atom, it is also the number of electrons.
+q1 C6|An atom has atomic number 12 and mass number 24. How many neutrons does it have?|12|24|36|Neutrons = 24 − 12 = 12. This is magnesium.
+q1 C6|An atom has 35 protons and its mass number is 80. What are its particles?|35 protons, 45 neutrons, 35 electrons|35 protons, 35 neutrons, 80 electrons|80 protons, 80 neutrons, 35 electrons|Neutrons = 80 − 35 = 45. This is bromine.
+q2 N2|What is the greatest number of electrons in the L shell?|8|2|18|For the L shell n = 2: 2n² = 2 × 2 × 2 = 8.
+q2 N2|Which formula gives the greatest number of electrons in a shell?|2n²|n²|2n|n is the number of the shell: K = 1, L = 2, M = 3, N = 4.
+q2 C7|What is the electronic configuration of potassium (atomic number 19)?|2, 8, 8, 1|2, 8, 9|2, 8, 1|The outermost shell cannot have more than 8 electrons.
+q2 C8|What are the electrons in the outermost shell called?|Valence electrons|Free electrons|Nucleons|They take part in chemical reactions.
+q2 C8|What is the valency of argon (2, 8, 8)?|0|8|2|Its outermost shell is full, so it does not combine.
+q2 C8|Sulphur is 2, 8, 6. What is its valency?|2|6|8|It needs 2 more electrons: 8 − 6 = 2.
+q3 C9|Atoms with the same atomic number but different mass numbers are...|isotopes|isobars|isotones|Example: carbon-12 and carbon-14.
+q3 C9|Calcium and argon both have the mass number 40. What are they?|Isobars|Isotopes|Isotones|They are different elements with the same mass number.
+q3 C9|Boron-11 and carbon-12 both have 6 neutrons. What are they?|Isotones|Isobars|Isotopes|11 − 5 = 6 and 12 − 6 = 6.
+q3 C9|Which isotope is used as fuel in nuclear reactors?|Uranium-235|Cobalt-60|Carbon-12|Cobalt-60 is used to treat cancer.
+q4 C10|In CO and CO₂, what is the ratio of the masses of oxygen for the same mass of carbon?|1 : 2|1 : 1|2 : 3|12 g of carbon combines with 16 g and with 32 g of oxygen.
+q4 C10|Who stated the law of multiple proportions?|John Dalton|Gay-Lussac|Bohr|He stated it in 1804.
+q4 S2|The law of reciprocal proportions compares two elements that combine with the same mass of...|a third element|water|the same element|Hydrogen and oxygen both combine with carbon.
+q4 C11|One volume of hydrogen reacts with one volume of chlorine. How many volumes of hydrogen chloride are formed?|2|1|4|The ratio is 1 : 1 : 2. This is Gay-Lussac’s law.
+q5 S1|How many quantum numbers describe an electron?|Four|Two|Eight|They are n, l, m and s.
+q5 S1|What does the principal quantum number (n) tell us?|The main energy level (shell)|The spin of the electron|The number of protons|l tells the subshell, m tells the direction of the orbital and s tells the spin.
+t5 S1|The spin quantum number tells us about the spin of the electron.|T|Its symbol is s.
+a0 C1|How was it shown that the atom has empty space?
+- Rutherford sent **alpha particles** at a very thin **gold foil**.
+- **Most of them passed straight through.** Nothing stopped them. So most of the atom is **empty space**.
+a0 C2|Write the main points of Rutherford’s model of the atom.
+- The atom has a large **empty space**.
+- There is a small, heavy, **positively charged nucleus** at the centre.
+- The **electrons go around** the nucleus in circular paths called orbits.
+- The atom is **neutral**: number of protons = number of electrons.
+a0 C2|What is the limitation of Rutherford’s model?
+- A moving electron should **lose energy** all the time and at last **fall into the nucleus**. Then the atom would not be stable.
+- But atoms are stable. The model **could not explain the stability** of the atom.
+a0 N1|What is the limitation of Bohr’s model?
+- It works only for **hydrogen** and for ions that are like hydrogen, with **one electron** (He⁺, Li²⁺, Be³⁺).
+- It cannot be used for atoms with **many electrons**.
+a1 C4|How was the neutron discovered? Write its properties.
+- In **1932**, James **Chadwick** sent alpha rays at beryllium. Particles with no charge came out. They were called **neutrons**.
+- A neutron has **no charge**. Its mass is almost the same as that of a proton (1 amu).
+a1 C5|Compare the three fundamental particles.
+/ Particle | Charge | Mass (amu) | Place
+/ Electron | −1 | {1¦1837} | Orbits
+/ Proton | +1 | 1 | Nucleus
+/ Neutron | 0 | 1 | Nucleus
+a1 C5|Name the particles ¹₁H, ¹₀n and ⁰₋₁e. What do the numbers mean?
+- **¹₁H**: proton, mass 1 and charge +1
+- **¹₀n**: neutron, mass 1 and charge 0
+- **⁰₋₁e**: electron, mass almost 0 and charge −1
+- The number at the top is the **mass**. The number at the bottom is the **charge**.
+a1 C6|What are the atomic number and the mass number?
+- **Atomic number (Z)** = number of protons = number of electrons
+- **Mass number (A)** = number of protons + number of neutrons
+= Number of neutrons = A − Z
+a1 C6|What are nucleons? How many nucleons are there in phosphorus?
+- **Protons and neutrons** in the nucleus are called nucleons.
+- Phosphorus has 15 protons and 16 neutrons. So it has **31 nucleons**.
+a2 N2|State the rules for filling electrons in shells.
+- **Rule 1**: a shell can have at most **2n²** electrons: K = 2, L = 8, M = 18, N = 32.
+- **Rule 2**: shells are filled **step by step**, from lower to higher energy.
+- **Rule 3**: the **outermost shell** cannot have more than **8** electrons.
+a2 C7|Write the electronic configuration of K and Cl.
+- Potassium, K (19): **2, 8, 8, 1**
+- Chlorine, Cl (17): **2, 8, 7**
+a2 C7|Name an element with the same number of electrons in its first and second shells.
+- **Beryllium** (atomic number 4). Its electronic configuration is **2, 2**.
+a2 C7|In an atom X, the K, L and M shells are completely filled. How many electrons does it have?
+- K = 2, L = 8, M = 18
+- Total = 2 + 8 + 18 = **28 electrons**
+a2 C8|What are valence electrons and valency?
+- **Valence electrons**: the electrons in the **outermost shell**.
+- **Valency**: the **combining capacity** of an element. It is the number of electrons that take part in a reaction.
+- 1, 2, 3 or 4 valence electrons: valency 1, 2, 3 or 4.
+- 5, 6 or 7 valence electrons: valency = 8 − valence electrons.
+a2 C8|What is the same in lithium, sodium and potassium? And in beryllium, magnesium and calcium?
+- **Li** (2, 1), **Na** (2, 8, 1) and **K** (2, 8, 8, 1) all have **1 valence electron**.
+- **Be** (2, 2), **Mg** (2, 8, 2) and **Ca** (2, 8, 8, 2) all have **2 valence electrons**.
+- So the elements in each group have similar properties.
+a3 C9|What are isotopes, isobars and isotones? Give examples.
+/ Name | What is the same | What is different | Example
+/ Isotopes | Atomic number | Mass number | ¹²C and ¹⁴C
+/ Isobars | Mass number | Atomic number | ⁴⁰Ca and ⁴⁰Ar
+/ Isotones | Number of neutrons | Atomic number and mass number | ¹¹B and ¹²C
+a3 C9|Why do ³⁵Cl and ³⁷Cl have the same chemical properties? How do they differ?
+- Both have **17 electrons**, arranged as 2, 8, 7. Chemical properties depend on the **valence electrons**.
+- They differ in the **number of neutrons**: 18 and 20. So their masses are different.
+a4 C10|State the law of multiple proportions.
+- When two elements A and B form **more than one compound**, the different masses of A that combine with a **fixed mass of B** are in a **simple ratio**.
+- Example: 12 g of carbon combines with 16 g of oxygen in CO and 32 g in CO₂. The ratio is **1 : 2**.
+a4 S2|State the law of reciprocal proportions, with an example.
+- Two elements combine separately with the **same mass of a third element**. The ratio of their masses is the **same as, or a simple multiple of**, the ratio in which they combine with each other.
+- 12 g of carbon combines with 4 g of hydrogen (CH₄) and with 32 g of oxygen (CO₂). Ratio of H to O = 4 : 32 = **1 : 8**.
+- In water, H to O = 2 : 16 = **1 : 8**. The ratio is the same.
+a5 S1|What are quantum numbers? Name the four.
+- They are numbers that describe **an electron in an atom**, like an address.
+/ Quantum number | Symbol | What it tells
+/ Principal | n | Main energy level (shell)
+/ Azimuthal | l | Subshell, shape of the orbital
+/ Magnetic | m | Direction of the orbital
+/ Spin | s | Spin of the electron
+l0 C1|What conclusions were made from the gold foil experiment?
+/ What was seen | What it means
+/ Most alpha particles went straight through | Most of the atom is empty space
+/ Some were turned a little from their path | There is a positive charge at the centre that repels them
+/ Very few came straight back | The nucleus is very small, heavy and positive
+- The electrons move around the nucleus.
+l0 C3|Explain the postulates of Bohr’s atomic model.
+- Electrons go around the nucleus in **fixed circular paths** called orbits, shells or energy levels.
+- While an electron stays in its orbit, it **neither loses nor gains energy**.
+- An electron goes to a **higher** shell when it **absorbs** a fixed amount of energy. It comes to a **lower** shell when it **releases** it.
+- The shells are named **K, L, M, N** or n = 1, 2, 3, 4.
+- The K shell is nearest to the nucleus and has the **least energy**.
+l4 C11|State Gay-Lussac’s law of combining volumes. Explain with an example.
+- When gases react, their **volumes are in a simple whole number ratio**. The volume of the product, if it is a gas, is also in this ratio.
+- All volumes must be measured at the **same temperature and pressure**.
+> Example 1
+- 1 volume of hydrogen + 1 volume of chlorine → 2 volumes of hydrogen chloride. Ratio **1 : 1 : 2**.
+> Example 2
+- 1 volume of nitrogen + 3 volumes of hydrogen → 2 volumes of ammonia. Ratio **1 : 3 : 2**.
+l1 C6|Complete the table of atoms.
+/ Atomic number | Mass number | Neutrons | Protons | Electrons | Name
+/ 9 | 19 | 10 | 9 | 9 | Fluorine
+/ 16 | 32 | 16 | 16 | 16 | Sulphur
+/ 12 | 24 | 12 | 12 | 12 | Magnesium
+/ 1 | 2 | 1 | 1 | 1 | Deuterium (heavy hydrogen)
+/ 1 | 1 | 0 | 1 | 1 | Hydrogen (protium)
+s1 C6|The mass number of an element is 39 and it has 20 neutrons. Find its atomic number and name.
+g A = 39|Neutrons = 20
+f Atomic number = mass number − number of neutrons
+e Z = 39 − 20 = 19
+r The atomic number is 19. The element is potassium (K).
+s1 C6|Find the protons, neutrons and electrons of an atom with atomic number 92 and mass number 238.
+g Z = 92|A = 238
+f Neutrons = A − Z
+f Protons = electrons = Z
+e Neutrons = 238 − 92 = 146
+r 92 protons, 146 neutrons and 92 electrons. It is uranium.
+s2 C8|Find the valency of magnesium (atomic number 12) and sulphur (atomic number 16).
+g Mg: 2, 8, 2|S: 2, 8, 6
+f 1 to 4 valence electrons: valency = valence electrons
+f 5 to 7 valence electrons: valency = 8 − valence electrons
+e Mg: valency = 2
+e S: valency = 8 − 6 = 2
+r The valency of both is 2.

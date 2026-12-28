@@ -1,0 +1,178 @@
+T Octet rule and dot structures:1|Ionic bond:2|Covalent bond:3|Coordinate bond and Fajans’ rule:3|Oxidation and reduction:4|Oxidation number:4
+G Explain why atoms combine.|Draw the dot structure of an atom.|Show how ionic, covalent and coordinate bonds are formed.|Compare ionic and covalent compounds.|Find the oxidation number of an element in a compound.
+p1 Atoms combine to get 8 electrons in the outermost shell. This is the octet rule.|Lewis dots show only the valence electrons.
+p2 Ionic bond: one atom gives electrons and the other takes them.|Na loses 1 electron, Cl gains 1 electron: Na⁺ Cl⁻|Opposite charges attract.
+p3 Covalent bond: atoms share electrons.|H₂: single bond, O₂: double bond, N₂: triple bond|Coordinate bond: one atom gives both the electrons.
+p4 Oxidation: loss of electrons. Reduction: gain of electrons.|Both happen together in a redox reaction.|In a neutral compound, the sum of the oxidation numbers is zero.
+W Use coloured beads as electrons and show the formation of NaCl and of H₂.|Sort these into ionic and covalent: KBr, H₂O, CaO, HCl, CCl₄, CaCl₂.|Dip the two wires of a simple circuit in salt water and then in sugar water. In which one does the bulb glow?
+H State the octet rule with an example.|Draw the dot structures of Li, B and O.|Find the oxidation number of Mn in KMnO₄.
+q0 C1|Why do atoms combine?|To get a stable outer shell of 8 electrons|To become heavier|To change their colour|The noble gases already have a full outer shell. So they do not combine.
+q0 C1|Sodium (2, 8, 1) gets the noble gas configuration when it...|loses one electron|gains one electron|gains two electrons|It becomes 2, 8, like neon.
+q0 C1|Which element forms a negative ion by gaining an electron?|Fluorine|Potassium|Calcium|Fluorine has 7 valence electrons. It needs only one more.
+q0 C2|What do the dots in a Lewis dot structure show?|Valence electrons|All the electrons|Protons|Only the electrons of the outermost shell are shown.
+q0 C2|How many dots are there around the symbol of nitrogen (2, 5)?|5|7|2|Nitrogen has 5 valence electrons.
+q1 C3|An ionic bond is usually formed between...|a metal and a non-metal|two non-metals|two noble gases|The metal gives electrons and the non-metal takes them.
+q1 C3|What holds the ions together in sodium chloride?|Attraction between opposite charges|Shared electrons|Gravity|Na⁺ and Cl⁻ attract each other.
+q1 N1|How many electrons does one magnesium atom give to form MgCl₂?|Two|One|Three|Mg is 2, 8, 2. Each of the two chlorine atoms takes one electron.
+q1 S1|Why do ionic compounds have high melting points?|The attraction between the ions is very strong|They are very light|They have no ions|A lot of heat is needed to pull the ions apart.
+q1 S1|When does an ionic compound conduct electricity?|When it is melted or dissolved in water|When it is a solid|Never|In a solid, the ions cannot move.
+q2 C4|How is a covalent bond formed?|By sharing electrons|By transfer of electrons|By losing protons|Each atom gives one electron to the shared pair.
+q2 C4|What type of bond is there in an oxygen molecule?|Double bond|Single bond|Triple bond|Two pairs of electrons are shared: O=O.
+q2 C4|How many covalent bonds does the carbon atom form in methane, CH₄?|4|2|1|Carbon has 4 valence electrons. Each one is shared with a hydrogen atom.
+q2 N2|Why do covalent compounds not conduct electricity?|They have no ions|They are always gases|They have too many ions|There are no charged particles that can move.
+q2 N2|Which compound dissolves easily in benzene?|A covalent compound|An ionic compound|Common salt|Covalent compounds dissolve in non-polar solvents.
+q3 C5|In a coordinate bond, who gives the shared pair of electrons?|Only one of the atoms|Both atoms equally|No atom|The atom that gives is the donor. The other one is the acceptor.
+q3 C5|How is a coordinate bond shown?|By an arrow from the donor to the acceptor|By two lines|By a plus sign|Example: NH₃ → BF₃.
+q3 N3|According to Fajans’ rule, an ionic bond becomes more covalent when the positive ion is...|small, with a high charge|large, with a low charge|without any charge|A large negative ion also makes the bond more covalent.
+q3 N3|Which one is more covalent?|Aluminium iodide|Sodium chloride|Potassium chloride|Al³⁺ is small and has a high charge. The iodide ion is large.
+q4 C6|What is oxidation?|Loss of electrons|Gain of electrons|Loss of oxygen|Addition of oxygen and removal of hydrogen are also oxidation.
+q4 C6|Fe³⁺ + e⁻ → Fe²⁺. What is this reaction?|Reduction|Oxidation|Neutralisation|An electron is gained.
+q4 N4|What are oxidising agents also called?|Electron acceptors|Electron donors|Noble gases|They remove electrons from other substances.
+q4 N4|Which one is an oxidising agent?|Hydrogen peroxide|Sodium metal|Lithium aluminium hydride|Metals and LiAlH₄ are reducing agents.
+q4 N5|A cut apple turns brown after some time. Why?|Oxidation by the air|Reduction by the air|Loss of water only|Substances in the apple combine with oxygen.
+q4 N5|Food kept open for a long time gets a bad smell and taste. What is this called?|Rancidity|Corrosion|Neutralisation|The food is oxidised by the air.
+q5 C7|What is the sum of the oxidation numbers in a neutral compound?|Zero|One|Eight|In an ion, the sum is equal to the charge of the ion.
+q5 C7|What is the usual oxidation number of oxygen?|−2|+2|0|Hydrogen is usually +1.
+q5 N6|What is the oxidation number of sulphur in H₂SO₄?|+6|+4|−2|2(+1) + x + 4(−2) = 0, so x = +6.
+q5 N6|What is the oxidation number of iron in FeO?|+2|+3|−2|x + (−2) = 0, so x = +2.
+a0 C1|State the octet rule with an example.
+- Atoms combine so that each atom has **8 electrons in its valence shell**, like a noble gas.
+- Example: sodium (2, 8, 1) **loses** one electron and becomes 2, 8. Chlorine (2, 8, 7) **gains** one electron and becomes 2, 8, 8.
+a0 C1|How do atoms get the noble gas configuration?
+- By **transfer** of electrons: one atom gives and the other takes.
+- By **sharing** electrons.
+a0 C1|Why are noble gases inert?
+- Their **valence shell is completely filled** (8 electrons, or 2 in helium).
+- They do not need to gain, lose or share electrons. Their valency is **zero**.
+a0 C2|What is a Lewis dot structure? Complete the table for Li, B and O.
+- It is the **symbol of the element with dots** around it. The dots show the **valence electrons**.
+/ Element | Atomic number | Configuration | Valence electrons (dots)
+/ Lithium | 3 | 2, 1 | 1
+/ Boron | 5 | 2, 3 | 3
+/ Oxygen | 8 | 2, 6 | 6
+a1 C3|How is the ionic bond formed in sodium chloride?
+- Sodium (2, 8, 1) **loses** one electron: **Na → Na⁺ + e⁻**
+- Chlorine (2, 8, 7) **gains** this electron: **Cl + e⁻ → Cl⁻**
+- Na⁺ and Cl⁻ have opposite charges and **attract each other**. This is the ionic bond.
+a1 N1|How is magnesium chloride formed?
+- Magnesium (2, 8, 2) loses **two electrons** and becomes **Mg²⁺**.
+- **Two chlorine atoms** take one electron each and become 2 Cl⁻.
+- Mg²⁺ and the two Cl⁻ ions attract each other and form **MgCl₂**.
+a1 S1|Write the properties of ionic compounds.
+- They are **crystalline solids**, hard but brittle.
+- They have **high melting and boiling points**.
+- They conduct electricity when **melted or dissolved in water**, but not as solids.
+- They dissolve in **water** (a polar solvent), but not in benzene.
+- Their reactions are **very fast**.
+a1 S1|NaCl dissolves in water but not in carbon tetrachloride. Why?
+- NaCl is an **ionic** compound. Water is a **polar** solvent, and it can pull the ions apart.
+- Carbon tetrachloride is a **non-polar** solvent. It cannot pull the ions apart.
+a2 C4|What is a covalent bond? What are its three types?
+- It is formed when two atoms **share pairs of electrons**.
+/ Type | Shared pairs | Example
+/ Single bond | One | H–H
+/ Double bond | Two | O=O
+/ Triple bond | Three | N≡N
+a2 C4|Sort these by the type of bond: CaCl₂, H₂O, CaO, CO, KBr, HCl, CCl₄, HF, CO₂, Al₂Cl₆.
+/ Ionic | Covalent | Has a coordinate bond
+/ CaCl₂, CaO, KBr | H₂O, HCl, CCl₄, HF, CO₂ | CO, Al₂Cl₆
+a1 C3|Atom X (atomic number 20) combines with atom Y (atomic number 8). How is XY formed?
+- X is **calcium** (2, 8, 8, 2). It loses 2 electrons and becomes Ca²⁺.
+- Y is **oxygen** (2, 6). It gains these 2 electrons and becomes O²⁻.
+- The ions attract each other and form **CaO** by an ionic bond.
+a2 N2|Write the properties of covalent compounds.
+- They can be **gases, liquids or solids**.
+- They have **low melting points**. (Diamond is an exception.)
+- They **do not conduct** electricity, because they have no ions.
+- They dissolve in **non-polar** solvents such as benzene.
+- Their reactions are **slow**.
+a2 C4|How is a carbon dioxide molecule formed?
+- Carbon (2, 4) needs 4 electrons. Each oxygen (2, 6) needs 2 electrons.
+- Carbon shares **two pairs** of electrons with **each oxygen atom**.
+- So there are two double bonds: **O=C=O**. Every atom has 8 valence electrons.
+a3 C5|What is a coordinate covalent bond? Give an example.
+- It is a covalent bond in which **both electrons of the shared pair come from one atom**.
+- The atom that gives is the **donor**. The atom that takes is the **acceptor**. It is shown by an arrow.
+- Example: ammonia gives a lone pair to boron trifluoride: **NH₃ → BF₃**.
+a3 N2|Discuss the properties of coordinate compounds.
+- They can be **gases, liquids or solids**.
+- They have no ions, so they **do not conduct** electricity.
+- Their melting points are **higher than covalent** compounds but **lower than ionic** compounds.
+- They dissolve in **non-polar** solvents such as benzene.
+- Their reactions are **slow**.
+a3 N3|State Fajans’ rule.
+- An ionic bond has some covalent character. It is **more covalent** when
+- the positive ion is **small** and has a **high charge**
+- the negative ion is **large**.
+- Example: NaCl is ionic, but aluminium iodide is covalent.
+a4 C6|Define oxidation, reduction and redox reaction.
+/ Oxidation | Reduction
+/ Loss of electrons | Gain of electrons
+/ Addition of oxygen | Removal of oxygen
+/ Removal of hydrogen | Addition of hydrogen
+- When both happen in the same reaction, it is a **redox reaction**. Example: Zn + CuSO₄ → ZnSO₄ + Cu
+a4 N4|What are oxidising agents and reducing agents?
+/ Oxidising agent | Reducing agent
+/ It oxidises other substances | It reduces other substances
+/ Electron acceptor | Electron donor
+/ H₂O₂, KMnO₄, K₂Cr₂O₇ | NaBH₄, LiAlH₄, metals
+a4 N5|Give examples of oxidation in daily life.
+- **Corrosion**: iron gets rust, and shining metals become dull.
+- **Browning**: cut fruits and vegetables turn brown.
+- **Rancidity**: oily food kept open for long gets a bad smell and taste.
+a5 C7|What is the oxidation number? Write its rules.
+- It is the number of electrons that an atom **gains or loses** to form a bond.
+- Positive: electrons are lost. Negative: electrons are gained.
+- Free element: **0**. Hydrogen: **+1**. Oxygen: **−2**, in most compounds.
+- Neutral compound: the sum is **zero**. Ion: the sum is equal to its **charge**.
+l2 S1,N2|Write the differences between ionic and covalent compounds.
+/ Ionic compounds | Covalent compounds
+/ Formed by transfer of electrons | Formed by sharing of electrons
+/ Between a metal and a non-metal | Between non-metals
+/ Crystalline solids | Solids, liquids or gases
+/ High melting and boiling points | Low melting and boiling points
+/ Conduct electricity when melted or in water | Do not conduct
+/ Dissolve in polar solvents (water) | Dissolve in non-polar solvents (benzene)
+/ Hard and brittle | Soft and waxy
+/ Fast reactions | Slow reactions
+/ NaCl, MgCl₂ | CH₄, CO₂
+l2 C4|Give one example for each type of bonding.
+/ The compound has | Example
+/ Two covalent bonds | Water, H₂O
+/ One ionic bond | Sodium chloride, NaCl
+/ Two covalent bonds and one coordinate bond | Carbon monoxide, CO
+/ Three covalent bonds | Ammonia, NH₃
+/ A coordinate bond | NH₃ → BF₃
+l1 C3|Correct the wrong statements about bonds.
+/ Wrong | Correct
+/ Coordinate compounds have ions and conduct well. | They have no ions. They do not conduct.
+/ An ionic bond is weaker than a hydrogen bond. | An ionic bond is much stronger.
+/ Ionic bonds are formed by sharing electrons. | They are formed by transfer of electrons.
+/ Electrons that do not take part in bonding are the valence electrons. | Valence electrons are the ones that take part in bonding.
+/ Ionic compounds dissolve in non-polar solvents. | They dissolve in polar solvents such as water.
+s5 N6|Find the oxidation number of chromium in K₂Cr₂O₇.
+g K = +1|O = −2|Cr = x
+f Sum of the oxidation numbers = 0
+e 2(+1) + 2x + 7(−2) = 0
+e 2 + 2x − 14 = 0, so 2x = 12
+e x = ~ 12¦2 ~ = +6
+r The oxidation number of Cr is +6.
+s5 N6|Find the oxidation number of manganese in KMnO₄.
+g K = +1|O = −2|Mn = x
+f Sum of the oxidation numbers = 0
+e (+1) + x + 4(−2) = 0
+e x − 7 = 0, so x = +7
+r The oxidation number of Mn is +7.
+s5 N6|Find the oxidation number of (a) C in CO₂ (b) Mn in MnSO₄ (c) N in HNO₃.
+g O = −2|H = +1|SO₄ has a charge of −2
+f Sum of the oxidation numbers = 0
+e (a) x + 2(−2) = 0, so x = +4
+e (b) x + (−2) = 0, so x = +2
+e (c) (+1) + x + 3(−2) = 0, so x = +5
+r C = +4, Mn = +2, N = +5
+s5 N6|Find the oxidation number of (a) Cu in CuSO₄ (b) Cr in Na₂Cr₂O₇.
+g SO₄ has a charge of −2|Na = +1, O = −2
+f Sum of the oxidation numbers = 0
+e (a) x + (−2) = 0, so x = +2
+e (b) 2(+1) + 2x + 7(−2) = 0, so 2x = 12 and x = +6
+r Cu = +2, Cr = +6

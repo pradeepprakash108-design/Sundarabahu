@@ -1,0 +1,80 @@
+T Starting and saving:1|Slides, text and pictures:2|Sound and video:3|Animation and transition:3|Slide show:4
+G Make a new presentation and save it.|Add slides, text and pictures.|Add sound, animation and transition.|Run a slide show.
+p1 File → New → Presentation|The slides are on the left. The big area is the slide that you edit.|File → Save As: give a name to your work.
+p2 New slide: Slide menu → New Slide, or Ctrl + M|Picture: Insert → Image|Text box: Insert → Text Box, then drag.
+p3 Animation: movement of an object on a slide.|Transition: change from one slide to the next.|Insert → Audio or Video adds a sound or a film.
+p4 F5 starts the slide show.|Click to go to the next slide.|Esc ends the show.
+W Make a presentation of 5 slides on the festivals of our state.|Add a picture and a title to each slide.|Show it to another group. They tell you one good thing and one thing to improve.
+H Write the steps to insert a picture.|What is the difference between animation and transition?|Write the steps to view a slide show.
+q0 C1|What is LibreOffice Impress used for?|To make presentations|To make sums in tables|To write long letters|Tables are made in Calc and letters in Writer.
+q0 C1|Which menu do you open to start a new presentation?|File|Slide|Insert|File → New → Presentation.
+q0 C10|You have finished your work. How do you keep it?|File → Save|View → Zoom|Slide → Delete|Give a name to the file. The short cut is Ctrl + S.
+q0 C12|How do you open an old presentation?|File → Open|File → Close|Insert → Image|Choose the file and click Open.
+q0 C12|You close a file that is not saved. What does Impress do?|It asks if you want to save|It deletes the computer files|It plays a sound|Choose Save, Don’t Save or Cancel.
+q1 C2|What do we call one page of a presentation?|A slide|A sheet|A cell|Many slides make a presentation.
+q1 C2|What is the box on a new slide, in which we type the title?|Placeholder|Toolbar|Cursor|Click inside it and type.
+q1 C3|Which menu has New Slide?|Slide|File|Help|You can also press Ctrl + M.
+q1 C4|How do you add a picture to a slide?|Insert → Image|File → Print|Edit → Cut|Select the picture and open it.
+q1 C5|What do you use to write words at any place on a slide?|Text box|Transition|Slide show|Insert → Text Box, then drag to draw the box.
+q1 C9|How do you remove a slide?|Select it and press Delete|Press F5|Press Esc|You can also use the Slide menu.
+q2 C6|Which menu is used to add a sound or a film?|Insert|View|Tools|Insert → Audio or Video.
+q2 C6|Why do we add sound and video to a presentation?|To make it more interesting|To make the file smaller|To close the file|But do not use too many.
+q3 C7|What is a slide transition?|The effect when one slide changes to the next|The movement of a picture on a slide|The colour of the text|Example: the new slide comes in from the left.
+q3 C8|What is an animation?|The movement of an object on a slide|The change from one slide to the next|A kind of file|A title, a picture or a chart can be animated.
+q3 C8|Where do you find Animation in Impress?|In the sidebar|In the Start menu|On the keyboard|Select the object first and then choose the effect.
+q4 C11|Which key starts the slide show from the first slide?|F5|F1|Tab|The slides fill the screen.
+q4 C11|Which key ends the slide show?|Esc|Enter|F5|You go back to the page where you edit.
+t4 C11|In a slide show, a mouse click takes you to the next slide.|T|The right arrow key does the same.
+a0 C1|What is LibreOffice Impress?
+- It is a **software for making presentations** with text, pictures, sound, video and animation. It is free and easy to use.
+a0 C1|What is a presentation?
+- It is a **planned way of giving information**, with text, pictures, sound and video shown together on the screen.
+a0 C1|Write the steps to create a blank presentation.
+- Open **LibreOffice Impress**.
+- Click **File → New → Presentation**.
+- If a window with templates opens, close it. A blank slide is ready.
+a0 C10|Write the steps to save a presentation.
+- Click **File → Save**.
+- Type the **file name** and choose the folder.
+- Click the **Save** button.
+a0 C12|Write the steps to close and to open a presentation.
+- To close: **File → Close**. If it is not saved, choose whether to save it.
+- To open: **File → Open**, select the file and click **Open**.
+a1 C2|What is a slide?
+- One **page of a presentation** is a slide. Many slides in order make a presentation.
+a1 C3|Write the steps to insert a new slide.
+- Click the **Slide** menu.
+- Click **New Slide** (or press Ctrl + M).
+- Choose the **layout** that you want.
+a1 C4|How do you insert a picture?
+- Select the slide. Click **Insert → Image**.
+- Choose the picture and click **Open**.
+- **Drag** it to its place. Pull a corner to change its size.
+a1 C5|Write the steps to insert a text box.
+- Select the slide. Click **Insert → Text Box**.
+- **Drag** on the slide to draw the box.
+- **Type** the words. Click outside the box when you finish.
+a1 C9|How do you delete a slide?
+- **Select** the slide on the left side.
+- Press the **Delete** key, or click **Slide → Delete Slide**.
+a2 C6|How do you insert an audio or a video file?
+- Open the slide. Click **Insert → Audio or Video**.
+- Find the file, select it and click **Open**.
+a3 C7,C8|What is the difference between animation and transition?
+/ Animation | Transition
+/ For one object on a slide: title, picture, chart | For the whole slide
+/ Moves the object | Changes one slide to the next
+/ Sidebar → Animation | Sidebar → Slide Transition
+a4 C11|Write the steps to view a slide show.
+- Click **Slide Show → Start from First Slide**, or press **F5**.
+- **Click** the mouse to see the next slide.
+- Press **Esc** to end the show.
+l1 C2,C3,C4,C5,C10,C11|Write all the steps to make a presentation of three slides on the festivals of Tamil Nadu.
+- Open Impress and make a **new presentation**.
+- **Slide 1**: click the title box and type “Festivals of Tamil Nadu”. Type your name below it.
+- Press **Ctrl + M** for a new slide.
+- **Slide 2**: title “Pongal”. Type three points. **Insert → Image** and add a picture.
+- **Slide 3**: title “Karthigai Deepam”. Add points and a picture.
+- Choose a simple **transition** for all the slides.
+- **File → Save** and give it the name Festivals.
+- Press **F5** and check the slide show.

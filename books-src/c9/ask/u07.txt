@@ -1,0 +1,182 @@
+T Effects of heat:1|Conduction, convection, radiation:2|Winds and daily life:2|Temperature scales:3|Heat capacity:3|Change of state and latent heat:4
+G Tell the three ways in which heat travels.|Explain sea breeze and land breeze.|Change a temperature from one scale to another.|Use Q = mCΔT and Q = mL in sums.
+p1 Heat flows from a hot body to a cool body.|Heat can make a body expand, change its state, raise its temperature or cause a chemical change.
+p2 Conduction: in solids. The particles vibrate but do not move away.|Convection: in liquids and gases. The fluid itself moves.|Radiation: by waves. It needs no medium.
+p3 Water freezes at 0 °C, 32 °F or 273 K, and boils at 100 °C, 212 °F or 373 K.|Q = mCΔT|Heat capacity is for the whole body. Specific heat capacity is for 1 kg.
+p4 Melting and boiling need heat, but the temperature stays the same.|This hidden heat is called latent heat.|Q = mL
+W Touch a steel spoon, a wooden scale and a plastic pen. Which one feels the coolest? Why?|Draw the sea breeze by day and the land breeze by night with arrows.|Put ice in a cup and note its temperature every two minutes while it melts.
+H Write the differences between convection and radiation.|Change 40 °C into °F and into K.|How much heat is needed to raise the temperature of 3 kg of water by 10 °C? (C = 4200 J/kg K)
+q0 C1|Why is a small gap left between railway tracks?|The metal expands when it is hot|To save iron|To make the train slow|Without the gap, the tracks would bend in summer.
+q0 C1|What is heat?|A form of energy|A kind of matter|A force|It flows because of a difference in temperature.
+q0 N1|Which one is a chemical change caused by heat?|Burning of wood|Melting of ice|Expansion of a rail|New substances are formed. In the other two, the substance is the same.
+t0 C1|When we heat a balloon full of air, the air inside expands.|T|The molecules move faster and go farther apart.
+q1 C2|How does heat pass from the hot end of an iron rod to its cool end?|Conduction|Convection|Radiation|The particles vibrate and pass the energy to the next ones. They do not leave their places.
+q1 C2|Which one is the best conductor of heat?|Copper|Iron|Wood|Copper is better than aluminium, brass and iron. Wood is a bad conductor.
+q1 C3|In which materials does convection take place?|Liquids and gases|Only solids|Vacuum|The particles must be able to move from place to place.
+q1 C4|Which way of heat transfer needs no medium?|Radiation|Conduction|Convection|The heat of the Sun reaches us through empty space.
+q1 C4|Which is the fastest way of heat transfer?|Radiation|Conduction|Convection|Radiation travels with the speed of light.
+q1 C2|Why do woollen clothes keep us warm?|The air in the wool is a bad conductor|Wool makes heat|Wool is a good conductor|The heat of the body does not go out easily.
+q2 S1|During the day, from where does the sea breeze blow?|From the sea to the land|From the land to the sea|From the sky to the sea|The hot air over the land rises, and cool air from the sea takes its place.
+q2 N2|When does the land breeze blow?|At night|At noon|All day|At night the land is cooler than the sea. So air moves from the land to the sea.
+q2 N3|Why does a hot air balloon rise?|Hot air is less dense than cool air|Hot air is heavier than cool air|The basket pushes it up|The cool air outside pushes the lighter balloon up.
+q2 N3|Wind blows from a place of...|high pressure to low pressure|low pressure to high pressure|equal pressure to equal pressure|Hot air rises and leaves a low pressure. Cooler air flows in.
+q2 N4|Why do we wear white clothes in summer?|White reflects most of the heat|White absorbs most of the heat|White clothes are thicker|A black cloth absorbs more heat.
+q2 N4|Why is the bottom of a cooking vessel painted black?|Black absorbs more heat|Black reflects heat|Black looks clean|So the food is cooked faster.
+q2 N4|The surface of an aeroplane is highly polished. Why?|To reflect the heat of the Sun|To absorb heat|To make it heavier|A shining surface sends back most of the heat.
+q3 C5|What is the SI unit of temperature?|Kelvin|Celsius|Joule|Joule is the unit of heat energy.
+q3 C6|What is the boiling point of water in the Fahrenheit scale?|212 °F|100 °F|32 °F|32 °F is the freezing point of water.
+q3 S2|How do we change °C into K?|Add 273|Subtract 273|Multiply by 9|K = °C + 273 (more exactly 273.15).
+q3 S2|What is 35 °C in the Fahrenheit scale?|95 °F|67 °F|35 °F|F = {9¦5} × 35 + 32 = 63 + 32 = 95 °F.
+q3 N5|What is the lowest possible temperature?|0 K, which is −273 °C|0 °C|0 °F|It is called absolute zero.
+q4 C8|Which substance has the highest specific heat capacity among these?|Water|Iron|Sand|It is 4200 J/kg K. So water warms up slowly and cools down slowly.
+q4 C8|Why is water used in car radiators?|It can take in a lot of heat with a small rise in temperature|It is a good conductor of electricity|It boils quickly|Its specific heat capacity is very high.
+q4 C7|What is the SI unit of heat capacity?|J/K|J/kg|K|Heat capacity = heat ÷ rise in temperature.
+q5 C10|Ice melts at 0 °C. What happens to the temperature while it melts?|It stays at 0 °C|It rises slowly|It falls|The heat is used to change the state. It is called latent heat.
+q5 N6|Which one changes directly from solid to gas?|Naphthalene balls|Ice cream|Wax|This is sublimation. Dry ice and iodine also do this.
+q5 C9|What is the change from vapour to liquid called?|Condensation|Vaporisation|Melting|Heat is given out in this change.
+q5 C10|What is the SI unit of specific latent heat?|J/kg|J/K|J/kg K|It is the heat for 1 kg. The temperature does not change, so there is no K.
+a0 C1|What are the effects of heat?
+- **Expansion**: a body becomes bigger. Example: gaps are left in railway tracks.
+- **Change in temperature**: the body becomes hotter.
+- **Change of state**: ice becomes water, water becomes steam.
+- **Chemical change**: a new substance is formed. Example: burning of wood.
+a0 N1|How does heat cause a chemical change? Give two examples.
+- Heat is a form of energy. It can start or speed up a chemical reaction.
+- Examples: **burning** of wood or coal, **cooking** of food.
+a1 C2|Define conduction.
+- It is the transfer of heat in a **solid** from a hotter part to a cooler part, **without the actual movement of the particles**.
+- Metals are good conductors. Wood, wool and air are bad conductors.
+a1 C3|What is the difference between convection and radiation?
+/ Convection | Radiation
+/ Heat is carried by the movement of a liquid or a gas | Heat travels as electromagnetic waves
+/ It needs a medium | It needs no medium
+/ It is slow | It is very fast, with the speed of light
+/ Example: water boiling in a pot | Example: heat from the Sun
+a2 S1,N2|What are sea breeze and land breeze?
+/ Sea breeze | Land breeze
+/ In the daytime | At night
+/ The land is hotter than the sea | The sea is warmer than the land
+/ Hot air over the land rises | Warm air over the sea rises
+/ Cool air blows from the sea to the land | Cool air blows from the land to the sea
+a2 N4|Why do people like to wear white clothes in summer?
+- White and light colours are **good reflectors of heat**. They send back most of the heat from the Sun.
+- So our body stays **cool**. Dark clothes absorb more heat.
+a2 C2|Ice is kept in a double-walled container. Why?
+- There is **air** (or vacuum) between the two walls. Air is a **bad conductor** of heat.
+- So the heat from outside does not reach the ice easily, and the ice melts slowly.
+a2 C4|How does a thermos flask keep tea hot?
+- It has **two glass walls with a vacuum** between them. So there is no conduction or convection.
+- The walls are **shining like a mirror**, so the heat of radiation is sent back.
+- The **cork** is a bad conductor of heat.
+a2 C10|How does water in an earthen pot stay cool?
+- An earthen pot has tiny **pores**. Water comes out through them and **evaporates**.
+- The water needs heat to evaporate. It takes this heat from the pot. So the water inside becomes cool.
+a3 C6|Compare the three temperature scales.
+/ Point | Celsius | Fahrenheit | Kelvin
+/ Boiling point of water | 100 °C | 212 °F | 373.15 K
+/ Melting point of ice | 0 °C | 32 °F | 273.15 K
+/ Absolute zero | −273.15 °C | −459.67 °F | 0 K
+a3 S2|Write the formulas to change one temperature scale to another.
+= F = ~ 9¦5 ~ × C + 32
+= C = ~ 5¦9 ~ × (F − 32)
+= K = C + 273.15
+a3 N5|What is absolute zero?
+- It is the temperature at which the pressure and the volume of a gas would become **zero in theory**.
+- It is **0 K** or **−273.15 °C**. The particles have the least possible energy.
+a4 C8|What is specific heat capacity?
+- It is the heat needed to raise the temperature of **1 kg** of a substance by **1 °C or 1 K**.
+= C = ~ Q¦m ΔT
+- Its unit is **J/kg K**. For water it is 4200 J/kg K.
+a4 C7|Define thermal capacity (heat capacity).
+- It is the heat needed to raise the temperature of the **whole body** by 1 °C or 1 K.
+= Heat capacity = ~ Q¦ΔT
+- Its unit is **J/K**.
+a5 C10|What is specific latent heat?
+- It is the heat taken in or given out by **1 kg** of a substance when it changes its state, **without any change in temperature**.
+= L = ~ Q¦m
+- Its unit is **J/kg**.
+a5 N6|What is sublimation?
+- It is the change of a **solid directly into a gas**, without becoming a liquid.
+- Examples: naphthalene balls, iodine, dry ice (solid carbon dioxide).
+l2 N3|Explain convection in daily life.
+- **Hot air balloon**: the air in the balloon is heated. Hot air is less dense, so the balloon rises.
+- **Sea breeze and land breeze**: by day cool air blows from the sea to the land. At night it blows from the land to the sea.
+- **Winds**: warm air rises and makes a low pressure. Cooler air flows in from places of high pressure.
+- **Chimneys**: hot gases and smoke are light. They rise and go out through a tall chimney.
+l5 C9|Explain the changes of state of water.
+/ Change | Name | Heat
+/ Ice to water, at 0 °C | Melting (fusion) | Taken in
+/ Water to ice, at 0 °C | Freezing | Given out
+/ Water to steam, at 100 °C | Boiling (vaporisation) | Taken in
+/ Steam to water, at 100 °C | Condensation | Given out
+- During each change the **temperature stays the same**. The heat is used only to change the state.
+- Heat for melting: **latent heat of fusion**. Heat for boiling: **latent heat of vaporisation**.
+l1 C2,C3|Show that water is a bad conductor of heat. Then how does water get hot easily when we cook?
+> Experiment
+- Take a long test tube of water. Put a piece of ice, wrapped in wire gauze, at the **bottom**. The gauze is heavy, so the ice does not float.
+- Heat the water near the **top** of the tube.
+- The water at the top **boils**, but the ice at the bottom **does not melt**. So water does not conduct heat well.
+> In cooking
+- We heat the water from **below**. The hot water rises and the cool water comes down.
+- This is **convection**. It heats all the water quickly.
+s3 S2|Change (i) 25 °C to kelvin and (ii) 14 °F to °C.
+g (i) C = 25 °C|(ii) F = 14 °F
+f K = C + 273.15
+f C = ~ 5¦9 ~ × (F − 32)
+e (i) K = 25 + 273.15 = 298.15 K
+e (ii) C = ~ 5¦9 ~ × (14 − 32) = ~ 5 × (−18)¦9 ~ = −10 °C
+r (i) 298.15 K (ii) −10 °C
+s4 C8|How much heat is needed to raise the temperature of 2 kg of water from 10 °C to 50 °C? (C = 4200 J/kg K)
+g m = 2 kg|ΔT = 50 − 10 = 40 K|C = 4200 J/kg K
+f Q = m × C × ΔT
+e Q = 2 × 4200 × 40 = 3,36,000 J
+r 3,36,000 J of heat is needed.
+s4 C8|How much heat raises the temperature of 25 g of water from 0 °C to 100 °C? Give it in joule and in calorie. (C = 4.18 J/g °C)
+g m = 25 g|ΔT = 100 °C|C = 4.18 J/g °C|1 calorie = 4.18 J
+f Q = m × C × ΔT
+e Q = 25 × 4.18 × 100 = 10450 J
+e = ~ 10450¦4.18 ~ = 2500 calorie
+r 10,450 J or 2500 calorie.
+s4 C7|An iron ball needs 5000 J to raise its temperature by 20 K. Find its heat capacity.
+g Q = 5000 J|ΔT = 20 K
+f Heat capacity = ~ Q¦ΔT
+e = ~ 5000¦20 ~ = 250 J/K
+r The heat capacity of the ball is 250 J/K.
+s4 C8|100 g of water at 90 °C is mixed with 600 g of water at 20 °C. Find the final temperature.
+g Hot water: 100 g at 90 °C|Cool water: 600 g at 20 °C|Final temperature = T
+f Heat lost by the hot water = heat gained by the cool water
+e 100 × (90 − T) = 600 × (T − 20)
+e 90 − T = 6T − 120, so 7T = 210
+e T = ~ 210¦7 ~ = 30 °C
+r The final temperature is 30 °C.
+s5 C10|How much heat is needed to melt 5 kg of ice? (specific latent heat of ice = 336 J/g)
+g m = 5 kg = 5000 g|L = 336 J/g
+f Q = m × L
+e Q = 5000 × 336 = 16,80,000 J
+r 1.68 × 10⁶ J of heat is needed.
+s5 C10|How much heat changes 2 kg of ice at 0 °C into water at 20 °C? (L = 3,34,000 J/kg, C = 4200 J/kg K)
+g m = 2 kg|L = 3,34,000 J/kg|C = 4200 J/kg K, ΔT = 20 K
+f Q = mL + mCΔT
+e mL = 2 × 3,34,000 = 6,68,000 J
+e mCΔT = 2 × 4200 × 20 = 1,68,000 J
+e Q = 6,68,000 + 1,68,000 = 8,36,000 J
+r 8,36,000 J of heat is needed.
+s5 C10|How much boiling water at 100 °C melts 2 kg of ice, so that everything is water at 0 °C? (C = 4.2 J/g K, L = 336 J/g)
+g Mass of ice = 2000 g|L = 336 J/g|C = 4.2 J/g K, ΔT = 100 K
+f Heat lost by the water = heat gained by the ice
+f m × C × ΔT = mass of ice × L
+e m = ~ 2000 × 336¦4.2 × 100
+e m = ~ 6,72,000¦420 ~ = 1600 g
+r 1.6 kg of boiling water is needed.
+x5 |To find the melting point of wax
+> Aim: to find the melting point of wax with a cooling curve
+> Things needed: beaker, burner, tripod stand, wire gauze, boiling tube, thermometer, stand with clamp, wax, stop watch, bowl of sand
+> Idea: while the wax becomes solid, its temperature stays the same. This is because of latent heat.
+> Steps
+- Melt the wax in the boiling tube in a **warm water bath**.
+- When all the wax has melted, take the tube out, dry it and put it in the **sand**.
+- Note the temperature **every 30 seconds**.
+- Go on until all the wax is solid and its temperature begins to fall again.
+- Draw a graph: time on the X-axis, temperature on the Y-axis.
+> Result: the graph has a flat part. The temperature of the flat part is the **melting point of the wax**.
+> Safety: do not heat the wax directly over the flame. It can catch fire.

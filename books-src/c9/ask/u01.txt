@@ -1,0 +1,217 @@
+T Quantities and units:1|Big and small lengths:2|Rules for units:0|Vernier caliper:4|Screw gauge:3|Mass and weight:5
+G Name the seven base units of SI.|Write units in the correct way.|Read a Vernier caliper and a screw gauge.|Correct a zero error.|Say how mass and weight are different.
+p1 A measurement has a number and a unit.|A standard unit is the same for everybody.|Seven base quantities: length, mass, time, temperature, electric current, luminous intensity, amount of substance.
+p2 Area = length × breadth. It is a derived quantity.|1 km = 1000 m, 1 mm = 10⁻³ m.
+p3 The smallest length that a tool can measure is its least count.|Pitch: distance moved by the screw in one full turn.|Least count of the screw gauge = 1 mm ÷ 100 = 0.01 mm.
+p4 Least count of the Vernier caliper = 0.01 cm.|Reading = main scale reading + (Vernier coincidence × least count).
+p5 Mass: amount of matter, in kilogram. It never changes.|Weight: pull of gravity, in newton. It is less on the Moon.|Check the zero. Keep your eye straight above the mark.
+W Measure the length of the same desk with hand spans, then with a metre scale. Why are the hand-span answers different?|Find the thickness of one page: measure 100 pages together and divide by 100.|Make a balance with two paper plates, thread and a stick.
+H Learn the seven base units with their symbols.|Write any five rules for writing units.|The main scale reading is 5 cm and the Vernier coincidence is 7. Find the reading.
+q0 C1|Which of these is a fundamental (base) quantity?|Mass|Area|Density|Mass cannot be written with the help of other quantities. Area and density can.
+q0 C1|Density is a derived quantity. How do we get it?|Mass divided by volume|Mass multiplied by volume|Length multiplied by breadth|Density = mass ÷ volume. Its unit is kg/m³.
+q0 C2|What is the SI unit of electric current?|Ampere|Kilogram|Kelvin|Kilogram is the unit of mass. Kelvin is the unit of temperature.
+q0 C2|How many base units are there in the SI system?|Seven|Three|Ten|Metre, kilogram, second, kelvin, ampere, candela and mole.
+q0 N1|In the CGS system, what are the units of length, mass and time?|Centimetre, gram, second|Metre, kilogram, second|Foot, pound, second|C is centimetre, G is gram and S is second.
+q0 N1|Which old system used the foot and the pound?|FPS|CGS|MKS|F is foot, P is pound and S is second.
+q0 N4|How many seconds are there in one day?|86,400|3,600|24,000|24 × 60 × 60 = 86,400 seconds.
+q1 C2|Which order is correct, from the smallest to the biggest?|mm, cm, m, km|km, m, cm, mm|mm, m, cm, km|10 mm = 1 cm, 100 cm = 1 m and 1000 m = 1 km.
+q1 N2|What is a light year?|The distance that light travels in one year|The time that light takes to reach us|The age of a star|It is a unit of distance, not of time. 1 light year = 9.46 × 10¹⁵ m.
+q1 N2|Which distance is one astronomical unit (AU)?|The mean distance from the Earth to the Sun|The distance from the Earth to the Moon|The distance to the nearest star|1 AU = 1.496 × 10¹¹ m.
+q1 N2|One micron is equal to...|10⁻⁶ m|10⁻³ m|10⁻⁹ m|A micron is also called a micrometre (μm). 10⁻⁹ m is a nanometre.
+q1 S1|What does the prefix “kilo” mean?|1000 times|100 times|One thousandth|1 kilometre = 1000 metres. One thousandth is “milli”.
+q1 N3|For what do we use the atomic mass unit (amu)?|Mass of a proton or a neutron|Mass of a bag of rice|Distance between two atoms|These particles are too light to be measured in kilograms.
+q1 C2|One metric tonne is equal to...|10 quintals|100 quintals|1 quintal|1 quintal = 100 kg and 1 tonne = 1000 kg. So 1 tonne = 10 quintals.
+q2 N5|Which one is written correctly?|10 kg|10 kgs|10 Kg.|The symbol has no plural form, no full stop and no capital letter.
+q2 N5|Which one is the correct way to write a temperature in kelvin?|283 K|283 °K|283 k|There is no degree sign with kelvin. The symbol is a capital K, because Kelvin was a scientist.
+t2 N5|The name of the unit newton is written with a small n, but its symbol N is a capital letter.|T|Names of units start with a small letter. The symbol is a capital letter when the unit is named after a scientist.
+q3 C3|What is the least count of a Vernier caliper?|0.01 cm|0.01 mm|1 cm|1 mm ÷ 10 divisions = 0.1 mm = 0.01 cm.
+q3 S2|The zero of the Vernier scale is to the right of the zero of the main scale. What is this?|Positive zero error|Negative zero error|No zero error|The reading is more than the real length, so the error must be subtracted.
+q3 C3|Which part of a Vernier caliper measures the inside of a tube?|The upper jaws|The lower jaws|The thin bar at the end|The lower jaws measure the outside. The thin bar measures the depth.
+q3 N6|What is special about a digital Vernier caliper?|It shows the reading as a number|It can measure mass|It has no jaws|We need not find the least count or the zero error ourselves.
+q4 C4|What is the pitch of a screw gauge?|Distance moved by the tip in one full turn|Number of divisions on the head scale|Length of the screw|It is usually 1 mm.
+q4 C4|Which tool is the best for the thickness of a thin wire?|Screw gauge|Metre scale|Measuring tape|The screw gauge can measure up to 0.01 mm.
+q4 S3|Pitch scale reading 2 mm, head scale coincidence 30, least count 0.01 mm. What is the reading?|2.30 mm|2.03 mm|32 mm|2 + (30 × 0.01) = 2.30 mm.
+q5 C5|Which quantity stays the same everywhere?|Mass|Weight|Both|Weight depends on gravity. So it changes from place to place.
+q5 S4|Which balance is used to find the weight of an object?|Spring balance|Beam balance|Physical balance|The spring stretches more when the weight is more. The other two compare masses.
+q5 S4|Which balance do jewellery shops use now?|Digital balance|Beam balance|Spring balance|It is easy to use and can show even 10 mg.
+t5 C6|To read a scale correctly, the eye must be straight above the mark.|T|If we look from the side, the reading is wrong.
+q5 C6|How can we make a measurement more accurate?|Repeat it and take the average|Measure it only once, very fast|Leave out the unit|Repeating and taking the average makes the errors smaller. The tool must also be checked.
+a0 C1|What is measurement?
+- Measurement is finding the **size or magnitude of a quantity**.
+- The result has a **number** and a **unit**. Example: 3 kilogram.
+a0 C1|What are fundamental and derived quantities? Give examples.
+/ Fundamental quantities | Derived quantities
+/ They cannot be written with the help of other quantities. | They are obtained from fundamental quantities.
+/ Length, mass, time, temperature | Area, volume, density, velocity
+a0 C2|What is SI? Write its seven base units.
+- SI means **International System of Units**. It has been used all over the world since 1960.
+/ Quantity | Unit | Symbol
+/ Length | metre | m
+/ Mass | kilogram | kg
+/ Time | second | s
+/ Temperature | kelvin | K
+/ Electric current | ampere | A
+/ Luminous intensity | candela | cd
+/ Amount of substance | mole | mol
+a0 C1|Why do we need a standard unit?
+- Hands and feet are of different sizes. So each person gets a **different answer**.
+- A standard unit has a **fixed value**. It gives the same answer to everybody, in every country.
+a0 N1|Write the units of the CGS, FPS and MKS systems.
+/ System | Length | Mass | Time
+/ CGS | centimetre | gram | second
+/ FPS | foot | pound | second
+/ MKS | metre | kilogram | second
+a0 N4|What is time? Write some larger units of time.
+- Time tells us **how long an event lasts**, or the interval between two events. Its SI unit is the **second**.
+- Larger units: minute, hour, day, month, year and millennium.
+- One millennium is 1000 years, which is about 3.16 × 10¹⁰ seconds.
+a1 N2|Which units are used for very large distances?
+- **Astronomical unit (AU)**: the mean distance between the Earth and the Sun. 1 AU = 1.496 × 10¹¹ m.
+- **Light year**: the distance travelled by light in one year in vacuum. 1 light year = 9.46 × 10¹⁵ m.
+- **Parsec**: used for objects outside the solar system. 1 parsec = 3.26 light years.
+a1 N2|Write the units used for very small lengths.
+/ Unit | In metre
+/ Centimetre (cm) | 10⁻² m
+/ Millimetre (mm) | 10⁻³ m
+/ Micron or micrometre (μm) | 10⁻⁶ m
+/ Nanometre (nm) | 10⁻⁹ m
+/ Angstrom (Å) | 10⁻¹⁰ m
+/ Fermi (f) | 10⁻¹⁵ m
+a1 S1|What are unit prefixes? Give six examples.
+- A prefix is written **before a unit** to show a power of ten.
+/ Prefix | Symbol | Meaning
+/ mega | M | 10⁶
+/ kilo | k | 10³
+/ centi | c | 10⁻²
+/ milli | m | 10⁻³
+/ micro | μ | 10⁻⁶
+/ nano | n | 10⁻⁹
+a1 N3|What is the atomic mass unit?
+- It is a very small unit of mass. It is used for **protons, neutrons and atoms**.
+= 1 amu = ~ 1¦12 ~ of the mass of one carbon-12 atom
+a3 C3|What is the least count of a tool? How do you find it for a Vernier caliper?
+- Least count is the **smallest value** that the tool can measure.
+= Least count = ~ one main scale division¦number of Vernier divisions ~ = ~ 1 mm¦10 ~ = 0.1 mm = 0.01 cm
+a3 S2|What is zero error? How do we correct it?
+- Close the jaws. If the two zeros do **not** meet, the tool has a zero error.
+- Vernier zero to the **right**: **positive** error. **Subtract** it from the reading.
+- Vernier zero to the **left**: **negative** error. **Add** it to the reading.
+a3 N6|What is a digital Vernier caliper?
+- It has a small screen on the slider that shows the measured value **as a number**.
+- We need not work out the least count or the zero error.
+a4 C4|What is the pitch of a screw gauge? How do you find its least count?
+- Pitch is the distance moved by the tip of the screw in **one full turn** of the head. It is usually 1 mm.
+= Least count = ~ pitch¦number of head scale divisions ~ = ~ 1 mm¦100 ~ = 0.01 mm
+a4 C4|Can you find the diameter of a thin wire with the ruler in your box?
+- **Not directly.** The least count of a ruler is 1 mm. The wire is thinner than that.
+- We use a **screw gauge**, which can measure 0.01 mm.
+- With only a ruler: wind the wire closely round a pencil, measure the length of 50 turns, and divide by 50.
+a5 S4|Write the four kinds of balances and their uses.
+/ Balance | Use
+/ Beam balance | Compares a mass with standard masses. Used in shops for vegetables. Correct up to 5 g.
+/ Physical balance | Used in laboratories. It can measure small masses, up to milligrams.
+/ Digital balance | Shows the mass as a number. Used in jewellery shops and laboratories.
+/ Spring balance | Measures weight. The spring stretches when we hang an object.
+a5 C5|What is the difference between mass and weight?
+/ Mass | Weight
+/ Amount of matter in a body | Pull of gravity on the body
+/ Fundamental quantity | Derived quantity
+/ It has only magnitude (scalar) | It has magnitude and direction (vector)
+/ Same everywhere | Changes from place to place
+/ Measured with a physical balance | Measured with a spring balance
+/ Unit: kilogram | Unit: newton
+a5 C6|What is accuracy? How can we get an accurate value?
+- Accuracy tells us **how close** the measured value is to the true value.
+- Check the tool first, and correct its zero error.
+- Repeat the measurement and take the **average**.
+l2 N5|Write the rules for writing SI units and their symbols.
+- The **name** of a unit begins with a small letter: newton, ampere, watt.
+- The **symbol** of a unit named after a scientist is a capital letter: N, A, W.
+- Other symbols are small letters: m for metre, kg for kilogram.
+- Do not put a full stop after a symbol, unless the sentence ends there.
+- No plural for a symbol: 10 kg, not 10 kgs.
+- No degree sign with kelvin: 283 K. But write 100 °C with the sign.
+- Use only one slash (/) for division: m/s.
+- Leave a space between the number and the unit: 15 kg.
+- Use only the accepted symbols: A, not amp; s, not sec.
+- Write very big or small numbers with powers of ten: 1.36 × 10⁴ kg/m³.
+l3 C3,S2|How will you find the thickness of the wall of a hollow tea cup?
+> Tool: Vernier caliper, least count 0.01 cm
+- Close the jaws and check for **zero error**.
+- Hold the cup between the **lower jaws**. Read the main scale and the Vernier line that meets a main scale line. This gives the **outer diameter D**.
+- Put the **upper jaws** inside the cup and open them until they touch the wall. This gives the **inner diameter d**.
+- Reading = main scale reading + (Vernier coincidence × least count) ± zero correction.
+- Repeat at three places and take the average.
+= Thickness of the wall = ~ D − d¦2
+l4 S3,S2|How will you find the thickness of a one rupee coin with a screw gauge?
+- Find the **least count**: 1 mm ÷ 100 = 0.01 mm.
+- Bring the two studs together and check for **zero error**.
+- Put the coin between the studs. Turn the head by its **ratchet** until the coin is held gently.
+- Note the **pitch scale reading (PSR)** in mm.
+- Note the head scale line that is on the axis. This is the **head scale coincidence (HSC)**.
+= Thickness = PSR + (HSC × LC) ± zero correction
+- Repeat at three places on the coin and take the average.
+s1 N2|Inian says a light year is 9.46 × 10¹⁵ m. Ezhilan says it is 9.46 × 10¹² km. Who is right?
+g Speed of light = 3 × 10⁸ m/s|One year = 3.153 × 10⁷ s
+f Distance = speed × time
+e = 3 × 10⁸ × 3.153 × 10⁷ = 9.46 × 10¹⁵ m
+e 1 km = 10³ m, so ~ 9.46 × 10¹⁵¦10³ ~ = 9.46 × 10¹² km
+r Both are right. One used metres and the other used kilometres.
+s3 C3|A rubber ball is measured with a Vernier caliper. The main scale reading is 7 cm and the Vernier coincidence is 6. Find the radius of the ball.
+g Main scale reading (MSR) = 7 cm|Vernier coincidence (VC) = 6|Least count (LC) = 0.01 cm
+f Diameter = MSR + (VC × LC)
+f Radius = ~ diameter¦2
+e Diameter = 7 + (6 × 0.01) = 7.06 cm
+e Radius = ~ 7.06¦2 ~ = 3.53 cm
+r The radius of the ball is 3.53 cm.
+s3 S2|The main scale reading is 8 cm, the Vernier coincidence is 4 and the positive zero error is 0.05 cm. Find the correct reading.
+g MSR = 8 cm|VC = 4, LC = 0.01 cm|Zero error = +0.05 cm, so subtract 0.05 cm
+f Correct reading = MSR + (VC × LC) − zero error
+e = 8 + (4 × 0.01) − 0.05
+e = 8.04 − 0.05 = 7.99 cm
+r The correct reading is 7.99 cm.
+s4 S3|The pitch scale reading for a five rupee coin is 1 mm and the head scale coincidence is 68. Find the thickness of the coin.
+g PSR = 1 mm|HSC = 68|LC = 0.01 mm
+f Thickness = PSR + (HSC × LC)
+e = 1 + (68 × 0.01)
+e = 1 + 0.68 = 1.68 mm
+r The coin is 1.68 mm thick.
+s5 C5|Find the mass of an object that weighs 98 N.
+g Weight, w = 98 N|g = 9.8 m/s²
+f w = m × g, so ~ m = ~ w¦g
+e m = ~ 98¦9.8 ~ = 10 kg
+r The mass of the object is 10 kg.
+x3 |To find the diameter of a ball with a Vernier caliper
+> Aim: to find the diameter of a cricket ball
+> Things needed: Vernier caliper, cricket ball
+> Formula
+= Least count = ~ 1 mm¦10 ~ = 0.01 cm
+= Diameter = MSR + (VC × LC) ± zero correction
+> Steps
+- Find the least count and the zero correction of the caliper.
+- Hold the ball between the two **lower jaws**.
+- Read the main scale (MSR) and the Vernier line that meets a main scale line (VC).
+- Repeat at two other places on the ball. Take the average.
+> Table (an example)
+/ No. | MSR (cm) | VC | Diameter = MSR + (VC × LC) (cm)
+/ 1 | 7.0 | 6 | 7.06
+/ 2 | 7.0 | 7 | 7.07
+/ 3 | 7.0 | 5 | 7.05
+> Result: the diameter is the average, 7.06 cm. Write your own readings in the record.
+x4 |To find the thickness of an iron nail with a screw gauge
+> Aim: to find the thickness of the given iron nail
+> Things needed: screw gauge, iron nail
+> Formula
+= Least count = ~ 1 mm¦100 ~ = 0.01 mm
+= Thickness = PSR + (HSC × LC) ± zero correction
+> Steps
+- Bring the two studs together and find the zero error.
+- Place the nail between the studs. Turn the head by the **ratchet** until the nail is held gently.
+- Read the pitch scale (PSR) and the head scale (HSC).
+- Repeat at two other places on the nail. Take the average.
+> Table (an example)
+/ No. | PSR (mm) | HSC | Thickness = PSR + (HSC × LC) (mm)
+/ 1 | 2 | 30 | 2.30
+/ 2 | 2 | 32 | 2.32
+/ 3 | 2 | 31 | 2.31
+> Result: the thickness is the average, 2.31 mm. Write your own readings in the record.

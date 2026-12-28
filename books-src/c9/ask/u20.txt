@@ -1,0 +1,161 @@
+T Organ systems and teeth:0|Digestion:1|Glands and absorption:2|Skin and kidneys:3|Reproduction:4
+G Name the organ systems and their work.|Follow the path of food through the body.|Explain how the kidneys make urine.|Name the parts of the male and the female reproductive systems and their work.
+p1 Ingestion: taking in food. Teeth cut and grind it.|Saliva changes starch into maltose.|The food pipe pushes the food down by peristalsis.
+p2 Stomach: acid and pepsin digest proteins.|Bile from the liver breaks fat into small drops. Pancreatic juice digests starch, proteins and fats.|Villi of the small intestine absorb the digested food.
+p3 The kidneys remove urea from the blood.|Nephron: filters the blood and takes back the useful things.|Kidney → ureter → urinary bladder → urethra
+p4 Testes make sperms and testosterone.|Ovaries make eggs, oestrogen and progesterone.|The baby grows in the uterus.
+W Count your teeth with a mirror. How many are cutting teeth and how many are grinding teeth?|Put a rope of 6 metres on the floor. This is the length of the small intestine. How does it fit in the body?|Draw the path of urine as a flow chart.
+H Learn the names of the parts of the alimentary canal in order.|Draw a nephron and name its parts.|Write the differences between absorption and assimilation.
+q0 N1|Which system carries oxygen and food to all parts of the body?|Circulatory system|Skeletal system|Nervous system|It has the heart, the blood and the blood vessels.
+q0 N1|Which system gives shape and support to the body?|Skeletal system|Digestive system|Endocrine system|It is made of bones.
+q0 N1|Which system has glands such as the thyroid and the pituitary?|Endocrine system|Excretory system|Respiratory system|These glands give hormones that control the work of the body.
+q0 N2|Which teeth are used for cutting and biting?|Incisors|Canines|Molars|There are 8 incisors, in front.
+q0 N2|What are canines used for?|Tearing food|Grinding food|Tasting food|There are 4 of them. They are pointed.
+q0 N2|What is the dental formula of the permanent teeth in half of each jaw?|2, 1, 2, 3|2, 1, 2|2, 2, 2, 2|2 incisors, 1 canine, 2 premolars and 3 molars. In all there are 32 teeth.
+q1 S1|How many milk teeth does a child have?|20|32|28|They are replaced by 32 permanent teeth.
+q1 S1|Which one is not a salivary gland?|Lachrymal gland|Parotid gland|Sublingual gland|The lachrymal gland makes tears.
+q1 S1|What does saliva do to starch?|Changes it into maltose|Changes it into protein|Changes it into fat|The enzyme in saliva is ptyalin (amylase).
+q1 C1|What stops the food from going into the windpipe?|Epiglottis|Tongue|Pharynx|It closes the windpipe when we swallow.
+q1 C1|Which nutrient is digested in the stomach?|Protein|Fat|Starch|The enzyme pepsin acts on proteins.
+q1 C1|Which acid in the stomach kills germs?|Hydrochloric acid|Nitric acid|Lactic acid|It also helps pepsin to work.
+q1 N4|Which is the longest part of the alimentary canal?|Small intestine|Stomach|Food pipe|It is about 5 to 7 metres long.
+q1 N4|Which part of the small intestine receives bile and pancreatic juice?|Duodenum|Jejunum|Ileum|It is the first part and has the shape of a C.
+q1 N4|In which part of the small intestine is most of the food absorbed?|Ileum|Duodenum|Caecum|It has millions of villi.
+q2 C2|Where is bile stored?|Gall bladder|Pancreas|Stomach|It is made in the liver and helps to digest fats.
+q2 N3|Which hormone lowers the sugar in the blood?|Insulin|Glucagon|Testosterone|It is made by the beta cells of the pancreas.
+q2 N3|Which cells of the pancreas make glucagon?|Alpha cells|Beta cells|Blood cells|Glucagon raises the sugar level of the blood.
+q2 C3|What are proteins changed into by digestion?|Amino acids|Glucose|Fatty acids|Starch becomes glucose. Fats become fatty acids and glycerol.
+q3 C4|What is the unit of the kidney that filters the blood?|Nephron|Villus|Neuron|Each kidney has more than one million nephrons.
+q3 S3|What is the bunch of capillaries in Bowman’s capsule called?|Glomerulus|Loop of Henle|Hilum|The blood is filtered here.
+q3 S2|Which one is not in sweat?|Protein|Water|Salt|Sweat has water, salt and a little urea.
+q3 C5|Which tube carries urine from the kidney to the urinary bladder?|Ureter|Urethra|Oviduct|The urethra carries it out of the body.
+q3 N5|What is done when both kidneys stop working?|Dialysis|X-ray|Blood test only|A machine (artificial kidney) cleans the blood. A new kidney can also be given.
+q3 S2|Why do we sweat?|To cool the body|To digest food|To make blood|The sweat evaporates and takes heat from the skin.
+q4 S4|Which organ produces sperms?|Testes|Ovaries|Kidneys|They also produce the hormone testosterone.
+q4 S5|Which organ produces egg cells?|Ovary|Uterus|Urethra|It also produces oestrogen and progesterone.
+q4 S5|Where does the baby grow before birth?|Uterus|Ovary|Stomach|The uterus is a muscular organ with the shape of a pear.
+q4 S5|Which tube carries the egg from the ovary to the uterus?|Fallopian tube (oviduct)|Ureter|Vas deferens|Fertilisation usually takes place here.
+q4 S4|Which tube is common for urine and sperms in the male?|Urethra|Ureter|Vas deferens|The vas deferens carries only sperms.
+a0 N1|Name the organ systems, their organs and their work.
+/ System | Organs | Work
+/ Integumentary | Skin | Protection
+/ Skeletal | Bones | Support and shape
+/ Muscular | Muscles | Movement
+/ Nervous | Brain, spinal cord, nerves | Carries messages
+/ Circulatory | Heart, blood vessels | Carries food and oxygen
+/ Respiratory | Windpipe, lungs | Breathing
+/ Digestive | Alimentary canal, glands | Digestion
+/ Excretory | Kidneys, bladder | Removes waste
+/ Reproductive | Testes, ovaries | Produces young ones
+/ Sensory | Eyes, ears, nose, tongue, skin | Senses
+/ Endocrine | Glands | Hormones, control
+a0 N2|Name the types of teeth in an adult and their work.
+/ Teeth | Number | Work
+/ Incisors | 8 | Cutting and biting
+/ Canines | 4 | Tearing
+/ Premolars | 8 | Crushing and grinding
+/ Molars | 12 | Crushing and grinding
+a0 N2|What is the dental formula?
+- It shows the number of each kind of teeth in **one half** of the upper and lower jaws.
+= Permanent teeth: ~ 2, 1, 2, 3¦2, 1, 2, 3 ~ = 16, ~ 16 × 2 = 32
+= Milk teeth: ~ 2, 1, 2¦2, 1, 2 ~ = 10, ~ 10 × 2 = 20
+a0 N2|Differentiate diphyodont and heterodont.
+- **Diphyodont**: having **two sets** of teeth in life, milk teeth and permanent teeth.
+- **Heterodont**: having **different kinds** of teeth: incisors, canines, premolars and molars.
+a1 S1|Name the salivary glands. What does saliva do?
+- **Parotid** (the largest, in the cheeks near the ears), **sublingual** (the smallest, under the tongue), **submaxillary** (at the lower jaw).
+- Saliva makes the food soft. Its enzyme **ptyalin (amylase)** changes **starch into maltose**. Lysozyme in it kills germs.
+a1 C1|Differentiate ingestion and egestion.
+/ Ingestion | Egestion
+/ Taking food into the mouth | Throwing out undigested food
+/ First step of nutrition | Last step of nutrition
+a1 C1|What is peristalsis?
+- It is the **wave-like movement** of the walls of the food canal. The muscles contract and relax one after another and **push the food forward**.
+a1 N4|What are the three parts of the small intestine?
+- **Duodenum**: the first part, C-shaped. It receives **bile and pancreatic juice**.
+- **Jejunum**: the middle part. It secretes intestinal juice.
+- **Ileum**: the last and longest part. Food is **absorbed** here by villi.
+a2 C2|What are the functions of the liver?
+- It makes **bile**, which breaks fat into tiny drops.
+- It controls the **sugar** in the blood and stores iron, vitamins A and D.
+- It makes substances that help the blood to **clot**.
+- It destroys **poisons**, drugs and alcohol.
+a2 N3|The pancreas has a double role. Explain.
+- It makes **pancreatic juice** with enzymes: amylase (starch), trypsin (proteins), lipase (fats).
+- It also makes hormones in the **islets of Langerhans**: **insulin** (beta cells) lowers the blood sugar, and **glucagon** (alpha cells) raises it.
+a2 C3|How is the small intestine made to absorb food?
+- It is very **long**, 5 to 7 metres.
+- It has millions of tiny, finger-like **villi**. They give a very large surface.
+- Each villus has **blood capillaries** and a lymph vessel, which take in the food.
+a2 C3|Differentiate absorption and assimilation.
+/ Absorption | Assimilation
+/ Digested food passes from the intestine into the blood | The cells use the food for energy, growth and repair
+/ Takes place in the villi | Takes place in all the cells
+a3 C4|Differentiate excretion and secretion.
+/ Excretion | Secretion
+/ Removing waste made in the body | Giving out useful substances
+/ Urea, sweat | Enzymes, hormones, saliva
+a3 S2|Why do we sweat? How is the skin an excretory organ?
+- When the body becomes hot, the **sweat glands** give out sweat. It evaporates and **cools the body** to about 37 °C.
+- Sweat has **water, salt and a little urea**. So the skin also removes waste.
+a3 S2|Why are there many sweat glands on the palms and the soles?
+- A little moisture gives a **better grip** when we hold things and walk.
+- They also help to **cool** the body.
+a3 C4|Mention the functions of the kidneys.
+- They remove **urea** and other wastes from the blood.
+- They keep the right amount of **water and salts** in the body.
+- They keep the **acid–base balance** of the blood.
+a3 S3|Explain the structure of a nephron.
+- **Bowman’s capsule**: a cup with a bunch of capillaries, the **glomerulus**. Blood enters by the afferent arteriole and leaves by the efferent arteriole.
+- **Tubule**: it has three parts: the proximal convoluted tubule, the **loop of Henle** (U-shaped) and the distal convoluted tubule.
+- The tubule opens into the **collecting tubule**.
+a3 C5|What is micturition? What is the path of urine?
+- Micturition is the **passing out of urine** when the bladder is full.
+- Kidney → ureter → urinary bladder → urethra → outside
+a3 N5|What are dialysis and kidney transplant?
+- When the kidneys fail, wastes collect in the body. A machine, the **artificial kidney**, cleans the blood. This is **dialysis**.
+- If this is not enough, a **healthy kidney from another person** is put in. This is a transplant. The first one was done in **1954** in Boston.
+a3 C4|Why does a doctor ask us to drink plenty of water? Why is urine tested?
+- Water helps the kidneys to **wash out the wastes** and prevents kidney stones.
+- A urine test can show **sugar, protein or germs**. So it helps to find diseases such as diabetes and kidney problems.
+a4 S4|What are the parts of the male reproductive system and their work?
+/ Part | Work
+/ Testes | Produce sperms and testosterone
+/ Scrotum | Holds the testes and keeps them a little cooler than the body
+/ Vas deferens | Carries the sperms
+/ Seminal vesicles, prostate gland, Cowper’s glands | Give a fluid that feeds and carries the sperms
+/ Urethra | Takes urine and sperms out
+a4 S5|What are the parts of the female reproductive system and their work?
+/ Part | Work
+/ Ovaries | Produce egg cells, oestrogen and progesterone
+/ Fallopian tubes (oviducts) | Carry the egg to the uterus
+/ Uterus | The baby grows here until birth
+/ Cervix | The narrow lower part of the uterus
+/ Vagina | The birth canal
+l1 C1,N4|Describe the alimentary canal of man.
+- **Mouth**: teeth cut and grind the food. The tongue mixes it with saliva. Starch begins to be digested.
+- **Pharynx and oesophagus**: the food is swallowed. The epiglottis closes the windpipe. Peristalsis pushes the food down.
+- **Stomach**: a J-shaped bag. Gastric juice has **hydrochloric acid and pepsin**. Proteins are digested. The food becomes a soft paste called **chyme**.
+- **Small intestine** (duodenum, jejunum, ileum): bile, pancreatic juice and intestinal juice complete the digestion. The **villi** absorb the food.
+- **Large intestine** (caecum, colon, rectum): **water** is absorbed.
+- **Anus**: the undigested food goes out.
+l3 S3,C4|Explain the structure of the kidney and how urine is formed.
+> Structure
+- The kidneys are two **bean-shaped** organs on both sides of the backbone.
+- The outer dark part is the **cortex**. The inner lighter part is the **medulla**.
+- Each kidney has more than **one million nephrons**. The ureter leaves the kidney at the **hilum**.
+> Formation of urine
+- **Glomerular filtration**: the blood is filtered in the glomerulus. Water, salts, glucose and urea pass into Bowman’s capsule.
+- **Tubular reabsorption**: glucose, amino acids, salts and most of the water go **back into the blood**.
+- **Tubular secretion**: some more wastes are added to the fluid. Now it is **urine**.
+- The kidneys filter about 170 to 180 litres in a day, but only **1 to 2 litres** become urine.
+l2 C2|Make a table of the digestive glands and their enzymes.
+/ Gland | Enzyme | Acts on | Product
+/ Salivary glands | Ptyalin | Starch | Maltose
+/ Gastric glands | Pepsin | Proteins | Peptones
+/ Pancreas | Amylase | Starch | Maltose
+/ Pancreas | Trypsin | Proteins | Peptides
+/ Pancreas | Lipase | Fats | Fatty acids and glycerol
+/ Intestinal glands | Maltase | Maltose | Glucose
+/ Intestinal glands | Lactase | Lactose | Glucose and galactose
+/ Intestinal glands | Sucrase | Sucrose | Glucose and fructose

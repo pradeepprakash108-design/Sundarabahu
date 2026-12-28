@@ -1,0 +1,173 @@
+T Rest and motion:1|Speed and velocity:2|Graphs:3|Acceleration and equations:4|Falling freely:5|Circular motion:5
+G Tell the difference between distance and displacement, and between speed and velocity.|Read a distance–time graph and a velocity–time graph.|Use the three equations of motion.|Explain circular motion and the forces in it.
+p1 Rest and motion depend on the reference point.|Distance: total length of the path. It has no direction.|Displacement: change in position, with direction.
+p2 Speed = distance ÷ time|Velocity = displacement ÷ time|Uniform motion: equal distances in equal times.
+p3 Distance–time graph: the slope gives the speed.|A flat line means the body is at rest.|Velocity–time graph: the slope gives the acceleration, the area gives the displacement.
+p4 v = u + at|s = ut + ½at²|v² = u² + 2as
+p5 Falling freely: a = g = 9.8 m/s², downwards.|In a circle, the direction changes all the time. So the velocity changes.|Centripetal force is towards the centre.
+W Drop an eraser and a sheet of paper from the same height. Then crush the paper into a ball and drop it again. What changes, and why?|Walk 10 steps forward and 4 steps back. Write your distance and displacement in steps.|List 5 things around you and write the type of motion of each one.
+H Write the differences between distance and displacement.|A train starts from rest and its acceleration is 2 m/s². Find its speed after 10 s.|Draw a distance–time graph for a girl who walks 500 m every 5 minutes.
+q0 C1|You sit in a moving bus. You are at rest with respect to...|the person sitting beside you|the trees by the road|a shop on the road|Your position beside that person does not change. Motion depends on the reference point.
+q0 S1|What kind of motion does the pendulum of a clock have?|Oscillatory motion|Linear motion|Random motion|It moves to and fro again and again, at a regular interval.
+q0 S1|A mosquito flies here and there without any fixed path. What is this motion?|Random motion|Circular motion|Linear motion|It does not follow a straight line, a circle or a regular to-and-fro path.
+q0 S1|A coconut falls straight down from a tree. What kind of motion is this?|Linear motion|Circular motion|Oscillatory motion|It moves along a straight line.
+q0 C2|A boy walks 3 m east and then 3 m west. What is his displacement?|0 m|6 m|3 m|He is back at the starting point. The distance is 6 m, but the displacement is zero.
+t0 C2|The displacement of a moving body can be zero, but the distance it has travelled cannot be zero.|T|If the body comes back to the starting point, the displacement is zero. The path still has a length.
+q1 C3|Speed is a scalar quantity. What is velocity?|A vector quantity|A scalar quantity|It has no unit|Velocity has a magnitude and a direction.
+q1 C3|What is the SI unit of velocity?|m/s|m/s²|m|Velocity is displacement (m) divided by time (s). m/s² is the unit of acceleration.
+q1 C4|A car covers 60 km in every hour. What is this motion?|Uniform motion|Non-uniform motion|Oscillatory motion|It covers equal distances in equal intervals of time.
+t1 C4|A city bus in heavy traffic has uniform motion.|F|It moves slowly, stops and goes fast again. So its motion is non-uniform.
+q2 C6|What does the slope of a distance–time graph give?|Speed|Acceleration|Displacement|Slope = distance ÷ time = speed. A steeper line means a greater speed.
+q2 C7|What does the area under a velocity–time graph give?|Displacement|Acceleration|Speed|Velocity × time = displacement.
+q2 C7|A velocity–time graph is a straight line parallel to the time axis. What does it tell us?|The velocity is constant|The body is speeding up|The body is falling freely|The velocity has the same value at every time, so the acceleration is zero.
+q2 C6|The distance–time graph of a body is a curve. What kind of motion is it?|Non-uniform motion|Uniform motion|The body is at rest|For uniform motion the graph is a straight line.
+q3 C5|What is acceleration?|Rate of change of velocity|Rate of change of distance|Total distance divided by time|Acceleration = (v − u) ÷ t.
+q3 N1|What is negative acceleration called?|Retardation|Displacement|Centripetal acceleration|It is also called deceleration. The velocity becomes smaller with time.
+q3 N1|A car slows down from 20 m/s to 10 m/s in 5 s. What is its acceleration?|−2 m/s²|2 m/s²|−10 m/s²|a = (10 − 20) ÷ 5 = −2 m/s². So the retardation is 2 m/s².
+q3 C8|Which equation has no time in it?|v² = u² + 2as|v = u + at|s = ut + ½at²|We use it when the time is not given.
+q3 N2|To prove s = ut + ½at² from the velocity–time graph, what do we find?|The area under the graph|The slope of the graph|The length of the line|The area is a rectangle (ut) and a triangle (½at²).
+q4 C9|A ball is thrown straight up. What is its velocity at the highest point?|Zero|9.8 m/s|Its greatest value|It stops for a moment. Its acceleration is still g, downwards.
+q4 C9|For a body dropped from rest, which equation gives its velocity?|v = gt|v = u − gt|v = ½gt²|u = 0 and a = g, so v = u + at becomes v = gt.
+q4 C9|A paper sheet falls more slowly than a stone in air. Why?|Air resistance on the sheet is large for its weight|Gravity does not act on paper|The sheet has no mass|In vacuum both would reach the ground at the same time.
+q5 C10|A stone moves in a circle with constant speed. What changes?|Its velocity|Its mass|Its speed|The direction changes at every point, so the velocity changes.
+q5 C11|In which direction does the centripetal force act?|Towards the centre|Away from the centre|Along the path|It keeps the body in the circular path.
+q5 N3|Which formula gives the centripetal force?|F = {mv²¦r}|F = {mr²¦v}|F = {v²¦mr}|Centripetal acceleration = {v²¦r}. Multiply it by the mass m.
+q5 C11|The dryer of a washing machine uses...|centrifugal force|magnetic force|air pressure only|The water is thrown outwards through the holes of the drum.
+q5 C10|Which one is an example of uniform circular motion?|The tip of the second hand of a clock|A racing car that brakes on a curve|A ball that rolls down a slope|It moves in a circle and covers equal distances in equal times.
+a0 C1|“Motion is relative.” Explain.
+- A body can be **in motion** for one person and **at rest** for another person.
+- For a person in a moving car, the trees seem to move backwards. For a person standing on the road, the same trees are at rest.
+a0 C2|What is the difference between distance and displacement?
+/ Distance | Displacement
+/ Total length of the path | Change in position in a particular direction
+/ Scalar: it has only magnitude | Vector: it has magnitude and direction
+/ It cannot be zero for a moving body | It can be zero
+/ Unit: metre | Unit: metre
+a1 C3|What is velocity? How is it different from speed?
+= Velocity = ~ displacement¦time
+/ Speed | Velocity
+/ Distance travelled in unit time | Displacement in unit time
+/ Scalar quantity | Vector quantity
+/ It has no direction | It has a direction
+/ Unit: m/s | Unit: m/s
+a1 C4|What are uniform motion and non-uniform motion?
+- **Uniform motion**: the body covers **equal distances in equal intervals of time**. Example: a train at a steady speed.
+- **Non-uniform motion**: the body covers **unequal distances in equal intervals of time**. Example: a bus in heavy traffic.
+a2 C6|What does a distance–time graph tell us?
+- **Straight sloping line**: uniform motion.
+- **Curved line**: non-uniform motion.
+- **Line parallel to the time axis**: the body is at rest.
+= Slope = ~ distance¦time ~ = speed
+a2 C7|What can we find from a velocity–time graph?
+- The **slope** gives the **acceleration**.
+- The **area** under the graph gives the **displacement**.
+- A line parallel to the time axis means constant velocity.
+a3 C5|What is acceleration? Write its formula and unit.
+- Acceleration is the **rate of change of velocity**. It is a vector quantity.
+= a = ~ v − u¦t
+- Its SI unit is **m/s²**.
+a3 N1|What is negative acceleration?
+- When a body slows down, v is less than u. So the acceleration is **negative**.
+- It is also called **retardation** or **deceleration**.
+- If a = −2 m/s², we say that the retardation is 2 m/s².
+a3 C8|Write the three equations of motion. What does each letter mean?
+= v = u + at
+= s = ut + ½ at²
+= v² = u² + 2as
+- u: initial velocity, v: final velocity, a: acceleration, t: time, s: displacement
+a4 C9|Write the equations for a body that falls freely from rest.
+= v = gt
+= s = ½ gt²
+= v² = 2gh
+- Here u = 0, and a is replaced by g = 9.8 m/s².
+a4 C9|Can a body have zero velocity and still have acceleration?
+- **Yes.** Throw a ball straight up. At the **highest point** its velocity is zero.
+- But gravity still acts on it, so its acceleration is **g**, downwards.
+a5 C10|What is uniform circular motion? Give two examples.
+- It is the motion of a body along a **circular path with constant speed**.
+- Examples: the Moon around the Earth, the tip of the second hand of a clock.
+= v = ~ 2πr¦T
+a5 C10|Is uniform circular motion an accelerated motion? Give the reason.
+- **Yes.** The speed is constant, but the **direction** changes at every point.
+- So the velocity changes. A change of velocity means that there is acceleration.
+a5 N3|What is centripetal force? Write its formula.
+- It is the force that acts **towards the centre** and keeps a body in its circular path.
+= a = ~ v²¦r
+= F = ~ mv²¦r
+- Gravity, friction or the pull of a string can act as the centripetal force.
+a5 C11|What is centrifugal force? Give an example.
+- It is the force that we feel **away from the centre** of the circular path.
+- Its magnitude is the same as that of the centripetal force, but its direction is **opposite**.
+- It is an apparent (virtual) force. Examples: the dryer of a washing machine, the outward pull in a merry-go-round.
+l0 S1|Explain the different types of motion.
+- **Linear motion**: along a straight line. Example: a coconut that falls from a tree.
+- **Circular motion**: along a circular path. Example: the tip of a clock hand.
+- **Oscillatory motion**: to and fro, again and again, at a regular interval. Example: a swing, a pendulum.
+- **Random motion**: motion that does not belong to any of these. Example: a flying housefly.
+- Motion can also be **uniform** (equal distances in equal times) or **non-uniform** (unequal distances in equal times).
+l3 N2|Derive the three equations of motion from the velocity–time graph.
+> Draw a velocity–time graph. At time 0 the velocity is u. At time t the velocity is v. The line is straight.
+> First equation
+= a = ~ v − u¦t
+= at = v − u, ~ so ~ v = u + at
+> Second equation: displacement = area under the graph
+= s = area of the rectangle + area of the triangle
+= s = (u × t) + ½ × t × (v − u)
+= v − u = at, ~ so ~ s = ut + ½ at²
+> Third equation: the same area is a trapezium
+= s = ½ × (u + v) × t ~ and ~ t = ~ v − u¦a
+= s = ~ (v + u)(v − u)¦2a ~ = ~ v² − u²¦2a
+= 2as = v² − u², ~ so ~ v² = u² + 2as
+l5 C11,N3|Compare centripetal force and centrifugal force.
+/ Centripetal force | Centrifugal force
+/ Acts towards the centre | Acts away from the centre
+/ A real force: gravity, friction or the pull of a string | An apparent (virtual) force, felt by the rotating body
+/ Keeps the body in the circular path | Seems to throw the body outwards
+/ Magnitude = {mv²¦r} | Same magnitude
+/ Example: the Moon around the Earth | Example: the dryer of a washing machine
+s1 C3|An object travels 16 m in 4 s and then another 16 m in 2 s. What is its average speed?
+g Total distance = 16 + 16 = 32 m|Total time = 4 + 2 = 6 s
+f Average speed = ~ total distance¦total time
+e = ~ 32¦6 ~ = 5.33 m/s
+r The average speed is 5.33 m/s.
+s1 C3|We hear thunder 5 s after we see the lightning. The speed of sound is 346 m/s. How far away is the lightning?
+g Time = 5 s|Speed of sound = 346 m/s
+f Distance = speed × time
+e = 346 × 5 = 1730 m
+r The lightning is 1730 m away.
+s0 C2|An athlete completes one round of a circular track of diameter 200 m in 40 s. Find the distance and the displacement after 2 minutes 20 seconds.
+g Diameter = 200 m|Time for one round = 40 s|Total time = 2 min 20 s = 140 s
+f Number of rounds = ~ total time¦time for one round
+f One round = π × diameter
+e Number of rounds = ~ 140¦40 ~ = 3.5
+e One round = ~ 22¦7 ~ × 200 = 628.6 m
+e Distance = 3.5 × 628.6 = 2200 m
+e After 3.5 rounds he is on the opposite side, so displacement = diameter
+r Distance = 2200 m, displacement = 200 m.
+s4 C9|A ball is dropped from a height of 20 m. Its velocity increases at the rate of 10 m/s². With what velocity will it hit the ground, and after what time?
+g u = 0|s = 20 m|a = 10 m/s²
+f v² = u² + 2as
+f v = u + at
+e v² = 0 + (2 × 10 × 20) = 400, so v = 20 m/s
+e t = ~ v − u¦a ~ = ~ 20 − 0¦10 ~ = 2 s
+r It hits the ground with a velocity of 20 m/s after 2 s.
+s3 C8|A racing car has a uniform acceleration of 4 m/s². What distance does it cover in 10 s after the start?
+g u = 0|a = 4 m/s²|t = 10 s
+f s = ut + ½at²
+e = (0 × 10) + ½ × 4 × 10 × 10
+e = 200 m
+r The car covers 200 m.
+s3 N1|The brakes give a car an acceleration of −6 m/s². The car stops in 2 s. How far does it go in this time?
+g a = −6 m/s²|t = 2 s|v = 0
+f v = u + at
+f s = ut + ½at²
+e 0 = u + (−6 × 2), so u = 12 m/s
+e s = (12 × 2) + ½ × (−6) × 2 × 2 = 24 − 12 = 12 m
+r The car moves 12 m before it stops.
+s5 N3|A 900 kg car moves at 10 m/s around a circle of radius 25 m. Find the acceleration and the force on the car.
+g m = 900 kg|v = 10 m/s|r = 25 m
+f a = ~ v²¦r
+f F = ma
+e a = ~ 10 × 10¦25 ~ = 4 m/s²
+e F = 900 × 4 = 3600 N
+r Acceleration = 4 m/s², force = 3600 N.

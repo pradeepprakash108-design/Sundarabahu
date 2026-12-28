@@ -1,0 +1,150 @@
+T Carbon and its compounds:1|Why carbon is special:1|Isomers:2|Forms of carbon:3|Reactions of carbon:0|Plastics:4
+G Explain catenation, tetravalency and isomerism.|Compare diamond, graphite and fullerene.|Write the reactions of carbon.|Read the resin code on a plastic item.|Tell which plastics are harmful and how to use less plastic.
+p1 Carbon has 4 valence electrons and forms 4 covalent bonds (tetravalency).|Carbon atoms link to one another in long chains and rings (catenation).|Single, double and triple bonds
+p2 Isomers: same molecular formula, different structure.|C₂H₆O: ethyl alcohol or dimethyl ether
+p3 Allotropes: different forms of the same element.|Diamond: 4 bonds, very hard, does not conduct.|Graphite: 3 bonds, soft layers, conducts.
+p4 Plastics are long chain carbon compounds (polymers).|Resin codes 1 to 7 tell the kind of plastic.|Use cloth bags and steel bottles.
+W Look for the resin code under five plastic items at home. Make a table.|Make models of diamond and graphite with clay balls and matchsticks.|Make a list of plastic items that your class can stop using this week.
+H Write the differences between diamond and graphite.|Write the two isomers of C₂H₆O.|Write four things that you can do to reduce plastic waste.
+q0 C6|Which one is an organic compound?|Starch|Calcium carbonate|Carbon dioxide|Organic compounds come from plants and animals.
+q0 C6|Which one is an inorganic compound of carbon?|Carbon monoxide|Alcohol|Cellulose|Oxides, carbides and carbonates of carbon are inorganic.
+q0 N1|Who gave carbon its name?|Antoine Lavoisier|Dalton|Bohr|He took it from the Latin word “carbo”, which means coal.
+q0 N1|How did scientists learn that a diamond is made of carbon?|It burned and gave only carbon dioxide|It was black inside|It dissolved in water|Lavoisier burned a diamond in a closed jar with sunlight. Later, Tennant proved it.
+q1 C2|What is catenation?|Linking of carbon atoms to one another in long chains|Burning of carbon|Melting of carbon|It is the reason why there are so many carbon compounds.
+q1 C1|Why does carbon form four bonds?|It has four valence electrons|It has four shells|It has four protons|Its configuration is 2, 4. It needs four more electrons.
+q1 C3|Which hydrocarbon has a triple bond?|Ethyne|Ethene|Methane|Ethene has a double bond. Methane has only single bonds.
+q1 C1|Why does carbon form only covalent compounds?|It is hard to lose or gain four electrons, so it shares|It is a metal|It has a full outer shell|It cannot easily form C⁴⁺ or C⁴⁻ ions.
+q2 C4|Compounds with the same molecular formula but different structures are...|isomers|isotopes|allotropes|Example: ethyl alcohol and dimethyl ether, both C₂H₆O.
+q2 C4|How many isomers does C₂H₆O have?|2|1|6|CH₃–CH₂–OH and CH₃–O–CH₃.
+q3 C5|Why is graphite soft and slippery?|Its layers are held by weak forces|It has water inside|It is a liquid|The layers can slide over each other. So it is used in pencils.
+q3 C5|Which form of carbon conducts electricity?|Graphite|Diamond|Both|Graphite has free electrons. Diamond has none.
+q3 S1|How many carbon atoms are there in a Buckminster fullerene?|60|12|6|Its formula is C₆₀. It looks like a football.
+q3 N2|What is graphene?|A single layer of carbon atoms from graphite|A kind of coal|A plastic|It is only one atom thick, but stronger than steel.
+q3 N3|Which one is an amorphous form of carbon?|Charcoal|Diamond|Graphite|In amorphous carbon, the atoms have no regular arrangement. Coke and lamp black are others.
+q3 N4|Which statement about carbon is correct?|It does not dissolve in water|It is a gas|It is a metal|All forms of carbon are solids that do not dissolve in common solvents.
+q4 N5|What is formed when carbon burns in plenty of air?|Carbon dioxide|Carbon monoxide|Water gas|C + O₂ → CO₂ + heat
+q4 N5|Coal burns in a closed room with little air. Which poisonous gas is formed?|Carbon monoxide|Oxygen|Nitrogen|It has no colour and no smell, so it is very dangerous.
+q4 N5|Water gas is a mixture of...|carbon monoxide and hydrogen|carbon dioxide and oxygen|water and air|C + H₂O (steam) → CO + H₂
+q4 N4|Which form of carbon can we see through?|Diamond|Graphite|Charcoal|Diamond is transparent and shining. The others are black.
+q5 C7|From what are plastics made?|Long chain carbon compounds called polymer resins|Metals|Sand|Chemicals are added to give strength, colour and softness.
+q5 S3|How many resin codes are there?|7|3|10|The number is inside a triangle of three arrows, often at the bottom of the item.
+q5 S3|A lunch box has the resin code 5. What is it made of?|Polypropylene|PVC|Polystyrene|It is one of the safer plastics.
+q5 N6|Which plastic gives off poisonous dioxins when it burns?|PVC|Polypropylene|Polyethylene|PVC has the resin code 3.
+q5 N6|Thermocol cups are made of polystyrene. Why are they not good for hot drinks?|Harmful styrene can mix with the drink|They become ice|They make the drink sweet|Polystyrene has the resin code 6.
+q5 N7|Which item is banned, because it is used only once?|Plastic straw|Steel tumbler|Cloth bag|Carry bags, plates, water pouches and plastic sheets are also banned.
+q5 S4|Which is the best choice for shopping?|A cloth bag|A thin plastic bag|Two plastic bags|It can be used again and again.
+q5 S2|Which one is a carbon compound that we use every day?|Petrol|Common salt|Glass|Fuels, plastics, cotton, wood and medicines are carbon compounds.
+a0 C6|What is the difference between organic and inorganic carbon compounds?
+/ Organic compounds | Inorganic compounds
+/ From living things: plants and animals | From non-living matter: rocks and minerals
+/ Millions of them | Only a few
+/ Starch, cellulose, alcohol | CO, CO₂, CaCO₃
+a0 N1|Write the important steps in the discovery of carbon.
+- **1772**: Lavoisier burned a diamond. It gave carbon dioxide. So diamond and charcoal are the same element.
+- **1779**: Scheele showed that graphite also burns to carbon dioxide.
+- **1796**: Tennant proved that diamond is pure carbon.
+- **1985**: Curl, Kroto and Smalley discovered **fullerene**.
+- **2004**: Novoselov and Geim discovered **graphene**.
+a0 S2|How are carbon compounds used in daily life?
+- **Fuels**: wood, coal, petrol, LPG
+- **Food and clothes**: starch, sugar, cotton
+- **Other things**: plastics, medicines, soaps, paper, carbon steel, carbon filters
+- Some, such as **carbon monoxide** and cyanide, are harmful.
+a1 C1|What is tetravalency?
+- Carbon is **2, 4**. It has **four valence electrons** and needs four more.
+- It **shares** these four electrons and forms **four covalent bonds**. This is tetravalency. Example: methane, CH₄.
+a1 C3|What are the three kinds of bonds between carbon atoms?
+/ Bond | Example | Family
+/ Single | Methane, ethane | Alkane
+/ Double | Ethene | Alkene
+/ Triple | Ethyne | Alkyne
+a1 C1|Carbon forms only covalent compounds. Why?
+- To form an ionic bond, carbon must **lose or gain four electrons**. This needs too much energy.
+- So it **shares** its electrons and forms covalent bonds.
+a2 C4|What is isomerism? Write the isomers of C₂H₆O.
+- Compounds with the **same molecular formula but different structures** are isomers. This is isomerism.
+- **CH₃–CH₂–OH**: ethyl alcohol
+- **CH₃–O–CH₃**: dimethyl ether
+a3 C5|Define allotropy.
+- An element can exist in **more than one form**. The forms look different but have the same chemical nature. This is allotropy.
+- **Crystalline** forms of carbon: diamond, graphite, fullerene
+- **Amorphous** forms: charcoal, coke, lamp black
+a3 C5|What is the difference between diamond and graphite?
+/ Diamond | Graphite
+/ Each carbon has 4 covalent bonds | Each carbon has 3 covalent bonds
+/ Three dimensional, rigid | Flat layers of hexagons
+/ Hard, heavy, transparent | Soft, slippery, opaque
+/ Does not conduct electricity | Conducts electricity
+a3 S1|What is a fullerene?
+- It is a crystalline form of carbon. The best known one has **60 carbon atoms (C₆₀)**.
+- It looks like a **football**, with rings of 5 and 6 atoms. It is also called a **bucky ball**.
+a3 N2|What is graphene? Why is it special?
+- It is **one single layer of graphite**, only **one atom thick**.
+- It is the **thinnest** and one of the **strongest** materials. It is very light and conducts heat very well.
+a3 N3|What is amorphous carbon?
+- In it, the carbon atoms are arranged **without any order**.
+- It is formed when wood is heated **without air**. Examples: charcoal, coke, lamp black.
+a4 N4|Write the physical properties of carbon.
+- It is a **non-metal**. All its forms are **solids**.
+- Graphite and amorphous carbon are **black**. Diamond is **transparent and shining**.
+- Carbon **does not dissolve** in water or in other common solvents.
+a4 N5|Why is it dangerous to burn coal in a closed room?
+- There is not enough air. So the coal burns **incompletely** and forms **carbon monoxide (CO)**.
+- CO has no smell and is **very poisonous**. It stops the blood from carrying oxygen.
+a4 C2|Why is carbon found mostly in the combined state?
+- Carbon has **four valence electrons**. It easily **shares** them with other elements and with other carbon atoms.
+- So it forms a very large number of compounds.
+a5 S3|What is a resin code?
+- It is a **number from 1 to 7** inside a triangle of three arrows. It tells the **kind of plastic**.
+- It helps to **sort** plastics for recycling. We can find it at the bottom of the item or on its label.
+a5 N6|Why are PVC, PS, PC and ABS harmful?
+/ Plastic | Resin code | Why it is harmful
+/ PVC | 3 | It has cadmium and lead. Burning it gives dioxins.
+/ PS (thermocol) | 6 | It has styrene, which may cause cancer.
+/ PC | 7 | It has BPA, which changes our hormones.
+/ ABS | 7 | Styrene harms the eyes, the skin and the lungs.
+a5 N7|Which plastic items are banned? Why?
+- **Carry bags, plates, cups, straws, water pouches and plastic sheets** that are used only once.
+- They are used for a few minutes but stay in nature for **more than 1000 years**. Animals eat them and die. They block drains.
+a5 S4|What can you do to reduce plastic pollution?
+- Carry a **cloth bag** and a **steel bottle**.
+- Say no to plastic straws, cups and thermocol plates.
+- **Never burn** plastic.
+- Do not keep **hot food** in plastic boxes.
+- **Separate** plastic waste and give it for recycling.
+a5 S3|A shop has water bottles with the resin codes 1, 3, 5 and 7. Which one should Yugaa buy? Why?
+- The one with **code 5 (polypropylene)**. It is a safer plastic and can be used many times.
+- Code 1 is meant for one use only. Codes 3 and 7 have harmful chemicals.
+l1 C2|What is catenation? How does carbon form catenated compounds?
+- Catenation is the **linking of an element with itself** through covalent bonds to form chains or rings.
+- Carbon has **four valence electrons**, so one carbon atom can join with up to four other carbon atoms.
+- The bond between two carbon atoms is **strong**.
+- The chains can be of three kinds:
+- **Linear chain**: C–C–C–C, as in butane
+- **Branched chain**: one more carbon joined at the side, as in isobutane
+- **Ring**: as in cyclohexane
+- Starch, cellulose and plastics have chains of hundreds of carbon atoms.
+l4 N5|What are the chemical reactions of carbon?
+> With oxygen (burning)
+= C + O₂ → CO₂ + heat
+= 2C + O₂ → 2CO + heat ~ (when there is less air)
+> With steam: water gas is formed
+= C + H₂O → CO + H₂
+> With sulphur, at a high temperature: carbon disulphide is formed
+= C + 2S → CS₂
+> With metals, at a high temperature: carbides are formed
+= W + C → WC
+> Hydrocarbons also burn
+= CH₄ + 2O₂ → CO₂ + 2H₂O + heat
+l5 S3|Name the three safer resin codes of plastics and describe them.
+/ Code | Plastic | What it is like
+/ 2 | HDPE (high density polyethylene) | Strong and thick. Used for milk cans, shampoo bottles and buckets.
+/ 4 | LDPE (low density polyethylene) | Soft and thin. Used for milk packets and wrapping.
+/ 5 | PP (polypropylene) | Hard, and can bear heat. Used for lunch boxes and bottle caps.
+- They do not have the harmful chemicals of codes 3, 6 and 7.
+- Even these must be **used many times** and then **recycled**.
+l5 N6|How are dioxins formed? Why are they harmful?
+- Dioxins are formed when **PVC plastic (code 3) is burned**.
+- They are among the **most poisonous chemicals** known.
+- They enter the body with the air and the food. They can cause **cancer** and harm the lungs, the skin and the hormones.
+- So we must **never burn plastic waste**.

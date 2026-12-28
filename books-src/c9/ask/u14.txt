@@ -1,0 +1,162 @@
+T Acids:1|Bases:1|Indicators and pH:2|Reactions of acids and bases:3|Salts:3|Water of crystallisation and tests:3
+G Tell an acid from a base with indicators.|Read the pH scale.|Write the reactions of acids with metals, carbonates and bases.|Name the types of salts and their uses.
+p1 Acid: sour taste, blue litmus turns red, gives H⁺ in water.|Base: bitter taste, soapy touch, red litmus turns blue, gives OH⁻ in water.|A base that dissolves in water is an alkali.
+p2 pH below 7: acid. pH 7: neutral. pH above 7: base.|One step of pH means 10 times more or less hydrogen ions.|Strong acid: ionises completely. Weak acid: only partly.
+p3 Acid + base → salt + water. This is neutralisation.|Acid + carbonate → salt + water + carbon dioxide|Blue copper sulphate has water of crystallisation.
+W Test lemon juice, soap water, salt water and curd with litmus paper. Make a table.|Make an indicator from red hibiscus flowers or beetroot and test acids and bases.|Put a little baking soda in lemon juice. Which gas gives the bubbles?
+H Write four uses of acids and four uses of bases.|What is neutralisation? Give an example.|Name the salts used at home and write their uses.
+q0 C1|What does an acid give in water?|H⁺ ions|OH⁻ ions|No ions|H⁺ joins with water and forms H₃O⁺, the hydronium ion.
+q0 C1|Which acid is there in lemon?|Citric acid|Lactic acid|Malic acid|Curd has lactic acid and apple has malic acid.
+q0 S1|Acids that come from plants and animals are called...|organic acids|mineral acids|strong acids|Acids from rocks and minerals are inorganic or mineral acids.
+q0 S1|Which one is a dibasic acid?|H₂SO₄|HCl|HNO₃|One molecule of it gives two hydrogen ions.
+q0 N1|Which acid is called the king of chemicals?|Sulphuric acid|Nitric acid|Citric acid|It is used to make a very large number of other chemicals.
+q0 N1|Which acid is there in soda water and other fizzy drinks?|Carbonic acid|Oxalic acid|Sulphuric acid|It gives off carbon dioxide bubbles.
+q0 N2|What is aqua regia?|A mixture of hydrochloric acid and nitric acid, 3 : 1|Pure sulphuric acid|A kind of salt water|It can dissolve gold and platinum.
+q0 C5|What is a strong acid?|An acid that ionises completely in water|An acid with a lot of water|An acid with a strong smell|HCl is strong. Acetic acid is weak, because it ionises only partly.
+q1 C2|What is a base that dissolves in water called?|Alkali|Salt|Acid|Sodium hydroxide is an alkali. All alkalis are bases, but not all bases are alkalis.
+q1 N3|Which one is a diacidic base?|Ca(OH)₂|NaOH|Al(OH)₃|One molecule of it gives two OH⁻ ions.
+q1 N3|Which one is a weak base?|Ammonium hydroxide|Sodium hydroxide|Potassium hydroxide|It ionises only partly in water.
+q1 N4|Which base is used to make soap?|Sodium hydroxide|Magnesium hydroxide|Calcium hydroxide|Calcium hydroxide is used for whitewashing.
+q1 N4|Which base is used in medicines for acidity in the stomach?|Magnesium hydroxide|Sodium hydroxide|Ammonium hydroxide|It is a mild base and neutralises the extra acid.
+q2 C3|An acid turns blue litmus...|red|green|yellow|A base turns red litmus blue.
+q2 C3|What is the colour of phenolphthalein in an acid?|Colourless|Pink|Yellow|It is pink in a base.
+q2 N5|What is the colour of methyl orange in a base?|Yellow|Pink|Blue|In an acid it is pink.
+q2 C4|A solution has a pH of 9. What is it?|Basic|Acidic|Neutral|Above 7 is basic, 7 is neutral, below 7 is acidic.
+q2 C4|What is the range of the pH scale?|0 to 14|1 to 10|0 to 100|It shows the hydrogen ion concentration.
+q3 S2|Zinc is put into dilute hydrochloric acid. Which gas comes out?|Hydrogen|Oxygen|Carbon dioxide|Zn + 2HCl → ZnCl₂ + H₂. It burns with a pop sound.
+q3 S2|Which gas is formed when an acid acts on a carbonate?|Carbon dioxide|Hydrogen|Ammonia|Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂
+q3 C6|What do we get when an acid reacts with a base?|Salt and water|Only a gas|Another acid|This reaction is called neutralisation.
+q3 S2|How should we dilute a strong acid?|Add the acid slowly to water|Pour water into the acid|Mix them fast|If water is added to the acid, the great heat makes the acid splash out.
+q4 N6|Common salt, NaCl, is a...|normal salt|acid salt|double salt|The acid is neutralised completely by the base.
+q4 N6|Potash alum is an example of a...|double salt|basic salt|acid salt|It is made of potassium sulphate and aluminium sulphate.
+q4 N7|Which one is a property of most salts?|They are solids that melt at a high temperature|They are gases|They have a sour taste|Most salts are white crystals that dissolve in water.
+q4 S3|Which salt is used to make hard water soft?|Washing soda|Baking soda|Common salt|Washing soda is sodium carbonate.
+q4 S3|Which salt makes cakes soft and spongy?|Baking soda|Washing soda|Bleaching powder|It gives off carbon dioxide.
+q4 N8|Which one is used to keep a broken bone in place?|Plaster of Paris|Bleaching powder|Washing soda|It becomes hard when it is mixed with water.
+q4 N8|Which one is used to kill germs in water and to whiten cloth?|Bleaching powder|Plaster of Paris|Common salt|Its formula is CaOCl₂.
+q5 C7|What is the colour of hydrated copper sulphate?|Blue|White|Red|When it is heated, it loses water and becomes white.
+q5 N9|A salt gives a golden yellow colour in the flame test. Which ion is present?|Sodium|Calcium|Potassium|Calcium gives brick red and potassium gives pink violet.
+a0 C1|What is an acid? Name the acids in some foods.
+- An acid is a substance that gives **H⁺ (or H₃O⁺) ions** in water. It tastes **sour**.
+/ Food | Acid
+/ Lemon | Citric acid
+/ Curd | Lactic acid
+/ Vinegar | Acetic acid
+/ Apple | Malic acid
+/ Grape | Tartaric acid
+/ Tomato | Oxalic acid
+/ Orange | Ascorbic acid
+a0 S1|How are acids classified?
+- By **source**: organic (from plants and animals), inorganic (from rocks and minerals)
+- By **basicity**: monobasic (HCl), dibasic (H₂SO₄), tribasic (H₃PO₄)
+- By **ionisation**: strong (HCl), weak (CH₃COOH)
+- By **concentration**: concentrated, dilute
+a0 N1|Write any four uses of acids.
+- **Sulphuric acid**: car batteries, and to make many chemicals
+- **Hydrochloric acid**: cleaning toilets
+- **Nitric acid**: making fertilisers, dyes and drugs
+- **Citric acid**: preserving food
+- **Tartaric acid**: in baking powder
+a0 N2|What is aqua regia? Write its uses.
+- It is a mixture of **3 parts of hydrochloric acid and 1 part of nitric acid**. Its name means “king’s water”.
+- Uses: to **dissolve** gold and platinum, and to **clean and refine** gold.
+a0 S1|Acid A gives one H⁺ and acid B gives two H⁺ from each molecule. Name them. Which one is the king of chemicals?
+- A is a **monobasic** acid, like hydrochloric acid, HCl.
+- B is a **dibasic** acid, like sulphuric acid, H₂SO₄.
+- **B, sulphuric acid**, is called the king of chemicals.
+a1 C2|What is a base? What is an alkali?
+- A base is a substance that gives **OH⁻ ions** in water. It reacts with an acid to give salt and water.
+- A base that **dissolves in water** is an **alkali**. Example: NaOH, KOH.
+a1 N3|How are bases classified?
+- By **acidity**: monoacidic (NaOH), diacidic (Ca(OH)₂), triacidic (Al(OH)₃)
+- By **ionisation**: strong (NaOH, KOH), weak (NH₄OH)
+- By **concentration**: concentrated, dilute
+a1 N4|Write any four uses of bases.
+- **Sodium hydroxide**: making soap
+- **Calcium hydroxide**: whitewashing buildings
+- **Magnesium hydroxide**: medicine for stomach trouble
+- **Ammonium hydroxide**: removing grease stains from clothes
+a2 C3,N5|How do indicators change colour in acids and bases?
+/ Indicator | In acid | In base
+/ Litmus | Blue turns red | Red turns blue
+/ Phenolphthalein | Colourless | Pink
+/ Methyl orange | Pink | Yellow
+a2 C4|What is the pH scale? Why is the pH of soil important for farmers?
+- It is a scale from **0 to 14** that shows the hydrogen ion concentration. Below 7 is acidic, 7 is neutral, above 7 is basic.
+- Each crop grows well only at the **right pH**. Citrus fruits need slightly basic soil, rice needs slightly acidic soil, and sugarcane needs neutral soil.
+a2 C5|What is the difference between the strength and the concentration of an acid?
+- **Strength** tells how completely the acid **ionises** in water.
+- **Concentration** tells **how much acid** is dissolved in the water.
+a3 S2|Write the properties of acids and bases.
+/ Acids | Bases
+/ Sour taste | Bitter taste, soapy touch
+/ Turn blue litmus red | Turn red litmus blue
+/ Conduct electricity in water | Conduct electricity in water
+/ With active metals they give hydrogen | With some metals, such as zinc, they give hydrogen
+/ With carbonates they give carbon dioxide | With ammonium salts they give ammonia
+/ With bases they give salt and water | With acids they give salt and water
+a3 C6|What is neutralisation? Give an example.
+- An **acid and a base** react to give **salt and water**. This is neutralisation.
+= HCl + NaOH → NaCl + H₂O
+a3 C1|What is the role of water in an acid?
+- Acids show their properties **only in water**. In water they give H⁺ ions.
+- In organic solvents such as ethanol, HCl does not ionise.
+a4 N6|What are the types of salts?
+/ Type | How it is formed | Example
+/ Normal salt | The acid is neutralised completely | NaCl
+/ Acid salt | Only a part of the hydrogen is replaced by a metal | NaHSO₄
+/ Basic salt | Only a part of the OH is replaced | Pb(OH)Cl
+/ Double salt | Two simple salts crystallise together | Potash alum
+a4 N7|Write the properties of salts.
+- Most of them are **solids** with **high melting and boiling points**.
+- Most of them **dissolve in water**. Silver chloride does not.
+- They have no smell. They are mostly **white crystals** with a salty taste.
+- Some of them **absorb water** from the air (hygroscopic).
+a4 N8|What are the uses of plaster of Paris and bleaching powder?
+- **Plaster of Paris** (CaSO₄·½H₂O): to set broken bones, and to make casts for statues
+- **Bleaching powder** (CaOCl₂): to kill germs, and to whiten cotton and linen
+a4 S3|Correct the mistakes: (a) Washing soda makes cakes soft. (b) Calcium sulphate hemihydrate is used to bleach cloth.
+- (a) **Baking soda** makes cakes and bread soft and spongy.
+- (b) **Bleaching powder** is used to bleach cloth.
+a5 C7|What is water of crystallisation?
+- Some salts have **water molecules in their crystals**. This is water of crystallisation.
+- Example: copper sulphate, **CuSO₄·5H₂O**, is blue. When it is heated, the water goes out and it becomes **white**.
+a5 N9|How can we identify a salt?
+- **Look** at its colour and smell. This test is not very reliable.
+- **Dry heating**: heat a little salt in a dry test tube and watch the change.
+- **Flame test**: mix it with concentrated HCl and hold it in a flame on a platinum wire.
+/ Colour of the flame | Ion
+/ Brick red | Calcium
+/ Golden yellow | Sodium
+/ Pink violet | Potassium
+/ Green flashes | Zinc
+- **With HCl**: if carbon dioxide bubbles come out, it is a carbonate.
+l5 C7|What is the difference between hydrated and anhydrous salts?
+/ Hydrated salt | Anhydrous salt
+/ It has water of crystallisation | It has no water of crystallisation
+/ Mostly crystals | Mostly powder
+/ Often coloured, like blue CuSO₄·5H₂O | Often white, like CuSO₄
+/ It loses water when heated | It can take up water
+/ ZnSO₄·7H₂O, FeSO₄·7H₂O | ZnSO₄, FeSO₄
+l2 C3,N5|Give the tests to identify acids and bases.
+> Test with litmus paper
+- An acid turns **blue litmus red**. A base turns **red litmus blue**.
+> Test with phenolphthalein
+- In an acid it is **colourless**. In a base it is **pink**.
+> Test with methyl orange
+- In an acid it is **pink**. In a base it is **yellow**.
+> Test with pH paper
+- pH less than 7: acid. pH more than 7: base.
+> Test with a carbonate
+- An acid gives **bubbles of carbon dioxide**. A base does not.
+l4 S3|Write the uses of salts.
+- **Common salt (NaCl)**: in our food, and to preserve food
+- **Washing soda (Na₂CO₃)**: to soften hard water, and to make glass, soap and paper
+- **Baking soda (NaHCO₃)**: in baking powder, in fire extinguishers, and to reduce acid in the stomach
+- **Bleaching powder (CaOCl₂)**: to kill germs and to bleach cloth
+- **Plaster of Paris (CaSO₄·½H₂O)**: to set broken bones and to make statues
+l0 N1|Why is sulphuric acid called the king of chemicals?
+- It is used to **prepare a very large number of other compounds**.
+- Fertilisers, drugs, detergents, paints and dyes need it.
+- It is used in **car batteries** and in cleaning metals.
+- The amount of sulphuric acid that a country uses shows how much its industry has grown.

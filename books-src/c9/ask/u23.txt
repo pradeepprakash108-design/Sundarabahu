@@ -1,0 +1,209 @@
+T Garden crops:1|Manure and biofertilisers:2|Growing without soil:3|Medicinal plants and mushrooms:3|Cattle and milk:4|Fish and prawns:5|Earthworms and vermicompost:2|Honey bees:5
+G Name the four branches of horticulture.|Compare manure, compost, green manure and biofertilisers.|Explain hydroponics, aeroponics and aquaponics.|Name the breeds of cattle and the ponds of a fish farm.|Tell the work of the queen, the drones and the workers in a bee hive.
+p1 Pomology: fruits. Olericulture: vegetables. Floriculture: flowers.|Landscape gardening: making beautiful places with plants.
+p2 Animal manure, compost and green manure make the soil rich.|Biofertilisers are useful microbes that give nitrogen and phosphorus.|Earthworms change waste into vermicompost.
+p3 Hydroponics: roots in water with nutrients.|Aeroponics: roots in air, with a mist of nutrients.|Aquaponics: fish and plants together.
+p4 Milch breeds give milk. Draught breeds do farm work. Some breeds do both.|Feed: roughage (grass, hay) and concentrates (grains, oil cakes).
+p5 Fish are moved from one pond to the next as they grow.|Queen lays eggs. Workers do all the work. Drones mate with the queen.
+W Grow a spinach plant in a pot with soil and another in water with nutrients. Compare them after three weeks.|Make a small vermicompost bin with kitchen waste in the school garden.|Find five medicinal plants near your home. Write their Tamil names and uses.
+H Write the differences between hydroponics, aeroponics and aquaponics.|Draw the three kinds of bees.|Write the advantages of vermicompost.
+q0 C1|What is the growing of vegetables called?|Olericulture|Pomology|Floriculture|Pomology is about fruits and floriculture is about flowers.
+q0 N1|Growing vegetables at home in a small place is called...|kitchen gardening|commercial gardening|vegetable forcing|It gives fresh vegetables for the family.
+q0 N1|What is an advantage of a green house?|Crops are safe from bad weather and need less water|It needs no light|It works without plants|The yield is high and very little pesticide is needed.
+q1 C2|Which one is a green manure plant?|Sunhemp|Rice|Mango|The green plants are ploughed into the soil. Dhaincha is another example.
+q1 C2|What is compost?|Organic waste broken down by microbes|A chemical fertiliser|Crushed stone|Crop waste, food waste and dung are used.
+q1 C3|What are biofertilisers?|Living microbes that make the soil richer|Chemicals from a factory|Seeds of pulses|They give nitrogen or phosphorus to the plants.
+q1 N2|Azolla is a floating fern used in rice fields. Which partner helps it to fix nitrogen?|Anabaena|Rhizobium|Yeast|Anabaena is a blue-green microbe that lives in the leaves of Azolla.
+q1 N2|What does mycorrhiza give to the plant?|Phosphorus|Sunlight|Carbon dioxide|It is a fungus that lives with the roots.
+q1 N2|Which one is a free-living bacterium that fixes nitrogen in the soil?|Azotobacter|Rhizobium|Mushroom|It increases the yield of wheat, rice and maize. Rhizobium lives inside root nodules.
+q2 C4|In aeroponics, where are the roots?|In the air, with a mist of nutrients|In soil|In a pot of sand|The mist is sprayed every few minutes.
+q2 C4|What two things are joined in aquaponics?|Fish farming and growing plants|Bees and flowers|Cattle and grass|The waste of the fish gives nutrients to the plants.
+q3 S1|From which plant do we get quinine, the medicine for malaria?|Cinchona|Aloe|Tulsi|It is taken from the bark.
+q3 S1|For which plant is the drug reserpine known? It is used for high blood pressure.|Sarpagandha|Eucalyptus|Nannari|It is in the root of Rauwolfia serpentina.
+q3 S2|To which group do mushrooms belong?|Fungi|Algae|Bacteria|They have no chlorophyll. They are rich in protein and fibre.
+q3 N3|What is the “seed” of a mushroom called?|Spawn|Pin|Casing|Fungal threads are grown on grains to make spawn.
+q3 N3|In mushroom growing, what is “casing”?|Covering the compost with a thin layer of soil|Picking the mushrooms|Drying the mushrooms|It gives support and keeps the compost moist.
+q4 S3|Which one is an Indian milch breed?|Sahiwal|Jersey|Holstein-Friesian|Jersey and Holstein-Friesian are foreign breeds.
+q4 S3|Which breed of Tamil Nadu is known for farm work?|Kangayam|Gir|Red Sindhi|It is a draught breed. Umblachery is another one.
+q4 C6|Which one is roughage?|Hay|Groundnut cake|Rice bran|Roughage has a lot of fibre. Oil cakes and bran are concentrates.
+q4 N4|Who is called the father of the White Revolution?|Verghese Kurien|M.S. Swaminathan|Edward Jenner|He started the National Dairy Development Board and Operation Flood.
+q5 S4|What is fish culture called?|Pisciculture|Sericulture|Apiculture|Apiculture is about bees and sericulture is about silk worms.
+q5 S4|Baby fish that have just come out of the eggs are first kept in...|nursery ponds|stocking ponds|breeding ponds|They stay there for about 60 days.
+q5 N5|Many kinds of fish are grown in one pond. What is it called?|Polyculture|Monoculture|Mariculture|It is also called composite fish culture.
+q5 N6|Which one is a freshwater fish?|Catla|Sea bass|Milk fish|Catla, rohu and mrigal are the Indian major carps.
+q5 N6|Why is fish a good food?|It has protein that is easy to digest|It has a lot of sugar|It has a lot of fibre|It also has vitamins A and D, and useful minerals.
+q5 S5|Which one is a freshwater prawn?|Macrobrachium rosenbergii|Penaeus monodon|Penaeus indicus|The two Penaeus prawns live in the sea.
+q5 N7|Growing prawns in rice fields after the harvest is an old method of Kerala. What is it called?|Pokkali culture|Operation Flood|Vegetable forcing|The rice fields are near the sea coast.
+q6 N8|Which earthworm is used to make vermicompost?|Eisenia fetida|Ascaris|Tapeworm|It is the red worm. Perionyx excavatus and Eudrilus eugeniae are also used.
+q6 C5|What are worm castings?|The digested waste given out by earthworms|The eggs of earthworms|The skin of earthworms|It is a very good manure.
+q6 N8|In the bin method, how long does it take to get vermicompost?|About 60 days|About 5 days|About 2 years|The bin is kept covered, moist and in the shade.
+q7 C7|Which bee lays the eggs?|Queen|Drone|Worker|There is only one queen in a hive. She is the largest.
+q7 C7|From which eggs do drones develop?|Unfertilised eggs|Fertilised eggs|Both|Drones are the males.
+q7 N9|Which one is the Italian bee?|Apis mellifera|Apis dorsata|Apis florea|Apis dorsata is the rock bee and Apis florea is the little bee.
+q7 N10|What is the shape of the cells in a bee comb?|Hexagon|Circle|Square|There are no gaps between them. So little wax holds a lot of honey.
+q7 S6|Which acid keeps honey from spoiling?|Formic acid|Citric acid|Lactic acid|Honey also has sugars, vitamins and minerals.
+a0 C1|What is horticulture? Name its four branches.
+- It is the growing of **fruits, vegetables, flowers and ornamental plants**.
+- **Pomology**: fruits. **Olericulture**: vegetables. **Floriculture**: flowers. **Landscape gardening**: making beautiful places with plants.
+a0 N1|What are the types of vegetable gardens?
+- **Kitchen garden**: small, at home, for the family
+- **Commercial garden**: large, to sell in the market
+- **Vegetable forcing**: in a green house or under other controlled conditions
+a0 N1|What is a green house? Write its advantages.
+- It is a frame covered with **glass or plastic**. Light, heat and water are controlled in it.
+- **Less water** and less pesticide are needed.
+- The yield is **high**, all through the year.
+- The plants are safe from **bad weather**.
+a1 C2|What are animal manure, compost and green manure?
+/ Manure | From what
+/ Animal manure (farmyard manure) | Dung and urine of cattle, with straw
+/ Compost | Crop waste, food waste and dung, broken down by microbes
+/ Green manure | Green plants, such as sunhemp and dhaincha, ploughed into the soil
+a1 C2|Why is biomanuring important in farming?
+- It gives **nitrogen, phosphorus and potassium** to the soil without chemicals.
+- It makes the soil **soft**, so it holds more water and air.
+- Useful **microbes and earthworms** grow in it.
+- It is **cheap**, uses waste, and does not pollute the soil and water.
+a1 C2|Differentiate farmyard manure and sheep manure.
+/ Farmyard manure | Sheep and goat manure
+/ Cattle dung, urine and straw | Droppings of sheep and goats
+/ 0.5% nitrogen | 3% nitrogen
+/ Fewer nutrients | More nutrients
+a1 N2|Write about Rhizobium, Azospirillum, Azotobacter, mycorrhizae and Azolla.
+/ Biofertiliser | What it is | What it does
+/ Rhizobium | Bacterium in root nodules of pulses | Gives nitrogen
+/ Azospirillum | Bacterium | Gives nitrogen to maize, barley, sorghum
+/ Azotobacter | Free-living bacterium | Gives nitrogen, fights fungi
+/ Mycorrhizae | Fungus on the roots | Helps to take in phosphorus
+/ Azolla | Floating fern with Anabaena | Gives nitrogen to rice fields
+a2 C4|What are hydroponics, aeroponics and aquaponics?
+/ Method | Where the roots are
+/ Hydroponics | In water with nutrients, without soil
+/ Aeroponics | In the air, sprayed with a mist of nutrients
+/ Aquaponics | In water that comes from a fish tank
+a3 S1|Name some medicinal plants, the part used and their use.
+/ Plant | Part | Used for
+/ Aloe (katrazhai) | Leaf | Wounds, skin
+/ Tulsi | Leaf | Cold, fever
+/ Nannari | Root | Diarrhoea
+/ Sarpagandha | Root | High blood pressure
+/ Cinchona | Bark | Malaria
+/ Eucalyptus | Leaf | Headache, fever
+/ Nithya kalyani | All parts | Medicines for blood cancer are made from it
+a3 S1|What are secondary metabolites?
+- Plants make **primary metabolites** (carbohydrates, amino acids) for their own growth.
+- They make **secondary metabolites** (alkaloids, terpenoids, flavonoids) for **protection**. Many of our **medicines** come from them.
+a3 S2|Name three edible mushrooms. How can mushrooms be preserved?
+- **Button** mushroom, **oyster** mushroom, **paddy straw** mushroom
+- They are preserved by **freezing, drying, canning** and vacuum cooling.
+a4 C6|What is the feed of dairy cattle?
+- **Roughage**: grass, green fodder, hay, straw. It has a lot of fibre.
+- **Concentrates**: grains, bran, oil cakes. They have more protein and energy.
+- For one milking cow each day: 15 to 25 kg of roughage, 4 to 5 kg of grain mixture and 100 to 150 litres of water.
+a4 S3|Differentiate exotic and indigenous breeds.
+/ Exotic breeds | Indigenous breeds
+/ From foreign countries | From India
+/ Give milk for a longer time | Resist diseases well
+/ Jersey, Brown Swiss, Holstein-Friesian | Sahiwal, Red Sindhi, Gir, Deoni
+a4 N4|What is Operation Flood?
+- It was the **largest dairy programme** in the world. It increased the supply of milk to the cities.
+- **Dr. Verghese Kurien** started it with the National Dairy Development Board. He is the **father of the White Revolution**.
+a5 S5|What is aquaculture? Differentiate shrimp and prawn culture.
+- **Aquaculture** is the farming of fish, prawns, crabs, oysters and seaweeds in water.
+/ Shrimp (marine prawn) | Freshwater prawn
+/ Grown in sea water | Grown in ponds and rivers
+/ Penaeus monodon | Macrobrachium rosenbergii
+a5 N5|What are the types of fish culture?
+- **Extensive**: large area, few fish, natural food
+- **Intensive**: small area, many fish, artificial food
+- **Monoculture**: only one kind of fish
+- **Polyculture**: many kinds of fish together
+- **Integrated**: fish along with paddy, poultry or cattle
+a5 N6|Name the food fishes and write their food value.
+- **Freshwater**: catla, rohu, mrigal, catfish, murrel, tilapia
+- **Sea**: sea bass, grey mullet, milk fish
+- They have **protein** that is easy to digest, **good fats**, calcium, iron, and vitamins A, D and B.
+a5 N7|What are the methods of prawn culture?
+- **Seed collection and hatchery**: young prawns are collected from backwaters or hatched, and then grown.
+- **Paddy cum prawn culture (Pokkali)**: prawns are grown in rice fields near the coast after the harvest. It is an old method of Kerala.
+a6 N8|Which earthworms are used for vermiculture?
+- **Perionyx excavatus** (Indian blue worm)
+- **Eisenia fetida** (red worm)
+- **Eudrilus eugeniae** (African night crawler)
+a6 C5|What are the advantages of vermicompost over chemical fertilisers?
+- It has **all the nutrients** and also vitamins, enzymes and useful microbes.
+- It helps the soil to **hold water** and stops erosion.
+- It has **no poisons** and no germs. It does not harm the soil.
+- It is **cheap** and uses waste.
+a6 C5|What wastes can be used to make vermicompost?
+- **Farm waste**: straw, husk, sugarcane waste
+- **Leaves**, fruit and vegetable waste
+- **Animal waste**: cattle dung, droppings of poultry and sheep
+- Slurry from a biogas plant
+a7 C7|What are the three kinds of bees in a hive and their work?
+/ Bee | What it is | Work
+/ Queen | The largest, a fertile female | Lays eggs
+/ Drone | Male, from an unfertilised egg | Mates with the queen
+/ Worker | The smallest, a female that cannot lay eggs | Collects honey, cares for the young, cleans and guards the hive
+a7 N9|Name the varieties of honey bees.
+- **Indian**: Apis dorsata (rock bee), Apis florea (little bee), Apis indica (Indian bee)
+- **Foreign**: Apis mellifera (Italian bee), Apis adamsoni (African bee)
+a7 N10|How is the bee comb made? Why are its cells hexagonal?
+- The workers make it with **wax** from the glands in their abdomen. It has two layers of **hexagonal cells**.
+- Hexagons fit together **without any gap**. They hold the most honey with the least wax, and they are strong.
+a7 S6|Differentiate pollen and nectar. How is honey formed?
+- **Pollen**: a powder from the anthers of a flower. It has the male cells.
+- **Nectar**: a sweet liquid in the flower.
+- A bee sucks the **nectar** into its honey sac. **Enzymes** change its sugar into honey. It is stored in the comb.
+a7 S6|What are the uses of honey?
+- It kills germs and helps **wounds** to heal.
+- It gives relief in **cough, cold and sore throat**.
+- It is used in **Ayurveda, Siddha and Unani** medicines.
+- It gives quick **energy** and helps digestion.
+l2 C4|What are the advantages of hydroponics?
+- Plants can be grown **without soil**, even in a desert, in a cold place or on a terrace.
+- **Water and nutrients are saved**, because they are used again and again.
+- The growth can be **controlled**, and the yield is high.
+- There are **no weeds** and fewer diseases from the soil.
+- Tomato and seedless cucumber are grown in this way for the market.
+l3 N3|What is mushroom culture? Explain the steps.
+- It is the growing of **edible mushrooms** on farm waste. It takes one to three months.
+- **Composting**: paddy straw is mixed with cow dung and kept at about 50 °C for a week.
+- **Spawning**: the mushroom seed, called **spawn**, is spread on the compost.
+- **Casing**: the compost is covered with a **thin layer of soil**.
+- **Pinning**: tiny white buds, called **pins**, appear.
+- **Harvesting**: at 15 to 23 °C they grow about 3 cm in a week. The first crop is picked in the third week.
+- **Preservation**: by freezing, drying or canning.
+l5 S4|Describe the ponds used in a fish farm.
+- **Breeding pond**: healthy male and female fish are kept here. The female lays eggs.
+- **Hatching pit**: the fertilised eggs are kept here until they hatch.
+- **Nursery pond**: the hatchlings grow for about **60 days**, until they are 2 to 2.5 cm long. They are now called fry.
+- **Rearing pond**: the fry grow for about **three months**, until they are 10 to 15 cm long. They are now called fingerlings.
+- **Stocking pond**: the fingerlings grow until they are **big enough to sell**.
+l4 S3|Classify the breeds of cattle with examples.
+> Dairy breeds: for milk
+- **Indian**: Sahiwal, Red Sindhi, Deoni, Gir
+- **Foreign**: Jersey, Brown Swiss, Holstein-Friesian
+> Draught breeds: for farm work
+- Amritmahal, Kangayam, Umblachery, Malvi, Siri, Hallikar
+> Dual purpose breeds: for milk and work
+- Haryana, Ongole, Kankrej, Tharparkar
+l6 N8|Explain how vermicompost is made by the bin method.
+- Take a **bin** with small holes at the bottom. Fill half of it with **bedding**: straw, leaves, husk, saw dust and manure.
+- Add a little **soil and sand**. Sprinkle water to keep it moist.
+- Put the **earthworms** on the bedding.
+- Add **kitchen, fruit and vegetable waste**.
+- Cover the bin with a **gunny bag** or coconut leaves. It keeps the bin dark and moist and keeps pests away.
+- After about **60 days**, the waste becomes a dark powder. These **worm castings** are the vermicompost.
+x0 |To identify plants and animals of economic importance
+> Aim: to identify the given plants and animals and to write their use
+/ Name | What it is | Economic importance
+/ Rhizobium | Biofertiliser | Lives in root nodules and gives nitrogen to the plant
+/ Nilavembu (Andrographis) | Medicinal plant | Used in Siddha medicine for fever
+/ Aloe vera | Medicinal plant | For wounds and skin care
+/ Agaricus bisporus | Button mushroom | Food, rich in protein
+/ Umblachery | Indian draught breed of cattle | For work in the fields
+/ Catla | Indian major carp | Food fish, grown in ponds
+/ Queen bee | The largest bee | Lays eggs
+/ Worker bee | The smallest bee | Collects honey and makes wax
+> Draw a neat sketch of each one.

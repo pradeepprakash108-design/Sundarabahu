@@ -1,0 +1,153 @@
+T Dyes:1|Electrochemistry:2|Nanochemistry:3|Medicines:4|Radiochemistry:4|Agriculture and food:4|Forensic chemistry:5
+G Tell what makes a good dye and name the types of dyes.|Compare a galvanic cell and an electrolytic cell.|Write the uses and drawbacks of nanomaterials.|Name the kinds of medicines and what they do.|Tell how chemistry helps farmers, food makers and the police.
+p1 A dye must have a good colour, stay on the cloth, and not fade in light or water.|Natural dyes come from plants. Synthetic dyes are made by man.
+p2 A cell changes chemical energy into electrical energy.|Oxidation at the anode, reduction at the cathode.
+p3 1 nanometre = 10⁻⁹ metre|Very small particles have a very large surface. So they behave in a different way.
+p4 Analgesic: relieves pain. Antibiotic: acts against bacteria.|Radioisotopes are used to find and treat diseases.|Chemistry helps to grow food and to keep it safe.
+p5 The colours in an ink can be compared by chromatography.|The chemist studies the evidence and writes a report.
+W Collect five coloured things from the kitchen (turmeric, beetroot...) and dye small pieces of white cloth. Which colour stays after washing?|Make a cell with a lemon, a copper wire and an iron nail.|Read the labels of three food packets and write the additives.
+H Write the differences between a galvanic cell and an electrolytic cell.|Name four food additives and their uses.|What is radiocarbon dating?
+q0 C2|Which one is a property of a good dye?|It does not fade in light|It washes off easily|It has no colour|It must stay fixed to the cloth, and water and light must not change it.
+q0 C3|Which one is a natural dye?|Indigo from a plant|Coal tar dye|Congo red|Turmeric and beetroot also give natural colours.
+q0 N7|Which kind of dye needs a mordant, such as an aluminium salt, to fix it?|Mordant dye|Direct dye|Acid dye|Alizarin is an example. The mordant holds the dye on the cloth.
+q0 N7|Indigo is used in a large vessel. What kind of dye is it?|Vat dye|Acid dye|Basic dye|The large vessel is called a vat. It is used for cotton.
+q0 N7|Which dyes are used for wool and silk?|Acid dyes|Direct dyes|Vat dyes|Picric acid is an example. Direct dyes are used for cotton.
+q1 C4|What does an electrochemical cell in a torch do?|It changes chemical energy into electrical energy|It changes light into sound|It makes heat only|The reaction in the cell gives the electrons.
+q1 S2|What happens at the cathode?|Reduction|Oxidation|Neutralisation|Electrons are gained at the cathode. Oxidation takes place at the anode.
+q1 N5|Which cell uses electricity to cause a chemical change?|Electrolytic cell|Galvanic cell|Dry cell in a torch|It is used in electrolysis and electroplating.
+q1 N5|What joins the two solutions in a galvanic cell?|Salt bridge|Wooden rod|Copper wire|It is a tube with a saturated salt solution.
+q2 C1|One nanometre is equal to...|10⁻⁹ m|10⁻⁶ m|10⁻³ m|It is one billionth of a metre.
+q2 C1|Why do nanoparticles behave differently from big pieces?|They have a very large surface area|They are very heavy|They have no atoms|Most of their atoms are on the surface.
+q2 N1|Which one is a use of nanomaterials?|Sun screen lotion|Building bricks|Cooking gas|They are also used in medicines, electronics and clothes that do not get stains.
+q2 N1|What is a drawback of nanomaterials?|They can be harmful to living things|They are too big|They never react|They are also unstable in air, and there is no fixed way to throw them away safely.
+q3 S1|What does an analgesic do?|It relieves pain|It brings sleep|It kills germs on the skin|Aspirin is an analgesic.
+q3 N2|From where do we get penicillin?|A microorganism|A mineral|An animal|Alexander Fleming discovered it from a mould.
+q3 N2|From which plant do we get quinine?|Cinchona|Neem|Tulsi|It is taken from the bark and is used against malaria.
+q3 N3|What does an anaesthetic do?|It takes away feeling during an operation|It brings down fever|It reduces acid|A local anaesthetic acts only on one part. A general anaesthetic makes the patient unconscious.
+q3 N4|Which medicine brings down fever?|Antipyretic|Antacid|Antiseptic|Paracetamol is an example.
+q3 N4|Which medicine is given for a burning feeling in the stomach?|Antacid|Antimalarial|Antibiotic|It has magnesium and aluminium hydroxides.
+q3 N4|A 1% solution of iodoform is put on a wound. What is it?|Antiseptic|Antipyretic|Antacid|It stops the germs from growing.
+q4 S3|What does radiochemistry study?|Radioactive isotopes and their uses|Radio signals|Batteries|Radioisotopes break up and give off radiation.
+q4 N6|Which isotope is used to find the age of old wood or bones?|Carbon-14|Iodine-131|Cobalt-60|This is called radiocarbon dating.
+q4 N6|Which isotope is used to treat cancer?|Cobalt-60|Carbon-12|Hydrogen-1|This kind of treatment is called radiotherapy.
+q5 S4|Which three elements are given by an NPK fertiliser?|Nitrogen, phosphorus, potassium|Nickel, platinum, krypton|Sodium, phosphorus, calcium|K is the symbol of potassium.
+q5 S4|Why is soil tested?|To know its pH and choose the right crop|To know its colour|To find gold|The pH, the porosity and the texture are found.
+q5 S5|Which food protects us from deficiency diseases?|Vitamins and minerals|Fats|Carbohydrates|Proteins build the body. Carbohydrates and fats give energy.
+q5 N8|What does a preservative do?|It keeps food from spoiling|It gives colour|It makes food sweet|Vinegar and sodium benzoate are preservatives.
+q5 N8|Which one is an artificial sweetener?|Saccharin|Vinegar|Curcumin|It is sweet, but it is not sugar.
+q6 C5|A police laboratory compares the inks of two pens. Which method is used?|Chromatography|Distillation|Electrolysis|The colours in the inks travel different distances.
+q6 N9|Which chemical makes hidden fingerprints on paper visible?|Ninhydrin|Vinegar|Common salt|It turns purple with the amino acids in sweat.
+q6 N9|How can the police find that a driver has taken alcohol?|By a breath test with a chemical reaction|By his weight|By his height|The alcohol in the breath changes the colour of an orange chemical to green.
+a0 C2|What are the characteristics of a dye?
+- It must have a **suitable colour**.
+- It must **fix itself to the cloth**, or be fixed by another substance.
+- It must **not fade in light**.
+- **Water, dilute acids and alkalis** must not change it.
+a0 C3|What are natural and synthetic dyes?
+- **Natural dyes**: from plants and insects. Example: indigo plant, turmeric.
+- **Synthetic dyes**: made in factories, mostly from **coal tar** compounds. Almost all the dyes used today are synthetic.
+a1 C4,S2|What is an electrochemical cell? What happens at its electrodes?
+- It is a device that changes **chemical energy into electrical energy**, or electrical energy into chemical change.
+- It has two **electrodes** and an **electrolyte**.
+- **Anode: oxidation** (electrons are lost). **Cathode: reduction** (electrons are gained).
+a1 N5|What is the difference between a galvanic cell and an electrolytic cell?
+/ Galvanic cell | Electrolytic cell
+/ Chemical energy to electrical energy | Electrical energy to chemical energy
+/ It gives electricity | It uses electricity
+/ Two half cells, joined by a salt bridge | Both electrodes are in the same electrolyte
+/ Example: battery | Example: electroplating, electrolysis
+a1 C4|Can the battery of a watch be recharged like that of a mobile phone?
+- **No.** In a watch battery the chemical reaction goes only **one way**. When the chemicals are used up, it is dead.
+- In a mobile phone battery, the reaction can be **reversed** by passing a current. So it can be charged again and again.
+a2 C1|What is nanochemistry? Why are nanoparticles special?
+- It is the study of the chemistry of very small materials, of the size of a **nanometre (10⁻⁹ m)**.
+- They have a **very large surface area** and high surface energy. So their properties are different from those of big pieces.
+a2 N1|What are the uses of nanomaterials?
+- As **catalysts** that make reactions faster
+- In **sports goods, cycles and cars**, to make them strong
+- In **artificial skin** and implants
+- In **microchips**
+- In **sun screens, cosmetics** and clothes that stop bacteria
+a2 N1|What are the drawbacks of nanomaterials?
+- They are **unstable** and react with oxygen. They can cause an **explosion**.
+- They can be **poisonous** to living things.
+- They are **difficult to make and use**.
+- There is **no fixed safe way** to throw them away.
+a3 S1|What is a drug? What must a good drug be like?
+- A drug is a chemical used to **treat a disease**.
+- It must not be poisonous, must have **no side effects**, and must **act well**.
+a3 N2|Name the sources of drugs with examples.
+/ Source | Drug
+/ Plants | Morphine, quinine
+/ Animals | Insulin, heparin
+/ Microorganisms | Penicillin
+/ Minerals | Liquid paraffin
+/ Made by chemists | Aspirin, paracetamol
+a3 N3|What are anaesthetics? How are they classified?
+- They are drugs that cause **loss of feeling**. They are given before an operation.
+- **General anaesthetic**: the patient becomes **unconscious**. Used for big operations. Example: ether.
+- **Local anaesthetic**: only **one part** of the body loses feeling. Used by dentists.
+a3 N4|Match the kind of medicine with its work.
+/ Medicine | What it does | Example
+/ Analgesic | Relieves pain | Aspirin
+/ Antipyretic | Brings down fever | Paracetamol
+/ Antiseptic | Stops germs on a wound | Iodoform
+/ Antimalarial | Acts against malaria | Quinine, chloroquine
+/ Antibiotic | Acts against bacteria | Penicillin
+/ Antacid | Reduces acid in the stomach | Magnesium hydroxide
+a3 N4|Sudha was hurt in a fire accident. What kinds of drugs may the doctor give her?
+- An **analgesic**, to relieve the pain
+- An **antiseptic**, to clean the wound
+- An **antibiotic**, to stop infection
+- She must take them only as the doctor says.
+a4 S3|What are radioisotopes and radiochemistry?
+- Some isotopes are **unstable**. They break up and give off **radiation**. They are radioisotopes.
+- **Radiochemistry** studies these isotopes and their uses.
+a4 N6|What is radiocarbon dating?
+- It is a method to find the **age of old wood, bones and fossils**.
+- The amount of the isotope **carbon-14** that is left in them is measured.
+a4 N6|How are radioisotopes used in medicine?
+/ Isotope | Use
+/ Iodine-131 | To find and treat problems of the thyroid
+/ Sodium-24 | To find blood clots
+/ Iron-59 | To find anaemia
+/ Cobalt-60 | To treat cancer
+/ Phosphorus-32 | To treat blood and skin diseases
+a5 S4|What is the need for chemical fertilisers in crop fields?
+- Crops take **nutrients** from the soil. The soil becomes poor after many crops.
+- Fertilisers give back **nitrogen, phosphorus and potassium**, so the yield increases. Example: urea, NPK.
+a5 S4|The pH of a field is 5. What should the farmer add?
+- The soil is **acidic**. A **basic** substance must be added, such as **slaked lime** or calcium carbonate.
+- He should not use fertilisers that make the soil more acidic, such as ammonium sulphate.
+a5 S5|What are the three kinds of food?
+- **Body building foods**: proteins
+- **Energy giving foods**: carbohydrates and fats
+- **Protective foods**: vitamins and minerals
+- A **balanced diet** has all three in the right amounts.
+a6 C5|What is forensic chemistry?
+- It is the use of chemistry to **find out the truth about a crime**.
+- The chemist **collects evidence**, **studies it** (blood, DNA, ink), **discusses** it with the police and writes a **report**.
+a6 N9|What are the methods used in forensic chemistry?
+- **Fingerprints**: powder or **ninhydrin** makes hidden fingerprints visible.
+- **Biometrics**: a computer compares fingerprints, the face or the iris with its records.
+- **Alcohol test**: the breath of the driver changes the colour of a chemical from orange to green.
+l0 N7|Explain the types of dyes based on their method of application.
+- **Acid dyes**: acidic. Used for **wool, silk** and synthetic fibres. Example: picric acid.
+- **Basic dyes**: have a basic group (–NH₂). Used for animal and plant fibres.
+- **Mordant dyes**: do not stick to cotton by themselves. The cloth is first treated with a **mordant** (a salt of aluminium, chromium or iron). Example: alizarin.
+- **Direct dyes**: stick **directly** to cotton and rayon. Example: Congo red.
+- **Vat dyes**: used only for **cotton**, in a large vessel called a vat. Example: indigo.
+l5 N8|Name the food additives and explain their functions.
+/ Additive | What it does | Example
+/ Preservatives | Keep food from spoiling | Vinegar, sodium benzoate
+/ Colourants | Give a pleasant colour | Carotenoids, curcumin
+/ Artificial sweeteners | Give a sweet taste | Saccharin, cyclamate
+/ Flavour enhancers | Improve the taste | Monosodium glutamate
+/ Antioxidants | Stop the oxidation of food | Vitamin C, vitamin E
+l1 N5|Explain a galvanic cell. How does it produce electricity?
+- It changes **chemical energy into electrical energy**.
+- It has two half cells. In one, the **anode** is in its electrolyte. In the other, the **cathode** is in its electrolyte.
+- The two solutions are joined by a **salt bridge**. The two electrodes are joined by a **wire**.
+- At the anode there is **oxidation**: the metal gives electrons.
+- The electrons flow through the wire to the cathode. There they are used in **reduction**.
+- This flow of electrons is the **electric current**. It goes on as long as the redox reaction goes on.

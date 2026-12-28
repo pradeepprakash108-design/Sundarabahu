@@ -1,0 +1,159 @@
+T What food gives us:1|Vitamins:2|Minerals:2|Diseases from poor food:0|Keeping food safe:3|Adulteration and quality marks:4
+G Name the nutrients and what they do.|Match vitamins and minerals with their diseases.|Explain the ways to preserve food.|Test some foods for adulteration at home.|Read the quality mark on a food packet.
+p1 Carbohydrates and fats give energy.|Proteins build and repair the body.
+p2 Vitamin A: eyes. Vitamin C: gums. Vitamin D: bones.|Calcium: bones and teeth. Iron: blood. Iodine: thyroid gland.
+p3 A balanced diet has all the nutrients in the right amounts.|Water and fibre are needed too.|Germs need water and warmth. So drying and cooling keep food safe.
+p4 Pasteurisation: heat the milk to 63 °C for 30 minutes and cool it quickly.|Adulteration: adding a cheap thing to food, or taking out a good one.|Look for Agmark, FPO and FSSAI on the packet.
+W Read the label of a food packet: contents, date of making, last date of use, price and quality mark.|Do the milk test: put a drop on a slanting plate. Does it leave a white trail?|Plan one day’s food with all the nutrients at a low cost.
+H Make a table of the vitamins A, D, E and K with their sources and diseases.|Explain any two methods of preserving food.|What are the effects of eating adulterated food?
+q0 C1|Which nutrient is the main source of energy?|Carbohydrates|Vitamins|Minerals|Rice, wheat, sugar and potato have carbohydrates.
+q0 C1|Which nutrient is needed for growth and repair of the body?|Proteins|Fats|Carbohydrates|Pulses, eggs, fish and milk have proteins.
+q0 C1|What are proteins made of?|Amino acids|Fatty acids|Glucose|Nine of them must come from our food.
+q1 C2|Lack of which vitamin causes night blindness?|Vitamin A|Vitamin C|Vitamin K|Carrot, papaya and leafy vegetables have vitamin A.
+q1 C2|Which vitamin is called the sunshine vitamin?|Vitamin D|Vitamin A|Vitamin B1|Our skin makes it in sunlight.
+q1 C2|Lack of vitamin C causes...|scurvy|rickets|beriberi|The gums swell and bleed. Amla, lemon and orange have vitamin C.
+q1 S1|Lack of vitamin B1 (thiamine) causes...|beriberi|scurvy|goitre|The nerves and the muscles become weak.
+q1 S1|Which vitamin is needed for the clotting of blood?|Vitamin K|Vitamin C|Vitamin B1|Without it, a wound bleeds for a long time.
+q1 S1|Which vitamins dissolve in fat?|A, D, E and K|B and C|Only B|Vitamins B and C dissolve in water.
+q1 C2|Who found that citrus fruits cure scurvy?|James Lind|Louis Pasteur|Isaac Newton|He was a doctor who studied sailors.
+q2 C3|Which mineral is needed to make haemoglobin?|Iron|Calcium|Iodine|Lack of iron causes anaemia. Dates and greens have iron.
+q2 C3|Lack of iodine causes...|goitre|anaemia|rickets|Iodised salt gives us iodine. It is needed for the thyroid gland.
+q2 C3|Which mineral makes bones and teeth strong?|Calcium|Iron|Sodium|Milk is a good source of calcium.
+q3 N1|A child of 3 years eats only carbohydrates and gets no protein. Which disease can come?|Kwashiorkor|Goitre|Scurvy|It affects children of 1 to 5 years.
+q3 N1|Marasmus affects babies who do not get enough...|carbohydrates, fats and proteins|salt|water only|It usually affects babies below one year.
+q3 C4|Which one is an internal factor that spoils food?|Moisture in the food|A dirty vessel|Insects|Enzymes in the food are also an internal factor.
+q4 C5|How does salt preserve a pickle?|It removes water from the food|It makes the food hot|It adds water|Germs cannot grow without water.
+q4 C5|At what temperature is milk kept for 30 minutes in pasteurisation?|63 °C|100 °C|0 °C|Then it is cooled suddenly. The germs are killed.
+q4 N2|Which method stops onions and potatoes from sprouting?|Irradiation|Salting|Smoking|The food is treated with X-rays, gamma rays or UV rays.
+q4 N2|Why is oil added to pickles?|It keeps air away from the food|It makes it sweet|It adds water|Germs cannot grow without air.
+q4 N2|Which food is preserved by smoking?|Meat and fish|Milk|Fruit juice|The smoke dries the food.
+q4 N3|Which one is a synthetic preservative?|Sodium benzoate|Common salt|Sugar|It is used in sauces and jams. Salt, sugar and oil are natural preservatives.
+q5 C6|What is adulteration?|Adding or removing something, so that the quality of food becomes poor|Cooking food well|Packing food|Mixing water with milk is an example.
+q5 N4|Which chemical is used in a wrong way to ripen mangoes and bananas?|Calcium carbide|Common salt|Vinegar|It is an adulterant that is added on purpose.
+q5 N4|Pesticide left on vegetables is what kind of adulterant?|Incidental (added without intention)|Natural|Intentional|It comes from carelessness.
+q5 N6|Coffee powder is put in water. Which part shows tamarind seed powder?|The part that sinks|The part that floats|The part that shines|Pure coffee powder floats.
+q5 N6|A cotton wick is dipped in honey and lit. It makes a cracking sound. What does it show?|Sugar syrup is mixed in it|The honey is pure|The honey is old|Pure honey burns without a sound.
+q5 N5|Which one can be an effect of eating adulterated food?|Vomiting and diarrhoea|Better eyesight|Stronger bones|It can also harm the liver and the kidneys.
+q5 C7|Which mark is given to agricultural products?|Agmark|ISI|FPO|Pulses, honey, butter and spices carry this mark.
+q5 N7|Which mark is seen on jam and fruit juice?|FPO|ISI|Hallmark|FPO means Fruit Process Order.
+q5 N7|For which things is the ISI mark given?|Industrial products such as switches and wires|Vegetables|Milk|It is now given by the Bureau of Indian Standards.
+a0 C1|What are the main nutrients and their work?
+/ Nutrient | Work | Sources
+/ Carbohydrates | Energy | Rice, wheat, sugar, potato
+/ Proteins | Growth and repair | Pulses, egg, fish, milk
+/ Fats | Energy, and to protect the cells | Oil, butter, egg yolk
+/ Vitamins | Protect from diseases | Fruits, vegetables
+/ Minerals | Bones, blood, nerves | Milk, greens, salt
+a1 S1|Name the B vitamins, E and K with their deficiency diseases.
+/ Vitamin | Disease | What happens
+/ B1 (thiamine) | Beriberi | Weak muscles and nerves
+/ B2 (riboflavin) | Ariboflavinosis | Cracks at the corners of the mouth
+/ B3 (niacin) | Pellagra | Skin trouble, loss of memory
+/ B6 (pyridoxine) | Dermatitis | Scaly skin
+/ B12 | Pernicious anaemia | Too few red blood cells
+/ E | Sterility | Problems in reproduction
+/ K | Poor clotting | Wounds bleed for a long time
+a1 C2|What are the sources and diseases of vitamins A, C and D?
+/ Vitamin | Sources | Disease
+/ A (retinol) | Carrot, papaya, greens | Night blindness
+/ C (ascorbic acid) | Amla, lemon, orange | Scurvy
+/ D (calciferol) | Egg, milk, sunlight | Rickets
+a1 C2|What helps the body to get and use vitamin D?
+- **Sunlight** on the skin. The skin makes vitamin D from it.
+- **Fat** in the food, because vitamin D dissolves in fat.
+a2 C3|Write one function of calcium, sodium, iron and iodine.
+/ Mineral | Function | If it is lacking
+/ Calcium | Strong bones and teeth, clotting of blood | Weak bones, osteoporosis
+/ Sodium | Balance of fluids, nerve messages | Muscle cramps
+/ Iron | Part of haemoglobin | Anaemia
+/ Iodine | Thyroid hormones | Goitre
+a2 C3|What is the difference between macrominerals and microminerals?
+/ Macrominerals | Microminerals
+/ Needed in larger amounts | Needed in very small amounts
+/ Calcium, sodium, potassium | Iron, iodine, zinc
+a2 C3|A girl has anaemia. The doctor asks her to eat greens and dates. Why?
+- Greens and dates have a lot of **iron**.
+- Iron is needed to make **haemoglobin**, which carries oxygen. So the anaemia is cured.
+a3 N1|Differentiate kwashiorkor and marasmus.
+/ Kwashiorkor | Marasmus
+/ Lack of protein only | Lack of carbohydrates, fats and proteins
+/ Children of 1 to 5 years | Babies below one year
+/ Swollen belly, face and feet | Very thin body, bones can be seen
+a3 C4|What spoils food?
+- **Internal factors**: enzymes and moisture in the food
+- **External factors**: dirty vessels, an unclean kitchen, adulterants and poor storage
+a4 C5|Why is salt used to preserve food?
+- Salt **removes the water** from the food by osmosis. Without water, **bacteria cannot grow**.
+- Fish, lemon, raw mango and pickles are preserved with salt.
+a4 N2|How do smoking, irradiation and oil preserve food?
+- **Smoking**: the smoke **dries** meat and fish.
+- **Irradiation**: X-rays, gamma rays or UV rays **kill the germs** and keep the food fresh.
+- **Oil**: it keeps **air away** from the pickle, so germs cannot grow.
+a4 N3|What are synthetic preservatives? Give examples.
+- They are chemicals added to food to **slow down the growth of germs**.
+- Examples: **sodium benzoate**, citric acid, vinegar, potassium bisulphite. They are used in sauces, jams and packed foods.
+a5 C6|What is an adulterant?
+- It is a substance that is used to **make food impure** or of poor quality. Example: water in milk, chalk powder in sugar.
+a5 N4|What are the three kinds of adulterants?
+- **Natural**: poisons that are already in the food. Example: some mushrooms, seeds of apple and cherry.
+- **Incidental**: they get in by carelessness. Example: pesticide, insects, droppings of rats, germs.
+- **Intentional**: added to make money. Example: calcium carbide to ripen fruits, wax on apples, colours on vegetables.
+a5 N4|Name any two substances in food that are naturally poisonous.
+- **Prussic acid** in the seeds of apple and cherry
+- The poison in some **wild mushrooms**
+a5 N5|What are the effects of eating adulterated food?
+- **Fever, vomiting, diarrhoea** and stomach trouble
+- **Allergy, asthma** and skin problems
+- Damage to the **kidneys and the liver**, and even **cancer**
+a5 N6|How can we find adulterants at home?
+/ Food | Test | What we see
+/ Milk | Put a drop on a slanting plate | Pure milk flows slowly and leaves a trail. Milk with water flows fast.
+/ Honey | Light a cotton wick dipped in it | Pure honey burns. Honey with sugar syrup makes a cracking sound.
+/ Sugar | Dissolve it in water | Chalk powder settles down.
+/ Coffee powder | Sprinkle it on water | Coffee floats. Tamarind seed powder sinks.
+/ Grains | Look carefully | Stones and sand can be picked out.
+a5 N7|Give the full forms: ISI, FPO, AGMARK, FCI, FSSAI.
+- **ISI**: Indian Standards Institution
+- **FPO**: Fruit Process Order
+- **AGMARK**: Agricultural Marking
+- **FCI**: Food Corporation of India
+- **FSSAI**: Food Safety and Standards Authority of India
+a5 C7|What must Sanjana look for on the label of a jam bottle?
+- The **quality mark** (FPO, FSSAI)
+- The **date of making** and the **last date of use**
+- The **contents**, the weight and the price (MRP)
+- We must not eat food after the last date. Germs may grow in it and make us ill.
+l4 C5|Explain the methods of preserving food.
+- **Drying**: water is removed by sun or hot air. Example: grains, fish, dry fruits.
+- **Smoking**: smoke dries meat and fish.
+- **Cold storage and freezing**: germs grow slowly or not at all in the cold. Example: vegetables, milk.
+- **Pasteurisation**: milk is heated to **63 °C for 30 minutes** and suddenly cooled.
+- **Canning**: food is sealed in clean, airtight tins and heated.
+- **Irradiation**: X-rays or gamma rays kill the germs.
+- **Preservatives**: salt, sugar and oil are natural. Sodium benzoate and vinegar are synthetic.
+l1 C2,S1|How are vitamins useful to us? Tabulate the fat-soluble vitamins.
+- Vitamins are needed in **very small amounts**, but the body cannot work without them. They **protect us from diseases**.
+/ Vitamin | Sources | Disease | Symptoms
+/ A | Carrot, papaya, greens, egg | Night blindness, dry eyes | Cannot see in dim light
+/ D | Egg, milk, fish, sunlight | Rickets | Bow legs, weak ribs
+/ E | Whole wheat, vegetable oil, milk | Sterility | Problems in reproduction
+/ K | Greens, soya bean, milk | Poor clotting | Too much bleeding
+l5 N7|Explain the role of the food control agencies in India.
+/ Agency or mark | Role
+/ ISI (now BIS) | Certifies industrial products: switches, wires, heaters, kitchen appliances
+/ AGMARK | Certifies agricultural and livestock products: cereals, pulses, honey, butter
+/ FPO | Certifies fruit products: juice, jam, sauce, pickles
+/ FCI | Buys grains at a fair price from farmers, stores them and supplies them all over the country
+/ FSSAI | Makes the rules for food safety and protects public health
+x5 |To find adulterants in food samples
+> Aim: to find out if the given samples are pure
+> Things needed: beakers with water, glass bowl, spoon, match box, samples of food
+> Steps: put a little of each sample into a beaker of water and watch. For honey, light a cotton wick dipped in it.
+/ Sample | What we see | What it shows
+/ Pepper | Some seeds float | Papaya seeds are mixed in it
+/ Honey | The wick makes a cracking sound | Sugar syrup is mixed in it
+/ Sugar | A white powder settles | Chalk powder is mixed in it
+/ Chilli powder | A red powder settles fast at the bottom | Brick powder is mixed in it
+/ Green peas | The water becomes green | A colour is added
+/ Tea powder | Colour spreads at once on a wet filter paper | A colour is added
+> Result: write which of your samples are pure and which are not.

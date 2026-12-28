@@ -1,0 +1,159 @@
+T How sound travels:1|Parts of a wave:2|Loudness, pitch, quality:2|Speed of sound:2|Reflection and echo:3|Ultrasound, SONAR and the ear:4
+G Explain why sound needs a medium.|Use v = nλ in sums.|Tell loudness, pitch and quality apart.|Find a distance from an echo.|Name the uses of ultrasound and the parts of the ear.
+p1 A vibrating body makes sound.|Sound needs a medium. It cannot travel in vacuum.|Compression: particles close together. Rarefaction: particles far apart.
+p2 Frequency: vibrations in one second. Unit: hertz.|High frequency, high pitch. Large amplitude, loud sound.|v = nλ
+p3 Echo: the sound comes back from a wall or a hill.|Distance = speed × time ÷ 2|The nearest wall for an echo is about 17 m away.
+p4 We hear from 20 Hz to 20,000 Hz.|Ultrasound: above 20,000 Hz. It is used in SONAR and in scans.|Outer ear → eardrum → three small bones → cochlea → brain
+W Tie a thread to a spoon, hold the thread to your ear and tap the spoon. What do you hear?|Clap in front of a far wall. Do you hear an echo? Try from nearer and farther places.|Blow over bottles with different levels of water. Which one gives the highest pitch?
+H Draw a sound wave and mark the wavelength and the amplitude.|A wave has a frequency of 500 Hz and a wavelength of 0.68 m. Find its speed.|Write five uses of ultrasound.
+q0 C1|What makes a sound?|Vibration of a body|Colour of a body|Weight of a body|Touch a ringing bell and you can feel it vibrate.
+q0 C2|A bell rings in a glass jar. The air is slowly pumped out. What happens to the sound?|It becomes weak and then stops|It becomes louder|It does not change|Sound needs a medium. It cannot travel through vacuum.
+q0 C2|You and a friend stand on the Moon. Can you hear each other talk without a radio?|No, there is no air|Yes, very clearly|Only at night|There is no medium to carry the sound.
+q0 C3|In a sound wave, the particles of air move...|to and fro along the direction of the wave|up and down across the wave|from the speaker to the ear|So sound is a longitudinal wave. Only the disturbance travels.
+q0 C3|What is a compression?|A region where the particles are close together|A region where the particles are far apart|The loudest part of a sound|The other region is called a rarefaction.
+q0 C1|Which part vibrates when we play the cymbals?|Metal plates|Stretched strings|Air columns|In a veena the strings vibrate. In a flute the air column vibrates.
+q1 C4|What is the unit of frequency?|Hertz|Metre|Second|1 hertz is one vibration per second.
+q1 C4|The distance between two neighbouring compressions is the...|wavelength|amplitude|time period|Its symbol is λ and its unit is the metre.
+q1 C4|A fork makes 100 vibrations in one second. What is its time period?|0.01 s|100 s|1 s|T = {1¦n} = {1¦100} = 0.01 s.
+q1 N1|What is a sound below 20 Hz called?|Infrasonic sound|Ultrasonic sound|Supersonic sound|We cannot hear it. Elephants can.
+q1 N1|Which range can a human ear hear?|20 Hz to 20,000 Hz|0 Hz to 20 Hz|20,000 Hz to 50,000 Hz|Below this range is infrasonic, above it is ultrasonic.
+q2 C5|On what does the loudness of a sound depend?|Amplitude|Frequency|Wavelength|A larger amplitude carries more energy.
+q2 C5|What is the unit of the loudness level (intensity level) of sound?|Decibel|Hertz|Newton|It is named after Alexander Graham Bell.
+q2 C5|A sound has a high frequency. Then its pitch is...|high|low|zero|A high pitch sound is shrill, like a whistle.
+q2 C5|A flute and a veena play the same note equally loud. How can we tell them apart?|By the quality (timbre)|By the pitch|By the loudness|Each instrument has its own quality.
+q3 C7|In which medium does sound travel the fastest?|Steel|Water|Air|Sound is fastest in solids and slowest in gases.
+q3 C7|The air becomes hotter. What happens to the speed of sound in it?|It increases|It decreases|It becomes zero|It is 330 m/s at 0 °C and about 340 m/s at 25 °C.
+q3 C6|Which formula gives the speed of a wave?|v = nλ|v = {n¦λ}|v = {λ¦n}|Speed = frequency × wavelength.
+q3 C6|A plane flies at supersonic speed. What does this mean?|It is faster than sound|It is as fast as light|It is slower than sound|Its speed is greater than the speed of sound in air.
+q4 C8|A sound hits a wall at 40° to the normal. At what angle is it reflected?|40°|80°|50°|The angle of reflection is equal to the angle of incidence, as in light.
+q4 C9|What is the shortest distance to a wall for a clear echo?|About 17 m|About 340 m|About 1 m|The sound must take at least 0.1 s: 340 × 0.1 = 34 m to go and come back.
+q4 C10|Why are the walls of a big hall covered with soft materials?|To reduce reverberation|To make the hall cooler|To make the sound louder|Soft materials absorb the sound, so it does not go on for a long time.
+q4 N2|How does a megaphone make a sound go far?|It sends the sound in one direction by many reflections|It makes the air hot|It changes the sound into light|The cone does not allow the sound to spread to all sides.
+q4 N2|Which instrument does a doctor use to hear the heartbeat?|Stethoscope|Thermometer|Barometer|The sound reaches the ears by many reflections in its tube.
+q5 C11|What is the frequency of ultrasound?|More than 20,000 Hz|Less than 20 Hz|Between 20 Hz and 20,000 Hz|Dogs, bats and dolphins can hear ultrasound.
+q5 C12|For what is SONAR used?|To find the depth of the sea|To measure the weight of a ship|To find the height of a hill|The ultrasound goes to the sea bed and comes back.
+q5 S1|How can ultrasound help a patient with kidney stones?|It breaks the stones into fine grains|It makes the stones bigger|It cools the kidney|The grains then go out with the urine.
+q5 S1|How can we find a crack inside a metal block without cutting it?|With ultrasound|With a barometer|With a lamp|The ultrasound is reflected back by the crack.
+q5 N3|What does an ECG show?|The electrical activity of the heart|The size of the lungs|The sound of the brain|ECG means electrocardiogram. Doctors use it to check the heart.
+q5 C13|Which part of the ear changes the vibrations into electrical signals?|Cochlea|Eardrum|Pinna|The signals go to the brain through the auditory nerve.
+a0 C2|Describe the bell jar experiment. What does it show?
+- An electric bell is hung inside an **airtight glass jar**. We can hear it ring.
+- The air is slowly taken out with a **vacuum pump**. The sound becomes weaker and weaker.
+- When there is no air, we **cannot hear** the bell. So **sound needs a medium**.
+a0 C3|How does the sound of a vibrating body reach your ears?
+- The body vibrates and pushes the air particles near it.
+- These particles push the next ones and come back to their places. In this way **compressions and rarefactions** move forward.
+- When they reach the ear, the **eardrum vibrates** and we hear the sound.
+a1 C4|Define the five characteristics of a sound wave.
+- **Amplitude (A)**: the largest displacement of a particle from its rest position. Unit: metre.
+- **Frequency (n)**: the number of vibrations in one second. Unit: hertz.
+- **Time period (T)**: the time for one complete vibration. Unit: second.
+- **Wavelength (λ)**: the distance between two neighbouring compressions. Unit: metre.
+- **Speed (v)**: the distance travelled by the wave in one second. Unit: m/s.
+a1 C4|Which quantity has the unit hertz? Define it.
+- **Frequency.** It is the number of vibrations made in **one second**.
+a1 N1|What are infrasonic, audible and ultrasonic sounds?
+/ Sound | Frequency | Who can hear it
+/ Infrasonic | Less than 20 Hz | Elephants, whales
+/ Audible | 20 Hz to 20,000 Hz | Human beings
+/ Ultrasonic | More than 20,000 Hz | Dogs, bats, dolphins
+a2 C5|What are loudness, pitch and quality?
+/ Quality of sound | It depends on | It helps us to tell
+/ Loudness | Amplitude | A loud sound from a soft sound
+/ Pitch | Frequency | A shrill sound from a flat sound
+/ Quality or timbre | Shape of the wave | A flute from a veena
+a3 C7|In which medium does sound travel faster, iron or water? Give the reason.
+- In **iron**. The speed is 5950 m/s in iron and about 1498 m/s in water.
+- The particles of a solid are **closer** and are held more tightly, so they pass the vibration faster.
+a3 C6|What is supersonic speed?
+- A speed that is **greater than the speed of sound** in air is a supersonic speed.
+- Bullets and some jet planes have this speed. They make a very loud sound called a **sonic boom**.
+a4 C9|What is an echo? What is needed to hear one?
+- An echo is the **sound heard again** after it is reflected by a building or a hill.
+- The time between the sound and its echo must be at least **0.1 second**. So the wall must be at least **17 m** away.
+a4 C10|What is reverberation? How can we reduce it?
+- It is the **sound that goes on** in a big hall because of repeated reflections from the walls.
+- Cover the walls and the roof with **sound absorbing materials**: fibre board, curtains, rough plaster and soft seats.
+a4 N2|How are a megaphone and a stethoscope based on the reflection of sound?
+- **Megaphone, horn, nathaswaram**: a tube with a cone reflects the sound again and again. The sound goes in **one direction**.
+- **Stethoscope**: the sound of the heart reaches the doctor’s ears by **many reflections in the tube**.
+a5 C11|What is ultrasound?
+- It is sound with a frequency **greater than 20,000 Hz**. We cannot hear it.
+- **Bats and dolphins** use it to find their way and their food.
+a5 N3|What is an ECG?
+- ECG means **electrocardiogram**. It is a record of the **electrical activity of the heart**.
+- It is printed on paper. Doctors use it to find heart problems.
+l0 C3|Explain how compressions and rarefactions are produced.
+- Strike a tuning fork. Its prongs move to and fro.
+- When a prong moves **outwards**, it pushes the air particles close together. This is a **compression**, a region of high pressure.
+- When the prong moves **inwards**, the particles spread out. This is a **rarefaction**, a region of low pressure.
+- As the fork goes on vibrating, compressions and rarefactions are made one after another and **move forward** in the air.
+- The particles only move to and fro along the direction of the wave. So sound is a **longitudinal wave**.
+l4 C8|How will you verify the laws of reflection of sound?
+- Keep two long tubes on a table in front of a **smooth wall**. Draw the **normal** between them.
+- Keep a ticking clock at the end of one tube. Put your ear at the end of the other tube.
+- Turn the second tube until you hear the tick **most clearly**.
+- Measure the two angles from the normal. **Angle of incidence = angle of reflection**.
+- Lift the second tube a little above the table. The sound becomes weak. So the incident sound, the reflected sound and the normal are in the **same plane**.
+l5 S1|List the uses of ultrasound.
+- **Cleaning**: it removes tiny particles from objects kept in a liquid.
+- **Finding cracks** in metal blocks.
+- **Echocardiography**: it gives a picture of the heart.
+- **Scans**: it shows the inner parts of the body.
+- **Kidney stones**: it breaks small stones into fine grains.
+- **SONAR**: it finds the depth of the sea and the place of submarines.
+l5 C12|Explain how SONAR works.
+- SONAR means **SOund Navigation And Ranging**.
+- It has a **transmitter** and a **detector**, fixed at the bottom of a ship.
+- The transmitter sends **ultrasonic waves** into the water. They hit the sea bed or an object and come back.
+- The detector receives them and changes them into **electrical signals**.
+- The time t between sending and receiving is measured. v is the speed of sound in water.
+= 2d = v × t, ~ so ~ d = ~ v × t¦2
+- It is used to find the **depth of the sea**, underwater hills, submarines and icebergs.
+l5 C13|Explain the structure and working of the human ear.
+> Outer ear
+- The **pinna** collects the sound. It passes through the **ear canal** to the **eardrum**. The eardrum vibrates.
+> Middle ear
+- Three small bones, the **hammer, anvil and stirrup**, make the vibrations stronger.
+> Inner ear
+- The **cochlea** changes the vibrations into **electrical signals**.
+- The **auditory nerve** takes the signals to the **brain**. The brain understands them as sound.
+s1 C4|The frequency of a source of sound is 600 Hz. How many times does it vibrate in a minute?
+g n = 600 Hz (600 vibrations in 1 second)|Time = 1 minute = 60 s
+f Number of vibrations = n × time
+e = 600 × 60 = 36000
+r It vibrates 36,000 times in a minute.
+s3 C6|A sound wave has a frequency of 2 kHz and a wavelength of 15 cm. How long does it take to travel 1.5 km?
+g n = 2 kHz = 2000 Hz|λ = 15 cm = 0.15 m|d = 1.5 km = 1500 m
+f v = nλ
+f t = ~ d¦v
+e v = 2000 × 0.15 = 300 m/s
+e t = ~ 1500¦300 ~ = 5 s
+r It takes 5 s.
+s3 C6|The speed of sound in air is 344 m/s. Find the wavelength of a wave of frequency 22 MHz.
+g v = 344 m/s|n = 22 MHz = 22 × 10⁶ Hz
+f λ = ~ v¦n
+e λ = ~ 344¦22 × 10⁶
+e = 15.64 × 10⁻⁶ m
+r The wavelength is 15.64 μm.
+s3 C6|A stone is dropped from a tower 750 m high into a pond at its base. After how many seconds is the splash heard? (g = 10 m/s², speed of sound = 340 m/s)
+g h = 750 m, u = 0|g = 10 m/s²|v = 340 m/s
+f h = ½gt₁² for the stone
+f t₂ = ~ h¦v ~ for the sound
+e t₁² = ~ 2 × 750¦10 ~ = 150, so t₁ = 12.25 s
+e t₂ = ~ 750¦340 ~ = 2.21 s
+e Total time = 12.25 + 2.21 = 14.46 s
+r The splash is heard after about 14.5 s.
+s4 C9|A man fires a gun and hears the echo after 5 s. He moves 310 m towards the hill and fires again. He hears the echo after 3 s. Find the speed of sound.
+g First time: 5 s|Second time: 3 s|He is 310 m nearer
+f Distance = speed × time, for going and coming back
+e First: 2d = 5v
+e Second: 2d − 620 = 3v
+e 5v − 3v = 620, so v = ~ 620¦2 ~ = 310 m/s
+r The speed of sound is 310 m/s.
+s5 C12|A ship sends ultrasound to the sea bed and gets it back after 3.42 s. The speed is 1531 m/s. How deep is the sea?
+g t = 3.42 s|v = 1531 m/s
+f d = ~ v × t¦2
+e d = ~ 1531 × 3.42¦2 ~ = ~ 5236¦2
+e = 2618 m
+r The sea is 2618 m deep.

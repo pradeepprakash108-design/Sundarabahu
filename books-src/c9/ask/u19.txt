@@ -1,0 +1,111 @@
+T Tropism:1|Nastic movements:2|Photosynthesis:3|Transpiration:4
+G Name the tropisms with examples.|Tell a tropic movement from a nastic movement.|Write the equation of photosynthesis.|Explain the types of transpiration.
+p1 Tropism: growth in the direction of a stimulus.|Shoot: towards light. Root: towards gravity and water.|Pea tendril: responds to touch.
+p2 Nastic movement: it does not depend on the direction of the stimulus.|Touch-me-not folds its leaves because the water pressure in special cells changes.
+p3 Plants need sunlight, chlorophyll, water and carbon dioxide.|They make glucose and give out oxygen.|Iodine turns blue-black with starch.
+p4 Transpiration: loss of water vapour from the plant.|Most of it goes out through the stomata. Guard cells open and close them.
+W Keep a seedling in a box with a hole on one side. Look at it after three days.|Tie a clear plastic bag over a few leaves of a plant in the sun. What do you see after two hours?|Touch the leaves of a touch-me-not plant from different sides. Does the direction matter?
+H Write the differences between tropic and nastic movements.|Draw a stoma and mark the guard cells.|Write the equation of photosynthesis.
+q0 C2|A shoot bends towards a window. What is this movement?|Phototropism|Geotropism|Hydrotropism|Photo means light. The shoot grows towards the light.
+q0 C2|Why do roots grow downwards?|Geotropism|Phototropism|Thigmotropism|Geo means the Earth. Roots respond to gravity.
+q0 C2|A climbing plant winds around a stick. Which movement helps it?|Thigmotropism|Chemotropism|Hydrotropism|It is a response to touch.
+q0 N1|A pollen tube grows towards the sugar of the stigma. What is this?|Chemotropism|Phototropism|Geotropism|It is a response to a chemical.
+q0 C2|How does the shoot respond?|Positively to light, negatively to gravity|Negatively to light, positively to gravity|Negatively to both|It grows towards the light and away from the ground.
+q0 C1|What does a positive tropism mean?|Growth towards the stimulus|Growth away from the stimulus|No growth|Growth away from the stimulus is a negative tropism.
+q0 N1|Which one is chemotropism?|A pollen tube that grows towards the ovule|A root that grows towards water|A flower that opens in the morning|The chemical comes from the pistil.
+q1 C3|Touch-me-not folds its leaves when we touch it. What is this movement?|Thigmonasty|Thigmotropism|Photonasty|The direction of the touch does not matter. So it is a nastic movement.
+q1 N2|A moon flower opens at night and closes in the day. What is this?|Photonasty|Thermonasty|Phototropism|It is a response to light, but not in any special direction.
+q1 N2|A tulip flower opens when it becomes warm. What is this?|Thermonasty|Photonasty|Geotropism|Thermo means heat.
+q1 C3|Which one is true about nastic movements?|They are fast and can be reversed|They are slow growth movements|They take place in the root only|Tropic movements are slow, because they depend on growth.
+q1 C3|Which plant traps insects by a nastic movement?|Venus flytrap|Sunflower|Mango|Its leaf closes very fast when an insect touches it.
+q2 C4|What does a plant need for photosynthesis?|Sunlight, chlorophyll, water and carbon dioxide|Soil, oxygen and darkness|Only water|It makes glucose and gives out oxygen.
+q2 C4|Which energy change takes place in photosynthesis?|Light energy to chemical energy|Chemical energy to light energy|Heat energy to sound energy|The energy of the light is stored in the glucose.
+q2 C5|A leaf is tested with iodine. Which colour shows starch?|Blue-black|Yellow|Green|The part of the leaf without starch stays brown.
+q2 C5|Why is a plant kept in the dark before the starch test?|To remove the starch in its leaves|To make the leaves green|To make it grow tall|Then any starch that we find later was made during the experiment.
+q2 C4|What is the green pigment in the leaves called?|Chlorophyll|Haemoglobin|Iodine|It absorbs the light energy.
+q3 C6|What is transpiration?|Loss of water vapour from the plant|Making of food by the plant|Taking in water by the roots|It takes place mostly through the leaves.
+q3 C7|Through which part does most of the water vapour go out?|Stomata|Lenticels|Cuticle|It is 90 to 95 percent of the water that is lost.
+q3 C7|Where are the lenticels found?|On the bark of woody stems|On the root tip|Inside the flower|They are tiny openings. A small amount of water vapour goes out through them.
+q3 C7|Which cells open and close a stoma?|Guard cells|Root hairs|Companion cells|There are two guard cells around each stoma.
+q3 C6|What is a use of transpiration to the plant?|It keeps the leaves cool|It makes food|It gives a colour to the flowers|It also helps to pull up water and minerals from the roots.
+q3 S1|Through which openings do gases go in and out of a leaf?|Stomata|Root hairs|Veins|Carbon dioxide goes in and oxygen comes out in the light.
+q3 S1|For what do plants need oxygen?|Respiration|Photosynthesis|Tropism|Like us, plants breathe all day and night.
+a0 C1|What is tropism?
+- It is the **growth movement** of a part of a plant **in the direction of a stimulus**, or away from it.
+- Towards the stimulus: **positive**. Away from it: **negative**.
+a0 C2,N1|Name the five types of tropism with examples.
+/ Tropism | Stimulus | Example
+/ Phototropism | Light | A shoot bends towards light
+/ Geotropism | Gravity | A root grows downwards
+/ Hydrotropism | Water | A root grows towards water
+/ Thigmotropism | Touch | A tendril winds around a stick
+/ Chemotropism | Chemicals | A pollen tube grows towards the ovule
+a0 C2|To which stimuli do roots and shoots respond?
+- **Roots**: towards **gravity and water**, away from light
+- **Shoots**: towards **light**, away from gravity
+a0 C2|Explain the movement of the breathing roots of Avicennia.
+- Avicennia grows in wet, salty soil with **very little oxygen**.
+- Some of its roots grow **upwards, out of the soil**, to take in air. They are **pneumatophores**.
+- This is **negative geotropism**.
+a1 C3|What is a nastic movement?
+- It is the response of a part of a plant that **does not depend on the direction** of the stimulus. Example: touch-me-not (Mimosa pudica).
+a1 N2|What are photonasty and thermonasty?
+- **Photonasty**: movement in response to **light**. The dandelion opens in the morning. The moon flower opens at night.
+- **Thermonasty**: movement in response to **temperature**. A tulip opens when it is warm.
+a1 N2|What is the difference between phototropism and photonasty?
+/ Phototropism | Photonasty
+/ Growth towards or away from light | Opening or closing because of light
+/ Depends on the direction of light | Does not depend on the direction
+/ Permanent | Temporary
+/ Shoot bends to the window | Moon flower opens at night
+a1 N2|Plant A opens its flowers by day, plant B opens them at night, and the leaves of plant C fold when touched. Name the movements and the plants.
+/ Plant | Movement | Example
+/ A | Photonasty | Dandelion
+/ B | Photonasty | Moon flower
+/ C | Thigmonasty | Touch-me-not
+a1 C3|How is the movement of a sunflower different from that of touch-me-not?
+- The **sunflower** turns in the direction of the Sun. It is a **tropic** movement (phototropism), and it is slow.
+- **Touch-me-not** folds its leaves when we touch it from any side. It is a **nastic** movement, and it is very fast.
+a2 C4|What is photosynthesis? Write its equation.
+- Green plants make food (glucose) from **carbon dioxide and water** with the help of **sunlight and chlorophyll**. Oxygen is given out.
+= 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6H₂O + 6O₂
+a2 C4|What is chlorophyll? Why are green plants called autotrophs?
+- Chlorophyll is the **green pigment** of the leaves. It absorbs light energy.
+- Green plants **make their own food**. So they are autotrophs.
+- Photosynthesis changes **light energy into chemical energy**.
+a3 C6|Define transpiration. Why is it necessary?
+- It is the **loss of water as vapour** from the leaves and other parts of a plant above the ground.
+- It makes a **pull** that brings up water and minerals from the roots.
+- It keeps the plant **cool**.
+a3 C7|What is the difference between stomatal and lenticular transpiration?
+/ Stomatal | Lenticular
+/ Through the stomata of the leaves | Through the lenticels of woody stems
+/ 90 to 95% of the water is lost in this way | Only a very small amount
+/ Can be controlled by guard cells | Cannot be controlled
+a3 S1|How does a leaf exchange gases?
+- Tiny pores called **stomata** are on the leaf. Air goes in and out through them.
+- For **photosynthesis**, carbon dioxide goes in and oxygen comes out.
+- For **respiration**, oxygen goes in and carbon dioxide comes out, day and night.
+a3 C6|How will you show transpiration in a potted rose plant?
+- Water the plant. Tie a clear **plastic bag** over a branch with leaves. Keep it in the sun.
+- After some time, **drops of water** are seen inside the bag.
+- This water came out of the leaves as vapour. So the plant transpires.
+l1 C3|Differentiate between tropic and nastic movements.
+/ Tropic movement | Nastic movement
+/ In the direction of the stimulus | Not related to the direction
+/ Depends on growth | Does not depend on growth
+/ Permanent, cannot be reversed | Temporary, can be reversed
+/ In all plants | Only in a few plants
+/ Slow | Fast
+/ Shoot bends towards light | Touch-me-not folds its leaves
+l3 C7|Explain the three types of transpiration.
+- **Stomatal transpiration**: through the **stomata** of the leaves. It is **90 to 95%** of the total. Guard cells open and close the stomata.
+- **Cuticular transpiration**: through the **cuticle**, the waxy layer on the leaf. Only a little water is lost.
+- **Lenticular transpiration**: through the **lenticels**, the tiny openings on the bark of woody stems. Very little water is lost.
+l2 C5|How will you show that sunlight is needed for photosynthesis?
+- Keep a potted plant in the **dark for two days**. The starch in its leaves is used up.
+- Cover a part of one leaf with **black paper** on both sides. Keep the plant in **sunlight for 4 to 6 hours**.
+- Pluck the leaf and remove the paper. Boil the leaf in water, then warm it in **alcohol** (in a water bath) to remove the green colour.
+- Add **iodine solution**.
+- The **covered part stays brown**: no starch. The **uncovered part becomes blue-black**: starch.
+- So **sunlight is needed** for photosynthesis.

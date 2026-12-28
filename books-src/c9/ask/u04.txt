@@ -1,0 +1,182 @@
+T Electric charge:1|Field and potential:2|Current:3|Resistance and circuits:4|Effects of current:5|AC, DC and safety:5
+G Explain how a body gets an electric charge.|Find current, potential difference and resistance.|Draw a simple circuit with the correct symbols.|Tell the three effects of current with examples.|Use electricity safely.
+p1 Rubbing moves electrons from one body to the other.|Like charges repel. Unlike charges attract.|Unit of charge: coulomb (C).
+p2 Electric field: the region where a charge feels a force.|Its direction is the direction of the force on a positive charge.|Double the distance: the force becomes one quarter.
+p3 Current I = q ÷ t. Unit: ampere.|Potential difference V = W ÷ q. Unit: volt.|Conventional current: from + to −. Electrons move the other way.
+p4 Ohm’s law: V = I × R|Ammeter in series, voltmeter in parallel.|Series: same current. Parallel: same potential difference.
+p5 Three effects: heating, chemical, magnetic.|A cell gives DC. The supply at home is AC.|A fuse breaks the circuit when the current is too large.
+W Rub a comb on dry hair and bring it near small bits of paper. Explain what you see.|Draw a circuit with a cell, a switch, a bulb and an ammeter.|Make a list of the electric appliances at home. Write which effect of current each one uses.
+H Learn the symbols of a cell, switch, bulb, ammeter and voltmeter.|10 C of charge passes in 4 s. Find the current.|Write five safety rules for electricity at home.
+q0 C1|A comb is rubbed on dry hair and gets a negative charge. Why?|It gains electrons from the hair|It loses electrons to the hair|It gains protons from the hair|Electrons move from the hair to the comb. The hair becomes positive.
+q0 C1|What is an atom called when it loses an electron?|Positive ion|Negative ion|Neutral atom|It now has more protons than electrons.
+q0 C2|Two charges attract each other. What can they be?|One positive and one negative|Both positive|Both negative|Unlike charges attract. Like charges repel.
+q0 S1|What is the SI unit of electric charge?|Coulomb|Ampere|Volt|Its symbol is C.
+q0 S1|What is the charge of one electron?|1.6 × 10⁻¹⁹ C|1 C|9.8 C|It is very small. One coulomb is the charge of about 6.25 × 10¹⁸ electrons.
+q0 S1|A body has charges of +5 C and −2 C. What is its total charge?|+3 C|+7 C|−3 C|Charges are added with their signs: +5 − 2 = +3 C.
+q1 C3|How do the electric lines of force go?|Out from a positive charge and into a negative charge|Out from a negative charge and into a positive charge|Always in circles|The lines show the direction of the force on a positive charge.
+q1 N1|Electric potential at a point is the work done to bring there...|a unit positive charge|a unit negative charge|a magnet|It is the work done against the electric force.
+q1 C2|The electric force between two charges depends on...|the size of the charges and the distance between them|only the colour of the bodies|only the mass of the bodies|Bigger charges give a bigger force. A larger distance gives a smaller force.
+q2 C4|What is one ampere?|One coulomb per second|One joule per coulomb|One volt per ohm per second|Current is the charge that passes a point in one second.
+q2 C4|In which direction does the conventional current flow?|Opposite to the movement of electrons|Same as the movement of electrons|It does not have a direction|Conventional current goes from + to − outside the cell.
+q2 N2|What is e.m.f.?|Work done by a source to drive a unit charge around the full circuit|The force between two magnets|The resistance of a cell|Its unit is the volt. It is not really a force.
+q2 N2|A pump pushes water through a pipe. What does the same work in an electric circuit?|A cell|A bulb|A switch|The cell pushes the charges around the circuit.
+q2 C5|Which formula gives the potential difference?|V = {W¦q}|V = {q¦W}|V = W × q|W is the work done in joule and q is the charge in coulomb.
+q3 C6|What is the SI unit of resistance?|Ohm|Volt|Ampere|Its symbol is Ω.
+q3 C6|Which material has a very high resistance and does not conduct?|Rubber|Copper|Aluminium|Rubber, glass and paper are insulators.
+q3 C7|How is a voltmeter connected?|In parallel|In series|It is not connected to the circuit|It is connected across the two ends of the component.
+q3 C8|In a series circuit, which quantity is the same everywhere?|Current|Potential difference|Resistance|There is only one path for the charges.
+q3 C8|Why are the lamps in a house connected in parallel?|Each lamp works on its own and gets the full voltage|It uses only one switch for all|The lamps become heavier|When one lamp is off or broken, the others still glow.
+q3 S4|In a circuit diagram, a circle with the letter A inside is...|an ammeter|a voltmeter|a bulb|A circle with V is a voltmeter.
+q3 S4|In the symbol of a cell, what does the long line show?|The positive terminal|The negative terminal|The switch|The short line is the negative terminal.
+q4 S2|The heating effect of current is also called...|Joule heating|Coulomb heating|Volt heating|The scientist Joule studied it.
+q4 S2|Which effect of current is used in electroplating?|Chemical effect|Heating effect|Magnetic effect|A thin layer of metal is deposited from the solution.
+q4 S2|Which of these uses the heating effect?|Iron box|Electric bell|Electroplating|An electric bell uses the magnetic effect.
+q4 S2|In an electrolyte, what carries the current?|Ions of both kinds|Only the wire|Air|Positive and negative ions move through the solution.
+q5 N3|Why is AC better than DC for sending electricity over long distances?|Its voltage can be changed easily with a transformer|It can be stored in a battery|It does not need wires|A high voltage gives less loss of energy in the wires.
+q5 N3|Which work can be done only with DC?|Electroplating|Lighting a bulb|Heating water|The metal must always move in one direction.
+q5 C9|What is the frequency of the AC supply in Indian homes?|50 Hz|60 Hz|220 Hz|The voltage is 220 V and the frequency is 50 Hz.
+q5 C9|What does a rectifier do?|It changes AC to DC|It changes DC to AC|It stores charge|An inverter changes DC to AC.
+q5 S3|What should you do before you touch a switch?|Dry your hands|Wet your hands|Hold a metal rod|Water makes it easy for the current to pass through the body.
+t5 S3|It is safe to connect many appliances to a single socket.|F|The wires get too hot. It can cause a fire.
+a0 C1|What happens when a comb is rubbed on dry hair?
+- **Electrons** move from the hair to the comb.
+- The comb becomes **negative**. The hair becomes **positive**.
+- The charged comb can now attract small bits of paper.
+a0 S1|What is the charge of an electron? What does q = ne mean?
+- The charge of one electron is **1.6 × 10⁻¹⁹ coulomb**.
+- Any charge q is a **whole number (n)** of electron charges (e).
+= q = ne
+a0 C2|On what does the electric force between two charges depend?
+- The **size of the two charges**: bigger charges, bigger force.
+- The **distance** between them: larger distance, smaller force.
+- The **medium** between them.
+a1 C3|What is an electric field?
+- It is the **region around a charge** in which another charge feels an electric force.
+- Its direction is the direction of the force on a **small positive charge**.
+a1 C3|What are electric lines of force?
+- They are **imaginary lines** along which a unit positive charge tends to move.
+- They start from a **positive** charge and end in a **negative** charge.
+- Where the lines are **close together**, the field is **strong**.
+a1 N1|What is electric potential?
+- It is the **work done** to bring a **unit positive charge** to that point, against the electric force.
+- Its unit is the volt.
+a2 C4|What is electric current? Write its unit.
+- It is the **rate of flow of charge** through a conductor.
+= I = ~ q¦t
+- Its unit is the **ampere (A)**. 1 ampere = 1 coulomb per second.
+a2 C4|What is the difference between conventional current and electron current?
+/ Conventional current | Electron current
+/ Movement of positive charge | Movement of electrons
+/ From the positive to the negative terminal | From the negative to the positive terminal
+a2 N2|What is e.m.f.? How is it different from potential difference?
+/ E.m.f. | Potential difference
+/ Work done by the source to drive a unit charge around the complete circuit | Work done to move a unit charge between two points of the circuit
+/ Measured when no current flows | Measured when current flows
+/ Unit: volt | Unit: volt
+a3 C6|State Ohm’s law.
+- At a constant temperature, the **current** through a conductor is **directly proportional to the potential difference** across its ends.
+= V = I × R
+- R is the resistance. Its unit is the **ohm (Ω)**.
+a3 C7|How are an ammeter and a voltmeter used?
+/ Ammeter | Voltmeter
+/ Measures current | Measures potential difference
+/ Connected in series | Connected in parallel
+a3 S4|Draw or describe the symbols used in circuit diagrams.
+/ Part | Symbol
+/ Cell | One long line (+) and one short line (−)
+/ Battery | Two or more cells in a row
+/ Switch | A gap with a small arm
+/ Bulb | A circle with a cross inside
+/ Fixed resistor | A zigzag line or a rectangle
+/ Variable resistor (rheostat) | The same with an arrow across it
+/ Ammeter | A circle with A
+/ Voltmeter | A circle with V
+a3 C8|How are home appliances connected, in series or in parallel? Give the reason.
+- In **parallel**.
+- Each appliance gets the **same voltage** (220 V).
+- Each one can be switched on or off **on its own**. If one fails, the others still work.
+a4 S2|Name two appliances that use the heating effect of current.
+- **Iron box** and **water heater**. A toaster and an electric stove also use it.
+a4 S2|What is electrolysis?
+- It is the passing of an electric current through a **solution** that conducts.
+- The solution is the **electrolyte**. The positive terminal is the **anode**, and the negative terminal is the **cathode**.
+a5 C9|What are direct current and alternating current?
+/ Direct current (DC) | Alternating current (AC)
+/ Flows in one direction only | Changes its direction again and again
+/ Sources: cell, battery, solar cell | Source: AC generator, home supply
+/ Used in mobile phones and radios | Used in fans, lights and motors at home
+a5 N3|What are the advantages of AC over DC? Where is DC better?
+> AC is better because
+- Its voltage can be changed easily with a **transformer**.
+- It can be sent over **long distances** with little loss of energy.
+- It is **easier to produce**, and it can be changed into DC.
+> DC is better because
+- **Electroplating** and electro refining can be done only with DC.
+- Electricity can be **stored** only as DC (in a battery).
+a5 N3|Can electroplating be done with alternating current?
+- **No.** In AC the current changes its direction again and again. The metal would be deposited and removed in turn.
+- **Direct current** is needed, so that the metal ions always move to the same rod.
+a2 C5|Does a solar cell always keep the potential difference constant?
+- **No.** It depends on the **light** that falls on it. In bright sun it is high. When it is cloudy or dark, it becomes low.
+a5 C9|A bird sits on a high voltage wire and is not hurt. Why?
+- Both its feet are on the **same wire**. There is almost **no potential difference** between them.
+- So no current passes through its body.
+l4 S2|Explain the three effects of electric current.
+> Heating effect
+- Electrons meet resistance in the wire. The work done against it becomes **heat**. It is called Joule heating.
+- Uses: iron box, water heater, toaster.
+> Chemical effect
+- When a current passes through copper sulphate solution, **copper is deposited** on the rod joined to the negative terminal.
+- Use: electroplating.
+> Magnetic effect
+- A wire with a current has a **magnetic field** around it. Oersted found this.
+- Uses: electric bell, motor, loudspeaker.
+l5 S3|Write the dangers of electricity and the safety steps.
+- **Damaged insulation**: never touch a bare wire. Use rubber gloves and stand on a dry wooden stool or wear rubber slippers.
+- **Overloading**: do not connect too many appliances to one socket.
+- **Wrong use**: use each appliance with its correct plug point and power rating.
+- **Water**: keep switches and appliances dry. Never touch them with wet hands.
+- **Children**: keep sockets out of the reach of small children.
+- **Fuse**: use a proper fuse. It breaks the circuit when the current is too large.
+l3 C8|Explain series and parallel circuits.
+/ Series circuit | Parallel circuit
+/ The parts are joined one after another in a single loop | The parts are joined in two or more loops
+/ Only one path for the current | More than one path for the current
+/ The current is the same in every part | The main current is the sum of the branch currents
+/ The potential difference is shared by the parts | The potential difference is the same across each branch
+/ If one bulb fails, all go off | If one bulb fails, the others still glow
+s0 S1|How many electrons are there in one coulomb of charge?
+g q = 1 C|e = 1.6 × 10⁻¹⁹ C
+f q = ne, so ~ n = ~ q¦e
+e n = ~ 1¦1.6 × 10⁻¹⁹ ~ = 6.25 × 10¹⁸
+r There are 6.25 × 10¹⁸ electrons.
+s0 S1|A comb gets a charge of −0.4 C when it is rubbed on hair. Which one lost electrons? How many electrons moved?
+g q = 0.4 C|e = 1.6 × 10⁻¹⁹ C
+f n = ~ q¦e
+e n = ~ 0.4¦1.6 × 10⁻¹⁹ ~ = 2.5 × 10¹⁸
+r The hair lost electrons and the comb gained them. 2.5 × 10¹⁸ electrons moved.
+s2 C4|A charge of 25 C passes through a wire in 50 s. Find the current.
+g q = 25 C|t = 50 s
+f I = ~ q¦t
+e I = ~ 25¦50 ~ = 0.5 A
+r The current is 0.5 A.
+s2 C4|A bulb takes a current of 2.5 A. How much charge flows in 2 hours?
+g I = 2.5 A|t = 2 hours = 2 × 60 × 60 = 7200 s
+f q = I × t
+e q = 2.5 × 7200 = 18000 C
+r 18,000 C of charge flows.
+s2 N2|The e.m.f. of a cell is 1.5 V. How much energy does it give to drive 0.5 C of charge around the circuit?
+g ε = 1.5 V|q = 0.5 C
+f ε = ~ W¦q ~ , so W = ε × q
+e W = 1.5 × 0.5 = 0.75 J
+r The cell gives 0.75 J of energy.
+s2 C5|A charge of 2 × 10⁴ C flows through a heater. 5 × 10⁶ J of electrical energy becomes heat. Find the potential difference.
+g q = 2 × 10⁴ C|W = 5 × 10⁶ J
+f V = ~ W¦q
+e V = ~ 5 × 10⁶¦2 × 10⁴ ~ = 250 V
+r The potential difference is 250 V.
+s3 C6|The potential difference across a resistor is 13.2 V when the current is 4 A. Find its resistance.
+g V = 13.2 V|I = 4 A
+f V = IR, so ~ R = ~ V¦I
+e R = ~ 13.2¦4 ~ = 3.3 Ω
+r The resistance is 3.3 Ω.

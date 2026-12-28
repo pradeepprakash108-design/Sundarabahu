@@ -1,0 +1,188 @@
+T Growing tissues of plants:1|Permanent tissues of plants:2|Epithelial tissue:3|Connective tissue and blood:3|Muscle and nerve:3|Cell division:4
+G Name the three meristems and their work.|Compare xylem and phloem.|Name the four kinds of animal tissues with examples.|Name the blood cells and their work.|Compare mitosis and meiosis.
+p1 A tissue is a group of cells that do the same work.|Meristems have dividing cells: apical (length), lateral (thickness), intercalary (at the base of leaves).
+p2 Parenchyma stores food. Collenchyma gives soft support. Sclerenchyma gives hard support.|Xylem carries water up. Phloem carries food.
+p3 Epithelial: covers. Connective: joins and supports. Muscular: moves. Nervous: carries messages.|Tendon: muscle to bone. Ligament: bone to bone.
+p4 Mitosis: one cell gives 2 cells that are the same. For growth and repair.|Meiosis: one cell gives 4 cells with half the chromosomes. For sex cells.
+W Look at the fibres of a coconut husk and at a slice of potato. Which tissues do they show?|Bend your arm and feel the muscles, the bones and the tendons. Name the tissue of each.|Show the four stages of mitosis with coloured threads on paper.
+H Draw a neuron and name its parts.|Write the differences between xylem and phloem.|Write the differences between mitosis and meiosis.
+q0 C1|What do the cells of a meristem do?|They divide again and again|They store food|They are dead|This makes the plant grow.
+q0 C1|Which meristem increases the length of the root and the shoot?|Apical meristem|Lateral meristem|Cork|It is at the tips of the root and the shoot.
+q0 C1|Grass grows again after it is cut. Which meristem makes this possible?|Intercalary meristem|Lateral meristem|Sclerenchyma|It is at the base of the leaves or of the internodes.
+q1 C2|Which tissue has living cells with thin walls and stores food?|Parenchyma|Sclerenchyma|Xylem vessel|In a potato, it stores starch.
+q1 C2|Parenchyma with large air spaces is found in water plants. What is it called?|Aerenchyma|Chlorenchyma|Collenchyma|The air helps the plant to float.
+q1 C2|The tough fibres of a coconut husk are made of...|sclerenchyma|parenchyma|collenchyma|Its cells are dead and have thick walls with lignin.
+q1 N1|Which part of the xylem works like a water pipe?|Vessels|Xylem parenchyma|Sieve tubes|Their cross walls have holes, so the water flows freely.
+q1 N1|Companion cells are found close to...|sieve tubes|vessels|guard cells|They are a part of the phloem.
+q1 N1|Which one is not a part of the xylem?|Sieve tube|Tracheid|Vessel|Sieve tubes belong to the phloem.
+q1 C3|What does the phloem carry?|Food made by the leaves|Water from the roots|Air|It can carry food both upwards and downwards.
+q2 S1|What is the work of the epithelial tissue?|To cover and protect|To carry messages|To store fat|It covers the outer surface of the body and lines the organs.
+q2 N2|Which epithelium has thin, flat cells?|Squamous epithelium|Columnar epithelium|Cuboidal epithelium|It lines the mouth and the air sacs of the lungs.
+q2 N2|Which epithelium has tiny hairs that push dust out of the windpipe?|Ciliated epithelium|Squamous epithelium|Glandular epithelium|The tiny hairs are called cilia.
+q2 N2|The lining of the small intestine is made of...|columnar epithelium|squamous epithelium|compound epithelium|Its tall cells secrete and absorb.
+q3 C4|What joins a muscle to a bone?|Tendon|Ligament|Cartilage|A ligament joins a bone to a bone.
+q3 N3|Which tissue stores fat and keeps the body warm?|Adipose tissue|Areolar tissue|Cartilage|It is also a cushion around the kidneys and the eyeballs.
+q3 N3|Which tissue joins the skin to the muscles?|Areolar tissue|Bone|Blood|It also fills the spaces inside the organs and helps in repair.
+q3 S2|Which tissue is found at the tip of the nose and in the ear?|Cartilage|Bone|Tendon|It is soft and can bend.
+q3 N4|Which blood cells carry oxygen?|Red blood cells|White blood cells|Platelets|They have haemoglobin.
+q3 N4|Which blood cells fight against germs?|White blood cells|Red blood cells|Platelets|They surround and destroy the germs.
+q3 N4|What would happen if there were no platelets in the blood?|The blood would not clot|The blood would turn white|There would be no oxygen|Even a small cut would go on bleeding.
+q3 N4|Which colourless fluid comes out of the blood capillaries?|Lymph|Saliva|Sweat|It has plasma and white blood cells. It helps to exchange materials between the blood and the tissues.
+q4 C5|Which muscle works under our control?|Skeletal muscle|Smooth muscle|Cardiac muscle|It is joined to the bones. It is also called voluntary or striated muscle.
+q4 C5|Where is cardiac muscle found?|Only in the heart|In the arms|In the stomach|It works all through life without getting tired.
+q4 C6|What is the long fibre of a nerve cell called?|Axon|Dendron|Cyton|It carries the message away from the cell body.
+q5 S3|How many daughter cells are formed in meiosis?|Four|Two|One|Each one has half the number of chromosomes.
+q5 N6|In which stage of mitosis are the chromosomes arranged at the middle of the cell?|Metaphase|Prophase|Telophase|Each chromosome is joined to a spindle fibre.
+q5 N6|In which stage do the chromatids move to opposite ends?|Anaphase|Metaphase|Prophase|The centromeres divide and the two chromatids separate.
+q5 N5|Which cell division is called direct division?|Amitosis|Meiosis|Mitosis|The nucleus becomes long, narrows in the middle and splits. It is seen in unicellular animals.
+q5 N7|In which stage of meiosis does crossing over take place?|Prophase I|Metaphase II|Telophase I|Parts of the chromosomes are exchanged. So the young ones are not exactly like the parents.
+q5 C7|Which division heals a cut in the skin?|Mitosis|Meiosis|Amitosis|It makes new cells that are the same as the old ones.
+a0 C1|What are meristems? Write their features.
+- They are groups of young cells that **divide again and again**.
+- The cells are **small, living and thin-walled**, with a large nucleus. They do **not store food**.
+a0 C1|What are intercalary meristems? How do they differ from the others?
+- They lie **between permanent tissues**, at the **base of leaves or internodes**. Example: grasses.
+- **Apical** meristems are at the tips and increase the length. **Lateral** meristems are at the sides and increase the thickness.
+a1 C2|What is the difference between meristematic and permanent tissue?
+/ Meristematic tissue | Permanent tissue
+/ The cells divide | The cells do not divide
+/ Thin cell wall | Thick cell wall
+/ Small cells, all alike | Large cells of different shapes
+/ No spaces between the cells | Spaces between the cells
+a1 C3|What is a complex tissue? Name its kinds.
+- It is made of **more than one type of cells** that work together.
+- **Xylem** carries water and minerals. **Phloem** carries food.
+a1 N1|What are the parts of xylem and phloem?
+/ Xylem | Phloem
+/ Tracheids | Sieve tubes (sieve elements)
+/ Vessels | Companion cells
+/ Xylem fibres | Phloem fibres
+/ Xylem parenchyma | Phloem parenchyma
+a1 C3|What is the difference between xylem and phloem?
+/ Xylem | Phloem
+/ Carries water and minerals | Carries food
+/ Only upwards, from the root | Upwards and downwards
+/ Through tracheids and vessels | Through sieve tubes
+a2 S1|What is epithelial tissue? What are its functions?
+- It is a tissue of cells packed closely together. It **covers the body** and lines the organs.
+- It **protects** from injury, drying and germs.
+- It **absorbs** water and food, and **secretes** sweat, saliva, mucus and enzymes.
+a2 N2|Name the types of simple epithelium.
+/ Type | Cells | Where it is found
+/ Squamous | Thin and flat | Mouth, air sacs of the lungs
+/ Cuboidal | Like cubes | Salivary glands, sweat glands, thyroid
+/ Columnar | Tall, like pillars | Stomach, small intestine
+/ Ciliated | With tiny hairs (cilia) | Windpipe, oviduct
+/ Glandular | Gland cells | Gastric glands, pancreas
+a2 N2|What is compound epithelium?
+- It has **more than one layer** of cells. It is also called **stratified** epithelium.
+- It **protects** the tissues below. It is found in the **skin** and in the lining of the mouth.
+a3 N3|What are areolar tissue and adipose tissue?
+/ Areolar tissue | Adipose tissue
+/ Cells and fibres in a soft matrix | Round cells full of fat
+/ Joins the skin to the muscles, fills spaces in the organs, helps in repair | Stores fat, keeps the body warm, is a cushion for the kidneys and the eyes
+a3 S2|What is skeletal connective tissue? How is it useful?
+- It is the tissue of **bone and cartilage**. It forms the skeleton.
+- **Bone** is hard. It has calcium salts and collagen fibres. It supports and **protects** the organs.
+- **Cartilage** is soft and can bend. It is found in the nose, the ear and at the ends of bones.
+a3 C4|What is the difference between a tendon and a ligament?
+/ Tendon | Ligament
+/ Joins a muscle to a bone | Joins a bone to a bone
+/ Strong, does not stretch much | Strong and elastic
+a3 N4|What is lymph?
+- It is a **colourless fluid** that comes out of the blood capillaries. It has **plasma and white blood cells**.
+- It helps to **exchange materials** between the blood and the tissues.
+a3 N4|What happens if all the platelets are removed from the blood? Which ones are not true cells?
+- The blood will **not clot**. A small cut will go on bleeding.
+- **Platelets** are not true cells. They are only **pieces of large cells** of the bone marrow and have **no nucleus**.
+a4 C5|Which is the most common muscle in our body? What does it do?
+- The **skeletal muscle**. It is joined to the bones and **moves the body**. It works under our control.
+a4 C5|Compare the three kinds of muscles.
+/ Skeletal | Smooth | Cardiac
+/ Joined to bones | In the stomach, intestine, blood vessels | Only in the heart
+/ Long, with stripes | Spindle shaped, no stripes | Branched, with stripes
+/ Many nuclei | One nucleus | One nucleus
+/ Voluntary | Involuntary | Involuntary, works all the time
+a4 C6|What are the parts of a neuron?
+- **Cyton** (cell body): has the nucleus and the cytoplasm
+- **Dendrons**: short branches that receive messages
+- **Axon**: one long fibre that carries messages away
+a5 N5|What is amitosis?
+- It is the **simplest** cell division. It is also called **direct division**.
+- The nucleus becomes long, narrows in the middle and **divides into two**. Then the cytoplasm divides.
+- It is seen in **unicellular animals** and in ageing cells.
+a5 N6|In which stage of mitosis are the chromosomes in the equatorial plane? How?
+- In **metaphase**. Each chromosome is joined to a **spindle fibre by its centromere**.
+- So all the chromosomes stand in a line at the middle of the cell.
+a5 C7|Why must sex cells be produced by meiosis?
+- Meiosis **halves the number of chromosomes**. In man, 46 becomes 23.
+- When the sperm and the egg join, the number becomes **46 again**. So the number stays the same in every generation.
+a5 C7|What is the importance of mitosis?
+- The daughter cells have the **same chromosomes** as the parent cell.
+- It helps in the **growth** of the body.
+- It **repairs** wounds and replaces old cells.
+l1 C2|What are permanent tissues? Describe the simple permanent tissues.
+- Permanent tissues are made of cells that have **stopped dividing**. Simple tissues have **only one kind of cells**.
+> Parenchyma
+- Living cells with thin walls and spaces between them. It **stores food and water**.
+- With air spaces it is **aerenchyma**. With chloroplasts it is **chlorenchyma**.
+> Collenchyma
+- Living, long cells. The walls are thick at the corners. It gives **support** to young, growing parts.
+> Sclerenchyma
+- Dead cells with **thick walls of lignin**. It gives strength.
+- There are two kinds: **fibres** (long, as in jute) and **sclereids** (broad, as in the shells of nuts).
+l1 N1|Write about the elements of xylem.
+- **Tracheids**: long, dead cells with thick walls and pointed ends. They carry water and give support.
+- **Vessels**: long tubes made of dead cells joined end to end. The cross walls have holes, so they work like a **water pipe**.
+- **Xylem fibres**: long, pointed and dead. They give **strength**.
+- **Xylem parenchyma**: the only living part. It **stores** starch and fat.
+l3 N4|Explain the blood cells.
+> Blood is a fluid connective tissue. The cells are in a fluid called plasma.
+> Red blood cells (erythrocytes)
+- Round and thin in the middle. They have **no nucleus** in mammals. They have **haemoglobin** and carry **oxygen**.
+> White blood cells (leucocytes)
+- Bigger, colourless, with a nucleus. They **destroy germs**.
+- With granules: neutrophils, eosinophils, basophils. Without granules: lymphocytes, monocytes.
+> Platelets
+- Very small pieces without a nucleus. They help the **blood to clot**.
+l5 N6|Describe the stages of mitosis.
+- **Interphase**: the cell gets ready. The genetic material is doubled.
+- **Prophase**: the chromosomes become **short and thick** and can be seen. Spindle fibres appear. The nuclear membrane disappears.
+- **Metaphase**: the chromosomes stand **in the middle** of the cell, joined to the spindle fibres.
+- **Anaphase**: the two chromatids of each chromosome **move to opposite ends**.
+- **Telophase**: a new **nuclear membrane** forms around each set. There are two nuclei now.
+- **Cytokinesis**: the **cytoplasm divides**. Two daughter cells are formed.
+l5 N7|Describe the stages of meiosis.
+> First division: the number of chromosomes becomes half
+- **Prophase I** is long. It has five steps: **leptotene** (threads appear), **zygotene** (matching chromosomes pair), **pachytene** (each pair has 4 chromatids and crossing over takes place), **diplotene** (the pairs begin to separate) and **diakinesis** (the nuclear membrane disappears).
+- **Metaphase I**: the pairs stand in the middle.
+- **Anaphase I**: whole chromosomes move to opposite ends.
+- **Telophase I and cytokinesis I**: two cells are formed, each with **half the number** of chromosomes.
+> Second division: like mitosis
+- **Prophase II, metaphase II, anaphase II, telophase II**: the chromatids separate.
+- **Cytokinesis II**: in all, **four cells** are formed.
+l5 S3|List the differences between mitosis and meiosis.
+/ Mitosis | Meiosis
+/ In the body cells | In the cells that make sex cells
+/ One division | Two divisions
+/ Two daughter cells | Four daughter cells
+/ Same number of chromosomes (2n) | Half the number (n)
+/ Daughter cells are the same as the parent | Daughter cells are different
+/ No crossing over | Crossing over takes place
+/ For growth and repair | For making sperms and eggs
+x1 |To identify plant and animal tissues
+> Aim: to look at slides of tissues, to identify them, and to write their place and work
+/ Tissue | How to know it | Where it is | Work
+/ Parenchyma | Thin walls, spaces between the cells | Soft parts of plants | Stores food
+/ Collenchyma | Thick corners | Below the outer layer of the stem | Gives support
+/ Sclerenchyma | Very thick walls, dead cells | Husk, shell | Gives strength
+/ Xylem | Wide tubes with thick walls | Root, stem, leaf | Carries water
+/ Phloem | Sieve tubes with companion cells | Root, stem, leaf | Carries food
+/ Columnar epithelium | Tall cells in one row | Stomach, intestine | Secretes and absorbs
+/ Ciliated epithelium | Tall cells with tiny hairs | Windpipe | Moves mucus
+/ Bone | Rings of cells around a canal | Skeleton | Support
+/ Skeletal muscle | Long fibres with stripes, many nuclei | Arms, legs | Movement
+/ Smooth muscle | Pointed cells, no stripes | Stomach, intestine | Slow movement
+/ Cardiac muscle | Branched fibres | Heart | Beats all the time
+/ Neuron | Cell body with a long axon | Brain, nerves | Carries messages
+> Draw a neat sketch of each one and name its parts.

@@ -1,0 +1,161 @@
+T Naming and grouping:1|Body plan:1|Animals without a backbone:2|Hemichordates and prochordates:0|Fish, amphibians, reptiles:3|Birds and mammals:3
+G Write a scientific name in the correct way.|Tell radial and bilateral symmetry apart.|Name the phyla of animals with examples.|Compare the classes of vertebrates.
+p1 A scientific name has two words: genus and species. Example: Homo sapiens.|Animals are grouped by their cells, symmetry, germ layers and body cavity.|Radial symmetry: jellyfish. Bilateral symmetry: butterfly.
+p2 Sponges: pores. Jellyfish: stinging cells. Earthworm: segments.|Insects, crabs and spiders: jointed legs. This is the biggest group.|Snails: soft body. Starfish: spiny skin and tube feet.
+p3 Chordates have a notochord at some stage of life.|Fish: gills and fins. Frog: land and water. Lizard: dry scales. Birds: feathers.|Mammals: hair and milk glands. A whale is a mammal.
+W Make cards of 20 animals. Arrange them into phyla and classes.|Fold a paper picture of a butterfly, a starfish and a frog. Which one has bilateral symmetry?|Watch an insect, a spider and a snail. Write three differences in their bodies.
+H Write the scientific names of any five animals.|Write the differences between flatworms and roundworms.|Draw the flow chart of the phylum Chordata.
+q0 C1|Who introduced the system of two names for living things?|Carolus Linnaeus|Charles Darwin|Robert Hooke|He gave each organism a genus name and a species name.
+q0 C1|Which scientific name is written correctly?|Homo sapiens|homo Sapiens|Homo Sapiens|The genus starts with a capital letter. The species is in small letters.
+q0 N1|Which is the smallest group in classification?|Species|Kingdom|Class|The order is kingdom, phylum, class, order, family, genus, species.
+q0 N1|Leopard, tiger and cat belong to the same...|family|species|kingdom only|Their family is Felidae.
+q0 N1|Which is the biggest group in classification?|Kingdom|Phylum|Genus|All the animals belong to the kingdom Animalia.
+q1 C3|Which animal has radial symmetry?|Jellyfish|Frog|Butterfly|It can be cut into two equal halves in any direction through its centre.
+q1 C3|A frog has two equal halves, right and left. What is this symmetry?|Bilateral symmetry|Radial symmetry|No symmetry|Only one cut gives two equal halves.
+q1 N2|An animal has only two germ layers. What is it called?|Diploblastic|Triploblastic|Coelomate|The two layers are the ectoderm and the endoderm. Example: Hydra.
+q1 N2|What is the middle germ layer called?|Mesoderm|Ectoderm|Endoderm|Animals with all three layers are triploblastic. Example: rabbit.
+q1 C4|Which animal has a true body cavity (coelom)?|Earthworm|Tapeworm|Roundworm|A tapeworm has no cavity. A roundworm has a false cavity.
+q1 C2|Which animals have only the cellular level of organisation?|Sponges|Birds|Earthworms|Their cells do not form tissues or organs.
+q2 S1|Sponges take in water through many tiny holes. What are they called?|Ostia|Gills|Setae|The phylum is Porifera, which means pore bearers.
+q2 S1|What are the stinging cells of Hydra and jellyfish called?|Cnidoblasts (nematocysts)|Flame cells|Osteocytes|They are on the tentacles.
+q2 S1|What is the excretory organ of a tapeworm?|Flame cells|Kidneys|Green glands|Tapeworm belongs to Platyhelminthes, the flatworms.
+q2 S1|Which is the largest phylum of the animal kingdom?|Arthropoda|Mollusca|Annelida|Insects, spiders, crabs, prawns and scorpions belong to it.
+q2 S1|What is the shedding of the outer skeleton in insects called?|Moulting|Clotting|Budding|The hard cover does not grow. So it is shed and a new one is formed.
+q2 S1|The water vascular system is found in...|starfish|earthworm|Hydra|Starfish move with tube feet that work by water pressure.
+q2 S1|Snails and octopuses have a soft body. To which phylum do they belong?|Mollusca|Annelida|Echinodermata|A thin skin called the mantle makes the shell.
+q3 N3|Balanoglossus (acorn worm) belongs to...|Hemichordata|Mollusca|Pisces|It has gill slits but no notochord.
+q3 N4|In which animal does the notochord run along the whole length of the body?|Amphioxus|Ascidian|Frog|It is a cephalochordate.
+q3 N4|In an ascidian, where is the notochord found?|Only in the tail of the larva|In the whole body of the adult|In the head|It is a urochordate. The adult is fixed to one place.
+q3 C5|What is a notochord?|A rod that supports the back|A kind of shell|A stinging cell|In most vertebrates, the backbone takes its place.
+q4 N5|Which one is a jawless vertebrate?|Lamprey|Shark|Frog|Lamprey and hagfish belong to the class Cyclostomata.
+q4 S2|How many chambers does the heart of a fish have?|Two|Three|Four|It has one auricle and one ventricle.
+q4 S2|What is the larva of a frog called?|Tadpole|Caterpillar|Maggot|It lives in water and breathes with gills.
+q4 S2|Which reptile has a four-chambered heart?|Crocodile|Snake|Lizard|The other reptiles have three chambers.
+q5 S2|What makes the bones of birds light?|They are filled with air|They are filled with water|They are made of cartilage|They are called pneumatic bones. This helps them to fly.
+q5 C6|Which feature is found only in mammals?|Milk glands|Lungs|A backbone|The mother feeds her young with milk.
+q5 C6|Which mammal lays eggs?|Platypus|Whale|Rabbit|The spiny anteater also lays eggs.
+q5 S2|Which animals are warm-blooded?|Birds and mammals|Fishes and frogs|Lizards and snakes|Their body temperature stays the same.
+a0 C1|What is binomial nomenclature?
+- It is the system of giving **two names** to every organism. **Carolus Linnaeus** introduced it.
+- The first name is the **genus** (capital letter). The second is the **species** (small letters). Example: **Panthera tigris** (tiger).
+a0 N1|Write the levels of classification from the biggest to the smallest.
+- **Kingdom → Phylum → Class → Order → Family → Genus → Species**
+a0 N1|Define taxonomy. What is a species?
+- **Taxonomy** is the science of **naming and grouping** living things.
+- A **species** is the smallest group. Its members are alike and can **breed with one another**.
+a0 N1|What are genus, family, order, class and phylum? Give examples.
+/ Group | What it is | Example
+/ Genus | A group of closely related species | Wolf and jackal: Canis
+/ Family | A group of related genera | Tiger, leopard, cat: Felidae
+/ Order | A group of related families | Monkeys, apes, man: Primates
+/ Class | A group of related orders | Rat, bat, whale, man: Mammalia
+/ Phylum | A group of related classes | Fish, frogs, birds, mammals: Chordata
+a1 C3|What is the difference between radial and bilateral symmetry?
+/ Radial symmetry | Bilateral symmetry
+/ Body parts are arranged around a centre | Right and left halves are alike
+/ Any cut through the centre gives equal halves | Only one cut gives equal halves
+/ Hydra, jellyfish, starfish | Frog, butterfly
+a1 N2|What are germ layers? Why are coelenterates called diploblastic?
+- Germ layers are the **layers of cells in an embryo**. The organs are formed from them.
+- Coelenterates have only **two germ layers**, the **ectoderm and the endoderm**. So they are diploblastic.
+- Animals with three layers (ectoderm, mesoderm, endoderm) are **triploblastic**.
+a1 C4|What is a coelom? What are the three types of animals based on it?
+- A coelom is a **body cavity filled with fluid**, between the gut and the body wall.
+/ Type | Body cavity | Example
+/ Acoelomates | None | Tapeworm
+/ Pseudocoelomates | False | Roundworm
+/ Coelomates | True | Earthworm, frog
+a2 S1|What is a nematocyst?
+- It is the **stinging cell** on the tentacles of coelenterates such as Hydra and jellyfish. It is used to **catch food** and for **protection**.
+a2 S1|What is the difference between flatworms and roundworms?
+/ Flatworms (Platyhelminthes) | Roundworms (Aschelminthes)
+/ Body is flat | Body is round, with both ends pointed
+/ No body cavity | False body cavity
+/ Both sexes in one animal | Sexes are separate
+/ Liver fluke, tapeworm | Ascaris, Wuchereria
+a2 S1|Give an account of the phylum Annelida.
+- They are **segmented worms**. The body is divided into rings called **metameres**.
+- They have bilateral symmetry and three germ layers. They are the **first animals with a true coelom**.
+- They move with **setae** or parapodia. The skin is thin and moist.
+- Examples: earthworm, leech, Nereis.
+a2 S1|How does a starfish move?
+- It moves with its **tube feet**. They work by the pressure of water in the **water vascular system**.
+a2 S1|Are jellyfish and starfish similar to fishes?
+- **No.** They have **no backbone**. They are invertebrates.
+- A jellyfish is a **coelenterate** and a starfish is an **echinoderm**. A fish is a **vertebrate** with gills, fins and scales.
+a3 N3|Write a short note on Hemichordata.
+- They live in the **sea**. The body is soft, like a worm, without segments.
+- They have **gill slits** but **no notochord**. They live in tubes and catch food with cilia.
+- Example: **Balanoglossus** (acorn worm).
+a4 N5|What are cyclostomes?
+- They are vertebrates **without jaws**. The mouth is round.
+- The body is long like an eel. The skin is slimy, **without scales**. They live on the bodies of fishes as parasites.
+- Examples: **lamprey, hagfish**.
+a4 S2|List five characteristic features of fishes.
+- They live in **water** and are **cold-blooded**.
+- The body has the shape of a **boat** and is covered with **scales**.
+- They swim with **fins**.
+- They breathe through **gills**.
+- The heart has **two chambers**.
+a4 S2|Why are frogs called amphibians? Name their respiratory organs.
+- They live **both on land and in water**. Eggs are laid in water, and the tadpole lives in water.
+- They breathe through the **skin, lungs, gills** (in the tadpole) and the lining of the mouth.
+a4 S2|Write the features of reptiles.
+- They are fully adapted to live on **land**. The skin is **dry, with scales**.
+- They breathe through **lungs**. The heart has three chambers (four in the crocodile).
+- They lay eggs with a **tough shell**. Examples: lizard, snake, tortoise.
+a5 S2|How are the limbs of birds adapted for their life?
+- The **forelimbs** have become **wings** for flying.
+- The **hind limbs** are used for walking, sitting on branches or swimming.
+- The bones are filled with **air**, so the body is light.
+a5 C6|What are the features of mammals?
+- The skin has **hair**, sweat glands and oil glands.
+- The mother has **milk glands** to feed her young.
+- They have **external ears** and a **four-chambered heart**. They are warm-blooded.
+- Most of them give birth to young ones. The platypus and the spiny anteater lay eggs.
+l2 S1|Give an account of the phylum Arthropoda.
+- It is the **largest phylum** of the animal kingdom.
+- They have **jointed legs**, bilateral symmetry, three germ layers and a true coelom.
+- The body has a **head, thorax and abdomen**.
+- The **exoskeleton** is made of **chitin**. It is shed as the animal grows. This is **moulting**.
+- The body cavity is filled with **haemolymph** (blood). The blood does not flow in vessels: **open circulation**.
+- They breathe through the body surface, **gills or tracheae**.
+- They excrete by **Malpighian tubules** or green glands. The sexes are separate.
+- Examples: prawn, crab, cockroach, spider, scorpion, centipede.
+l3 N4|Describe the features of the different prochordates.
+- Prochordates are the **forerunners of the vertebrates**. They have a **notochord**, but no backbone.
+> Urochordata
+- The notochord is **only in the tail of the larva**.
+- The adult is **fixed** to one place. The body is covered by a tunic or test. Example: **Ascidian**.
+> Cephalochordata
+- They are small, **like a fish**, and live in the sea. They have unpaired fins on the back.
+- The notochord runs along the **whole length** of the body. Example: **Amphioxus**.
+l2 S1|Write the main features of the eight phyla of invertebrates, with examples.
+/ Phylum | Main feature | Example
+/ Porifera | Body with pores | Sycon
+/ Coelenterata | Stinging cells, tentacles | Hydra, jellyfish
+/ Platyhelminthes | Flat body, no cavity | Tapeworm
+/ Aschelminthes | Round body, false cavity | Ascaris
+/ Annelida | Body with segments | Earthworm, leech
+/ Arthropoda | Jointed legs, outer skeleton | Cockroach, crab
+/ Mollusca | Soft body with a shell | Snail, octopus
+/ Echinodermata | Spiny skin, tube feet | Starfish, sea urchin
+l4 N5,S2|Draw the outline of the phylum Chordata.
+/ Group | Class | Example
+/ Prochordata | Urochordata | Ascidian
+/ Prochordata | Cephalochordata | Amphioxus
+/ Vertebrata, without jaws | Cyclostomata | Lamprey
+/ Vertebrata, with jaws | Pisces | Shark, carp
+/ Vertebrata, with jaws | Amphibia | Frog, toad
+/ Vertebrata, with jaws | Reptilia | Lizard, snake
+/ Vertebrata, with jaws | Aves | Pigeon, ostrich
+/ Vertebrata, with jaws | Mammalia | Rabbit, man
+x5 |To find the adaptations of some vertebrates
+> Aim: to look at a fish, a frog, a garden lizard, a dove and a rat, and to list their adaptations
+/ Animal | Where it lives | Body | Covering | Moves with
+/ Fish | Water | Boat shaped | Scales | Fins and tail
+/ Frog | Land and water | Short, no neck | Moist, slimy skin | Long hind legs with webs
+/ Garden lizard (Calotes) | Land, on trees | Long, with a long tail | Dry scales | Legs with claws
+/ Dove | Air and trees | Boat shaped, light bones | Feathers | Wings
+/ Rat | Land, in holes | Head, neck, trunk, tail | Hair | Four legs
+> Result: the body of each animal suits the place in which it lives.

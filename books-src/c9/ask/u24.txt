@@ -1,0 +1,169 @@
+T Water cycle:1|Carbon cycle:2|Nitrogen cycle:3|Plants and their places:4|Bat and earthworm:4|Saving water:5|Recycled water and IUCN:5
+G Draw and explain the water, carbon and nitrogen cycles.|Tell how man changes these cycles.|Compare hydrophytes, xerophytes and mesophytes.|Explain how a bat and an earthworm suit their places.|Write ways to save and reuse water.
+p1 Evaporation and transpiration → condensation → rain → run off and soaking into the ground.|Buildings, plastic and cutting trees disturb the cycle.
+p2 Plants take in carbon dioxide in photosynthesis.|Respiration, decay and burning give it back.|Too much carbon dioxide makes the Earth warmer.
+p3 Bacteria change nitrogen of the air into a form that plants can use.|Plants → animals → decay → soil → air|Too much fertiliser harms ponds and rivers.
+p4 Hydrophyte: lives in water. Xerophyte: lives in dry places. Mesophyte: in between.|A bat finds its way by echo.|An earthworm has a moist skin and tiny bristles.
+p5 A farm pond stores rain water.|Used water is cleaned in three stages and used again.|IUCN makes the Red List of living things in danger.
+W Put a small bowl of water inside a large bowl, cover it with plastic and keep it in the sun. Where do you see drops?|Look at a cactus, a lotus leaf and a mango leaf. Write one way in which each suits its place.|Find where water is wasted in the school. Write what can be done.
+H Draw the nitrogen cycle.|Write five ways to save water at home.|List the adaptations of xerophytes.
+q0 C1|Water vapour cools high in the sky and becomes tiny drops. What is this change?|Condensation|Evaporation|Percolation|These drops form the clouds.
+q0 C1|The ice on mountains changes directly into water vapour. What is this called?|Sublimation|Condensation|Infiltration|A solid becomes a gas without becoming a liquid.
+q0 C1|What is rain, snow or hail called in the water cycle?|Precipitation|Transpiration|Run off|Big drops become heavy and fall.
+q0 C1|Rain water goes down into the soil and fills the ground water. What is this called?|Infiltration|Run off|Evaporation|The water that flows over the ground is run off.
+q1 C3|How does carbon dioxide of the air enter the plants?|By photosynthesis|By respiration|By decay|The plants use it to make food.
+q1 C4|Which gas in the air causes global warming when it increases?|Carbon dioxide|Nitrogen|Oxygen|It is a greenhouse gas. It holds the heat.
+q1 C3|Which one gives carbon dioxide back to the air?|Burning of coal and petrol|Photosynthesis|Rain|Respiration, decay and volcanoes also give it back.
+q2 C2|About how much of the air is nitrogen?|78%|21%|1%|21% is oxygen. Plants cannot use the nitrogen of the air directly.
+q2 C2|Which bacteria fix nitrogen in the root nodules of pea?|Rhizobium|Pseudomonas|Nitrosomonas|Azotobacter does this work freely in the soil.
+q2 C2|What do Nitrosomonas and Nitrobacter do?|Nitrification|Denitrification|Photosynthesis|They change ammonium compounds into nitrates.
+q2 C2|Which bacteria send nitrogen back to the air?|Pseudomonas|Rhizobium|Azotobacter|This step is called denitrification.
+q2 C4|Too much fertiliser goes into a river. What happens?|It harms the water plants and animals|The water becomes pure|There are more trees|It changes the food web of the river.
+q3 C5|Which one is a hydrophyte?|Lotus|Cactus|Mango|It lives in water. Its leaves float.
+q3 C5|Why does a cactus have spines in place of leaves?|To lose less water|To make more food|To catch insects|A small surface means less transpiration.
+q3 C5|Eichhornia floats on water. What helps it?|Air chambers in the leaf stalk|Deep roots|Thick bark|The swollen stalk is like a sponge.
+q3 C5|Whose roots go very deep to reach water?|Xerophytes such as Calotropis|Hydrophytes|Floating ferns|They live in dry places.
+q4 S1|How does a bat find an insect in the dark?|By echolocation|By smell only|By colour|It sends out ultrasound and listens to the echo.
+q4 N1|What is hibernation?|A long rest in winter|A long rest in summer|Flying at night|The body temperature falls and very little energy is used.
+q4 N1|Why is it good for bats to be active at night?|The heat of the day would dry their thin black wings|They cannot see in the day|Insects sleep at night|Flying in the day would need too much energy and water.
+q4 N2|In a hot, dry summer, the earthworm goes deep into the soil and stays still. What is this?|Aestivation|Hibernation|Migration|It secretes mucus and loses very little water.
+q4 S2|What helps an earthworm to hold on to the soil?|Setae|Eyes|Scales|They are tiny bristles on each segment.
+q5 S3|Which day is World Water Day?|22 March|5 June|14 November|5 June is World Environment Day.
+q5 N3|Which method saves water in farms?|Drip irrigation|Flooding the field|Open canals without lining|Drops of water fall near the roots.
+q5 N3|Which one saves water at home?|A bucket bath|A long shower|A leaking tap|Repair leaks at once.
+q5 N3|How can a factory save water?|Use the cooling water again|Let it flow into a river|Use only new water|It can be used for plants or for cleaning.
+q5 C6|What does a farm pond do?|It collects the rain water that runs off the field|It grows trees|It makes salt|The water is used later for the crops.
+q5 N4|What are the inlet and the outlet of a farm pond for?|To let water come in and to let extra water go out|To keep fish out|To measure the rain|The pond has a definite shape and size.
+q6 C7|What happens in the primary treatment of waste water?|Heavy solids settle and oil floats|Microbes eat the waste|Chlorine is added|It is a physical step. The solids and the oil are removed.
+q6 C7|Which stage of water treatment uses microbes?|Secondary treatment|Primary treatment|Tertiary treatment|They use oxygen and break down the dissolved waste.
+q6 C8|For what can recycled water be used?|Watering parks and flushing toilets|Drinking directly|Making medicines|It is also used in farms, for cooling and for building work.
+q6 C9|What does the Red List of the IUCN show?|Living things that are in danger|The richest countries|Poisonous plants|IUCN means International Union for Conservation of Nature.
+a0 C1|What are biogeochemical cycles? What are the two factors of the biosphere?
+- The movement of **nutrients between living and non-living things**, again and again, is a biogeochemical cycle. Examples: water, carbon and nitrogen cycles.
+- **Biotic** (living) factors: plants, animals, microbes. **Abiotic** (non-living) factors: air, water, soil, light, temperature.
+a0 C4|How do human activities affect the water cycle?
+- **Buildings and roads** stop the water from going into the soil.
+- **Cutting trees** reduces transpiration and rain.
+- **Plastic and waste** pollute the water and block it.
+a1 C4|How do human activities affect the carbon cycle?
+- **Burning coal and petrol** and **cutting forests** put more carbon dioxide into the air.
+- Carbon dioxide holds the heat. The Earth becomes warmer. This is the **greenhouse effect** and **global warming**.
+a2 C4|How do human activities affect the nitrogen cycle?
+- Burning fuels and using too much **nitrogen fertiliser** put more nitrogen compounds into the soil and water.
+- They flow into rivers and seas. They **change the food web** and harm the living things there.
+a2 C2|Name the microbes of the nitrogen cycle.
+/ Step | Microbes
+/ Nitrogen fixation | Rhizobium, Azotobacter, Nostoc
+/ Ammonification | Putrefying bacteria, fungi
+/ Nitrification | Nitrosomonas, Nitrobacter
+/ Denitrification | Pseudomonas
+a3 C5|What is adaptation?
+- A **feature of a living thing** that helps it to live in its place is an adaptation. Example: spines of a cactus.
+a3 C5|What challenges do hydrophytes face? How are they adapted?
+- Challenges: **too much water**, water currents, a changing water level, and staying afloat.
+- The roots are **small or absent** (Hydrilla, Wolffia).
+- Leaves under water are **narrow or finely cut**.
+- Floating leaves have **long stalks** (lotus).
+- **Air chambers** help the plant to float (Eichhornia).
+a3 C5|What are the adaptations of mesophytes?
+- They live where it is **neither too wet nor too dry**. Example: mango.
+- The **roots** are well developed. The stem is straight and branched.
+- The **leaves are broad and thin**, with a waxy layer. The stomata close in great heat.
+a4 S1|Is echolocation an adaptation of bats?
+- **Yes.** A bat sends out **ultrasound**. It comes back from an insect or a wall. The bat hears the **echo** and knows where the thing is.
+- So it can fly and find food in the **dark**.
+a4 N1|What is hibernation? Why are bats active at night?
+- **Hibernation** is a long rest in **winter**. The body temperature falls and very little energy is used.
+- Bats are active at **night** because the heat of the day would dry their thin, black wings.
+a4 N2|What is aestivation?
+- It is a long rest in the **hot, dry summer**.
+- The **earthworm** goes deep into the soil, covers itself with **mucus** and stays still. It comes out in the rainy season.
+a4 S2|Why are the long body and the setae useful to an earthworm?
+- The **long, smooth body** moves easily through narrow holes in the soil.
+- The **setae** hold on to the soil and help it to move.
+- The **moist skin** takes in oxygen.
+a5 S3|Why is it important to conserve water?
+- Fresh water is **limited**, and more people need it every year.
+- Saving water gives **enough for everybody** in the future.
+- It reduces **pollution** and saves **energy**.
+a5 N3|How can water be saved at home and in school?
+- Take a bath with a **bucket**, not a shower.
+- **Close the tap** while brushing. **Repair leaks** at once.
+- Use the water from washing vegetables for the **plants**.
+- **Collect rain water** from the roof.
+a5 N3|How can water be saved in farms and industries?
+> Farms
+- Use **drip and sprinkler irrigation**, and covered or lined canals.
+- Grow crops that need **less water**. Cover the soil with leaves (mulching).
+> Industries
+- Use **dry cooling**. **Use the cooling water again** for other work.
+a5 C6|What are the advantages of a farm pond?
+- It gives water to the crops **even when there is no rain**.
+- It **stops soil erosion** and raises the **ground water**.
+- **Fish** can be grown in it. It gives water to cattle and for the house.
+a5 N4|Describe the layout of a farm pond.
+- It is a **pit dug** in the lowest part of the field, with a definite shape and size.
+- It has an **inlet**, through which the rain water from the field comes in.
+- It has an **outlet**, through which the extra water goes out.
+a6 C8|What are the uses of recycled water?
+- For **farms, parks and gardens**
+- For **flushing toilets**
+- For **cooling** in power stations and refineries
+- For **building work** and to keep dust down
+a6 C9|What is IUCN? What are its vision and mission?
+- IUCN is the **International Union for Conservation of Nature** and Natural Resources. It was founded in 1948.
+- **Vision**: a just world that values and conserves nature.
+- **Mission**: to help all countries to protect nature, and to use natural resources in a fair and lasting way.
+- It publishes the **Red List** of living things in danger.
+l0 C1|Describe the processes in the water cycle.
+- **Evaporation**: the Sun heats the water of seas, lakes and rivers. It becomes vapour.
+- **Sublimation**: ice on mountains and at the poles changes directly into vapour.
+- **Transpiration**: plants give out water vapour.
+- **Condensation**: the vapour cools high up and forms clouds.
+- **Precipitation**: the drops fall as rain, snow or hail.
+- **Run off**: water flows over the ground into rivers and the sea.
+- **Infiltration and percolation**: water goes into the soil and the rocks and becomes ground water.
+l1 C3|Explain the carbon cycle.
+- Carbon dioxide of the **air** enters the **plants** by photosynthesis and becomes food.
+- **Animals** eat the plants, so the carbon goes into their bodies.
+- Plants and animals give carbon dioxide back to the air by **respiration**.
+- When they die, microbes **decompose** them and carbon dioxide goes back to the air.
+- Some dead matter becomes **coal and petroleum** after millions of years. When we **burn** them, carbon dioxide goes to the air.
+- **Volcanoes** also give out carbon dioxide.
+> Air → plants → animals → respiration, decay, burning → air
+l2 C2|Explain the nitrogen cycle.
+- **Nitrogen fixation**: Rhizobium and Azotobacter change the nitrogen of the air into compounds that plants can use.
+- **Assimilation**: plants take in nitrates and make proteins. Animals get them by eating plants.
+- **Ammonification**: microbes break down dead bodies and waste into ammonia.
+- **Nitrification**: Nitrosomonas and Nitrobacter change ammonia into nitrates.
+- **Denitrification**: Pseudomonas changes nitrates into nitrogen gas, which goes back to the air.
+l3 C5|List the adaptations of xerophytes.
+- They live in **dry places**. They must take in as much water as possible and lose very little.
+- The **roots go very deep**. Example: Calotropis.
+- They **store water** in thick, soft tissues. Example: Opuntia, Aloe vera.
+- The **leaves are small and waxy**. Example: Acacia.
+- In some, the leaves have become **spines**. Example: Opuntia.
+- Some complete their life in a **very short time** when there is rain.
+l4 S1,N1|How does a bat adapt itself to its habitat?
+- **Life at night**: it flies at night, so its thin wings do not dry in the heat of the Sun.
+- **Flight**: the forelimbs are **wings** of thin skin between long finger bones. The muscles are strong. The tail controls the movement.
+- **Hanging**: strong tendons of the hind limbs hold on when it hangs upside down.
+- **Hibernation**: in winter its body temperature falls and it rests, to save energy.
+- **Echolocation**: it sends out ultrasound and finds its food by the echo.
+l6 C7|What is water recycling? Explain the stages of treating waste water.
+- Water recycling is **cleaning used water and using it again**.
+> Primary treatment (physical)
+- The water is kept in a tank. **Heavy solids settle** and oil floats. Both are removed.
+> Secondary treatment (biological)
+- **Microbes** with the help of oxygen eat the dissolved waste. Then the microbes are made to settle and are removed.
+> Tertiary treatment (chemical)
+- Nitrogen, phosphorus and very fine particles are removed with **alum**.
+- **Chlorine** is added to kill the germs. The clean water can now be used again.
+x3 |To find the adaptations of some plants
+> Aim: to identify the given plants and to list their adaptations
+/ Plant | Group | Adaptations
+/ Tomato or brinjal | Mesophyte | Good roots, broad and thin leaves, many stomata
+/ Opuntia | Xerophyte | Fleshy green stem that stores water, leaves changed into spines, deep roots
+/ Eichhornia | Hydrophyte | Swollen, spongy leaf stalk with air, floats on water, small roots
+/ Nepenthes | Insectivorous plant | Leaf changed into a pitcher that traps insects, for nitrogen
+> Result: each plant has features that suit its place.

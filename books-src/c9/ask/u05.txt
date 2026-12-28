@@ -1,0 +1,149 @@
+T Magnetic field and flux:1|Field of a current:2|Force on a wire and the motor:3|Electromagnetic induction:4|Generator and transformer:4|Uses of electromagnets:4
+G Draw the field lines of a magnet and of a wire with a current.|Use Fleming’s left hand and right hand rules.|Explain how a motor and a generator work.|Compare step up and step down transformers.|Name some uses of electromagnets.
+p1 Field lines go from north to south outside the magnet, and form closed loops.|They never cross.|Close lines mean a strong field.
+p2 A current makes a magnetic field around the wire. Oersted found this.|Right hand thumb rule: thumb = current, fingers = field.|A coil with an iron core is an electromagnet.
+p3 F = B I L|Left hand rule: first finger = field, middle finger = current, thumb = force.|A motor changes electrical energy into mechanical energy.
+p4 A changing magnetic flux gives an e.m.f. in a coil.|A generator changes mechanical energy into electrical energy.|A transformer changes the voltage of AC.
+W Wind insulated copper wire around a long iron nail and connect it to a cell. How many pins can it lift?|Put a compass near a wire and switch the current on and off. What do you see?|Hold your left hand and show the field, the current and the force.
+H Draw the magnetic field lines of a bar magnet.|Write the differences between a step up and a step down transformer.|A wire of length 0.5 m carries 4 A in a field of 0.2 T. Find the force.
+q0 C1|What is the unit of the magnetic field, B?|Tesla|Weber|Ampere|Weber is the unit of magnetic flux.
+q0 S1|What is the unit of magnetic flux?|Weber|Tesla|Volt|Magnetic flux is the number of field lines that pass through an area.
+q0 S1|Which unit is used for magnetic flux density?|Weber per square metre|Weber|Weber metre|It is the number of field lines through unit area, kept at right angles to them.
+t0 C1|Two magnetic field lines never cross each other.|T|If they crossed, there would be two directions of the field at one point. That is not possible.
+q0 C1|Where is the field of a bar magnet the strongest?|At the poles|At the middle|Far away from the magnet|The field lines are closest together at the poles.
+q1 C2|Who found that a current makes a compass needle turn?|Oersted|Faraday|Newton|He saw it during a lecture in 1820.
+q1 C2|In the right hand thumb rule, what does the thumb show?|The current|The magnetic field|The force|The curled fingers show the direction of the field.
+q1 C2|We go away from a wire with a current. What happens to its magnetic field?|It becomes weaker|It becomes stronger|It stays the same|The field is strong near the wire.
+q2 C3|A wire with a current is parallel to the magnetic field. What is the force on it?|Zero|The greatest|Half of BIL|The force is the greatest when the wire is at right angles to the field.
+q2 C4|In Fleming’s left hand rule, the middle finger shows...|the current|the field|the motion|First finger: field. Thumb: force or motion.
+q2 C5|Two parallel wires carry currents in opposite directions. What do they do?|Repel each other|Attract each other|Nothing|When the currents are in the same direction, the wires attract.
+q2 S2|What does an electric motor do?|It changes electrical energy into mechanical energy|It changes mechanical energy into electrical energy|It stores electrical energy|A fan, a mixer and a water pump have motors.
+q2 S2|Which part of a DC motor reverses the current after every half turn?|Split ring commutator|Slip rings|Battery|So the coil goes on turning in the same direction.
+q2 S2|How can we make a motor turn faster?|Increase the current|Use fewer turns in the coil|Use a weaker magnet|More turns, a larger coil and a stronger magnet also help.
+q3 C6|A magnet is moved into a coil. What is produced in the coil?|An induced e.m.f.|A new magnet|Light|The magnetic flux through the coil changes.
+q3 S5|In Faraday’s experiment with two coils on an iron ring, when does the needle move?|When the switch is put on or off|All the time when the current is steady|Never|Only a change of current changes the magnetic flux.
+q3 S5|A coil has more turns. What happens to the induced voltage?|It becomes higher|It becomes lower|It becomes zero|Each turn adds to the voltage.
+q3 C7|Which rule gives the direction of the induced current?|Fleming’s right hand rule|Fleming’s left hand rule|Ohm’s law|It is also called the generator rule.
+q4 S3|Which part connects the coil of an AC generator to the brushes?|Slip rings|Split rings|Iron core|The two ends of the coil are joined to two slip rings.
+q4 S3|What does a generator do?|It changes mechanical energy into electrical energy|It changes electrical energy into mechanical energy|It changes AC to DC|It works by electromagnetic induction.
+q4 S4|In a step up transformer, which coil has more turns?|The secondary coil|The primary coil|Both have the same|So the secondary voltage is higher than the primary voltage.
+q4 S4|A transformer is joined to a battery. It gives no output. Why?|The magnetic flux does not change|DC is too strong|DC has no voltage|A steady current gives a steady flux, so there is no induced e.m.f.
+q4 S4|A radio needs a low voltage, but the mains supply is 220 V. Which transformer is used in it?|Step down|Step up|No transformer can do this|It changes a high voltage into a low voltage.
+q5 C8|What moves the cone of a loudspeaker?|An electromagnet near a permanent magnet|Hot air|A battery|The current changes, so the coil is pulled and pushed again and again.
+q5 N1|What does “maglev” mean?|Magnetic levitation|Magnetic level|Magnetic leverage|Magnets lift the train above the track.
+q5 N1|Why can a maglev train go very fast?|There is no friction with the track|It has very big wheels|It uses steam|The train floats, so it does not touch the track.
+q5 N2|What is MRI used for?|To get pictures of the inside of the body|To measure body temperature|To test drinking water|MRI means magnetic resonance imaging.
+a0 C1|What is a magnetic field?
+- It is the **region around a magnet** in which its magnetic effect can be felt.
+- Its symbol is **B** and its unit is the **tesla**.
+a0 C1|Write the properties of magnetic field lines.
+- They are **closed, continuous curves**.
+- Outside the magnet they go from the **north pole to the south pole**. Inside, they go from south to north.
+- They **never cross** each other.
+- They are close together at the poles, where the field is **strongest**.
+- The tangent at any point gives the **direction** of the field.
+a0 S1|What are magnetic flux and magnetic flux density?
+- **Magnetic flux (φ)**: the number of field lines that pass through a given area. Unit: **weber (Wb)**.
+- **Magnetic flux density**: the number of field lines that cross **unit area** at right angles. Unit: **Wb/m²**.
+a1 C2|State the right hand thumb rule.
+- Hold the wire in the **right hand** with the thumb along the **current**.
+- The curled fingers show the direction of the **magnetic field**.
+a1 C2|What did Oersted find?
+- A compass needle near a wire **turned when a current flowed** in the wire.
+- This shows that a current makes a **magnetic field** around the wire.
+a2 C4|State Fleming’s left hand rule.
+- Stretch the thumb, first finger and middle finger of the **left hand** at right angles to each other.
+- **First finger**: direction of the magnetic field.
+- **Middle finger**: direction of the current.
+- **Thumb**: direction of the force (motion) on the conductor.
+a2 C5|What happens between two parallel wires that carry a current?
+- Currents in the **same direction**: the wires **attract** each other.
+- Currents in **opposite directions**: the wires **repel** each other.
+a2 S2|List the main parts of an electric motor.
+- A **permanent magnet** with north and south poles
+- A **rectangular coil** (ABCD)
+- A **split ring commutator**
+- Two **carbon brushes**
+- A **battery**
+a3 C6|What is electromagnetic induction?
+- When the **magnetic flux** linked with a closed coil **changes**, an e.m.f. is produced in the coil. This is electromagnetic induction.
+- The e.m.f. is called the **induced e.m.f.**
+a3 C6|State Faraday’s laws of electromagnetic induction.
+- Whenever the magnetic flux linked with a closed circuit **changes**, an e.m.f. is induced in it.
+- The size of the induced e.m.f. depends directly on the **rate at which the flux changes**.
+a3 C7|State Fleming’s right hand rule.
+- Stretch the thumb, first finger and middle finger of the **right hand** at right angles to each other.
+- **First finger**: magnetic field. **Thumb**: motion of the conductor. **Middle finger**: induced current.
+- It is also called the **generator rule**.
+a4 S4|What is the difference between a step up and a step down transformer?
+/ Step up transformer | Step down transformer
+/ Low voltage to high voltage | High voltage to low voltage
+/ More turns in the secondary coil | Fewer turns in the secondary coil
+/ The current becomes less | The current becomes more
+a4 S4|A portable radio has a transformer to work from the mains. Is it step up or step down?
+- **Step down.** The mains gives 220 V. The radio needs only a low voltage, like that of a few cells.
+a4 S4|Why does a transformer not work with DC?
+- A direct current is **constant**. So the magnetic flux in the iron core **does not change**.
+- Without a change of flux, no e.m.f. is induced in the secondary coil.
+a5 C8|How does a loudspeaker work?
+- It has a fixed **permanent magnet** and a small coil (electromagnet) joined to a paper **cone**.
+- The current in the coil changes with the sound signal. So the coil is **pulled and pushed** by the magnet.
+- The cone **vibrates** and sends sound waves into the air.
+a5 N1|How does a magnetic levitation train work?
+- One set of magnets **pushes the train up**, so it floats above the track.
+- Another set of magnets **moves it forward**.
+- There is **no friction** with the track, so the train can go very fast.
+a5 N2|How are electromagnets used in medicine?
+- **MRI** (magnetic resonance imaging) gives pictures of the inside of the body.
+- They are also used in some treatments for **cancer** (hyperthermia), in implants and in scanners.
+l2 S2|Explain the principle, construction and working of a DC motor.
+> Principle
+- A conductor with a current feels a **force** in a magnetic field. The motor changes **electrical energy into mechanical energy**.
+> Construction
+- A rectangular **coil ABCD** between the poles of a **permanent magnet**
+- A **split ring commutator** joined to the ends of the coil
+- Two **carbon brushes** joined to a battery
+> Working
+- The current flows in opposite directions in the sides AB and CD.
+- By Fleming’s left hand rule, one side is pushed **up** and the other side is pushed **down**. So the coil **turns**.
+- After every half turn, the split ring **reverses the current** in the coil. So the coil goes on turning in the **same direction**.
+> It turns faster with a larger current, more turns, a larger coil or a stronger magnet.
+l3 S5|Describe Faraday’s three experiments.
+- **Experiment 1**: two coils are wound on an iron ring. One has a battery and a switch, the other has a galvanometer. The needle moves only when the switch is put **on or off**.
+- **Experiment 2**: a **magnet is moved** in and out of a coil. The needle moves. More turns give a higher voltage.
+- **Experiment 3**: the magnet is at rest and the **coil is moved** in the field. The needle moves again.
+> Result: a change in the magnetic flux linked with a closed circuit gives an induced e.m.f.
+l4 S3|Explain the working of an AC generator.
+> Principle: electromagnetic induction
+> Parts
+- A rectangular coil **ABCD (armature)** between the poles of a permanent magnet
+- Two **slip rings** S₁ and S₂, joined to the ends of the coil
+- Two **brushes** B₁ and B₂, joined to the outer circuit
+> Working
+- The coil is **rotated** by a force from outside. The magnetic flux through it **changes**, so a current is induced.
+- In the first half turn, the current flows along **ABCD**. In the second half turn, it flows along **DCBA**.
+- So the current in the outer circuit changes its direction after every half turn. This is **alternating current**.
+- With a **split ring** in place of the slip rings, we get direct current. Then it is a **DC generator**.
+l4 S4|Explain the two types of transformer.
+- A transformer changes the **voltage of AC**. It works by **electromagnetic induction**.
+- It has a **primary coil** and a **secondary coil** on an iron core. The changing current in the primary coil gives a changing magnetic flux. This induces an e.m.f. in the secondary coil.
+- **Step up**: more turns in the secondary coil. The voltage increases and the current decreases.
+- **Step down**: fewer turns in the secondary coil. The voltage decreases and the current increases.
+= V secondary¦V primary ~ = ~ N secondary¦N primary
+s2 C3|A wire 50 cm long carries a current of 5 A at right angles to a magnetic field of 2 × 10⁻³ T. Find the force on it.
+g L = 50 cm = 0.5 m|I = 5 A|B = 2 × 10⁻³ T
+f F = B I L
+e F = 2 × 10⁻³ × 5 × 0.5
+e = 5 × 10⁻³ N
+r The force is 5 × 10⁻³ N.
+s2 C3|The force on a wire is F. The current is made 4 times, the length is made half, and the field is made 3 times. What is the new force?
+g New current = 4I|New length = {L¦2}|New field = 3B
+f F = B I L
+e New force = 3B × 4I × ~ L¦2 ~ = 6 BIL = 6F
+r The force becomes 6 times.
+s4 S4|The primary coil of a transformer has 800 turns and the secondary coil has 8 turns. The supply is 220 V AC. Find the output voltage.
+g N primary = 800|N secondary = 8|V primary = 220 V
+f V secondary = ~ N secondary¦N primary ~ × V primary
+e = ~ 8¦800 ~ × 220
+e = 2.2 V
+r The output voltage is 2.2 V. It is a step down transformer.
