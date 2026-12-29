@@ -77,4 +77,5 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - New questions: `public/books/rev/rNN.js` (r04, r11 and r22-r37 have no file of their own; the three new 5-mark answers are in `r21.js`). `kit.js` has the short way of writing (`RK.q`, `#D` Definition, `#F` Formula ..., `- ` one point of a list) and drawing helpers (circuit, wave, lens, tiles for uses ...).
 - It uses the player of the 5-mark animations (`mix:true`: questions with `u` take their script, voice and video from `books/five`). Two columns: `h:[[left,right],[இடது,வலது]]` and lines `& left || right | இடது || வலது`.
 - After a change: `python3 books-src/rev_pdf.py r16` (or `all`), then `node books-src/rev_index.js`, then `ship.sh`. The PDF maker puts the earlier pictures above the last one, and makes a long answer a little smaller so that it stays on one page.
+- For a black and white printer: `python3 books-src/rev_book_bw.py` makes one PDF of all the answers for each medium in `/tmp` (not in the app).
 - `#rvcss` and `#rvjs` are the same in `index.html` and `student.html`: change both.

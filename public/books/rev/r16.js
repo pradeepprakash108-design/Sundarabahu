@@ -164,7 +164,7 @@ d:function(d){two(d,'Myopia|கிட்டப்பார்வை','Hypermetro
  function eye(x,y,r){d.c(x,y,r,'W',K,3,1);d.arc(x,y,r-1,-42,42,'#a33a2c',6);lens(d,x-r+7,y,24,8)}
  function ray(p){d.l(p,c,2.4)}
  d.a(1,0,-9);eye(200,y,62);eye(482,y,50);
- d.a(1,1);[-17,17].forEach(function(q){ray([18,y+q,145,y+q]);d.hd(80,y+q,0,c,8)});d.t(72,y+50,'from a/far object|தொலைவில் உள்ள/பொருளிலிருந்து',K,16);
+ d.a(1,1);[-17,17].forEach(function(q){ray([18,y+q,145,y+q]);d.hd(80,y+q,0,c,8)});d.t(78,y+50,'from a/far object|தொலைவில் உள்ள/பொருளிலிருந்து',K,16);
  d.a(1,2).c(318,y,6,O);[-17,17].forEach(function(q){ray([318,y,439,y+q]);d.hd(380,y+q*.52,q>0?8:-8,c,8)});d.t(352,y+50,'near/object|அருகில்/உள்ள பொருள்',K,16);
  d.a(2,1).dm(140,y+80,260,y+80,'',B).t(200,y+104,'large eyeball|விட்டம் அதிகம்',B,16);d.a(2,2).dm(433,y+80,531,y+80,'',G).t(482,y+104,'short eyeball|விட்டம் குறைவு',G,16);
  d.a(3,1);[-17,17].forEach(function(q){ray([145,y+q,216,y,259,y-q*.6])});d.a(3,1,.6).c(216,y,6,B).l([216,y-8,216,y-36],B,2).t(206,y-41,'in front|முன்பே',B,15);

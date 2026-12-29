@@ -1,7 +1,7 @@
 /* Revision notes, 2 marks: Effects */
 (function(){var r=String.raw,k=RK,q=k.q,B=k.B,G=k.G,R=k.R,O=k.O,P=k.P,M=k.M,K=k.K;
 /* thermocouple: two metals joined at A and B */
-function couple(d,a,b,ca,cb){d.a(1,0,-9).path('M110,190 Q290,60 470,190','#c9773a',8).path('M110,190 Q290,320 470,190','#6d7b8f',8).t(290,92,'copper|தாமிரம்','#a85a22',18).t(290,300,'iron|இரும்பு','#4b5a6e',18);d.a(1,1).c(110,190,30,ca,K,3).c(470,190,30,cb,K,3).t(110,197,'A',K,20).t(470,197,'B',K,20).t(70,250,a,K,18).t(510,250,b,K,18)}
+function couple(d,a,b,ca,cb){d.a(1,0,-9).path('M110,190 Q290,60 470,190','#c9773a',8).path('M110,190 Q290,320 470,190','#6d7b8f',8).t(290,92,'copper|தாமிரம்','#a85a22',18).t(290,300,'iron|இரும்பு','#4b5a6e',18);d.a(1,1).c(110,190,30,ca,K,3).c(470,190,30,cb,K,3).t(110,197,'A',K,20).t(470,197,'B',K,20).t(84,250,a,K,18).t(496,250,b,K,18)}
 q('r02-q1',2,'Seebeck effect|சீபெக் விளைவு','What is Seebeck effect?|சீபெக் விளைவு என்றால் என்ன?',r`#D
 ~ Temperature difference gives electricity. | வெப்பநிலை வேறுபாடு மின்சாரத்தைத் தரும்.
 In a closed circuit of two different metals, an emf is developed when the two junctions are kept at different temperatures. This is Seebeck effect. | இரு வேறுபட்ட உலோகங்களால் ஆன மூடிய சுற்றின் இரு சந்திகளை வெவ்வேறு வெப்பநிலைகளில் வைக்கும்போது மின்னியக்கு விசை தோன்றும். இதுவே சீபெக் விளைவு.

@@ -681,7 +681,7 @@ The leakage is reduced by keeping the machine in a steel chamber filled with gas
 **Use:** to accelerate positive ions (protons and deuterons) for nuclear disintegration. | **பயன்:** அணுக்கருப் பிளவுக்காக நேர் அயனிகளை (புரோட்டான், டியூட்ரான்) முடுக்குவிக்க.`,
 d:function(d,f){var x=280,i,a,rot=f.c*90*(f.i>1?1:0),n=f.i<3?0:f.i>3?18:Math.round(18*d.p(4,1,.6,3));
  d.a(1).r(x-70,240,18,190,'lo',O,2.6).r(x+52,240,18,190,'lo',O,2.6).r(x-130,430,260,18,'lk','K',2.6,4).path('M'+(x-52)+',215 A110,110 0 1 1 '+(x+52)+',215','K',8).t(x-150,360,'insulating/stand|மின்காப்புத்/தாங்கி',O,17);
- d.t(x-176,60,'hollow metal/sphere|உள்ளீடற்ற/உலோகக் கோளம்','K',17);
+ d.t(x-182,60,'hollow metal/sphere|உள்ளீடற்ற/உலோகக்/கோளம்','K',17);
  d.a(1).c(x,125,24,'lk','K',3).c(x,392,24,'lk','K',3).l([x-24,125,x-24,392],'K',4).l([x+24,125,x+24,392],'K',4).m(x,133,'B','K',22).m(x,400,'C','K',22);
  d.x('<g stroke="#14233b" stroke-width="2.4"><path d="M'+(x+17*Math.cos(rot/57))+','+(125-17*Math.sin(rot/57))+' L'+(x+23*Math.cos(rot/57))+','+(125-23*Math.sin(rot/57))+'"/><path d="M'+(x+17*Math.cos(rot/57))+','+(392-17*Math.sin(rot/57))+' L'+(x+23*Math.cos(rot/57))+','+(392-23*Math.sin(rot/57))+'"/></g>');
  d.a(2,2).t(x+128,268,'belt|பட்டை','K',18).l([x+100,264,x+28,264],'M',2);
