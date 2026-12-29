@@ -891,7 +891,7 @@ function renderKit(){
 seg($('#kitSeg'),function(v){ks.v=v;renderKit();if(window.navPush)navPush()});
 if(OFFLINE){
   ['saved'].forEach(function(t){var b=$('#tb-'+t);if(b)b.hidden=true});
-  $$('#mainSeg button').forEach(function(b){if(b.dataset.v!=='book'&&b.dataset.v!=='five'&&b.dataset.v!=='exam'&&b.dataset.v!=='weekly'&&b.dataset.v!=='optics'&&b.dataset.v!=='prac'&&b.dataset.v!=='books'&&b.dataset.v!=='vr')b.hidden=true});
+  $$('#mainSeg button').forEach(function(b){if(b.dataset.v!=='book'&&b.dataset.v!=='five'&&b.dataset.v!=='rev'&&b.dataset.v!=='exam'&&b.dataset.v!=='weekly'&&b.dataset.v!=='optics'&&b.dataset.v!=='prac'&&b.dataset.v!=='books'&&b.dataset.v!=='vr')b.hidden=true});
   var tb=$('.tabbar');if(tb)tb.classList.add('off2');
   $$('#tab-ask,#tab-english,#tab-saved').forEach(function(x){x.hidden=true});
   $('#tab-teach').hidden=true;$('#tab-today').hidden=false;
@@ -13448,7 +13448,9 @@ $('#bresBtn').addEventListener('click',async function(){
 
 /* ---------- Main switch ---------- */
 function showMain(v){
-  $('#bookPick').hidden=(v==='custom'||v==='exam'||v==='weekly'||v==='optics'||v==='prac'||v==='vr'||v==='books'||v==='five');
+  $('#bookPick').hidden=(v==='custom'||v==='exam'||v==='weekly'||v==='optics'||v==='prac'||v==='vr'||v==='books'||v==='five'||v==='rev');
+  if($('#teach-rev'))$('#teach-rev').hidden=v!=='rev';
+  if(v==='rev'&&window.rvOpen)window.rvOpen();
   $('#teach-five').hidden=v!=='five';
   if(v==='five'&&window.fvOpen)window.fvOpen();
   $('#teach-books').hidden=v!=='books';

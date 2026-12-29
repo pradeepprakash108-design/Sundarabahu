@@ -1,0 +1,80 @@
+[
+ {
+  "id": "r16",
+  "m": 3,
+  "en": "Differences",
+  "ta": "வேறுபடுத்துக",
+  "pdf": {
+   "en": [
+    1348036,
+    "1bb54fe5"
+   ],
+   "ta": [
+    2723928,
+    "47aed130"
+   ]
+  },
+  "q": [
+   {
+    "id": "r16-q1",
+    "u": 1,
+    "en": "Distinguish between Coulomb force and gravitational force.",
+    "ta": "கூலூம் விசை மற்றும் ஈர்ப்பு விசையை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q2",
+    "u": 7,
+    "en": "Distinguish between Fresnel diffraction and Fraunhofer diffraction.",
+    "ta": "ப்ரெனல் மற்றும் ப்ரானோஃபர் விளிம்பு விளைவுகளை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q3",
+    "u": 2,
+    "en": "Distinguish between drift velocity and mobility.",
+    "ta": "இழுப்புத் திசைவேகம் மற்றும் இயக்க எண்ணை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q4",
+    "u": 7,
+    "en": "Distinguish between interference and diffraction.",
+    "ta": "குறுக்கீட்டு விளைவு மற்றும் விளிம்பு விளைவை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q5",
+    "u": 10,
+    "en": "Distinguish between photodiode and light emitting diode (LED).",
+    "ta": "ஒளி டையோடு மற்றும் ஒளி உமிழ் டையோடை (LED) வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q6",
+    "u": 10,
+    "en": "Distinguish between avalanche breakdown and Zener breakdown.",
+    "ta": "சரிவு முறிவு மற்றும் செனார் முறிவை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q7",
+    "u": 7,
+    "en": "Distinguish between short-sightedness (myopia) and long-sightedness (hypermetropia).",
+    "ta": "கிட்டப்பார்வை மற்றும் தூரப்பார்வையை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q8",
+    "u": 10,
+    "en": "Distinguish between p-type and n-type semiconductors.",
+    "ta": "p-வகை மற்றும் n-வகை குறைகடத்திகளை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q9",
+    "u": 11,
+    "en": "Distinguish between nano solid and bulk solid.",
+    "ta": "நானோ திண்மம் மற்றும் பேரளவு திண்மத்தை வேறுபடுத்துக."
+   },
+   {
+    "id": "r16-q10",
+    "u": 1,
+    "en": "Distinguish between polar and non-polar molecules.",
+    "ta": "மின்முனைவுள்ள மற்றும் மின்முனைவற்ற மூலக்கூறுகளை வேறுபடுத்துக."
+   }
+  ]
+ }
+]

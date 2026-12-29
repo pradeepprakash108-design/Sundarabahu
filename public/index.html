@@ -723,7 +723,7 @@ background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 
 
 <section class="tab" id="tab-teach" hidden>
   <div><div class="lab">For your classes</div><h2>Slides and teaching resources</h2></div>
-  <div class="seg" id="mainSeg"><button data-v="book" aria-pressed="true">Book slides</button><button data-v="books" aria-pressed="false">Story books</button><button data-v="five" aria-pressed="false">5-mark animations</button><button data-v="bres" aria-pressed="false">Book resources</button><button data-v="custom" aria-pressed="false">Other topic</button><button data-v="exam" aria-pressed="false">Exam practice</button><button data-v="weekly" aria-pressed="false">Weekly plan</button><button data-v="optics" aria-pressed="false">Visual Learning</button><button data-v="prac" aria-pressed="false">Practicals</button><button data-v="vr" aria-pressed="false">Virtual Reality (VR)</button></div>
+  <div class="seg" id="mainSeg"><button data-v="book" aria-pressed="true">Book slides</button><button data-v="books" aria-pressed="false">Story books</button><button data-v="five" aria-pressed="false">5-mark animations</button><button data-v="rev" aria-pressed="false">Revision notes</button><button data-v="bres" aria-pressed="false">Book resources</button><button data-v="custom" aria-pressed="false">Other topic</button><button data-v="exam" aria-pressed="false">Exam practice</button><button data-v="weekly" aria-pressed="false">Weekly plan</button><button data-v="optics" aria-pressed="false">Visual Learning</button><button data-v="prac" aria-pressed="false">Practicals</button><button data-v="vr" aria-pressed="false">Virtual Reality (VR)</button></div>
 
   <div class="panel" id="bookPick">
     <div class="grid2">
@@ -743,6 +743,7 @@ background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 
 
   <div id="teach-books" class="tab" style="padding-top:0" hidden></div>
   <div id="teach-five" class="tab" style="padding-top:12px" hidden><div id="fvHost"></div></div>
+  <div id="teach-rev" class="tab" style="padding-top:12px" hidden></div>
   <div id="teach-prac" class="tab" style="padding-top:0" hidden></div>
   <div id="teach-vr" class="tab" style="padding-top:0" hidden></div>
 
@@ -875,7 +876,7 @@ background-image:linear-gradient(to right,transparent 56px,#dd6b6b 56px,#dd6b6b 
 
 <script src="/books/app/fm-6e383546f3.js"></script>
 <script src="/books/app/vr-14cffe639b.js"></script>
-<script src="/books/app/index-main-91315083b1.js"></script>
+<script src="/books/app/index-main-fe83c1657b.js"></script>
 
 <script>
 (function(){
@@ -1646,6 +1647,36 @@ if(document.body)start();else document.addEventListener('DOMContentLoaded',start
     s.onload=function(){h.textContent='';up=FM.mount(h)};
     s.onerror=function(){s.remove();h.textContent='This could not be opened. Please check the internet connection and tap 5-mark animations again.'};
     document.head.appendChild(s);
+  };
+})();
+</script>
+<style id="rvcss">.rnnm{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px}.rnnm button{min-height:56px;border-radius:14px;border:2px solid var(--accent);background:var(--card);color:var(--ink);font:700 1.1rem var(--body);cursor:pointer;padding:.4rem .8rem}.rnnm button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}.rnnh{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}.rnnh h3{margin:0;font-size:1.45rem;line-height:1.25}.rnnh p{margin:.1rem 0 0;color:var(--muted)}.rnnh a{display:inline-flex;align-items:center;min-height:46px;padding:.45rem 1.1rem;border-radius:12px;border:2px solid var(--accent);color:var(--ink);background:var(--card);font-weight:700;text-decoration:none}.rnnh a:hover{background:var(--tint)}.rnng{display:flex;flex-wrap:wrap;gap:8px}#teach-rev{display:grid;gap:14px}#teach-rev[hidden],#teach-rev [hidden]{display:none!important}@media(max-width:760px){.rnnb{--fv-b:calc(66px + env(safe-area-inset-bottom,0px))}}</style>
+<script id="rvjs">
+/* Revision notes: the question bank by marks and groups, answers in handwriting. English medium and Tamil medium are kept apart. */
+(function(){
+  var H=document.getElementById('teach-rev'),G=null,st={m:'en',g:''},pl={};if(!H)return;
+  try{var s=JSON.parse(localStorage.getItem('sbRev')||'{}');if(s.m==='ta'||s.m==='en')st.m=s.m;if(s.g)st.g=s.g}catch(e){}
+  var W={en:{marks:'{m} marks',mk:'{m}-mark question',n:'{n} questions with answers',dl:'Download all {n} answers (PDF, {s} MB)',bad:'This could not be opened. Please check the internet connection and tap Revision notes again.',open:'Opening…',med:'English medium'},
+         ta:{marks:'{m} மதிப்பெண்கள்',mk:'{m} மதிப்பெண் வினா',n:'{n} வினாக்கள், விடைகளுடன்',dl:'{n} விடைகளையும் பதிவிறக்குக (PDF, {s} MB)',bad:'இதைத் திறக்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.',open:'திறக்கிறது…',med:'தமிழ் வழி'}};
+  function f(t,o){return t.replace(/\{(\w)\}/g,function(z,k){return o[k]})}
+  function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+  function save(){try{localStorage.setItem('sbRev',JSON.stringify(st))}catch(e){}}
+  function draw(){
+    var w=W[st.m],g=G.filter(function(x){return x.id===st.g})[0]||G[0],n=g.q.length,top=H.querySelector('.rnnt');st.g=g.id;top.textContent='';top.lang=st.m;
+    var m=mk('div','rnnm');m.setAttribute('role','group');m.setAttribute('aria-label','Medium');['en','ta'].forEach(function(l){var b=mk('button','',W[l].med);b.type='button';b.lang=l;b.setAttribute('aria-pressed',String(l===st.m));b.onclick=function(){st.m=l;save();draw()};m.append(b)});top.append(m);
+    var ms=[];G.forEach(function(x){if(ms.indexOf(x.m)<0)ms.push(x.m)});
+    if(G.length>1){if(ms.length>1){var a=mk('div','rnng');ms.forEach(function(k){var b=mk('button','chip',f(w.marks,{m:k}));b.type='button';b.setAttribute('aria-pressed',String(k===g.m));b.onclick=function(){st.g=G.filter(function(x){return x.m===k})[0].id;save();draw()};a.append(b)});top.append(a)}
+      var c=mk('div','rnng');G.filter(function(x){return x.m===g.m}).forEach(function(x){var b=mk('button','chip',x[st.m]+' ('+x.q.length+')');b.type='button';b.setAttribute('aria-pressed',String(x===g));b.onclick=function(){st.g=x.id;save();draw()};c.append(b)});top.append(c)}
+    var h=mk('div','rnnh'),t=mk('div');t.append(mk('h3','',f(w.marks,{m:g.m})+' – '+g[st.m]),mk('p','',f(w.n,{n:n})));h.append(t);
+    if(g.pdf[st.m]){var d=mk('a','',f(w.dl,{n:n,s:(g.pdf[st.m][0]/1e6).toFixed(1)}));d.href='/books/rev/'+g.id+'-'+st.m+'.pdf?'+g.pdf[st.m][1];d.download=g.m+' marks - '+g.en+' - '+(st.m==='ta'?'Tamil':'English')+' medium.pdf';h.append(d)}
+    top.append(h);
+    var key=g.id+st.m;Object.keys(pl).forEach(function(k){pl[k].h.hidden=k!==key;if(k!==key)pl[k].p.pause()});
+    if(!pl[key]){var b=mk('div');H.querySelector('.rnnb').append(b);pl[key]={h:b,p:FM.mount(b,{base:'/books/rev/',list:g.q,flow:true,one:true,langs:false,lang:st.m,voice:false,key:'sbRev-'+key,mark:f(w.mk,{m:g.m})})}}
+  }
+  function code(){return window.FM&&FM.mount?Promise.resolve():new Promise(function(ok,no){var s=document.createElement('script');s.src='/books/five/player.js';s.onload=ok;s.onerror=function(){s.remove();no()};document.head.appendChild(s)})}
+  window.rvOpen=function(){
+    if(G)return;H.textContent=W[st.m].open;
+    Promise.all([fetch('/books/rev/index.json').then(function(r){if(!r.ok)throw 0;return r.json()}),code()]).then(function(r){G=r[0];H.textContent='';var t=mk('div','rnnt');t.style.cssText='display:grid;gap:14px';H.append(t,mk('div','rnnb'));draw()}).catch(function(){G=null;H.textContent=W[st.m].bad});
   };
 })();
 </script>

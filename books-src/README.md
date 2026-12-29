@@ -70,3 +70,10 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - `books-src/figs/` draws them: `lib.py` is the drawing kit (resistor, cell, diode, gate, plates …), `draw.py` has one small function for each question number, `make.py [folder]` makes the pictures (English and Tamil; one picture if there are no words) and tells when a label is cut or hits another, `put.py [folder]` puts them into the app (`ZIMG` and `dg` of the question in both main scripts).
 - `dg` with `"q":1` is a figure of the question itself; it is printed in the PDF and Word papers too (`exQF`). The other `dg` pictures belong to the answer and are only on the screen.
 - A Word file with figures is one MHTML file (`wordPics`), because Word shows only pictures that are packed inside.
+
+## Revision notes (the question bank by marks and groups)
+- Teach > Revision notes. English medium and Tamil medium are kept apart: each has its own pages and its own PDF.
+- One file for each group: `public/books/rev/rNN.js` (r16 = 3 marks, Differences). The groups are listed in `books-src/rev_index.js` in the order of the question bank.
+- It uses the player of the 5-mark animations. A question is written in the same way, with `u:` (unit), `h:[[left,right],[இடது,வலது]]` (names of the two columns) and lines `& left || right | இடது || வலது`. In the figure, `d.a(2,1)` is the left side of row 2 and `d.a(2,2)` the right side.
+- After a change: `python3 books-src/rev_pdf.py r16` (the two PDF files), then `node books-src/rev_index.js`, then `ship.sh`. Check that the PDF has two questions on a page.
+- The section is only in the teacher app until the sample is approved. For the student app add the button, `#teach-rev`, `#rvcss` and `#rvjs` to `student.html`, and `'rev'` to the student list in `student-main.js`.
