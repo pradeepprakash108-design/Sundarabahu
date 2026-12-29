@@ -1,0 +1,67 @@
+/* Revision notes, 3 marks: Uses. Every point is one step and one tile of the picture. */
+(function(){var r=String.raw,k=RK,q=k.q,B=k.B,G=k.G,R=k.R,O=k.O,P=k.P,M=k.M,K=k.K;
+function U(id,u,t,qq,s,a){q(id,u,t,qq,s,function(d){k.tiles(d,a)},{l:1})}
+U('r17-q1',1,'Uses of capacitors|மின்தேக்கியின் பயன்கள்','State the uses of capacitors.|மின்தேக்கியின் பயன்களைக் கூறுக.',r`- Flash capacitors are used in digital cameras to produce the flash. | டிஜிட்டல் புகைப்படக் கருவியில் தெறிப்பொளியை உருவாக்கத் தெறிப்பு மின்தேக்கிகள் பயன்படுகின்றன.
+- In a heart defibrillator, a capacitor gives a sudden surge of energy to bring back the normal function of the heart. | இதய நிறுத்தம் ஏற்படும்போது, இதயத்தை இயல்பு நிலைக்குக் கொண்டுவரும் கருவியில் பயன்படுகிறது.
+- In the ignition system of automobile engines, it eliminates sparking. | வாகன எந்திரங்களின் எரியூட்டும் அமைப்பில் தீப்பொறியைத் தவிர்க்கப் பயன்படுகிறது.
+- It reduces power fluctuations in power supplies and increases the efficiency of power transmission. | மின்வழங்கிகளில் மின்திறனின் ஏற்ற இறக்கத்தைக் குறைக்கவும், மின்திறன் அனுப்பீட்டின் பயனுறுதிறனை அதிகரிக்கவும் பயன்படுகிறது.`,[['📸','camera flash|கேமரா தெறிப்பொளி'],['❤️','heart defibrillator|இதயச் சீராக்கும் கருவி'],['🚗','engine ignition|வாகன எரியூட்டி'],['🔌','power supply|மின்வழங்கி']]);
+U('r17-q2',2,'Uses of Seebeck effect|சீபெக் விளைவின் பயன்கள்','State the uses of Seebeck effect.|சீபெக் விளைவின் பயன்களைக் கூறுக.',r`- It is used in thermoelectric generators (Seebeck generators) in power plants to convert waste heat into electricity. | மின் உற்பத்தி நிலையங்களில் வீணாகும் வெப்பத்தை மின்னாற்றலாக மாற்றும் வெப்பமின்னியற்றிகளில் (சீபெக் மின்னியற்றி) பயன்படுகிறது.
+- It is used in automobiles as automotive thermoelectric generators to increase fuel efficiency. | தானியங்கி வாகனங்களில் எரிபொருளின் பயனுறுதிறனை அதிகரிக்கப் பயன்படுகிறது.
+- It is used in thermocouples and thermopiles to measure the temperature difference between two objects. | வெப்ப மின்னிரட்டை, வெப்ப மின்னிரட்டை அடுக்குகளில், இரு பொருள்களுக்கு இடையே உள்ள வெப்பநிலை வேறுபாட்டை அளக்கப் பயன்படுகிறது.`,[['🏭','waste heat to power|வெப்பம் → மின்சாரம்'],['🚗','fuel efficiency|எரிபொருள் சிக்கனம்'],['🌡️','temperature difference|வெப்பநிலை வேறுபாடு']]);
+U('r17-q3',4,'Uses of RLC circuit|RLC சுற்றின் பயன்கள்','State the uses of series RLC circuit.|தொடர் RLC சுற்றின் பயன்களைக் கூறுக.',r`- It is used in the tuning circuits of radio and TV systems to receive the signal of a particular station. | வானொலி, தொலைக்காட்சிகளின் ஒத்திசைவுச் சுற்றுகளில், குறிப்பிட்ட நிலையத்தின் சைகையைப் பெறப் பயன்படுகிறது.
+Tuning is done by changing the capacitance of a variable capacitor. | மாறும் மின்தேக்கியின் மின்தேக்குத்திறனை மாற்றி ஒத்திசைவு செய்யப்படுகிறது.
+- It is used in filter circuits. | வடிப்பான் சுற்றுகளில் பயன்படுகிறது.
+- It is used in oscillators. | அலையியற்றிகளில் பயன்படுகிறது.
+- It is used in voltage multipliers. | மின்னழுத்தப் பெருக்கிகளில் பயன்படுகிறது.`,[['📻','radio, TV tuning|வானொலி, TV ஒத்திசைவு'],['🎚️','filter circuits|வடிப்பான் சுற்றுகள்'],['〰️','oscillators|அலையியற்றிகள்'],['⚡','voltage multipliers|மின்னழுத்தப் பெருக்கி']]);
+U('r17-q4',10,'Uses of LED|LED இன் பயன்கள்','State the uses of LED.|ஒளி உமிழ் டையோடின் (LED) பயன்களைக் கூறுக.',r`- As indicator lamps on the front panel of scientific and laboratory equipment | அறிவியல் மற்றும் ஆய்வகக் கருவிகளின் முகப்புப் பலகையில் குறிப்பு விளக்குகளாக
+- In seven-segment displays | ஏழு உறுப்புக் காட்சித் திரைகளில்
+- In traffic signals and emergency vehicle lighting | போக்குவரத்துச் சைகை விளக்குகள், அவசர ஊர்தி விளக்குகளில்
+- In the remote control of television and air conditioner | தொலைக்காட்சி, காற்றுப் பதனியின் தொலை இயக்கியில்`,[['🎛️','indicator lamps|குறிப்பு விளக்குகள்'],['🔢','number display|எண் காட்சித் திரை'],['🚦','traffic signals|போக்குவரத்துச் சைகை'],['📺','remote control|தொலை இயக்கி']]);
+U('r17-q5',10,'Uses of Zener diode|ஜீனர் டையோடின் பயன்கள்','State the uses of Zener diode.|ஜீனர் டையோடின் பயன்களைக் கூறுக.',r`- As a voltage regulator | மின்னழுத்தக் கட்டுப்படுத்தியாக
+- For calibrating voltages | மின்னழுத்தங்களை அளவீடு செய்ய
+- To provide fixed reference voltage in a network for biasing | சார்புபடுத்தும் மின்சுற்றுகளில் நிலையான குறிப்பு மின்னழுத்தத்தை அளிக்க
+- To protect any gadget against damage from accidental application of excessive voltage | எதிர்பாராமல் அளிக்கப்படும் அதிக மின்னழுத்தத்தால் கருவிகள் பழுதடையாமல் பாதுகாக்க`,[['🔋','voltage regulator|மின்னழுத்தக் கட்டுப்படுத்தி'],['📏','calibrating voltages|மின்னழுத்த அளவீடு'],['📌','reference voltage|குறிப்பு மின்னழுத்தம்'],['🛡️','protects gadgets|கருவிப் பாதுகாப்பு']]);
+U('r17-q6',10,'Uses of oscillators|அலையியற்றியின் பயன்கள்','State the uses of transistor oscillators.|டிரான்சிஸ்டர் அலையியற்றியின் பயன்களைக் கூறுக.',r`- To generate periodic sinusoidal or non-sinusoidal waveforms | சீரலைவு சைன் வடிவ அல்லது சைன் வடிவமற்ற அலைகளை உருவாக்க
+- To generate RF (radio frequency) carriers | ரேடியோ அதிர்வெண் (RF) ஊர்தி அலைகளை உருவாக்க
+- To generate audio tones | கேட்பொலிகளை உருவாக்க
+- To generate the clock signal in digital circuits | இலக்கச் சுற்றுகளில் கடிகாரச் சைகையை உருவாக்க`,[['〰️','sine waves|சைன் அலைகள்'],['📡','RF carriers|RF ஊர்தி அலைகள்'],['🎵','audio tones|கேட்பொலிகள்'],['⏱️','clock signal|கடிகாரச் சைகை']]);
+q('r17-q7',5,'Uses of Fraunhofer lines|ப்ரானோஃபர் வரிகளின் பயன்கள்','State the uses of Fraunhofer lines.|ப்ரானோஃபர் வரிகளின் பயன்களைக் கூறுக.',r`# Fraunhofer lines | ப்ரானோஃபர் வரிகள்
+~ The gases around the Sun absorb some colours. | சூரியனைச் சுற்றியுள்ள வாயுக்கள் சில நிறங்களை உட்கவரும்.
+The dark lines in the solar spectrum are called Fraunhofer lines. | சூரிய நிறமாலையில் காணப்படும் கருமை வரிகள் ப்ரானோஃபர் வரிகள் எனப்படும்.
+# Method | முறை
+~ The lines are at the same places. So this element is in the Sun. | வரிகள் ஒரே இடத்தில் உள்ளன. எனவே இத்தனிமம் சூரியனில் உள்ளது.
+The absorption spectra of various materials are compared with the Fraunhofer lines in the solar spectrum. | பல்வேறு பொருள்களின் உட்கவர் நிறமாலைகள், சூரிய நிறமாலையில் உள்ள ப்ரானோஃபர் வரிகளுடன் ஒப்பிடப்படுகின்றன.
+# Use | பயன்
+This helps to identify the elements present in the Sun's atmosphere. | சூரியனின் வளிமண்டலத்தில் உள்ள தனிமங்களைக் கண்டறிய இது உதவுகிறது.`,function(d){var X=[70,112,170,236,262,330,372,446,500],C=['#6d28d9','#2563eb','#0ea5a4','#22a34a','#d9d21a','#f59a3c','#dc2626'];function band(y,L){d.x('<defs><linearGradient id="rvf">'+C.map(function(c,i){return '<stop offset="'+i/6+'" stop-color="'+c+'"/>'}).join('')+'</linearGradient></defs><rect x="40" y="'+y+'" width="500" height="64" rx="4" fill="url(#rvf)"/>');L.forEach(function(x){d.l([x,y,x,y+64],'#0b1020',4)})}
+d.a(1,0,-9);k.sun(d,66,44,24);d.t(300,52,'light from the Sun|சூரிய ஒளி',O,20);band(84,[]);d.a(1,1);X.forEach(function(x){d.l([x,84,x,148],'#0b1020',4)});d.a(2,1);band(232,[X[1],X[3],X[4],X[7]]);d.t(290,320,'spectrum of an element (test)|ஒரு தனிமத்தின் நிறமாலை (சோதனை)',P,19);d.a(2,1,1);[1,3,4,7].forEach(function(i){d.l([X[i],152,X[i],228],R,3,{d:1})});d.a(3,1).t(290,350,'same lines: element found ✓|அதே வரிகள்: தனிமம் கண்டறியப்பட்டது ✓',G,19)});
+U('r17-q8',10,'Uses of RADAR|ரேடாரின் பயன்கள்','State the uses of RADAR.|ரேடாரின் பயன்களைக் கூறுக.',r`- In the military, it is used for locating and detecting targets. | இராணுவத்தில் இலக்குகளின் இடத்தை அறியவும் கண்டறியவும் பயன்படுகிறது.
+- It is used in navigation systems such as ship borne surface search, air search and missile guidance systems. | கப்பல் மூலம் பரப்பில் தேடுதல், வான்வழித் தேடுதல், ஏவுகணை வழிகாட்டுதல் போன்ற வழிகாட்டும் அமைப்புகளில் பயன்படுகிறது.
+- It is used to measure the rate of rainfall and wind speed in weather observations. | வானிலை ஆய்வில் மழைப்பொழிவின் வீதம், காற்றின் வேகம் ஆகியவற்றை அளக்கப் பயன்படுகிறது.
+- It is used to locate and rescue people in emergency situations. | அவசரக் காலச் சூழ்நிலைகளில் மக்களைக் கண்டறிந்து மீட்கப் பயன்படுகிறது.`,[['🎯','detecting targets|இலக்குகளைக் கண்டறிதல்'],['🚢','navigation|வழிகாட்டுதல்'],['🌧️','weather|வானிலை'],['🚁','rescue|மீட்புப் பணி']]);
+U('r17-q9',5,'Uses of ultraviolet rays|புறஊதாக் கதிர்களின் பயன்கள்','State the uses of ultraviolet (UV) rays.|புறஊதாக் கதிர்களின் (UV) பயன்களைக் கூறுக.',r`- To destroy bacteria and to sterilize surgical instruments | பாக்டீரியாக்களை அழிக்கவும், அறுவைச் சிகிச்சைக் கருவிகளைத் தூய்மை செய்யவும்
+- In burglar alarms | திருட்டு எச்சரிக்கை மணிகளில்
+- To detect invisible writing and finger prints | மறைந்துள்ள எழுத்துகள், கைரேகைகளைக் கண்டறிய
+- In the study of atomic structure | அணு அமைப்பை ஆராய`,[['🦠','kills bacteria|பாக்டீரியா அழிப்பு'],['🚨','burglar alarm|திருட்டு எச்சரிக்கை மணி'],['🔍','finger prints|கைரேகை கண்டறிதல்'],['⚛️','atomic structure|அணு அமைப்பு']]);
+U('r17-q10',5,'Uses of infrared rays|அகச்சிவப்புக் கதிர்களின் பயன்கள்','State the uses of infrared (IR) rays.|அகச்சிவப்புக் கதிர்களின் (IR) பயன்களைக் கூறுக.',r`- They provide electrical energy to satellites by means of solar cells. | சூரிய மின்கலங்கள் மூலம் செயற்கைக்கோள்களுக்கு மின்னாற்றலை வழங்குகின்றன.
+- They are used to produce dehydrated (dry) fruits. | நீர் நீக்கப்பட்ட உலர் பழங்களைத் தயாரிக்கப் பயன்படுகின்றன.
+- They keep the plants warm in green houses. | பசுமை இல்லங்களில் தாவரங்களை வெதுவெதுப்பாக வைக்கப் பயன்படுகின்றன.
+- They are used in heat therapy for muscular pain or sprain. | தசை வலி, சுளுக்குக்கான வெப்பச் சிகிச்சையில் பயன்படுகின்றன.
+- They carry the signal in the TV remote. | தொலைக்காட்சியின் தொலை இயக்கியில் சைகையைச் சுமந்து செல்கின்றன.
+- They are used in night vision and infrared photography, and to look through fog. | இரவுப் பார்வை, அகச்சிவப்புப் புகைப்படம் எடுத்தல், மூடுபனி வழியே பார்த்தல் ஆகியவற்றில் பயன்படுகின்றன.`,[['🛰️','satellites|செயற்கைக்கோள்'],['🍇','dry fruits|உலர் பழங்கள்'],['🌱','green house|பசுமை இல்லம்'],['💪','heat therapy|வெப்பச் சிகிச்சை'],['📺','TV remote|தொலை இயக்கி'],['🌙','night vision|இரவுப் பார்வை']]);
+U('r17-q11',8,'Uses of X-rays|X – கதிர்களின் பயன்கள்','State the uses of X-rays.|X – கதிர்களின் பயன்களைக் கூறுக.',r`- Medical diagnosis: X-rays pass through flesh more easily than through bones. They are used to detect fractures, foreign bodies and diseased organs. | நோய் கண்டறிதல்: X – கதிர்கள் எலும்பை விடத் தசையை எளிதில் ஊடுருவும். எலும்பு முறிவு, உடலினுள் உள்ள அயல் பொருள்கள், நோயுற்ற உறுப்புகளைக் கண்டறியப் பயன்படுகின்றன.
+- Medical therapy: They kill diseased tissues. They are used to cure skin diseases and malignant tumours. | மருத்துவச் சிகிச்சை: நோயுற்ற திசுக்களை அழிக்கும். தோல் நோய்கள், புற்றுநோய்க் கட்டிகளைக் குணப்படுத்தப் பயன்படுகின்றன.
+- Industry: They are used to check for flaws in welded joints and motor tyres. At custom posts they detect contraband goods. | தொழில்துறை: பற்றவைப்பு இணைப்புகள், வாகன டயர்களில் உள்ள குறைகளைக் கண்டறியவும், சுங்கச் சாவடிகளில் தடை செய்யப்பட்ட பொருள்களைக் கண்டறியவும் பயன்படுகின்றன.
+- Scientific research: X-ray diffraction is used to study the structure of crystals. | அறிவியல் ஆய்வு: படிகங்களின் அமைப்பை ஆராய X – கதிர் விளிம்பு விளைவு பயன்படுகிறது.`,[['🩻','fractures|எலும்பு முறிவு'],['🏥','therapy|சிகிச்சை'],['🧳','checking goods|பொருள் சோதனை'],['💎','crystal structure|படிக அமைப்பு']]);
+U('r17-q12',10,'Uses of artificial satellites|செயற்கைக்கோள்களின் பயன்கள்','State the uses of artificial satellites.|செயற்கைக்கோள்களின் பயன்களைக் கூறுக.',r`- Weather satellites: They monitor the weather and climate of Earth. They help to predict rain and dangerous storms like cyclones. | வானிலைச் செயற்கைக்கோள்கள்: புவியின் வானிலை, காலநிலையைக் கண்காணிக்கும். மழை, சூறாவளி போன்ற ஆபத்தான புயல்களை முன்கூட்டியே அறிய உதவும்.
+- Communication satellites: They are used to transmit television, radio and internet signals. | தகவல் தொடர்புச் செயற்கைக்கோள்கள்: தொலைக்காட்சி, வானொலி, இணையச் சைகைகளைப் பரப்பப் பயன்படுகின்றன.
+- Navigation satellites: They are used to find the geographic location of ships, aircraft or any other object. | வழிகாட்டும் செயற்கைக்கோள்கள்: கப்பல், விமானம் அல்லது வேறு எந்தப் பொருளின் புவியியல் இருப்பிடத்தையும் கண்டறியப் பயன்படுகின்றன.`,[['🌀','weather|வானிலை'],['📺','TV, radio, internet|TV, வானொலி, இணையம்'],['🚢','location|இருப்பிடம்']]);
+U('r17-q13',7,'Uses of polaroids|போலராய்டின் பயன்கள்','State the uses of polaroids.|போலராய்டுகளின் பயன்களைக் கூறுக.',r`- In goggles and cameras to avoid the glare of light | கண்கூசும் ஒளியைத் தவிர்க்க, குளிர்க் கண்ணாடி மற்றும் புகைப்படக் கருவியில்
+- To take 3D pictures (holography) | முப்பரிமாணப் படங்களை (ஹோலோகிராபி) எடுக்க
+- To improve contrast in old oil paintings | பழைய எண்ணெய் ஓவியங்களின் நிறங்களை வேறுபடுத்தி அறிய
+- In optical stress analysis | ஒளியியல் தகைவுப் பகுப்பாய்வில்
+- As window glasses to control the intensity of incoming light | அறையின் உள்ளே வரும் ஒளியின் செறிவைக் கட்டுப்படுத்தும் சாளரக் கண்ணாடியாக
+- In liquid crystal display (LCD) | திரவப் படிகக் காட்சித் திரையில் (LCD)`,[['🕶️','goggles|குளிர்க் கண்ணாடி'],['📷','3D pictures|3D படங்கள்'],['🖼️','oil paintings|எண்ணெய் ஓவியங்கள்'],['🔬','stress analysis|தகைவுப் பகுப்பாய்வு'],['🪟','window glass|சாளரக் கண்ணாடி'],['🖥️','LCD|LCD திரை']]);
+U('r17-q14',10,'Uses of solar cells|சூரிய மின்கலத்தின் பயன்கள்','State the uses of solar cells.|சூரிய மின்கலங்களின் பயன்களைக் கூறுக.',r`- In calculators, watches, toys and portable power supplies | கணிப்பான், கைக்கடிகாரம், பொம்மை, கையடக்க மின்வழங்கிகளில்
+- In satellites and space applications | செயற்கைக்கோள்கள், விண்வெளிப் பயன்பாடுகளில்
+- Solar panels are used for commercial production of electricity. | வணிக ரீதியிலான மின் உற்பத்திக்குச் சூரியப் பலகைகள் பயன்படுகின்றன.`,[['🧮','calculator, watch|கணிப்பான், கடிகாரம்'],['🛰️','satellites|செயற்கைக்கோள்கள்'],['☀️','electricity|மின் உற்பத்தி']]);
+})();

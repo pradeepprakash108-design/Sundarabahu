@@ -72,8 +72,9 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - A Word file with figures is one MHTML file (`wordPics`), because Word shows only pictures that are packed inside.
 
 ## Revision notes (the question bank by marks and groups)
-- Teach > Revision notes. English medium and Tamil medium are kept apart: each has its own pages and its own PDF.
-- One file for each group: `public/books/rev/rNN.js` (r16 = 3 marks, Differences). The groups are listed in `books-src/rev_index.js` in the order of the question bank.
-- It uses the player of the 5-mark animations. A question is written in the same way, with `u:` (unit), `h:[[left,right],[இடது,வலது]]` (names of the two columns) and lines `& left || right | இடது || வலது`. In the figure, `d.a(2,1)` is the left side of row 2 and `d.a(2,2)` the right side.
-- After a change: `python3 books-src/rev_pdf.py r16` (the two PDF files), then `node books-src/rev_index.js`, then `ship.sh`. Check that the PDF has two questions on a page.
-- The section is only in the teacher app until the sample is approved. For the student app add the button, `#teach-rev`, `#rvcss` and `#rvjs` to `student.html`, and `'rev'` to the student list in `student-main.js`.
+- Teach > Revision notes, in the teacher app and in the student app. English medium and Tamil medium are kept apart: each has its own pages and its own PDF.
+- 261 questions in 37 groups: 2 marks r01-r09, 3 marks r10-r20, 5 marks r21-r37. The groups and their questions are listed in `books-src/rev_index.js` in the order of the question bank. A group can take questions of other files: `r10-q6`, or a 5-mark animation `u02-q6`. A topic that comes twice in the bank is written once and shown in both places.
+- New questions: `public/books/rev/rNN.js` (r04, r11 and r22-r37 have no file of their own; the three new 5-mark answers are in `r21.js`). `kit.js` has the short way of writing (`RK.q`, `#D` Definition, `#F` Formula ..., `- ` one point of a list) and drawing helpers (circuit, wave, lens, tiles for uses ...).
+- It uses the player of the 5-mark animations (`mix:true`: questions with `u` take their script, voice and video from `books/five`). Two columns: `h:[[left,right],[இடது,வலது]]` and lines `& left || right | இடது || வலது`.
+- After a change: `python3 books-src/rev_pdf.py r16` (or `all`), then `node books-src/rev_index.js`, then `ship.sh`. The PDF maker puts the earlier pictures above the last one, and makes a long answer a little smaller so that it stays on one page.
+- `#rvcss` and `#rvjs` are the same in `index.html` and `student.html`: change both.
