@@ -1,0 +1,76 @@
+@PHY0040 1 3
+tan I = (B_{V})/(B_{H})
+= 1
+I = tan⁻¹(1)
+= 45°
+@PHY0015 1 2
+P = (V²)/R
+= (240×240)/120
+= 480 W
+@PHY0217 1 2
+V = IR
+= 0.2×10
+= 2 V
+/
+r = (ε−V)/I
+= (2.1−2)/0.2
+= 0.5 Ω
+@PHY0036 1 3
+p_{m} = NIA
+= 50×3×3.14×(5×10⁻²)²
+= 471×25×10⁻⁴
+= 1.18 A m²
+≈ 1.2 A m²
+@PHY0035 1 5
+i:Infrared rays have a longer wavelength. So the fog scatters them less.|அகச்சிவப்புக் கதிர்களின் அலைநீளம் அதிகம். எனவே மூடுபனி அவற்றைக் குறைவாகவே சிதறடிக்கும்.
+@PHY0064 1 5
+i:The gases in the outer layer of the Sun absorb some wavelengths. So dark lines appear in the solar spectrum.|சூரியனின் வெளி அடுக்கில் உள்ள வாயுக்கள் சில அலைநீளங்களை உட்கவர்கின்றன. எனவே சூரிய நிறமாலையில் கருமை வரிகள் தோன்றுகின்றன.
+@PHY0018 1 6
+i:v = c/n. The refractive index n of the medium depends on the wavelength.|v = c/n. ஊடகத்தின் ஒளிவிலகல் எண் n, அலைநீளத்தைச் சார்ந்தது.
+@PHY0045 1 6
+i:The refractive index of the layers of air changes all the time. So the light of a star is refracted differently from moment to moment.|காற்று அடுக்குகளின் ஒளிவிலகல் எண் தொடர்ந்து மாறுகிறது. எனவே விண்மீனின் ஒளி ஒவ்வொரு கணமும் வெவ்வேறு விதமாக விலகலடைகிறது.
+@PHY0012 1 7
+i:Only transverse waves can be polarised. Light can be polarised. So light is a transverse wave.|குறுக்கலைகளை மட்டுமே தளவிளைவுறச் செய்ய முடியும். ஒளி தளவிளைவுறும். எனவே ஒளி ஒரு குறுக்கலை.
+@PHY0054 1 1
+i:After they are connected, the potentials of the two spheres are equal.|இணைத்த பிறகு இரு கோளங்களின் மின்னழுத்தங்களும் சமம்.
+q₁+q₂ = (−1+5)×10⁻²
+= 4×10⁻² C
+(q₂)/(q₁) = (r₂)/(r₁)
+= 3/1
+/
+q₂ = 3/(3+1) × 4×10⁻²
+= 3×10⁻² C
+@PHY0017 1 4
+(q²)/(2C) = 1/2 × (Q²)/(2C)
+q² = (Q²)/2
+q = Q/(√(2))
+@PHY0007 1 6
+i:The angle of refraction is maximum when i = 90°.|i = 90° எனில் விலகு கோணம் பெருமம்.
+(sin i)/(sin r) = n
+sin r = (sin90°)/2
+= 1/2
+r = 30°
+@PHY0043 1 2
+R_{T} = R₀[1+α(T−T₀)]
+2 = 1[1+0.00125(T−20)]
+T−20 = 1/0.00125
+= 800
+T = 820 °C
+@PHY0048 1 4
+η = (V_{s}I_{s})/(V_{p}I_{p})
+= (11×100)/(220×6)
+= 1100/1320
+= 0.83
+@PHY0225 1 4
+tanφ = (X_{L})/R
+= 1
+φ = tan⁻¹(1)
+= π/4
+@PHY0022 1 7
+i:A Nicol prism allows only the extraordinary ray to pass. This ray is plane polarised.|நிகோல் பட்டகம் அசாதாரணக் கதிரை மட்டுமே வெளியே விடுகிறது. அக்கதிர் தளவிளைவுற்றது.
+@PHY0316 1 8
+λ₀ = (hc)/(φ₀)
+= (6.626×10⁻³⁴×3×10⁸)/(3.313×1.6×10⁻¹⁹)
+= (19.88×10⁻²⁶)/(5.3×10⁻¹⁹)
+= 3.75×10⁻⁷ m
+= 3750 Å

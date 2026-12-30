@@ -1,0 +1,844 @@
+# The sums, one step in each row.  @ids marks unit | rows | "/" the next column | "//" a new block below | i: before | h: heading of a column | c: after | qe: qt: question (only when the bank's wording is changed)
+@PHY0764 PHY0699 2 1
+τ = pE sinθ
+τ_{max} = pE sin90°
+= 3.4×10⁻³⁰ × 3×10⁴ × 1
+= 10.2×10⁻²⁶
+= 1.02×10⁻²⁵ N m
+c:The torque is maximum when θ = 90°.|θ = 90° எனில் திருப்புவிசை பெருமம்.
+@PHY0623 2 1
+n = q/e
+= (50×10⁻⁹)/(1.6×10⁻¹⁹)
+= 31.25×10¹⁰
+= 3.125×10¹¹ {electrons¦எலக்ட்ரான்கள்}
+@PHY0689 2 1
+qe:Find the ratio of the electric potential due to a point charge q at a distance r to the potential when the distance is doubled.
+V₁ = (kq)/r
+V₂ = (kq)/(2r)
+V₁/V₂ = (kq)/r × (2r)/(kq)
+= 2/1
+V₁ : V₂ = 2 : 1
+@PHY0328 2 2
+R₂ = R₁[1+α(T₂−T₁)]
+= 3[1+0.004(100−20)]
+= 3[1+0.32]
+= 3×1.32
+= 3.96 Ω
+@PHY0758 2 2
+α = (R₂−R₁)/(R₁(T₂−T₁))
+= (85−45)/(45(40−20))
+= 40/(45×20)
+= 2/45
+= 0.044 {per °C¦°C⁻¹}
+@PHY0324 PHY0863 2 2
+qe:Find the number of electrons that flow through a conductor in one second when the current is 32 A.
+I = (ne)/t
+n = (It)/e
+= (32×1)/(1.6×10⁻¹⁹)
+= 20×10¹⁹
+= 2×10²⁰ {electrons¦எலக்ட்ரான்கள்}
+@PHY0675 2 2
+I = V/R
+= 12/24
+= 0.5 A
+@PHY0713 2 2
+R_{S} = 2+4
+= 6 Ω
+I = V/(R_{S})
+= 12/6
+= 2 A
+/
+h:Potential difference, V = IR|மின்னழுத்த வேறுபாடு, V = IR
+V₁ = 2×2
+= 4 V
+V₂ = 2×4
+= 8 V
+@PHY0725 2 2
+R_{S} = 4+6
+= 10 Ω
+I = V/(R_{S})
+= 24/10
+= 2.4 A
+/
+h:Voltage across 4 Ω|4 Ω-இன் குறுக்கே மின்னழுத்தம்
+V = IR
+= 2.4×4
+= 9.6 V
+@PHY0697 2 2
+J = I/A
+= 2/(10⁻⁶)
+= 2×10⁶ A m⁻²
+@PHY0625 2 3
+B = (μ₀I)/(2πr)
+= (4π×10⁻⁷×1)/(2π×1)
+= 2×10⁻⁷ T
+@PHY0790 2 3
+qe:Materials X and Y have magnetisations 500 A m⁻¹ and 2000 A m⁻¹ in the same magnetising field H = 1000 A m⁻¹. Find the ratio of their susceptibilities.
+qt:H = 1000 A m⁻¹ புலத்தில் X, Y பொருள்களின் காந்தமாக்கங்கள் முறையே 500 A m⁻¹, 2000 A m⁻¹. அவற்றின் காந்த ஏற்புத்திறன்களின் விகிதத்தைக் காண்க.
+χ_{X} = M/H
+= 500/1000
+= 0.5
+χ_{Y} = 2000/1000
+= 2
+/
+(χ_{X})/(χ_{Y}) = 0.5/2
+= 1/4
+χ_{X} : χ_{Y} = 1 : 4
+@PHY0659 PHY0840 2 3
+χ_{X} = M/H
+= 500/1000
+= 0.5
+χ_{Y} = 2000/1000
+= 2
+c:χ_{Y} is greater than χ_{X}. So Y is more easily magnetised.|χ_{Y} > χ_{X}. எனவே Y எளிதில் காந்தமாகும்.
+@PHY0661 2 4
+(V_{s})/(N_{s}) = (V_{p})/(N_{p})
+= 230/460
+= 1/2
+= 0.5 V {per turn¦(ஒரு சுற்றுக்கு)}
+@PHY0649 2 4
+i:Compare with i = I_{m} sin ωt.|i = I_{m} sin ωt உடன் ஒப்பிடுக.
+ω = 314 rad s⁻¹
+f = ω/(2π)
+= 314/(2×3.14)
+= 50 Hz
+/
+T = 1/f
+= 1/50
+= 0.02 s
+@PHY0884 2 4
+LC = 500×10⁻⁶ × (80×10⁻¹²)/(π²)
+= (4×10⁻¹⁴)/(π²)
+√(LC) = (2×10⁻⁷)/π
+/
+f_{r} = 1/(2π√(LC))
+= π/(2π×2×10⁻⁷)
+= 1/(4×10⁻⁷)
+= 2.5×10⁶ Hz
+= 2.5 MHz
+@PHY0759 2 4
+Q = 1/R √(L/C)
+= 1/50 √((80×10⁻⁶)/(2000×10⁻¹²))
+= 1/50 √(4×10⁴)
+= 1/50 × 200
+= 4
+@PHY0804 tz4kx2n 2 4
+ε = (dΦ)/(dt)
+= (4×10⁻³)/0.4
+= 10×10⁻³ V
+= 10 mV
+@PHY0892 2 4
+X_{L} = 2πfL
+= 2×3.14×1000×0.4
+= 2512 Ω
+@PHY0684 2 5
+v = (E₀)/(B₀)
+= (3×10⁴)/(2×10⁻⁴)
+= 1.5×10⁸ m s⁻¹
+@PHY0626 2 5
+v = c/(√(ε_{r}μ_{r}))
+= (3×10⁸)/(√(2.25×1))
+= (3×10⁸)/1.5
+= 2×10⁸ m s⁻¹
+@PHY0636 2 6
+n = (sin((A+D)/2))/(sin(A/2))
+= (sin((60°+37°)/2))/(sin(60°/2))
+= (sin48.5°)/(sin30°)
+= 0.749/0.5
+= 1.498
+@PHY0712 2 6
+v = c/n
+= (3×10⁸)/1.33
+= 2.26×10⁸ m s⁻¹
+@PHY0325 2 6
+f = 150 cm
+= 1.5 m
+P = 1/f
+= 1/1.5
+= 0.667 D
+@PHY0692 2 6
+n_{go} = (n_{g})/(n_{o})
+n_{o} = (n_{g})/(n_{go})
+= 1.5/1.25
+= 1.2
+@turkyau teu0z2l 2 7
+qe:In an interference pattern, the ratio of the intensities of the two waves is 36 : 1. Find the ratio of their amplitudes.
+I ∝ a²
+(a₁)/(a₂) = √((I₁)/(I₂))
+= √(36/1)
+= 6/1
+a₁ : a₂ = 6 : 1
+@PHY0703 2 7
+tan i_{p} = n
+= 1.5
+i_{p} = tan⁻¹(1.5)
+= 56.31°
+@PHY0610 2 7
+qe:Light of wavelength 5000 Å falls on a single slit of width 2.5 μm. Find the maximum order of diffraction.
+qt:5000 Å அலைநீள ஒளி 2.5 μm அகலமுள்ள ஒற்றைப் பிளவில் விழுகிறது. விளிம்பு விளைவின் பெரும வரிசையைக் காண்க.
+i:a sinθ = nλ. For the maximum order, sinθ = 1.|a sinθ = nλ. பெரும வரிசைக்கு sinθ = 1.
+n = a/λ
+= (2.5×10⁻⁶)/(5000×10⁻¹⁰)
+= (2.5×10⁻⁶)/(5×10⁻⁷)
+= 5
+@t1j6478i 2 7
+qe:Light of wavelength 5000 Å falls on a single slit of width 5 μm. Find the maximum order of diffraction.
+i:a sinθ = nλ. For the maximum order, sinθ = 1.|a sinθ = nλ. பெரும ஒழுங்கிற்கு sinθ = 1.
+n = a/λ
+= (5×10⁻⁶)/(5000×10⁻¹⁰)
+= (5×10⁻⁶)/(5×10⁻⁷)
+= 10
+@PHY0803 2 7
+I = I₁+I₂+2√(I₁I₂) cosφ
+= I₀+I₀+2I₀ cos(π/3)
+= 2I₀ + 2I₀ × 1/2
+= 2I₀+I₀
+= 3I₀
+@PHY0744 PHY0698 2 8
+λ₀ = 12400/V Å
+= 12400/20000
+= 0.62 Å
+/
+ν₀ = c/(λ₀)
+= (3×10⁸)/(0.62×10⁻¹⁰)
+= 4.84×10¹⁸ Hz
+@tseit7s t1youjzy 2 9
+λ = 0.693/(T_{½})
+= 0.693/(5.01×24×60×60)
+= 0.693/(4.33×10⁵)
+= 0.16×10⁻⁵
+= 1.6×10⁻⁶ s⁻¹
+@PHY0865 thp4pyu 2 9
+R = R₀A^{1/3}
+= 1.2×10⁻¹⁵ × (197)^{1/3}
+= 1.2×10⁻¹⁵ × 5.82
+= 6.98×10⁻¹⁵ m
+= 6.98 fm
+@PHY0683 2 10
+i:D₁ is reverse biased. No current flows through it. D₂ is forward biased. The current flows through R₁, D₂ and R₃.|D₁ பின்னோக்குச் சார்பில் உள்ளது; அதன் வழியே மின்னோட்டம் பாயாது. D₂ முன்னோக்குச் சார்பில் உள்ளது; மின்னோட்டம் R₁, D₂, R₃ வழியே பாயும்.
+R = R₁+R₃
+= 2+2
+= 4 Ω
+/
+I = V/R
+= 10/4
+= 2.5 A
+@PHY0650 tqnufba 3 1
+A = (5×10⁻²)²
+= 25×10⁻⁴ m²
+d = 1×10⁻³ m
+/
+C = (ε₀A)/d
+= (8.85×10⁻¹²×25×10⁻⁴)/(1×10⁻³)
+= 221.25×10⁻¹³ F
+= 22.12×10⁻¹² F
+= 22.12 pF
+@PHY0707 3 1
+qe:The sides of a rectangle are 5 cm and 10 cm. It is placed in a uniform electric field of 100 N C⁻¹. Find the electric flux through it when θ = 60° and when θ = 0°.
+Φ = EA cosθ
+A = 5×10⁻² × 10×10⁻²
+= 5×10⁻³ m²
+EA = 100×5×10⁻³
+= 0.5 N m² C⁻¹
+/
+h:θ = 60°|θ = 60°
+Φ = 0.5×cos60°
+= 0.5×0.5
+= 0.25 N m² C⁻¹
+h:θ = 0°|θ = 0°
+Φ = 0.5×cos0°
+= 0.5 N m² C⁻¹
+@PHY0637 3 1
+V_{max} = E_{max} × r
+= 3×10⁶×0.5
+= 1.5×10⁶ V
+= 1.5 MV
+@PHY0754 3 1
+i:At this point, the potentials of the two charges add to zero.|இப்புள்ளியில் இரு மின்னூட்டங்களின் மின்னழுத்தங்களின் கூடுதல் சுழி.
+h:Point between the charges|மின்னூட்டங்களுக்கு இடையே
+(kq)/x = (k(2q))/(9−x)
+9−x = 2x
+3x = 9
+x = 3 m
+/
+h:Point on the left of +q|+q-க்கு இடப்புறம்
+(kq)/x = (k(2q))/(9+x)
+9+x = 2x
+x = 9 m
+c:The two points are x = 3 m and x = −9 m.|அப்புள்ளிகள் x = 3 m மற்றும் x = −9 m.
+@PHY0810 3 1
+C = (ε_{r}ε₀A)/d
+= (5×8.85×10⁻¹²×6×10⁻⁴)/(6×10⁻³)
+= 44.25×10⁻¹³ F
+= 4.425×10⁻¹² F
+= 4.425 pF
+/
+Q = CV
+= 4.425×10⁻¹²×10
+= 44.25×10⁻¹² C
+= 44.25 pC
+@PHY0629 3 2
+1/(R_{P}) = 1/4+1/6
+= 5/12
+R_{P} = 2.4 Ω
+I = 24/2.4
+= 10 A
+/
+I₁ = V/(R₁)
+= 24/4
+= 6 A
+I₂ = 24/6
+= 4 A
+@PHY0843 PHY0755 3 2
+H = I²Rt
+= 5²×10×5×60
+= 25×3000
+= 75000 J
+= 75 kJ
+@PHY0791 3 2
+R_{T} = R₀(1+αT)
+= 10(1+0.004×100)
+= 10(1+0.4)
+= 10×1.4
+= 14 Ω
+c:When the temperature increases, the resistance increases.|வெப்பநிலை அதிகரிக்கும்போது மின்தடை அதிகரிக்கிறது.
+@PHY0735 3 2
+J = I/A
+= 2/(10⁻⁶)
+= 2×10⁶ A m⁻²
+/
+v_{d} = J/(ne)
+= (2×10⁶)/(8×10²⁸×1.6×10⁻¹⁹)
+= (2×10⁶)/(12.8×10⁹)
+= 0.156×10⁻³
+= 15.6×10⁻⁵ m s⁻¹
+@t1fgarwy 3 2
+qe:A current of 0.2 A flows through a copper wire of cross-sectional area 0.5 mm². The free-electron density is 8.4 × 10²⁸ m⁻³. Find the drift velocity.
+v_{d} = I/(neA)
+= 0.2/(8.4×10²⁸×1.6×10⁻¹⁹×0.5×10⁻⁶)
+= 0.2/(6.72×10³)
+= 0.03×10⁻³
+= 3×10⁻⁵ m s⁻¹
+@PHY0695 3 2
+R₂ = R₁[1+α(T₂−T₁)]
+= 10[1+0.008(100−20)]
+= 10[1+0.64]
+= 10×1.64
+= 16.4 Ω
+c:When the temperature increases, the resistance increases.|வெப்பநிலை அதிகரிக்கும்போது மின்தடை அதிகரிக்கிறது.
+@PHY0778 3 2
+R₂ = R₁[1+α(T₂−T₁)]
+= 10[1+0.004(100−20)]
+= 10[1+0.32]
+= 10×1.32
+= 13.2 Ω
+c:When the temperature increases, the resistance increases.|வெப்பநிலை அதிகரிக்கும்போது மின்தடை அதிகரிக்கிறது.
+@PHY0651 3 2
+i:The emf ε = I(R+r) is the same in both cases.|இரு நிலைகளிலும் மின்னியக்கு விசை ε = I(R+r) சமம்.
+0.9(2+r) = 0.3(7+r)
+1.8+0.9r = 2.1+0.3r
+0.6r = 0.3
+r = 0.5 Ω
+/
+ε = I₁(R₁+r)
+= 0.9(2+0.5)
+= 0.9×2.5
+= 2.25 V
+@tlbpkk7 3 2
+qe:Two resistors give 15 Ω when they are connected in series and 56/15 Ω when they are connected in parallel. Find their values.
+R₁+R₂ = 15
+(R₁R₂)/(R₁+R₂) = 56/15
+(R₁R₂)/15 = 56/15
+R₁R₂ = 56
+/
+R₁(15−R₁) = 56
+R₁²−15R₁+56 = 0
+(R₁−7)(R₁−8) = 0
+R₁ = 7 Ω
+R₂ = 8 Ω
+@PHY0331 t10p221c 3 3
+qe:A coil of a tangent galvanometer has a diameter of 0.24 m and 100 turns. If B_{H} = 25×10⁻⁶ T, find the current that gives a deflection of 60°.
+(μ₀NI)/(2r) = B_{H} tanθ
+I = (2rB_{H} tanθ)/(μ₀N)
+= (0.24×25×10⁻⁶×1.732)/(4×3.14×10⁻⁷×100)
+= (10.39×10⁻⁶)/(1.256×10⁻⁴)
+= 0.083 A
+@PHY0663 3 3
+r = (mv)/(qB)
+v = (qBr)/m
+= (1.6×10⁻¹⁹×0.5×2.5×10⁻³)/(9.11×10⁻³¹)
+= (2×10⁻²²)/(9.11×10⁻³¹)
+= 2.195×10⁸ m s⁻¹
+@PHY0760 3 3
+qe:A cyclotron accelerates protons in a magnetic field of 1 T. Find the frequency of the alternating potential between its dees (m_{p} = 1.67×10⁻²⁷ kg, q = 1.60×10⁻¹⁹ C).
+f = (qB)/(2πm_{p})
+= (1.6×10⁻¹⁹×1)/(2×3.14×1.67×10⁻²⁷)
+= (1.6×10⁻¹⁹)/(10.49×10⁻²⁷)
+= 15.25×10⁶ Hz
+= 15.25 MHz
+@PHY0779 3 3
+i:Distance of the centre from each side, d = 0.25 m.|மையத்திலிருந்து ஒவ்வொரு பக்கத்தின் தொலைவு, d = 0.25 m.
+h:Field of one side|ஒரு பக்கத்தின் காந்தப்புலம்
+B₁ = (μ₀I)/(4πd) (sin45°+sin45°)
+= (10⁻⁷×1.5)/0.25 × 1.414
+= 8.48×10⁻⁷ T
+/
+h:Field of four sides|நான்கு பக்கங்களின் காந்தப்புலம்
+B = 4×8.48×10⁻⁷
+= 33.9×10⁻⁷
+= 3.39×10⁻⁶ T
+@PHY0332 ti9msr9 3 4
+qe:In a series RLC circuit, X_{L} = 184 Ω, X_{C} = 144 Ω and R = 30 Ω. Find the impedance and the phase angle.
+Z = √(R²+(X_{L}−X_{C})²)
+= √(30²+(184−144)²)
+= √(30²+40²)
+= √(2500)
+= 50 Ω
+/
+tanφ = (X_{L}−X_{C})/R
+= 40/30
+= 1.333
+φ = tan⁻¹(1.333)
+= 53.1°
+c:X_{L} is greater than X_{C}. So the voltage leads the current by 53.1°.|X_{L} > X_{C}. எனவே மின்னழுத்தம் மின்னோட்டத்தை 53.1° முந்தும்.
+@PHY0685 3 4
+μ_{r} = (L_{iron})/(L_{air})
+= 1.8/(4.8×10⁻³)
+= 0.375×10³
+= 375
+@PHY0662 3 4
+Z = √(R²+(X_{L}−X_{C})²)
+= √(30²+(18−144)²)
+= √(900+15876)
+= √(16776)
+= 129.5 Ω
+/
+tanφ = (X_{L}−X_{C})/R
+= (18−144)/30
+= −4.2
+φ = tan⁻¹(−4.2)
+= −76.6°
+c:X_{C} is greater than X_{L}. So the current leads the voltage by 76.6°.|X_{C} > X_{L}. எனவே மின்னோட்டம் மின்னழுத்தத்தை 76.6° முந்தும்.
+@PHY0766 3 4
+i:Compare with i = I_{m} sin ωt. ω = 314 rad s⁻¹.|i = I_{m} sin ωt உடன் ஒப்பிடுக. ω = 314 rad s⁻¹.
+I_{m} = 77 A
+f = 314/(2×3.14)
+= 50 Hz
+T = 1/50
+= 0.02 s
+/
+h:At t = 2 ms|t = 2 ms-இல்
+i = 77 sin(314×2×10⁻³)
+= 77 sin(0.628)
+= 77×0.5875
+= 45.24 A
+@PHY0700 3 4
+L = (NΦ)/I
+= (200×6×10⁻⁵)/4
+= 3×10⁻³ H
+/
+U = 1/2 LI²
+= 1/2 × 3×10⁻³ × 4²
+= 24×10⁻³
+= 0.024 J
+@PHY0854 3 4
+i:C = (10³)/π μF = (10⁻³)/π F and X_{C} = 1/(2πfC)|C = (10³)/π μF = (10⁻³)/π F, X_{C} = 1/(2πfC)
+2πfC = 2π × 50 × (10⁻³)/π
+= 100×10⁻³
+= 0.1
+X_{C} = 1/0.1
+= 10 Ω
+/
+I_{rms} = (V_{rms})/(X_{C})
+= 220/10
+= 22 A
+//
+V_{m} = 220√(2)
+= 311 V
+I_{m} = 22√(2)
+= 31.1 A
+/
+h:Equations|சமன்பாடுகள்
+v = 311 sin(314t)
+i = 31.1 sin(314t+π/2)
+@PHY0323 t136gq6j 3 4
+qe:A 400 mH coil of negligible resistance is connected to an AC circuit in which an effective current of 6 mA is flowing. Find the voltage across the coil if the frequency is 1000 Hz.
+X_{L} = 2πfL
+= 2×3.14×1000×0.4
+= 2512 Ω
+/
+V = IX_{L}
+= 6×10⁻³×2512
+= 15.07 V
+@PHY0726 3 4
+ε = (dΦ)/(dt)
+= d/(dt) (2t³+4t²+8t+8)
+= 6t²+8t+8
+/
+h:At t = 3 s|t = 3 s-இல்
+ε = 6(3)²+8(3)+8
+= 86 V
+I = ε/R
+= 86/5
+= 17.2 A
+@PHY0627 3 6
+i:1/v − 1/u = 1/f and m = v/u|1/v − 1/u = 1/f, m = v/u
+h:Real image, m = −4|மெய் பிம்பம், m = −4
+v = −4u
+1/(−4u) − 1/u = 1/20
+−5/(4u) = 1/20
+4u = −100
+u = −25 cm
+/
+h:Virtual image, m = +4|மாய பிம்பம், m = +4
+v = 4u
+1/(4u) − 1/u = 1/20
+−3/(4u) = 1/20
+4u = −60
+u = −15 cm
+@PHY0333 tp0kmqi 3 6
+qe:Light travels from air into a glass slab of thickness 50 cm and refractive index 1.5. Find the speed of light in the slab and the time taken to cross it.
+v = c/n
+= (3×10⁸)/1.5
+= 2×10⁸ m s⁻¹
+/
+t = d/v
+= 0.5/(2×10⁸)
+= 0.25×10⁻⁸
+= 2.5×10⁻⁹ s
+@PHY0322 tml7e0f 3 6
+qe:A lens of focal length −70 cm is in contact with a lens of focal length 150 cm. Find the focal length and the power of the combination.
+1/f = 1/(f₁)+1/(f₂)
+= 1/(−70)+1/150
+= −8/1050
+f = −131.25 cm
+= −1.3125 m
+/
+P = 1/f
+= 1/(−1.3125)
+= −0.76 D
+@PHY0834 3 6
+n = (sin((A+D)/2))/(sin(A/2))
+= (sin((60°+40°)/2))/(sin(60°/2))
+= (sin50°)/(sin30°)
+= 0.766/0.5
+= 1.532
+@PHY0705 3 6
+qe:Find the ratio of the intensities of the scattered light (Rayleigh's scattering) for the wavelengths 500 nm and 300 nm.
+I ∝ 1/(λ⁴)
+(I₁)/(I₂) = ((λ₂)/(λ₁))⁴
+= (300/500)⁴
+= (3/5)⁴
+= 81/625
+@PHY0878 3 6
+D = i₁+i₂−A
+= 30°+75°−60°
+= 45°
+@PHY0809 3 6
+i:u = −6 cm, f = R/2 = −12 cm|u = −6 cm, f = R/2 = −12 cm
+1/v = 1/f − 1/u
+= 1/(−12) − 1/(−6)
+= −1/12+2/12
+= 1/12
+v = 12 cm
+/
+m = −v/u
+= −12/(−6)
+= 2
+h₂ = 2×4
+= 8 cm
+c:The image is virtual and erect. It is 12 cm behind the mirror.|பிம்பம் மாய, நேரான பிம்பம். அது ஆடிக்குப் பின்னால் 12 cm தொலைவில் உள்ளது.
+@PHY0327 t1xh4ud9 3 7
+qe:A diffraction grating has 4000 slits per centimetre. The second-order maximum is at 30°. Find the wavelength of the light.
+d = (1×10⁻²)/4000
+= 2.5×10⁻⁶ m
+/
+λ = (d sinθ)/n
+= (2.5×10⁻⁶×sin30°)/2
+= (2.5×10⁻⁶×0.5)/2
+= 0.625×10⁻⁶ m
+= 625 nm
+@PHY0727 3 7
+qe:Unpolarised light of intensity 1 passes through two polaroids. The angle between their axes is 30°. Find the intensity of the light that comes out.
+I₁ = (I₀)/2
+= 1/2
+= 0.5
+/
+I₂ = I₁ cos²θ
+= 0.5×(cos30°)²
+= 0.5×0.75
+= 0.375
+@BBK08N01 3 8
+E = (hc)/λ
+= (6.626×10⁻³⁴×3×10⁸)/(640×10⁻⁹)
+= 3.1×10⁻¹⁹ J
+/
+n = P/E
+= (50×10⁻³)/(3.1×10⁻¹⁹)
+= 16.1×10¹⁶
+= 1.61×10¹⁷ {photons per second¦(ஒரு வினாடிக்கு)}
+@PHY0899 3 8
+E = (hc)/λ
+= (6.626×10⁻³⁴×3×10⁸)/(1800×10⁻¹⁰)
+= 11.04×10⁻¹⁹ J
+/
+φ₀ = (hc)/(λ₀)
+= (6.626×10⁻³⁴×3×10⁸)/(4965×10⁻¹⁰)
+= 4.00×10⁻¹⁹ J
+//
+K_{max} = E−φ₀
+= (11.04−4.00)×10⁻¹⁹
+= 7.04×10⁻¹⁹ J
+/
+h:In eV|eV அலகில்
+K_{max} = (7.04×10⁻¹⁹)/(1.6×10⁻¹⁹)
+= 4.40 eV
+@t1jmyv4g tze4tva 3 8
+i:hν = hν₀ + 1/2 mv²|hν = hν₀ + 1/2 mv²
+hν = 6.626×10⁻³⁴×9×10¹⁴
+= 5.96×10⁻¹⁹ J
+1/2 mv² = 1/2 × 9.1×10⁻³¹×(8.14×10⁵)²
+= 3.01×10⁻¹⁹ J
+/
+hν₀ = (5.96−3.01)×10⁻¹⁹
+= 2.95×10⁻¹⁹ J
+ν₀ = (2.95×10⁻¹⁹)/(6.626×10⁻³⁴)
+= 0.445×10¹⁵
+= 4.45×10¹⁴ Hz
+@PHY0330 3 9
+qe:The radius of the 5th orbit of the hydrogen atom is 13.25 Å. Find the de Broglie wavelength of the electron in that orbit.
+2πr = nλ
+λ = (2πr)/n
+= (2×3.14×13.25)/5
+= 83.21/5
+= 16.64 Å
+@PHY0728 3 9
+i:60% decays. So 40% remains.|60% சிதைகிறது. எனவே 40% மீதம் உள்ளது.
+N/(N₀) = 0.4
+λt = ln((N₀)/N)
+= ln(2.5)
+= 0.9163
+/
+λ = 0.6931/3.8
+= 0.1824
+t = 0.9163/0.1824
+= 5.02 {days¦நாட்கள்}
+@t1lzrxg8 tln6d1p 3 9
+h:(i) Angular momentum|(i) கோண உந்தம்
+L = (nh)/(2π)
+= (5×6.6×10⁻³⁴)/(2×3.14)
+= 5.25×10⁻³⁴ kg m² s⁻¹
+/
+h:(ii) Velocity|(ii) திசைவேகம்
+r₅ = 5²×0.529×10⁻¹⁰
+= 13.2×10⁻¹⁰ m
+v = L/(mr₅)
+= (5.25×10⁻³⁴)/(9.1×10⁻³¹×13.2×10⁻¹⁰)
+= 4.4×10⁵ m s⁻¹
+@PHY0329 3 9
+qe:Calculate the energy released, in joules, when 1 kg of ²³⁵U undergoes fission (take 200 MeV per fission).
+h:Number of atoms in 1 kg|1 kg-இல் உள்ள அணுக்கள்
+N = (6.02×10²³×1000)/235
+= 2.56×10²⁴
+/
+h:Energy|ஆற்றல்
+E = 2.56×10²⁴×200 MeV
+= 512×10²⁴×1.6×10⁻¹³ J
+= 819×10¹¹
+= 8.2×10¹³ J
+@PHY0893 3 9
+Δm = 2m_{H}+2m_{n}−M
+= 2(1.00785)+2(1.008665)−4.00260
+= 2.01570+2.01733−4.00260
+= 0.03043 u
+/
+B.E. = Δm×931.5 MeV
+= 0.03043×931.5
+= 28.35 MeV
+@PHY0686 3 9
+h:Minimum wavelength, n = ∞|சிறும அலைநீளம், n = ∞
+1/(λ_{min}) = R(1/(2²) − 0)
+= R/4
+λ_{min} = 4/R
+/
+h:Maximum wavelength, n = 3|பெரும அலைநீளம், n = 3
+1/(λ_{max}) = R(1/(2²) − 1/(3²))
+= (5R)/36
+λ_{max} = 36/(5R)
+//
+(λ_{min})/(λ_{max}) = 4/R × (5R)/36
+= 20/36
+= 5/9
+@PHY0886 3 9
+i:Activity, A = 1 Ci = 3.7×10¹⁰ s⁻¹|செயல்பாடு, A = 1 Ci = 3.7×10¹⁰ s⁻¹
+T_{½} = 1600×365×24×60×60
+= 5.05×10¹⁰ s
+λ = 0.6931/(5.05×10¹⁰)
+= 1.372×10⁻¹¹ s⁻¹
+/
+N = A/λ
+= (3.7×10¹⁰)/(1.372×10⁻¹¹)
+= 2.697×10²¹
+//
+h:Mass|நிறை
+m = N/(N_{A}) × 226
+= (2.697×10²¹)/(6.022×10²³) × 226
+= 1.01 g
+c:So the mass is about 1 g.|எனவே நிறை ஏறத்தாழ 1 g.
+@PHY0694 3 10
+qe:A common-base transistor has a current gain α = 0.95. The emitter current is I_{E} = 1 mA. Find I_{C} and I_{B}.
+I_{C} = αI_{E}
+= 0.95×1
+= 0.95 mA
+/
+I_{B} = I_{E}−I_{C}
+= 1−0.95
+= 0.05 mA
+= 50 μA
+@PHY0793 3 10
+I_{B} = (V_{i}−V_{BE})/(R_{B})
+= (20−0)/(500×10³)
+= 40×10⁻⁶ A
+= 40 μA
+/
+I_{C} = (V_{CC}−V_{CE})/(R_{C})
+= (20−0)/(4×10³)
+= 5×10⁻³ A
+= 5 mA
+//
+(I_{C})/(I_{B}) = (5×10⁻³)/(40×10⁻⁶)
+= 125
+@PHY0326 trepj9c tcvv5f9 3 10
+qe:An LED is made of GaAsP. Its forbidden energy gap is 1.875 eV. Find the wavelength of the light that it emits, and name the colour (h = 6.6×10⁻³⁴ J s).
+λ = (hc)/(E_{g})
+= (6.6×10⁻³⁴×3×10⁸)/(1.875×1.6×10⁻¹⁹)
+= (19.8×10⁻²⁶)/(3×10⁻¹⁹)
+= 6.6×10⁻⁷ m
+= 660 nm
+c:The colour of the light is red.|ஒளியின் நிறம் சிவப்பு.
+@BBK10N02 3 10
+i:D₂ and D₃ are forward biased. D₁ and D₄ are reverse biased. The current flows through D₂, 10 Ω and D₃. The voltage across each silicon diode is 0.7 V.|D₂, D₃ முன்னோக்குச் சார்பிலும் D₁, D₄ பின்னோக்குச் சார்பிலும் உள்ளன. மின்னோட்டம் D₂, 10 Ω, D₃ வழியே பாயும். ஒவ்வொரு சிலிக்கான் டையோடின் மின்னழுத்தம் 0.7 V.
+R = 1+10+1
+= 12 Ω
+/
+V = 3−0.7−0.7
+= 1.6 V
+I = V/R
+= 1.6/12
+= 0.13 A
+@PHY0747 5 2
+ma = eE
+a = (eE)/m
+= (1.6×10⁻¹⁹×570)/(9.11×10⁻³¹)
+= (912×10⁻¹⁹)/(9.11×10⁻³¹)
+= 1.001×10¹⁴ m s⁻²
+@PHY0813 5 2
+i:The current I₁ flows from the 9 V cell. At E it divides into I₂ (through 1 Ω) and I₁−I₂.|9 V மின்கலத்திலிருந்து I₁ மின்னோட்டம் பாய்கிறது. E-இல் அது I₂ (1 Ω வழியே) மற்றும் I₁−I₂ எனப் பிரிகிறது.
+h:Loop EFCBE|சுற்று EFCBE
+1I₂+3I₁+2I₁ = 9
+5I₁+I₂ = 9
+h:Loop EADFE|சுற்று EADFE
+3(I₁−I₂)−1I₂ = 6
+3I₁−4I₂ = 6
+/
+h:Multiply by 3 and by 5|3 ஆலும் 5 ஆலும் பெருக்குக
+15I₁+3I₂ = 27
+15I₁−20I₂ = 30
+h:Subtract|கழிக்க
+23I₂ = −3
+I₂ = −3/23
+= −0.13 A
+c:The minus sign shows that the current 0.13 A flows from F to E.|எதிர்க்குறி, 0.13 A மின்னோட்டம் F-இலிருந்து E-க்குப் பாய்வதைக் காட்டுகிறது.
+@PHY0825 5 2
+qe:In a balanced Wheatstone's bridge, P = 100 Ω, Q = 100 Ω and R = 40 Ω. Find S.
+qt:சமநிலையிலுள்ள வீட்ஸ்டோன் சுற்றில் P = 100 Ω, Q = 100 Ω, R = 40 Ω எனில் S ஐக் காண்க.
+P/Q = R/S
+S = (QR)/P
+= (100×40)/100
+= 40 Ω
+@PHY0826 5 3
+i:The electric force and the magnetic force are equal.|மின்விசையும் காந்தவிசையும் சமம்.
+qE = qvB
+v = E/B
+= (3×10⁴)/(2×10⁻⁴)
+= 1.5×10⁸ m s⁻¹
+@PHY0696 5 4
+Z = √(R²+(X_{L}−X_{C})²)
+= √(10²+0)
+= √(100)
+= 10 Ω
+@PHY0894 5 4
+ε₂ = −M (ΔI₁)/(Δt)
+= −3×10⁻³ × (16−4)/0.03
+= −3×10⁻³ × 12/0.03
+= −3×10⁻³ × 400
+= −1.2 V
+c:The magnitude of the induced emf is 1.2 V.|தூண்டப்பட்ட மின்னியக்கு விசையின் எண்மதிப்பு 1.2 V.
+@PHY0718 5 5
+n = √(μ_{r}ε_{r})
+= √(2.5×2.25)
+= √(5.625)
+= 2.37
+@PHY0902 5 5
+i:V = V_{m} sin(2πft) and I_{d} = C (dV)/(dt)|V = V_{m} sin(2πft), I_{d} = C (dV)/(dt)
+C = (ε₀A)/d
+= (8.85×10⁻¹²×20×10⁻⁴)/(1×10⁻³)
+= 17.7×10⁻¹² F
+V_{m} = 230√(2)
+= 325 V
+/
+I_{d} = CV_{m}(2πf) cos(2πft)
+= 17.7×10⁻¹²×325×314×cos(100π)
+= 17.7×10⁻¹²×325×314×1
+= 1.81×10⁻⁶ A
+= 1.81 μA
+@PHY0903 5 7
+(I_{max})/(I_{min}) = ((a₁+a₂)²)/((a₁−a₂)²)
+= ((5+3)²)/((5−3)²)
+= 64/4
+= 16/1
+I_{max} : I_{min} = 16 : 1
+@PHY0710 5 8
+p = √(2mK)
+= √(2×9.1×10⁻³¹×2×1.6×10⁻¹⁹)
+= √(58.24×10⁻⁵⁰)
+= 7.63×10⁻²⁵ kg m s⁻¹
+@PHY0888 5 8
+qe:Find the de Broglie wavelength of an electron accelerated through 81 V. In which part of the electromagnetic spectrum does this wavelength lie?
+λ = 12.27/(√(V)) Å
+= 12.27/(√(81))
+= 12.27/9
+= 1.36 Å
+c:This wavelength lies in the X-ray region.|இந்த அலைநீளம் X-கதிர்ப் பகுதியில் அமைகிறது.
+@PHY0717 5 9
+n = t/(T_{½})
+= 22920/5730
+= 4
+/
+N = N₀(1/2)^{n}
+= 10000×(1/2)⁴
+= 10000/16
+= 625
+@PHY0794 5 9
+E_{n} = −13.6/(n²)
+−3.4 = −13.6/(n²)
+n² = 13.6/3.4
+= 4
+n = 2
+/
+L = (nh)/(2π)
+= (2×6.626×10⁻³⁴)/(2×3.14)
+= 2.11×10⁻³⁴ J s
+@t18ahpwx tg6rc8p 5 9
+i:(i) The binding energy is the energy needed to separate a nucleus into its protons and neutrons.|(i) ஓர் அணுக்கருவை அதன் புரோட்டான்களாகவும் நியூட்ரான்களாகவும் பிரிக்கத் தேவையான ஆற்றல் பிணைப்பாற்றல் எனப்படும்.
+i:B.E. = [Zm_{p} + (A−Z)m_{n} − M]c² = Δm c²|B.E. = [Zm_{p} + (A−Z)m_{n} − M]c² = Δm c²
+h:(ii) Mass defect of ⁴He|(ii) ⁴He-இன் நிறை குறைபாடு
+Δm = 2m_{H}+2m_{n}−M
+= 2(1.00785)+2(1.008665)−4.00260
+= 2.01570+2.01733−4.00260
+= 0.03043 u
+/
+h:Binding energy|பிணைப்பாற்றல்
+B.E. = Δm×931.5 MeV
+= 0.03043×931.5
+= 28.35 MeV

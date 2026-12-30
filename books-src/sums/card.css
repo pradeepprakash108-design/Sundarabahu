@@ -1,0 +1,17 @@
+:host{display:block;--L:20pt;--ml:26pt;font-family:Kalam,SbTam,SbMyn,SbPen,"Noto Sans Tamil",cursive;font-size:12.4pt;line-height:var(--L);color:#000}
+*{box-sizing:border-box}
+.card{border:1pt solid #555;border-radius:6pt;margin:0 0 9pt;break-inside:avoid;overflow:hidden;background:#fff}
+.hq{font-weight:700;font-size:13pt;line-height:19pt;padding:4pt 9pt 3pt;border-bottom:1.3pt solid #333}.hq .tkw.k2{display:inline-flex;align-items:center;height:32pt;vertical-align:middle}
+.tm{font-weight:400;font-size:10.5pt;white-space:nowrap;color:#333}
+.by{position:relative;padding:0 6pt calc(var(--L)*.3) calc(var(--ml) + 7pt);background:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--L) - 1.2px),rgba(0,0,0,.2) calc(var(--L) - 1.2px),rgba(0,0,0,.2) var(--L)) 0 0}
+.by::before{content:"";position:absolute;top:0;bottom:0;left:var(--ml);border-left:.8pt solid #777}
+.ops{display:grid;column-gap:8pt;align-items:center}.ops.n4{grid-template-columns:repeat(4,1fr)}.ops.n2{grid-template-columns:1fr 1fr}.op{white-space:nowrap}
+.an{font-weight:700}
+.ops .tkw.k2,.an .tkw.k2,.nt .tkw.k2{display:inline-flex;align-items:center;height:calc(var(--L)*2);vertical-align:middle}
+.bd{display:grid;grid-template-columns:1fr}.bd.two{grid-template-columns:1fr 1fr}.bd.two .cl:first-child{border-right:.8pt solid #444}
+.cl{display:grid;grid-template-columns:minmax(72pt,max-content) 16pt minmax(0,1fr);align-content:start}
+.cl>.hd{grid-column:1/-1;font-weight:700;white-space:nowrap}.cl>div{display:flex;align-items:center;min-height:var(--L)}.cl>.a{justify-content:flex-end;white-space:nowrap}.cl>.e{justify-content:center}.cl>.b{white-space:nowrap}
+.cl>div>span.z{display:block;white-space:nowrap;line-height:1.2}
+sub,sup{font-size:.68em;line-height:0}.tkw{display:inline-block;white-space:nowrap}
+.tkss{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.66em;line-height:1.08;text-align:left;margin:0 .05em}
+.fmr .fms,.fmg>.fmp{-webkit-mask:none!important;mask:none!important;background:none!important;overflow:visible;font-size:1em}.fms svg,.fmp svg{display:block;width:100%;height:100%;overflow:visible}.fmp{color:transparent;position:relative}.fmp svg{position:absolute;inset:0}

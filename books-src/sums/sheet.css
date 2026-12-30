@@ -1,0 +1,37 @@
+@font-face{font-family:Kalam;font-weight:400;src:url(file:///home/claude/sundarabahu/public/books/fonts/kalam-400.woff2)}@font-face{font-family:Kalam;font-weight:700;src:url(file:///home/claude/sundarabahu/public/books/fonts/kalam-700.woff2)}@font-face{font-family:Kalam;font-weight:400;src:url(file:///home/claude/sundarabahu/public/books/fonts/clear-400.woff2);unicode-range:U+31,U+49,U+5A,U+6C}@font-face{font-family:Kalam;font-weight:700;src:url(file:///home/claude/sundarabahu/public/books/fonts/clear-700.woff2);unicode-range:U+31,U+49,U+5A,U+6C}@font-face{font-family:SbTam;src:url(file:///home/claude/sundarabahu/public/books/fonts/tamil-hand.woff2);unicode-range:U+B80-BFF,U+200C,U+200D}@font-face{font-family:SbMyn;src:url(file:///home/claude/sundarabahu/public/books/fonts/greek-400.woff2)}@font-face{font-family:SbPen;src:url(file:///home/claude/sundarabahu/public/books/fonts/pen-400.woff2)}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--L:7mm;--ml:17mm}
+html,body{margin:0;padding:0;background:#fff;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Kalam,SbTam,SbMyn,SbPen,"Noto Sans Tamil",cursive;font-size:12.6pt;line-height:var(--L)}
+.pg{position:relative;width:210mm;height:297mm;overflow:hidden;break-after:page}.pg:last-child{break-after:auto}
+.pg::before{content:"";position:absolute;top:0;bottom:0;left:var(--ml);border-left:.5mm solid #777}
+.in{position:absolute;left:0;right:7mm;top:9mm;height:calc(var(--L)*39)}
+.rl{position:absolute;left:7mm;right:7mm;border-top:.22mm solid #d2d2d2}
+.pn{position:absolute;bottom:2.2mm;left:0;right:0;text-align:center;font:9pt/1.2 "Noto Sans",sans-serif;color:#333}
+#flow{position:absolute;left:0;top:0;width:202.5mm;visibility:hidden}
+p{margin:0}
+.bk{position:relative;padding-left:calc(var(--ml) + 3.2mm)}
+.tt{text-align:center;font-weight:700;font-size:16pt;padding-left:var(--ml)}
+.mk{font-weight:700;font-size:15pt;text-align:center;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:.05em}
+.ls{font-weight:700}.ls span{text-decoration:underline;text-underline-offset:.14em;text-decoration-thickness:.05em}
+.no{position:absolute;left:0;width:calc(var(--ml) - 1.6mm);text-align:right;font-weight:700}
+.q{font-weight:700;overflow-wrap:break-word}
+.nt{overflow-wrap:break-word}
+.gp{height:var(--L)}
+.bd{display:grid;grid-template-columns:1fr}.bd.two{grid-template-columns:1fr 1fr}
+.bd.two .cl:first-child{border-right:.35mm solid #444}.bd.two .cl+.cl{padding-left:1mm}
+.bd+.bd{border-top:.3mm solid #444}
+.cl{display:grid;grid-template-columns:minmax(24mm,max-content) 6mm minmax(0,1fr);align-content:start}
+.cl>.hd{grid-column:1/-1;font-weight:700;padding-left:1.5mm;white-space:nowrap}
+.cl>.a{text-align:right;white-space:nowrap}.cl>.e{text-align:center}.cl>.b{text-align:left;white-space:nowrap}
+.cl>div{display:flex;align-items:center;min-height:var(--L)}.cl>.a{justify-content:flex-end}.cl>.e{justify-content:center}
+.cl>div>span.z{display:block;white-space:nowrap;line-height:1.2}
+.fig{display:block;height:calc(var(--L)*5);margin:0;padding:1mm 0}.fig img{height:100%;filter:grayscale(1) contrast(1.35)}
+/* equations */
+sub,sup{font-size:.68em;line-height:0}
+.tkw{display:inline-block;white-space:nowrap}
+.nt .tkw.k2,.q .tkw.k2,.q .tkw.k3,.ans .tkw.k2{display:inline-flex;align-items:center;height:calc(var(--L)*2);vertical-align:middle}
+.tkss{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.66em;line-height:1.08;text-align:left;margin:0 .05em}.tkss.n{text-align:right}
+.fmr .fms,.fmg>.fmp{-webkit-mask:none!important;mask:none!important;background:none!important;overflow:visible;font-size:1em}.fms svg,.fmp svg{display:block;width:100%;height:100%;overflow:visible}
+.fmp{color:transparent;position:relative}.fmp svg{position:absolute;inset:0}
