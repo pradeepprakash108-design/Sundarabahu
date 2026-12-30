@@ -79,3 +79,8 @@ All long-answer questions of Lessons 1 to 11 are done (English and Tamil), shown
 - After a change: `python3 books-src/rev_pdf.py r16` (or `all`), then `node books-src/rev_index.js`, then `ship.sh`. The PDF maker puts the earlier pictures above the last one, and makes a long answer a little smaller so that it stays on one page.
 - For a black and white printer (not in the app): one PDF of all the answers for each medium. 2 marks and 3 marks are only questions and answers; 5 marks have the diagrams of the book. First `python3 books-src/rev_book_figures.py FOLDER BOOKS` (cuts the diagrams out of the four book files), then `python3 books-src/rev_book_bw.py FOLDER`; the PDFs are in `FOLDER/out`. The cut diagrams and these PDFs stay out of this repo, because it is public.
 - `#rvcss` and `#rvjs` are the same in `index.html` and `student.html`: change both.
+
+## Toppers material (Exam practice)
+- `app-src/top.js` writes the questions, options and answers in handwriting with real equations: `SBT.html` (screen), `SBT.body` (PDF), `SBT.docx` (Word file with Word's own equations). It uses `SBM.parse` of `fm.js`. Styles: `.tk...` in `#hndcss` of both pages.
+- In the main scripts: `topCard`, `topLines`, `topSecs`, `topPdf`, `topWord`. Practice and Question bank still use the older `exMcqCard`, `exQaCard`.
+- How to type a formula in the question data: `X_{L}`, `T_{½}`, `v_{max}²`, `R₀A^(1/3)`, `√(LC)`, `(p cosθ)/(4πε₀r²)`, `(|Q|)/e`. A step ends with a full stop or a semicolon.
